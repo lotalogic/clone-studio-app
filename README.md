@@ -1,5 +1,7 @@
 # Clone Studio
 
+![Clone Studio: the assistant](docs/images/assistant.png)
+
 Clone your own voice on your own machine, then make it say whatever you
 dictate or type. Desktop app (Tauri 2, React + TypeScript, Rust) for macOS,
 Windows and Linux.
