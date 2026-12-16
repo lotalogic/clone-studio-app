@@ -1,0 +1,15 @@
+# I testi propri di ogni voce del catalogo, per l’identificativo della voce.
+
+[texts.clone_summary]
+omnivoice = "Clona da 3 a 10 secondi di audio e dal loro testo, in molte lingue; crea anche voci."
+zonos3_mini = "Clona dalla sola registrazione, senza testo; leggero (circa 1,2 GB)."
+kokoro = "Solo voci già pronte: non clona."
+voxtral_tts = "Solo voci già pronte: non clona."
+chatterbox_mtl = "Clona da 6 a 10 secondi senza testo, in 21 lingue."
+pocket_tts = "Piccolo, funziona sul processore; clona da una breve registrazione una volta installati i suoi file protetti."
+breeze_tts_2 = "Clona da una registrazione e dal suo testo."
+magpie_tts_357m = "Solo voci già pronte: non clona."
+phonon_31m_en = "Solo voci già pronte: non clona."
+fish_audio_s2_pro = "Clona da una registrazione e dal suo testo, in molte lingue; grande (6,3 GB)."
+voxcpm2 = "Clona dalla sola registrazione, senza testo, in 30 lingue; circa 3 GB."
+qwen3_tts_audiocpp = "Qwen3-TTS sulla scheda grafica: clona da una registrazione e dal suo testo, in 10 lingue; circa 2 GB."

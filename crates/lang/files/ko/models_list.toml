@@ -1,0 +1,31 @@
+# Machine-written (ko): awaits review by a native speaker.
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "음성 합성"
+section_speech_to_text = "음성 인식"
+section_language = "인텔리전스"
+section_cleaner = "오디오 정리"
+section_voice_detector = "음성 감지"
+count_installed.other = "{{n}}개 설치됨"
+count_available.other = "{{n}}개 설치 가능"
+count_ready.other = "인텔리전스 {{n}}개"
+brains_title = "어시스턴트의 인텔리전스 모델"
+local_installed = "설치된 로컬 모델"
+nothing_installed_local = "설치된 로컬 모델이 없습니다."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "변형: {{family}}"
+variant_installed = "설치됨"
+
+[lexicon]
+show = ["보여 줘", "보여줘", "표시해 줘"]
+language = ["llm", "llms", "언어 모델", "대규모 언어 모델"]
+brain = ["두뇌", "인텔리전스", "인텔리전스 모델"]

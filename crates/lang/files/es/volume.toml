@@ -1,0 +1,24 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[lexicon]
+show = [
+    "volumen", "cuál es el volumen", "a cuánto está el volumen", "muestra el volumen",
+    "enséñame el volumen", "muéstrame el volumen",
+]
+preambles = ["quiero", "quisiera", "me gustaría", "puedes", "podrías", "puede", "podría"]
+verbs = [
+    "pon", "poner", "sube", "subir", "baja", "bajar", "cambia", "cambiar", "ajusta", "ajustar",
+    "ponga", "suba", "baje",
+]
+objects = ["el volumen del sistema", "el volumen", "el sonido"]
+to = ["a", "al"]
+homophones = []
+set_phrases = []
+set_to = []
+direct = ["sube a", "baja a", "súbelo a", "bájalo a"]
+follow_up = ["ponlo a", "ponlo al", "ponlo", "a", "al"]
+percent = ["por ciento", "porciento"]
+
+pronoun = ["ponlo", "súbelo", "bájalo"]
+correction = ["no he dicho", "he dicho", "quería decir", "no"]
+correction_split = ["no"]

@@ -1,0 +1,14 @@
+# Ce que montre chaque étape d'un workflow, et l'étape donnée au modèle.
+
+[texts]
+not_done = "Cela n’a pas pu être fait. Réessayez, ou faites-le autrement."
+continue = "Continuer"
+# The button beside a link field that pastes the clipboard into it.
+paste = "Coller"
+one_moment = "Un instant…"
+cancelled = "Annulé."
+under_way = "C'est en cours. Je vous le dis dès que c'est fait."
+ends_by_itself = "Cela ne peut pas être interrompu ; cela se terminera tout seul."
+not_understood = "Je n’ai pas compris lequel. Dites son numéro ou son nom tel qu’il est affiché, ou cliquez dessus."
+context = "Un workflow est en cours : {{name}} (identifiant {{id}}). Étape affichée : {{step}}. Valeurs : {{values}}. L'application dit elle-même à voix haute la question de l'étape affichée : ne la répète pas, ne pose pas d'autre question sur le workflow et n'écris rien d'autre qu'une phrase très courte si l'utilisateur t'a demandé autre chose. Si l'utilisateur donne des valeurs (mode, nom, langue, modèle…), dans n'importe quel ordre et quelle que soit l'étape affichée, appelle workflow_answer avec values (l'identifiant d'étape n'est pas nécessaire) ; pour répondre à l'étape affichée, answer. Ne relance jamais le workflow (workflow_start le retrouve s'il tourne) et ne l'annule que si l'utilisateur le demande. N'effectue jamais toi-même ce que font les étapes avec d'autres outils."
+context_files = "Cette étape montre les dossiers et fichiers de l'utilisateur ; leurs noms ne te sont pas donnés, et l'application comprend elle-même les noms dits. Si l'utilisateur parle d'un fichier ou d'un dossier, dis-lui seulement que tu n'as pas compris et qu'il peut dire le nom tel qu'il est affiché, ou cliquer dessus."

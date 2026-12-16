@@ -1,0 +1,70 @@
+{
+  "rev": 2,
+  "root": {
+    "children": [
+      {
+        "id": "lead",
+        "props": {
+          "text": "Je l’utiliserai pour m’adresser à vous. Tapez-le ou dites-le."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "help": "John, c’est bien ça ?",
+              "id": "text",
+              "kind": "text",
+              "label": "Prénom",
+              "value": "John"
+            }
+          ],
+          "submitLabel": "Oui"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "id": "act-correct",
+            "props": {
+              "label": "Non, le corriger",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-skip",
+            "props": {
+              "icon": "close",
+              "label": "Annuler",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "name-actions",
+        "props": {
+          "direction": "row",
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Votre prénom"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Votre prénom",
+  "type": "scene"
+}

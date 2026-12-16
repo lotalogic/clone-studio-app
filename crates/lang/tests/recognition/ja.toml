@@ -1,0 +1,113 @@
+# What Japanese recognises (machine-written; see crates/agent/tests/recognition.rs).
+# Transcripts as Qwen3-ASR / Whisper write them: no spaces, full-width punctuation.
+
+name_spellings = ["ノヴァ", "ノバ"]
+
+gaps = [
+    "Word order: commands read as a prefix verb (use model X, switch to X, set the volume to N) do not read sentences with the verb last; they go to the model.",
+]
+
+[cancel]
+yes = ["キャンセル。", "キャンセルして", "やめて", "取り消して！"]
+no = ["動画をキャンセルして", "キャンセルしないで"]
+
+[back]
+yes = ["戻る", "戻って", "前のステップ。"]
+no = ["家に戻る"]
+
+[sleep]
+yes = ["聞くのをやめて", "スリープして。"]
+no = ["ノヴァ、昼休みはどれくらいがいい？"]
+
+[wake]
+yes = ["ノヴァ", "ノヴァ、起きて。"]
+no = ["起きて", "みなさんおはようございます"]
+
+[stop]
+yes = ["ストップ！", "やめて", "黙って"]
+no = ["その話はやめて、今何時か教えて"]
+
+[ordinals]
+"2" = 2
+"二番目" = 2
+
+[numbers]
+"二十一" = 21
+"九十七" = 97
+"十七" = 17
+
+[device_kind]
+input = ["the MacBook mic", "マイク"]
+output = ["スピーカー"]
+
+
+[cancel_all]
+yes = ["全部キャンセル"]
+no = ["キャンセル"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["はい", "そうです。", "合ってます"]
+no = ["違います"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["違います", "いいえ"]
+no = ["はい"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["試聴", "聞かせて"]
+no = ["聞かないで"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["続けて", "続ける"]
+no = ["続けないで"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["YouTubeの動画から", "動画から"]
+no = ["マイクで"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["音声ファイルから"]
+no = ["文章を読む"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["文章を読みたい"]
+no = ["自由に話す"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["別のもの", "ほかのもの"]
+no = ["これで"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["最後の2秒を削除して", "最初をカットして"]
+no = ["全部残して"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["元に戻して", "取り消して"]
+no = ["全部残して"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["3秒から9秒まで残して"]
+no = ["最後の2秒を削除して"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "私の名前は佐藤です。"
+slot = "name"
+value = "佐藤"

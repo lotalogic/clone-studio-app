@@ -1,0 +1,32 @@
+# Kyutai's Pocket TTS: the Python project of its adapter.
+# Embedded into the Rust binary (cs-engine `tts_models`) and installed with
+# `uv sync --frozen` into <root>/python-envs/pocket-tts/. After any change
+# here run `uv lock` in this directory so uv.lock stays in sync.
+#
+# torch is the version pocket-tts 4.0.1 ran with on this Mac (2026-11-27,
+# uvx). On Linux, PyPI's torch pulls the CUDA runtime (about 3 GB) although
+# Pocket TTS runs on the CPU: there it comes from PyTorch's CPU index, as
+# upstream's README advises. soundfile reads references that are not
+# 16-bit WAV (pocket-tts's `audio` extra).
+[project]
+name = "clone-studio-tts-pocket"
+version = "0.1.0"
+requires-python = ">=3.11, <3.15"
+dependencies = [
+    "pocket-tts==4.0.1",
+    "torch==2.15.0",
+    "pyyaml==6.0.4",
+    "soundfile==0.14.0",
+    "numpy",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]

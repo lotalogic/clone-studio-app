@@ -1,0 +1,68 @@
+# 文件选择器（open_files 流程）。
+
+[texts]
+listen_all = "依次收听"
+forgotten = "已忘记选择。"
+pick_title = "选择文件"
+pick_say = "选择一个或多个文件或文件夹，然后按“打开”。"
+pick_one_say = "选择一个文件。"
+pick_folders_title = "选择文件夹"
+pick_folders_say = "选择一个或多个文件夹。"
+what_file = "您想对这个文件做什么？"
+what_folder = "您想对这个文件夹做什么？"
+listen = "收听"
+send = "作为语音消息发送…"
+send_too_many = "每次最多发送 {{max}} 个文件。"
+clone = "克隆这个声音"
+edit = "编辑"
+transcribe = "转写"
+open_folder = "查看内容"
+change = "更改选择"
+close = "关闭"
+kind_audio = "音频"
+kind_video = "视频"
+kind_image = "图片"
+kind_text = "文本"
+kind_folder = "文件夹"
+kind_other = "文件"
+to_title = "作为语音消息发送"
+to_say = "要发给谁？"
+to_label = "收件人"
+not_here = "请选择显示的操作之一。"
+transcribed_by = "由 {{model}} 转写（{{language}}）"
+here_transcript = "这是转写文本。"
+
+[texts.what_several]
+other = "您想对这 {{n}} 项做什么？"
+
+[texts.picked_title]
+other = "已选择 {{n}} 项"
+
+[texts.folder_count]
+other = "{{n}} 项"
+
+[texts.more_items]
+other = "……还有 {{n}} 项"
+
+[lexicon]
+listen_all = ["全部播放", "依次收听"]
+show_selection = ["这个文件", "所选文件", "显示所选", "回到文件"]
+open = ["打开文件", "选择文件", "显示我的文件"]
+open_verbs = ["打开", "显示", "选择"]
+file_words = ["文件"]
+folder_words = ["文件夹", "目录"]
+open_not = ["不", "别"]
+open_folders = ["打开文件夹"]
+forget = ["忘记选择", "清除选择"]
+this_words = ["这个", "这些"]
+listen = ["收听", "播放"]
+send = ["发送"]
+clone = ["克隆"]
+edit = ["编辑"]
+transcribe = ["转写"]
+open_folder = ["查看内容"]
+change = ["更改选择"]
+close = ["关闭"]
+
+[patterns]
+recipient = ["{name} 通过 {site}"]

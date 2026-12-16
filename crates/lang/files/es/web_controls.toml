@@ -1,0 +1,15 @@
+# Machine-written (Spanish); awaits a native speaker. A site's controls, as stems.
+
+[lexicon]
+pause = ["pausa", "pausar", "reanudar"]
+send = ["enviar"]
+discard = ["eliminar", "cancelar", "borrar", "descartar"]
+download = ["descargar", "guardar"]
+options = ["opciones", "menú", "más"]
+sign_in = ["iniciar sesión", "inicia sesión", "acceder", "entrar"]
+qr = ["escanea", "escanear", "vincular", "vincula un dispositivo", "dispositivos vinculados"]
+close = ["cerrar", "ahora no", "más tarde", "omitir", "quizás más tarde"]
+ack = ["continuar", "entendido", "de acuerdo", "vale", "hecho"]
+choice = ["aceptar", "consentimiento", "privacidad", "datos personales", "términos", "condiciones", "política", "notificaciones", "ubicación", "cámara", "micrófono", "suscribirse", "registrarse", "pago", "descarga la app", "abrir la app", "cerrar sesión", "contraseña"]
+consent = ["cookie", "cookies", "consentimiento", "rgpd", "seguimiento"]
+refuse = ["rechazar", "rechazar todo", "rechazar todas", "solo necesarias", "solo esenciales", "continuar sin aceptar"]

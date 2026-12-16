@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["apaga", "apaga tudo", "recomeça"]
+
+[patterns]
+replace = ["substitui por {text}"]

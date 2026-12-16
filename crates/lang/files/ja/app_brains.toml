@@ -1,0 +1,22 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "設定で API キーを追加してください。"
+model = "設定でモデルを選んでください。"
+base_url = "設定でエンドポイントの URL を入力してください。"
+cli_not_logged_in = "プログラムにサインインし、設定で接続を確認してください。"
+cli_too_old = "コマンドラインプログラムを更新してください。"
+cli_untested = "テスト済みのバージョンのプログラムをインストールしてください。"
+cli_not_found = "プログラムをインストールするか、設定でそのパスを選んでください。"
+cli_unchecked = "設定でプログラムの接続を確認してください。"
+runtime_unsupported = "このコンピュータではローカルランタイムを使えません。"
+runtime_missing = "設定でローカルランタイムをインストールしてください。"
+local_model = "設定でローカルモデルをインストールしてください。"
+
+[texts]
+insufficient_memory = "メモリが足りません。{{needed}} 必要で、空きは {{free}} です。"
+program_not_at_path = "設定された実行ファイルが見つかりません：{{path}}"
+not_installed = "{{name}} はインストールされていません。"
+cli_not_a_brain_yet = "{{name}} はインストール済みです（{{version}}）が、Clone Studio はまだアシスタントのインテリジェンスとして使えません。別のものを選んでください。"
+cli_signed_in_not_a_brain_yet = "{{name}} はサインイン済みですが、Clone Studio はまだアシスタントのインテリジェンスとして使えません。別のものを選んでください。"
+cli_signed_out_not_a_brain_yet = "{{name}} はインストール済みですがサインインしておらず、Clone Studio はまだアシスタントのインテリジェンスとして使えません。別のものを選んでください。"

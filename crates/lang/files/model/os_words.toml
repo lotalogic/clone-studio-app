@@ -1,0 +1,8 @@
+# The file manager by its name on each system, in a sentence for the model
+# (crates/server/src/os_words.rs). English for every language (the model
+# reads it, never shown to the user).
+
+[texts]
+file_manager_macos = "Finder"
+file_manager_windows = "File Explorer"
+file_manager_other = "the file manager"

@@ -1,0 +1,128 @@
+# What Dutch recognises (see crates/agent/tests/recognition.rs).
+# Machine-written: to be checked by a native speaker.
+
+gaps = [
+    "Numbers written in one word whose unit contains 'en' (eenentwintig, zevenentwintig, negenentwintig) are not read: Lexicon::number_at splits a one-word number at the first occurrence of inner_and only (crates/lang/src/lexicon.rs); it should try every occurrence.",
+]
+
+[cancel]
+yes = ["Annuleer!", "annuleren", "Laat maar.", "vergeet het", "annuleer alsjeblieft"]
+no = ["annuleer de video", "niet annuleren"]
+
+[back]
+yes = ["terug", "ga terug", "vorige stap"]
+no = ["terug naar huis"]
+
+[sleep]
+yes = ["Nova, pauze", "Nova, slaap", "stop met luisteren"]
+no = ["Nova, hoe lang duurt de lunchpauze?"]
+
+[wake]
+yes = ["Nova", "Nova, word wakker", "Nova, ben je daar?"]
+no = ["word wakker", "goedemorgen allemaal"]
+
+[stop]
+yes = ["Stop.", "hou op", "wees stil", "genoeg"]
+no = ["hou op met daarover praten en zeg me hoe laat het is"]
+
+[ordinals]
+"de eerste" = 1
+"de tweede" = 2
+"het derde" = 3
+"de laatste" = 10
+"2" = 2
+
+[numbers]
+"tweeëntwintig" = 22
+"vierentwintig" = 24
+"zeventien" = 17
+"dertig" = 30
+"twaalf" = 12
+
+[device_kind]
+input = ["de microfoon van de MacBook", "de USB-ingang"]
+output = ["de HDMI-uitgang", "de luidsprekers", "de boxen"]
+
+
+[cancel_all]
+yes = ["annuleer alles"]
+no = ["annuleer"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["Ja.", "klopt", "Dat klopt!", "precies"]
+no = ["nee", "ja maar niet helemaal"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["Nee.", "fout", "dat klopt niet"]
+no = ["ja"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["luister", "speel af", "beluister"]
+no = ["niet luisteren"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["doorgaan", "ga door", "verder"]
+no = ["niet doorgaan"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["uit een YouTube-video graag", "liever een video"]
+no = ["uit een bestand"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["uit een audiobestand", "een bestand"]
+no = ["een video"]
+
+[[concept]]
+key = "slots.modes.free"
+mode = "has"
+yes = ["ik wil vrij spreken"]
+no = ["de tekst lezen"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["ik wil de tekst lezen"]
+no = ["vrij spreken"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["een andere", "nog een"]
+no = ["niet een andere alsjeblieft niet"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["verwijder de laatste 2 seconden", "knip het begin"]
+no = ["houd alles"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["maak dat ongedaan", "ongedaan maken"]
+no = ["houd alles"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["houd van 3 tot 9 seconden"]
+no = ["verwijder de laatste 2 seconden"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Ik heet Joris"
+slot = "name"
+value = "Joris"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Mijn naam is Alice-Marie."
+slot = "name"
+value = "Alice-Marie"

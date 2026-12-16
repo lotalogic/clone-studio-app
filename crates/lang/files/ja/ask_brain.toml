@@ -1,0 +1,27 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+title = "別の AI に聞く"
+title_provider = "{{provider}} に聞く"
+asking = "{{provider}} に聞いています。"
+here_is = "{{provider}} の回答です。"
+follow_up = "続けて質問する"
+close = "閉じる"
+follow_up_label = "次の質問"
+not_one_off = "単発の質問には使えません：このプログラムはアシスタントとしてのみ動作します。"
+failed = "{{provider}} は回答できませんでした：{{cause}}"
+not_ready = "{{provider}} はまだ設定されていません：{{why}}"
+cancelled = "中止しました。質問には回答がありませんでした。"
+too_long = "質問が長すぎます。短くしてもう一度送ってください。"
+earlier_dropped = "会話を短く保つため、最初のやり取りを省きました。"
+cut = "（回答はここで切れています：長すぎて全部は表示できません。）"
+
+[lexicon]
+ask = []
+connector = []
+# After the AI's name: "ChatGPT に …".
+addressed = ["に"]
+# The verb at the end: "… 聞いて".
+ask_end = ["聞いて", "きいて", "聞いてください", "頼んで", "質問して"]
+follow_up = ["続けて質問", "もう一つ質問", "次の質問"]
+close = ["閉じる", "閉じて", "終わり"]

@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "Abrir no Finder"
+open_explorer = "Abrir no Explorador de Arquivos"
+open_file_manager = "Abrir no gestor de arquivos"
+browse_finder = "Procurar com o Finder"
+browse_files = "Procurar arquivos"

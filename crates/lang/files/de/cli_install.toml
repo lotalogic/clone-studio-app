@@ -1,0 +1,18 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts.error]
+network = "Keine Netzwerkverbindung zum Server des Anbieters: Das Installationsprogramm konnte nicht heruntergeladen werden ({{error}})."
+not_pinned = "Abgelehnt: Das Installationsprogramm kam von {{host}}, nicht vom Anbieter."
+permission = "Das Installationsprogramm darf nicht dorthin schreiben, wo es das Programm installiert (oft ~/.local/bin). Letzte Zeilen: {{tail}}"
+timeout = "Die Installation dauerte länger als 15 Minuten und wurde abgebrochen."
+cancelled = "Installation abgebrochen."
+failed = "Das Installationsprogramm ist fehlgeschlagen (Code {{code}}). Letzte Zeilen: {{tail}}"
+by_signal = "durch ein Signal"
+missing = "Das Installationsprogramm ist fertig, aber {{program}} wurde nicht dort gefunden, wo es sein sollte."
+
+[texts]
+bad_path = "Der in den Einstellungen gesetzte Pfad ({{path}}) kann nicht verwendet werden: Korrigieren oder leeren Sie ihn in den Einstellungen des Assistenten."
+installed = "{{name}}{{version}} ist installiert ({{path}})."
+installed_off_path = "{{name}}{{version}} ist unter {{path}} installiert. Dieser Ordner ist noch nicht im PATH Ihres Terminals: Clone Studio verwendet den vollständigen Pfad."
+old_copy_remove = "Hinweis: Ihr Terminal startet weiterhin die alte Kopie ({{old}}). Zum Entfernen: {{command}}"
+old_copy = "Hinweis: Ihr Terminal startet weiterhin die alte Kopie ({{old}}); Clone Studio verwendet die neue."

@@ -1,0 +1,13 @@
+# The timing statistics' scene: what clones and generations took, per model.
+
+[texts]
+title = "Timings per model"
+empty = "Nothing has been timed yet."
+kind_clone = "clones"
+kind_generate = "generations"
+# One model and kind: {{model}} its name, {{kind}} kind_clone or kind_generate.
+item = "{{model}} · {{kind}}"
+# {{n}} how many, then seconds: the median, the mean, the 90th percentile.
+line = "{{n}} × · median {{median}} s · mean {{mean}} s · 90 % under {{p90}} s"
+# Seconds of work per second of audio made.
+rtf = "{{rtf}} s per second of audio"

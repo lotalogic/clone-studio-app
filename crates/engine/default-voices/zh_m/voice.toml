@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-zh-m"
+name = "男声（中文）"
+language = "zh"
+gender = "male"
+candidate = "zh_m_fl_10009480"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "d597f159e7b34ceaab7e601aa3eab9cad6bbf944f10301df0df5fd9d0d0db1c8"
+
+# Measured on the reference as the app does at clone time; no speaking rate:
+# the reference's language is written without spaces (see RESULTS.md, 2026-11-25).
+[conditions]
+fmaxHz = 7836.0
+loudnessLufs = -17.84
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS cmn_hans_cn train clip 10009480476880474721.wav (row id 23, male; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10009480476880474721.wav; metadata in data/cmn_hans_cn/train.tsv)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "445c1afef03f26dd4076cdb5ceaeb39aa1831c3a4afc64c882ab7cced56ea200"

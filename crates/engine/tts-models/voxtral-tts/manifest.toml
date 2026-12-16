@@ -1,0 +1,221 @@
+# Voxtral 4B TTS 2603 (Mistral AI), run by audiocpp_server (engine kind
+# audiocpp-server: crates/engine/src/audiocpp/). Data only: the kind is code
+# (the runtime, its process, the requests); this entry describes the model.
+# The file is audio.cpp's GGUF conversion of upstream's checkpoint
+# (mistralai/Voxtral-4B-TTS-2603), Q8_0; revision, size and LFS hash read
+# from the Hugging Face API on 2026-12-04.
+id = "voxtral-tts"
+engine = "audiocpp-server"
+name = "Voxtral TTS"
+description = "Mistral AI's speech model (about 4B parameters) with 20 ready-made voices in nine languages, two of them French; the open checkpoint does not clone voices."
+upstream = [
+    "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+    "https://github.com/0xShug0/audio.cpp",
+    "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+]
+engine_tag = "voxtral-4b-tts-2603-q8_0-audiocpp-0.9.7"
+profile_file = "voice.preset"
+sample_rate = 24000
+# 4.7 GB of weights on the graphics adapter (6.4 to 6.8 GB of working set):
+# never next to the local language model.
+residency = "like-omnivoice"
+# Offered by the first-run wizard: it speaks at once with its own voices.
+first_run = true
+spoken_names = ["voxtral", "voxtral tts", "vox tral"]
+notes = [
+    "The runtime is audio.cpp's own release archive for the platform (audiocpp::ASSETS: version, size and SHA-256 pinned), downloaded at install; its size is added to the file below. Pinned for Windows x64 (Vulkan) only so far.",
+    "Measured on 2026-12-04 on Windows (i7-10700K, Radeon RX 5700 XT, Vulkan), French voice fr_female, three sentences in one session: 3.9 to 4.2 s of speech in 2.8 to 3.0 s; server ready in about 12 s; on the CPU (8 threads) 3.7 to 4.4 s of speech in 15 to 18 s.",
+    "The open checkpoint has no codec encoder, so it cannot clone a voice from a recording (audio.cpp's model page): only the voices embedded in the file.",
+    "audiocpp_server has no access token: it listens on 127.0.0.1 on a port chosen at each start.",
+    "Not heard by anyone, nor read back by a speech-to-text model.",
+]
+
+[engine_options]
+family = "voxtral_tts"
+task = "tts"
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+weights = "CC-BY-NC-4.0"
+weights_url = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
+commercial_use = false
+notice = "Voxtral TTS and its reference voices are released by Mistral AI under CC BY-NC 4.0: non-commercial use only, with credit to Mistral AI."
+
+[capabilities]
+clones = false
+needs_transcript = false
+languages = ["ar", "de", "en", "es", "fr", "hi", "it", "nl", "pt"]
+streaming = false
+speed = false
+style_controls = []
+watermark = false
+
+# The 20 voices embedded in the file, as audio.cpp's model page lists them.
+[[presets]]
+id = "casual_female"
+name = "Casual (female)"
+language = "en"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+note = "one of the five general voices; its language is not stated by the model page, listed here as English"
+[[presets]]
+id = "casual_male"
+name = "Casual (male)"
+language = "en"
+gender = "male"
+language_default = true
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+note = "one of the five general voices; its language is not stated by the model page, listed here as English"
+[[presets]]
+id = "cheerful_female"
+name = "Cheerful (female)"
+language = "en"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+note = "one of the five general voices; its language is not stated by the model page, listed here as English"
+[[presets]]
+id = "neutral_female"
+name = "Neutral (female)"
+language = "en"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+note = "one of the five general voices; its language is not stated by the model page, listed here as English"
+[[presets]]
+id = "neutral_male"
+name = "Neutral (male)"
+language = "en"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+note = "one of the five general voices; its language is not stated by the model page, listed here as English"
+[[presets]]
+id = "fr_female"
+name = "French (female)"
+language = "fr"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "fr_male"
+name = "French (male)"
+language = "fr"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "es_female"
+name = "Spanish (female)"
+language = "es"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "es_male"
+name = "Spanish (male)"
+language = "es"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "de_female"
+name = "German (female)"
+language = "de"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "de_male"
+name = "German (male)"
+language = "de"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "it_female"
+name = "Italian (female)"
+language = "it"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "it_male"
+name = "Italian (male)"
+language = "it"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "pt_female"
+name = "Portuguese (female)"
+language = "pt"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "pt_male"
+name = "Portuguese (male)"
+language = "pt"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "nl_female"
+name = "Dutch (female)"
+language = "nl"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "nl_male"
+name = "Dutch (male)"
+language = "nl"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "ar_male"
+name = "Arabic (male)"
+language = "ar"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "hi_female"
+name = "Hindi (female)"
+language = "hi"
+gender = "female"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+[[presets]]
+id = "hi_male"
+name = "Hindi (male)"
+language = "hi"
+gender = "male"
+licence = "CC-BY-NC-4.0"
+credit = "Mistral AI"
+
+[[files]]
+path = "voxtral-4b-tts-2603-q8_0.gguf"
+repo = "audio-cpp/audio.cpp-gguf"
+revision = "af8e30c95ed885d889cee2d4963c10204d6730bb"
+repo_path = "Voxtral-4B-TTS-2603-GGUF/voxtral-4b-tts-2603-q8_0.gguf"
+size = 4722918208
+sha256 = "46eca2bfc66c89c415b66995d3544e91dea3320c93765ec0596f5c616354972d"
+
+[memory]
+source = "measured"
+min_bytes = 6400000000
+max_bytes = 9900000000
+note = "working set of audio.cpp 0.9.7 on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT), the Q8_0 file loaded, three French sentences: on Vulkan 6.4 GB loaded and 6.8 GB peak (the weights also sit in video memory, not measured); on the CPU 9.9 GB peak"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan"]
+cpu = true
+note = "Measured on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT): on Vulkan, and on the processor alone (8 threads, 3.7 to 4.4 s of speech in 15 to 18 s). Video memory not measured; Metal and CUDA were not run."

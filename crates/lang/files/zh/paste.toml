@@ -1,0 +1,63 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts.kind]
+url = "链接"
+youtube = "YouTube 链接"
+urls = "{{n}} 个链接"
+audio_path = "音频或视频文件的路径"
+json = "JSON"
+code = "代码（{{language}}）"
+email = "电子邮件"
+prose = "文本"
+plain = "短文本"
+
+[texts.actions]
+open_video = "打开视频"
+clone_video = "从这个视频克隆声音"
+open_page = "打开网页"
+summarise_page = "总结这个网页"
+open_first = "打开第一个链接"
+summarise_pages = "总结这些网页"
+clone_file = "从这个文件克隆声音"
+explain = "解释"
+summarise = "总结"
+reply = "起草回复"
+translate = "翻译"
+read_aloud = "朗读出来"
+generate_audio = "用一个声音生成音频"
+describe_image = "描述这张图片"
+extract_text = "提取文字"
+send = "发送"
+dont_send = "不发送"
+switch_brain = "选择另一个模型"
+close = "关闭"
+
+[texts]
+characters = "{{n}} 个字符"
+lines = "{{n}} 行"
+cut = "已截断（共 {{n}}）"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "粘贴的图片"
+pasted_text = "粘贴的文本"
+rest_not_shown = "\n…（其余部分未显示；助手拥有完整文本）"
+image_alt = "粘贴的图片"
+sent_to = "已发送给 {{to}}"
+secret = "这看起来像是机密信息：要发送给助手吗？"
+not_sent = "未发送：它只留在这个屏幕上。"
+cannot_see = "当前模型无法查看图片。请选择一个可以的模型（Claude、ChatGPT…）来分析它。"
+analysing = "正在分析…"
+what_to_do = "我该怎么处理它？"
+title = "已粘贴"
+shown = "（已粘贴）"
+step_on_screen = "屏幕上有一个步骤：粘贴别的内容之前请先完成或取消它。"
+say_secret = "这看起来像是机密信息：你要把它发给我吗？"
+say_cannot_see = "当前模型让我看不到图片。你要选择另一个吗？"
+busy = "助手正忙：请稍后再试。"
+# Given to the brain: English for the model.
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "我该怎么处理它？"
+
+[lexicon]
+email_headers = ["发件人:", "收件人:", "主题:", "发件人：", "收件人：", "主题："]
+email_words = ["您好", "你好", "此致", "敬礼", "祝好"]

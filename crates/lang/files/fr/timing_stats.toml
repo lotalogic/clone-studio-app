@@ -1,0 +1,8 @@
+[texts]
+title = "Durées par modèle"
+empty = "Rien n’a encore été chronométré."
+kind_clone = "clonages"
+kind_generate = "générations"
+item = "{{model}} · {{kind}}"
+line = "{{n}} × · médiane {{median}} s · moyenne {{mean}} s · 90 % sous {{p90}} s"
+rtf = "{{rtf}} s par seconde d’audio"

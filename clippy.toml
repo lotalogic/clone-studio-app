@@ -1,0 +1,9 @@
+# Thresholds of the lints enabled in Cargo.toml's [workspace.lints.clippy]
+# (sizes as built for debug, where they matter: frames there do not share
+# stack slots between awaits). Measured after the 2026-11-25 fix: the
+# largest future awaited inline is about 10 KiB, the largest frame (the
+# hands-free turn) about 150 KiB; a tokio worker had 2 MiB then, 8 MiB now.
+# Raise a threshold only with a reason; prefer `Box::pin` at the seam.
+future-size-threshold = 12288
+stack-size-threshold = 262144
+array-size-threshold = 16384

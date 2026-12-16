@@ -1,0 +1,80 @@
+{
+  "rev": 42,
+  "root": {
+    "children": [
+      {
+        "id": "test-result",
+        "props": {
+          "fraction": 0.8328,
+          "label": "Reconnu : c’est bien vous."
+        },
+        "trusted": true,
+        "type": "progress"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "mic",
+              "id": "test",
+              "label": "Faire un essai"
+            },
+            {
+              "id": "redo",
+              "label": "Tout refaire"
+            },
+            {
+              "icon": "check",
+              "id": "done",
+              "label": "Terminer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Votre empreinte de voix"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Votre empreinte de voix",
+  "type": "scene"
+}

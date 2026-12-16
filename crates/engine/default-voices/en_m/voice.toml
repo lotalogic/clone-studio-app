@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-en-m"
+name = "Male voice (English)"
+language = "en"
+gender = "male"
+candidate = "en_m_vz_stuart_bell"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "857d7086ff4f3dbb2e3d7d061724ceb7330d0d57d7c8157a9d6df2884e114b0b"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 15.179
+fmaxHz = 20360.0
+loudnessLufs = -30.74
+
+[source]
+dataset = "Voice-Zero (LibriVox selection) via kyutai/tts-voices voice-zero"
+speaker = "voice-zero/stuart_bell (LibriVox reader)"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav"
+licence = "CC0 1.0 (public-domain LibriVox recording)"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0)."
+referenceSha256 = "00c7baeb2fb7a8c1c6198e045b5e853a7ccc04002a51a09b4be3dd7c96994f73"

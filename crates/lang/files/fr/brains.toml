@@ -1,0 +1,34 @@
+# Le cerveau (modèle de langage) tel qu'il est dit : en cours, le changement.
+
+[texts]
+local_model = "le modèle local"
+locally = "{{model}} en local"
+through = "{{model}} par {{provider}}"
+switching_local = "Je passe sur {{who}} ; vos prochaines demandes restent sur cet ordinateur."
+switching_hosted = "Je passe sur {{who}} ; vos prochaines demandes lui seront envoyées."
+using = "J'utilise {{who}}."
+using_effort = "J'utilise {{who}}, effort {{effort}}."
+none = "Aucune intelligence n'est choisie."
+
+[lexicon]
+articles = ["le", "la"]
+through = ["par", "via"]
+
+[lexicon.providers]
+local = ["modèle local", "le local", "en local", "cet ordinateur"]
+anthropic = []
+openai = []
+google = ["gemini de google"]
+custom = ["point d'accès personnalisé", "personnalisé"]
+claude_cli = []
+codex_cli = []
+agy_cli = []
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["effort minimal", "effort minimum", "avec un effort minimal", "en effort minimal"]
+low = ["effort faible", "effort bas", "faible effort", "avec un effort faible", "en effort faible", "avec effort faible", "effort low", "en effort low", "avec un effort low", "en low"]
+medium = ["effort moyen", "effort normal", "avec un effort moyen", "en effort moyen", "avec effort moyen", "effort medium", "en effort medium", "avec un effort medium", "en medium"]
+high = ["effort élevé", "effort haut", "effort important", "avec un effort élevé", "en effort élevé", "avec effort élevé", "effort high", "en effort high", "avec un effort high", "en high"]
+xhigh = ["effort très élevé", "effort extra élevé", "avec un effort très élevé", "en effort très élevé", "avec effort très élevé", "effort xhigh", "en effort xhigh", "avec un effort xhigh", "en xhigh"]
+max = ["effort maximal", "effort maximum", "effort max", "avec un effort maximal", "en effort maximal", "avec un effort max", "en effort max"]

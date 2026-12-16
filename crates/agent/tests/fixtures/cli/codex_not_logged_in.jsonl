@@ -1,0 +1,3 @@
+{"type":"thread.started","thread_id":"01a1fb34-0000-7000-8000-000000000001"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 401 Unauthorized: Missing bearer or basic authentication in header, url: wss://api.openai.com/v1/responses, cf-ray: 0000-CDG)"}

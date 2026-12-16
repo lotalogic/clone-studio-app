@@ -1,0 +1,4 @@
+# Les textes de la scène elle-même (une prise enregistrée depuis la scène).
+
+[texts]
+heard_nothing = "Je n’ai rien entendu : l’enregistrement est annulé. Appuyez sur Enregistrer et parlez."

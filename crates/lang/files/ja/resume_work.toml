@@ -1,0 +1,17 @@
+# 起動時に、Clone Studio が閉じたときに進行中だった作業の再開を提案する（`resume_work.rs`）。
+
+[texts]
+title = "再開しますか？"
+say = "{{task}}の途中で Clone Studio が閉じました。中断したところから再開しますか？"
+resume = "再開する"
+discard = "いいえ、やめる"
+choose = "再開しますか、それともやめますか？"
+some_task = "作業"
+
+[texts.task]
+isolate_voices = "動画の声の分離"
+clone_voice = "声のクローン作成"
+
+[lexicon]
+resume = ["はい", "再開", "再開して", "続けて"]
+discard = ["いいえ", "やめる", "いらない"]

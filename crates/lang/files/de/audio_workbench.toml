@@ -1,0 +1,69 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+unavailable = "Der Audio-Editor ist hier nicht verfügbar."
+files_title = "Meine Dateien"
+files_say = "Hier sind Ihre Dateien. Wählen Sie eine Audio- oder Videodatei zum Bearbeiten."
+close = "Schließen"
+transcribe = "Transkribieren"
+clone = "Diese Stimme klonen"
+export = "Speichern unter…"
+other_file = "Eine andere Datei"
+editor_say = "Hier ist die Datei. Sagen Sie mir, was ich schneiden soll, oder hören Sie sie an."
+editor_title = "Audio-Editor"
+video_sound_only = " · Video (nur Ton)"
+opened_part = "Diese Datei ist lang: Der Editor hat ihre ersten {{minutes}} Minuten geöffnet."
+facts = "Länge: {{length}} · Pegel {{db}} dB"
+edited = " · bearbeitet (Original: {{length}})"
+listen = "Anhören"
+selection = "Auswahl"
+keep = "Auswahl behalten"
+remove = "Auswahl entfernen"
+normalise = "Lautstärke normalisieren"
+denoise = "Rauschen verringern"
+undo = "Rückgängig"
+restore = "Original wiederherstellen"
+transcribed_by = "Transkribiert von {{model}} ({{language}})"
+saved_as = "Gespeichert: {{name}}"
+done = "Fertig: {{length}}."
+here_transcript = "Hier ist die Transkription."
+edited_name = "{{stem}} (bearbeitet).wav"
+saved = "Gespeichert."
+preparing_clone = "In Ordnung, ich bereite das Klonen vor."
+too_long_to_clone = "Dieser Ausschnitt dauert {{length}}: Zum Klonen einer Stimme sind höchstens {{max}} möglich. Behalten Sie einen kürzeren Teil, zum Beispiel „behalte von 0 bis 15 Sekunden“."
+no_selection = "Ziehen Sie die Griffe, um die Auswahl festzulegen, oder sagen Sie zum Beispiel „behalte von 3 bis 9 Sekunden“."
+how_much = "Wie viele Sekunden? Sagen Sie zum Beispiel „entferne die letzten 2 Sekunden“, oder wählen Sie die Auswahl."
+no_cleaner = "Kein Audio-Reiniger ist installiert (Modelle, Audio-Reinigung)."
+undone = "Bearbeitung rückgängig gemacht: {{length}}."
+restored = "Das Original ist zurück: {{length}}."
+no_isolation = "Die Stimmen einer Datei lassen sich noch nicht trennen: nur die eines YouTube-Videos."
+closed = "Geschlossen."
+choose_action = "Wählen Sie eine Aktion."
+not_here = "Diese Antwort passt hier nicht."
+
+[lexicon]
+open = [
+    "zeig mir einen dateibrowser", "zeig einen dateibrowser", "zeig den dateibrowser",
+    "öffne einen dateibrowser", "öffne den dateibrowser", "zeig meine dateien",
+    "zeig mir meine dateien", "öffne meine dateien", "öffne den audio editor",
+]
+open_verbs = ["zeig", "zeige", "öffne", "öffnen", "zeigen"]
+browser = ["dateibrowser", "datei browser", "dateimanager", "meine dateien", "audio editor", "audioeditor"]
+browser_word = ["browser", "explorer"]
+files_word = ["dateien", "datei"]
+open_not = ["nicht", "kein", "keinen", "finder", "schließ", "schließe"]
+listen = ["anhören", "hör an", "hör es dir an", "abspielen", "spiel ab", "spiel es ab", "spiele"]
+stop = ["stopp", "stop", "pause", "anhalten", "halt"]
+normalise = ["normalisieren", "normalisiere", "normalisiere die lautstärke", "lautstärke normalisieren"]
+denoise = [
+    "rauschen verringern", "verringere das rauschen", "entferne das rauschen",
+    "entferne das hintergrundrauschen", "entrauschen", "säubere das audio", "reinige das audio",
+]
+save = ["speichern unter", "speichere es", "speichern", "exportieren", "exportiere es"]
+transcribe = ["transkribiere", "transkribieren", "abschreiben"]
+isolate = ["trenne", "trennen", "isoliere", "isolieren"]
+voices = ["stimmen", "stimme"]
+clone = ["klone", "klonen", "klon es", "klone diese stimme", "klone die stimme"]
+other_file = ["eine andere datei", "andere datei"]
+close_files = ["schließen", "schließ", "schließe"]
+close_editor = ["schließen", "schließ", "schließ ihn", "schließe es"]

@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "Een gesprek openen"
+who = "Welk gesprek moet ik openen?"
+opened = "Het gesprek met {{name}} is geopend."
+site_open = "{{site}} is geopend."
+no_site = "Welke website moet ik openen?"
+
+[patterns]
+open = ["{_} open het kanaal {person} op {site}","{_} open het gesprek met {person} op {site}"]
+site = ["{_} open {site}"]

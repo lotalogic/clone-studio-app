@@ -1,0 +1,5 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+clone_of_owner = "声フィルターはオフです：アシスタントがあなた自身の声で話しています。別のアシスタントのボイスを選ぶと、また有効になります。"
+filter_off_done = "声フィルターをオフにしました。設定でまたオンにできます。"

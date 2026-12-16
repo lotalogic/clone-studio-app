@@ -1,0 +1,195 @@
+# Choosing the assistant's brain on the stage (choose_brain): the provider
+# cards of the first run, installing a vendor's program, the model list.
+
+[texts]
+installed_on_this_computer = "Installed on this computer"
+installed_sign_in_needed = "Installed; sign-in needed"
+clone_studio_can_install_the = "Clone Studio can install the current version."
+not_installed_clone_studio_can = "Not installed: Clone Studio can install it"
+command_line_tool = "command-line tool"
+ready = "Ready"
+api_key_billed_per_use = "API key, billed per use"
+on_this_computer = "On this computer"
+fits_in_memory_here = "fits in memory here"
+tight_in_memory_here = "tight in memory here"
+does_not_fit_in_memory = "does not fit in memory here"
+local_llm = "Local LLM"
+other_options = "Other options"
+a_provider_s_api_key = "A provider’s API key, or a local model on this computer"
+install = "Install"
+i_have_read_the_command = "I have read the command above: Clone Studio may download and run this official installer."
+yes_install = "Yes, install"
+yes_install_standard = "Yes, standard install"
+yes_install_homebrew = "Install with Homebrew"
+or_with_method = "Or with {{method}}:"
+no_i_will_do_it = "No, I will do it myself"
+method = "Method:"
+downloaded_first_from_the_official = "Downloaded first, from the official site (HTTPS):"
+then_run = "Then run:"
+# {{file}}: the program taken from the archive.
+then_extracted_into = "Then {{file}} is extracted into:"
+added_to_user_path = "This folder is added to your user Path if it is not there yet. Nothing else is run."
+not_used = "Not used:"
+no_sudo_for_your_account = "No sudo, for your account only. Documentation:"
+done_check = "Done, check"
+open_a_terminal = "Open a terminal"
+open_the_install_page = "Open the install page"
+let_clone_studio_install_it = "Let Clone Studio install it"
+run_one_of_these_commands = "Run one of these commands in a terminal (the first is the recommended method):"
+this_computer = "this computer"
+then_sign_in_to_your = "Then sign in to your account:"
+to_remove_the_old_version = "To remove the old version (your terminal might still run it):"
+install_page = "Install page:"
+sign_in_to = "Sign in to"
+sign_in_happens_in_the = "Sign-in happens in the vendor's program and your browser: Clone Studio never sees your credentials."
+an_api_key_is_entered = "An API key is entered in Settings; the local model is installed on this computer."
+recommended_for_conversation = "Recommended for conversation"
+model = "Model"
+the_recommended_model_answers_quickly = "The recommended model answers quickly, at low effort. Slower models answer later."
+continue = "Continue"
+installation_cancelled = "Installation cancelled."
+not_signed_in_yet_finish = "Not signed in yet. Finish signing in in the terminal, then check again."
+tick_the_box_to_confirm = "Tick the box to confirm."
+checking = "Checking…"
+terminal_opened_paste_a_command = "Terminal opened: paste a command there, then press “Done, check”."
+install_page_opened_in_your = "Install page opened in your browser."
+choose_an_action_shown = "Choose an action shown."
+terminal_opened_sign_in_then = "Terminal opened: sign in, then press “Done, check”."
+answer_the_step_shown = "Answer the step shown."
+which_provider_would_you_like = "Which provider would you like to use?"
+in_use = "In use"
+recommended_for_conversation_2 = " · Recommended for conversation"
+# The list by provider: the action of a provider to set up, a program on
+# its default model, a program whose models were never listed.
+use_provider = "Use {{name}}"
+default_model = "The program’s default model"
+models_not_known_yet = "its models are listed once it is set up"
+# The list as cards that fold, one per provider: its title and line, how
+# each provider is reached ({{account}}: the vendor's account, a brand),
+# the two groups, a card's short state, the row that reveals the earlier
+# models ({{count}}: how many), the choice among a model's variants, and
+# the level in a card's line ({{level}}: the level's word, lower case).
+list_title = "Assistant’s intelligence"
+list_subtitle = "The model that answers. One is used at a time."
+access_subscription = "With your {{account}} subscription"
+access_api_key = "With an API key"
+access_this_computer = "Local model, nothing is sent"
+access_endpoint = "A compatible service, at its address"
+models_count.one = "1 model"
+models_count.other = "{{n}} models"
+group_ready = "Ready to use"
+group_to_set_up = "To set up"
+state_key = "Key to add"
+state_sign_in = "Sign-in needed"
+state_program = "Program to install"
+state_engine = "Engine to install"
+state_model = "Model to install"
+state_address = "Address to give"
+show_older = "Show older models ({{count}})"
+show_more = "Show {{count}} more models"
+variant = "Variant"
+effort_at = "effort: {{level}}"
+effort = "Reasoning effort"
+# The levels of the effort control, by level id as the providers name
+# them: the word under each stop, and the line under the control for the
+# level chosen (ours: more or less reasoning, faster or slower, no claim).
+level_minimal = "Minimal"
+level_low = "Low"
+level_medium = "Medium"
+level_high = "High"
+level_xhigh = "Extra high"
+level_max = "Maximum"
+hint_minimal = "Least reasoning: the fastest answers."
+hint_low = "Little reasoning: fast answers."
+hint_medium = "Balanced reasoning and speed."
+hint_high = "More reasoning: slower answers."
+hint_xhigh = "Much more reasoning: slower still."
+hint_max = "The most reasoning: the slowest answers."
+official_script = "Official install script"
+official_archive = "Official archive"
+gigabytes = "{{size}} GB"
+of_memory = "{{size}} of memory"
+would_you_like_clone_studio = "Would you like Clone Studio to download and install {{name}}?"
+is_not_installed_on_this = "{{name}} is not installed on this computer. Would you like Clone Studio to download and install it?"
+install_yourself = "Install {{name}} yourself"
+setting_up = "Setting up {{name}}…"
+install_current = "Would you like Clone Studio to download and install the current version?"
+manual_say_sign_in = "Here are the commands to install {{name}} yourself. Run one in a terminal, sign in with “{{cmd}}”, then press “Done, check”."
+manual_say = "Here are the commands to install {{name}} yourself. Run one in a terminal, then press “Done, check”."
+still_missing = "{{name}} still cannot be found on this computer. Check that the command finished without an error, then check again."
+sign_in_say = "{{name}} is installed. Sign in to your account: I can open a terminal on “{{command}}”, then say “check”."
+cannot_install_here = "Clone Studio cannot install it automatically here: {{why}}"
+model_title = "{{name}} model"
+model_say = "{{name}} is ready. Keep the recommended model or choose another, then continue."
+installing = "Installing {{name}}…"
+still_sign_in = "{{name}} is installed. You still need to sign in."
+# The sign-in the app runs itself. {{button}}, {{check}}: the labels of
+# the step's buttons.
+sign_in_now = "Sign in now"
+sign_in_now_say = "{{name}} is installed. Sign in to your account: press “{{button}}” and I start {{name}}’s own sign-in and open its page in your browser."
+sign_in_starting = "Starting {{name}}’s sign-in…"
+sign_in_live_say = "Sign in on the page opened in your browser, then press “{{check}}”."
+sign_in_page = "Sign-in page, if your browser did not open it:"
+sign_in_one_time_code = "Type this one-time code on the page:"
+sign_in_code_field = "Code given by the page, if it gives one"
+sign_in_link_refused = "{{name}} showed a link Clone Studio does not recognise, so it was not opened. Sign in from a terminal instead."
+sign_in_nothing_shown = "{{name}}’s sign-in showed nothing Clone Studio can use here. Sign in from a terminal instead."
+sign_in_waiting = "Waiting for {{name}}…"
+sign_in_not_yet = "Not signed in yet. Finish on the page, then check again."
+sign_in_stopped = "Sign-in stopped."
+# The program's own sign-in screen, mirrored on the step. {{name}}: the
+# program; {{check}}: the label of "Done, check". Up, Down and Enter are
+# the keys the buttons press in that program.
+sign_in_terminal_say = "Here is {{name}}’s own sign-in screen. Answer it in the terminal, with your keyboard, then press “{{check}}”."
+sign_in_terminal_open_page = "Open the sign-in page"
+sign_in_terminal_page_opened = "Sign-in page opened in your browser."
+sign_in_terminal_link_not_opened = "{{name}} shows a link that is not one of its known sign-in addresses: Clone Studio does not open it."
+sign_in_terminal_fallback = "{{name}}’s own sign-in screen could not be shown here. Here are its sign-in methods instead."
+sign_in_terminal_ended = "{{name}} closed its sign-in screen and is not signed in yet. Here are its sign-in methods."
+# A program's own setup in the mirrored terminal (its providers and
+# keys), closed by the user when done; the window's close control.
+setup_title = "Set up {{name}}"
+setup_starting = "Starting {{name}}’s setup…"
+setup_terminal_say = "Here is {{name}}’s own setup. In the terminal, choose a provider, then sign in or enter its key; then close the terminal."
+setup_not_yet = "No provider is connected yet. Finish in the terminal, then close it."
+setup_terminal_ended = "{{name}} has no provider connected yet. Choose it again to set it up."
+terminal_close = "Close the terminal"
+# The sign-in methods each vendor's own program offers, worded after
+# its screen or its help.
+sign_in_method_say = "How would you like to sign in to {{name}}?"
+method_codex_chatgpt = "Sign in with ChatGPT"
+method_codex_device = "Sign in with Device Code"
+method_codex_other = "Sign in another way (API key or another provider)"
+method_agy_google = "Google OAuth"
+method_agy_cloud = "Use a Google Cloud project"
+method_claude_subscription = "Claude subscription"
+method_claude_console = "Anthropic Console (API usage billing)"
+method_claude_sso = "Sign in with SSO"
+
+[texts.stale]
+# What was found of a program and why it cannot be used. {{at}}: one of the
+# two below.
+version_in = "{{version}}, in {{dir}}"
+in = "in {{dir}}"
+old_broken = "An old version of {{tool}} was found ({{at}}): it does not run and cannot be used."
+old = "An old version of {{tool}} was found ({{at}}): it cannot be used ({{min}} or later is needed)."
+broken = "A copy of {{tool}} was found ({{at}}): it does not run and cannot be used."
+untested = "A version of {{tool}} that Clone Studio was not tested with was found ({{at}}): it cannot be used (version {{tested}} is needed)."
+
+[lexicon]
+# Aliases of "Done, check" and "Open a terminal".
+check = ["check", "done"]
+terminal = ["terminal", "open the terminal"]
+# "Actually …" before a correction.
+actually = ["actually"]
+
+# A provider's card said by name on the first run (names are the same in
+# every language).
+[lexicon.provider]
+agy = ["agy", "antigravity"]
+claude = ["claude", "claude code"]
+codex = ["chatgpt", "chat gpt", "codex"]
+opencode = ["opencode", "open code"]
+grok = ["grok"]
+copilot = ["copilot", "github copilot", "copilot cli", "github copilot cli", "co pilot", "git hub copilot"]
+local = ["local", "local llm"]

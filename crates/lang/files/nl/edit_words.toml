@@ -1,0 +1,46 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "Er zou niets overblijven: de clip duurt {{clip}}."
+past_end = "{{at}} ligt na het einde: de clip duurt {{clip}}."
+bad_range = "Het einde moet na het begin komen."
+no_amount = "Zeg hoeveel seconden er weg moeten, bijvoorbeeld ‘verwijder de laatste 2 seconden’."
+nothing_to_undo = "Er is niets om ongedaan te maken."
+silent = "De clip is stil."
+same_as_source = "Ik vervang het originele bestand nooit: kies een andere naam."
+gone = "Deze clip is er niet meer."
+too_short_to_clone = "Dit fragment duurt {{clip}}: een stem klonen vraagt minstens {{min}}. Zeg ‘ongedaan maken’ of kies een langer deel."
+too_short_mark = "Te kort om te klonen ({{clip}}: minstens {{min}} nodig)."
+
+[texts.secs_words]
+one = "{{n}} seconde"
+other = "{{n}} seconden"
+
+[lexicon]
+cut = ["verwijder", "knip", "haal weg", "schrap", "wis", "snij"]
+keep = ["houd", "hou", "behoud"]
+negations = ["niet", "geen", "nooit"]
+end = ["laatste", "einde", "eind"]
+start = ["eerste", "begin", "start"]
+last_one = ["laatste"]
+first_one = ["eerste"]
+second_word = ["seconde"]
+undo = ["ongedaan maken", "maak ongedaan", "maak dat ongedaan", "maak het ongedaan", "maak de laatste wijziging ongedaan"]
+undo_anywhere = ["ongedaan"]
+restore = [
+    "herstel het origineel", "het origineel herstellen", "terug naar het origineel",
+    "ga terug naar het origineel", "zet het origineel terug",
+]
+focus = ["bewerk", "bewerken", "wijzig", "verander"]
+voice = ["stem"]
+number = ["nummer", "nr"]
+range_from = ["van", "tussen"]
+range_to = ["tot", "en"]
+cut_from = ["na", "vanaf"]
+article = ["een"]
+
+[lexicon.units]
+seconds = ["s", "sec", "seconde", "seconden"]
+milliseconds = ["ms", "milliseconde", "milliseconden"]
+minutes = ["min", "minuut", "minuten"]

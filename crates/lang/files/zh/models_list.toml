@@ -1,0 +1,31 @@
+# Machine-written (zh): awaits review by a native speaker.
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "语音合成"
+section_speech_to_text = "语音识别"
+section_language = "智能"
+section_cleaner = "音频清理"
+section_voice_detector = "语音检测"
+count_installed.other = "已安装 {{n}} 个"
+count_available.other = "可安装 {{n}} 个"
+count_ready.other = "{{n}} 个智能模型"
+brains_title = "助手的智能模型"
+local_installed = "已安装的本地模型"
+nothing_installed_local = "没有安装本地模型。"
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "版本：{{family}}"
+variant_installed = "已安装"
+
+[lexicon]
+show = ["显示", "给我看", "只显示", "只给我看", "仅显示"]
+language = ["llm", "llms", "大语言模型", "语言模型"]
+brain = ["大脑", "智能", "智能模型"]

@@ -1,0 +1,102 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "cand-0-play",
+        "props": {
+          "clip": "file-1",
+          "durationSecs": 42.0,
+          "label": "Écouter le vocal 1"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "cand-1-play",
+        "props": {
+          "clip": "file-2",
+          "durationSecs": 42.0,
+          "label": "Écouter le vocal 2"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "cand-2-play",
+        "props": {
+          "clip": "file-3",
+          "durationSecs": 42.0,
+          "label": "Écouter le vocal 3"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "voice",
+              "id": "cand-0",
+              "label": "Vocal 1 · 42 s"
+            },
+            {
+              "icon": "voice",
+              "id": "cand-1",
+              "label": "Vocal 2 · 42 s"
+            },
+            {
+              "icon": "voice",
+              "id": "cand-2",
+              "label": "Vocal 3 · 42 s"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Quel vocal utiliser ?"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Quel vocal utiliser ?",
+  "type": "scene"
+}

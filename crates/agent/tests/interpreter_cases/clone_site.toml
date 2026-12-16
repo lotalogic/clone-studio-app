@@ -1,0 +1,72 @@
+# A voice cloned from a messaging site named in the request, whether the
+# site is shown or not (the app opens it itself): `person` is whose
+# discussion, `site` the descriptor (docs/interpreter.md, "Changes of
+# 2026-11-29"). And "close" or "cancel" said while a step is shown with no
+# page: the step's cancel.
+
+[[case]]
+id = "site-clone-01"
+context = "idle"
+utterance = "je veux cloner la voix d'Alice dans WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Alice", site = "whatsapp" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-02"
+context = "idle"
+utterance = "clone la voix d'Alice depuis WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Alice", site = "whatsapp" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-03"
+context = "idle_en"
+utterance = "clone Alice's voice from WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Alice", site = "whatsapp" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-04"
+context = "idle"
+utterance = "sur WhatsApp, clone la voix d'Alice"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Alice", site = "whatsapp" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-05"
+context = "whatsapp_chat"
+utterance = "je veux cloner la voix d'Alice sur WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { site = "whatsapp" }, present = ["person"], absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-06"
+context = "other_page"
+utterance = "clone la voix de Bob dans WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Bob", site = "whatsapp" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-07"
+context = "idle_de"
+utterance = "klone Alices Stimme aus WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { site = "whatsapp" }, present = ["person"], absent = ["files", "mode"] }
+
+[[case]]
+id = "site-clone-08"
+context = "idle_es"
+utterance = "clona la voz de Alice desde WhatsApp"
+expect = { kind = "start", workflow = "clone_voice", args = { person = "Alice", site = "whatsapp" }, absent = ["files", "mode"] }
+
+# --- close or cancel with a step on screen and no page
+[[case]]
+id = "close-step-01"
+context = "clone_mode"
+utterance = "annuler, ferme la page"
+expect = { kind = "press", action = "cancel" }
+
+[[case]]
+id = "close-step-02"
+context = "clone_mode"
+utterance = "ferme la page"
+expect = { kind = "press", action = "cancel" }
+
+[[case]]
+id = "close-step-03"
+context = "clone_mode"
+utterance = "cancel and close the page"
+expect = { kind = "press", action = "cancel" }

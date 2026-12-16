@@ -1,0 +1,44 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+mine = "Een van je stemmen"
+ready_made = "Kant-en-klare stem"
+female = " · vrouw"
+male = " · man"
+clone = "Een nieuwe stem klonen met dit model"
+title = "Een stem voor {{model}}"
+question = "Met welke stem moet ik spreken met {{model}}? Zeg ‘luister naar de eerste’ om hem te horen."
+no_voice = "Dit model heeft nog geen stem: kloon er een."
+listen = "{{voice}} beluisteren"
+cloning = "Goed, laten we een nieuwe stem klonen."
+choose = "Kies een stem."
+later = "Later"
+add = "{{voice}} toevoegen aan mijn stemmen"
+added = "{{voice}} is toegevoegd aan uw stemmen."
+other_languages = "Stemmen van de andere talen ({{n}})"
+installed_title = "{{model}} is geïnstalleerd"
+installed_question = "Dit zijn de stemmen voor uw taal. Met welke zal ik spreken? Zeg „luister naar de eerste” of „later”."
+licence = " · licentie {{licence}}"
+licence_unknown = " · licentie niet vermeld"
+default_voice = " · de standaardstem"
+section.one = "{{language}} · 1 stem"
+section.other = "{{language}} · {{n}} stemmen"
+use = "{{voice}} gebruiken"
+stop = "{{voice}} stoppen"
+no_licence = "licentie niet vermeld"
+female_tag = "V"
+male_tag = "M"
+default_tag = "standaard"
+loading = "{{model}} wordt geladen… het eerste voorbeeld duurt enkele seconden"
+choose_short = "Kiezen"
+not_in_use_yet = "{{model}} is geïnstalleerd maar nog niet in gebruik: de assistent houdt zijn huidige stem tot u hieronder een kiest."
+
+[lexicon]
+clone = ["klonen", "kloon", "een stem klonen", "een nieuwe stem klonen", "een nieuwe stem"]
+articles = ["de", "een", "het"]
+female = ["vrouwenstem", "vrouwelijke stem", "vrouw"]
+male = ["mannenstem", "mannelijke stem", "man"]
+voice_prefix = ["de stem"]
+listen = ["luister naar", "speel", "laat horen"]
+this_one = ["die", "deze", "deze stem", "die daar"]
+pick = ["kies", "neem", "ik neem"]

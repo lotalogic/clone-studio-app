@@ -1,0 +1,18 @@
+# The offer, at launch, to take up again what was under way when
+# Clone Studio closed (`resume_work.rs`).
+
+[texts]
+title = "Take it up again?"
+say = "Clone Studio closed during {{task}}. Do you want to take it up where you left off?"
+resume = "Take it up again"
+discard = "No, leave it"
+choose = "Take it up again, or leave it?"
+some_task = "a task"
+
+[texts.task]
+isolate_voices = "the isolation of the voices of a video"
+clone_voice = "the cloning of a voice"
+
+[lexicon]
+resume = ["yes", "take it up again", "resume", "go on", "continue", "ok"]
+discard = ["no", "leave it", "forget it", "no thanks"]

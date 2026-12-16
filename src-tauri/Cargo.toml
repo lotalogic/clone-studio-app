@@ -1,0 +1,105 @@
+[package]
+name = "clone-studio"
+version = "0.1.0"
+description = "Clone Studio: clone your voice locally and make it speak"
+authors = []
+edition = "2024"
+license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
+
+[lib]
+# The `_lib` suffix keeps the lib name distinct from the bin name, which
+# otherwise conflicts on Windows (https://github.com/rust-lang/cargo/issues/8519).
+name = "clone_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+cs-agent = { path = "../crates/agent" }
+cs-audio = { path = "../crates/audio" }
+cs-engine = { path = "../crates/engine" }
+cs-lang = { path = "../crates/lang" }
+cs-server = { path = "../crates/server" }
+chrono = "0.4"
+async-trait = "0.1"
+base64 = "0.22"
+tokio-util = "0.7"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+# `rt-multi-thread`: the app builds the runtime it hands to Tauri
+# (`install_runtime` in lib.rs, for larger thread stacks).
+tokio = { version = "1", features = ["sync", "time", "rt-multi-thread"] }
+log = "0.4"
+env_logger = "0.11"
+
+# Multi-webview (`Window::add_child`), for the web page shown in place of the
+# assistant view (`src/page.rs`). Only where a child webview is placed over
+# the window (macOS, Windows); on Linux pages open in the browser instead.
+[target.'cfg(any(target_os = "macos", target_os = "windows"))'.dependencies]
+tauri = { version = "2", features = ["unstable"] }
+rfd = { version = "0.17", default-features = false }
+tempfile = "3"
+
+# The running applications and File Explorer windows (`src/desktop_windows.rs`),
+# the microphone privacy setting (`src/audio_devices.rs`).
+# The version the workspace already uses (lockfile).
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_DataExchange",
+    "Win32_System_Memory",
+    "Win32_System_Ole",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_System_Variant",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+# The page view's frame navigations (`src/page.rs`, `guard_frames`): the
+# WebView2 bindings Tauri already uses (lockfile).
+webview2-com = "0.39"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+plist = "1"
+objc2 = "0.6"
+# The page view's WebCrypto master key (`src/page_webcrypto.rs`).
+block2 = "0.6"
+# `NSPasteboard`: a step's Paste button read natively (`src/clipboard.rs`).
+objc2-app-kit = { version = "0.3", default-features = false, features = ["NSView", "NSWindow", "NSEvent", "NSTrackingArea", "NSGraphicsContext", "NSResponder", "NSGraphics", "NSPasteboard"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["NSGeometry", "NSData", "NSString", "NSArray"] }
+
+# `examples/webview_probe.rs`: a real WKWebView configured like the page
+# view, for diagnosing web pages. The versions Tauri already uses (lockfile).
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+wry = "=0.57.3"
+tao = "=0.37.3"
+
+[dev-dependencies]
+sha2 = "0.10"
+# The cleaner test double, for the cleaning path's tests only.
+cs-engine = { path = "../crates/engine", features = ["test-cleaner", "test-speaker"] }
+realfft = "3.5.1"
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[features]
+# GPU backend for speech-to-text, forwarded to cs-engine (and transcribe-cpp). Enable at
+# most one, e.g. `npm run tauri dev -- --features metal`.
+metal = ["cs-engine/metal"]
+cuda = ["cs-engine/cuda"]
+vulkan = ["cs-engine/vulkan"]
+# The stage page inside the binary (`stage/dist` at build time: run
+# `npm run stage:build` first), for bundles: without it the app serves
+# `stage/dist` of the source tree it was built from, or a placeholder.
+embed-stage = ["cs-server/embed-stage"]
+
+[lints]
+workspace = true

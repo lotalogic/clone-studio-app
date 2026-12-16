@@ -1,0 +1,59 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "lead",
+        "props": {
+          "text": "Je l’utiliserai pour m’adresser à vous. Tapez-le ou dites-le."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Prénom",
+              "value": ""
+            }
+          ],
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "id": "act-skip",
+            "props": {
+              "label": "Plus tard",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "name-actions",
+        "props": {
+          "direction": "row",
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Votre prénom"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Votre prénom",
+  "type": "scene"
+}

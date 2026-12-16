@@ -1,0 +1,69 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+unavailable = "De audio-editor is hier niet beschikbaar."
+files_title = "Mijn bestanden"
+files_say = "Hier zijn je bestanden. Kies een audio- of videobestand om te bewerken."
+close = "Sluiten"
+transcribe = "Transcriberen"
+clone = "Deze stem klonen"
+export = "Opslaan als…"
+other_file = "Een ander bestand"
+editor_say = "Hier is het bestand. Zeg wat ik moet knippen, of luister ernaar."
+editor_title = "Audio-editor"
+video_sound_only = " · video (alleen geluid)"
+opened_part = "Dit bestand is lang: de editor heeft de eerste {{minutes}} minuten geopend."
+facts = "Duur: {{length}} · niveau {{db}} dB"
+edited = " · bewerkt (origineel: {{length}})"
+listen = "Luisteren"
+selection = "Selectie"
+keep = "De selectie houden"
+remove = "De selectie verwijderen"
+normalise = "Het volume normaliseren"
+denoise = "De ruis verminderen"
+undo = "Ongedaan maken"
+restore = "Het origineel herstellen"
+transcribed_by = "Getranscribeerd door {{model}} ({{language}})"
+saved_as = "Opgeslagen: {{name}}"
+done = "Klaar: {{length}}."
+here_transcript = "Hier is de transcriptie."
+edited_name = "{{stem}} (bewerkt).wav"
+saved = "Opgeslagen."
+preparing_clone = "Goed, ik bereid het klonen voor."
+too_long_to_clone = "Dit fragment duurt {{length}}: een stem klonen kan met hoogstens {{max}}. Houd een korter deel, bijvoorbeeld ‘houd van 0 tot 15 seconden’."
+no_selection = "Sleep de grepen om de selectie te kiezen, of zeg bijvoorbeeld ‘houd van 3 tot 9 seconden’."
+how_much = "Hoeveel seconden? Zeg bijvoorbeeld ‘verwijder de laatste 2 seconden’, of kies de selectie."
+no_cleaner = "Er is geen audioreiniger geïnstalleerd (Modellen, Audio reinigen)."
+undone = "Bewerking ongedaan gemaakt: {{length}}."
+restored = "Het origineel is terug: {{length}}."
+no_isolation = "De stemmen van een bestand scheiden kan nog niet: alleen die van een YouTube-video."
+closed = "Gesloten."
+choose_action = "Kies een actie."
+not_here = "Dat antwoord past hier niet."
+
+[lexicon]
+open = [
+    "toon me een bestandsbrowser", "toon een bestandsbrowser", "toon de bestandsbrowser",
+    "open een bestandsbrowser", "open de bestandsbrowser", "toon mijn bestanden",
+    "laat mijn bestanden zien", "open mijn bestanden", "open de audio editor",
+]
+open_verbs = ["toon", "open", "laat zien"]
+browser = ["bestandsbrowser", "bestandsverkenner", "mijn bestanden", "audio editor", "audio-editor"]
+browser_word = ["browser", "verkenner"]
+files_word = ["bestanden", "bestand"]
+open_not = ["niet", "geen", "finder", "sluit"]
+listen = ["luister", "luisteren", "speel af", "afspelen", "speel het af", "laat horen"]
+stop = ["stop", "pauze", "stoppen", "stop met afspelen"]
+normalise = ["normaliseer", "normaliseren", "normaliseer het volume"]
+denoise = [
+    "verminder de ruis", "ruis verminderen", "verwijder de ruis", "verwijder het achtergrondgeluid",
+    "ontruis", "maak de audio schoon",
+]
+save = ["opslaan als", "sla het op", "opslaan", "exporteer", "exporteren"]
+transcribe = ["transcribeer", "transcriberen", "schrijf uit", "uitschrijven"]
+isolate = ["scheid", "scheiden", "isoleer", "isoleren"]
+voices = ["stemmen", "stem"]
+clone = ["kloon", "klonen", "kloon het", "kloon deze stem", "kloon de stem"]
+other_file = ["een ander bestand", "ander bestand"]
+close_files = ["sluiten", "sluit"]
+close_editor = ["sluiten", "sluit", "sluit het"]

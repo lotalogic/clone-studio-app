@@ -1,0 +1,377 @@
+# Machine-written (zh): awaits review by a native speaker. The first words
+# and the script are this language's own (no script in src/lib/scripts.ts yet).
+
+[texts]
+first_words = "你好，这是我的新声音。"
+script = "星期六我们开车去了海港。小林买了一个热水袋和六个司康饼，然后笑着说：“四点以后这里不能停车。”"
+default_name = "声音 {{n}}"
+isolated_name = "视频中的声音 {{n}}"
+no_long_note = "在打开的对话中没有找到足够长的语音消息。"
+no_download = "没有找到已下载的音频文件。"
+title = "新声音"
+continue = "继续"
+listen = "试听"
+use_selection = "使用这个选区"
+quoted = "“{{name}}”"
+understood = "明白了：{{what}}"
+voice_of = "“{{name}}”"
+my_voice_name = "我的声音"
+change_model = "更换模型"
+change_language = "更改语言"
+
+[texts.look]
+woman = "女性"
+man = "男性"
+child = "儿童"
+teenager = "青少年"
+young_adult = "青年"
+middle_aged = "中年"
+elderly_female = "老年"
+elderly_male = "老年"
+very_low = "非常低沉的声音"
+low = "低沉的声音"
+moderate = "中等音高"
+high = "高亢的声音"
+very_high = "非常高亢的声音"
+
+[texts.quality]
+line = "说话 {{speech}} 秒（{{speech_verdict}}） · 背景噪音：{{noise_verdict}}（{{snr}} dB） · 削波：{{clipping}} · 静音：{{silence}}"
+good = "好"
+fair = "一般"
+poor = "差"
+
+[texts.source]
+site = "是，一个网站"
+file = "不，一个文件"
+video = "不，一个视频"
+ask = "“{{word}}”：这是一个网站吗？"
+address = "“{{word}}”的网址是什么？"
+address_label = "网站的地址"
+
+[texts.design]
+synthetic = "这些是向 OmniVoice 描述出来的合成声音：它们不模仿任何人。"
+licence = "OmniVoice 的权重采用 CC-BY-NC 许可证：仅限非商业用途。"
+unchecked = "OmniVoice 是用英语和中文学会声音设计的；在这种语言中结果未经检查，可能不稳定。添加前请先试听。"
+refused = "预设声音需要 OmniVoice，但它没有安装。请在“模型”中安装。"
+no_fit = "没有符合这个描述的预设声音。"
+
+[texts.look_said]
+female = "女"
+male = "男"
+young_adult = "年轻"
+middle_aged = "中年"
+elderly = "年长"
+low = "低沉"
+high = "高亢"
+
+[texts.consent]
+speaker = "这是我自己的声音，或者我已获得说话人的许可来克隆它。"
+video = "这是我自己的声音，或者这个视频中说话的人已经允许我克隆他们的声音。"
+file = "这是我自己的声音，或者这段录音中说话的人已经允许我克隆他们的声音。"
+title = "同意"
+say = "要创建这个声音，请勾选屏幕上的同意方框，然后确认。"
+summary = "“{{name}}” · {{language}} · {{model}}"
+confirm = "创建声音"
+rule = "未经他人许可克隆其声音是不允许的。"
+
+[texts.facts]
+kept = "为这个声音保留了：{{secs}} 秒。"
+trimmed = "已去掉开头和结尾的静音。"
+cut = "只保留大约前 10 秒用于这个声音：这就足够了，而且能保持生成速度。"
+capped = "录音在 30 秒上限处停止，结尾可能被截断。"
+warn = "选区中有音乐、噪音或多个声音会导致克隆效果差。请试听：如果听到的不只是一个人在说话，请选择另一个时刻。"
+too_short_take = "太短，无法克隆：至少需要 3 秒的说话。请重新录制。"
+too_short_range = "太短，无法克隆：至少需要 3 秒的说话。请选择更长的时刻。"
+
+[texts.range]
+end_before_start = "结束必须在开始之后。"
+too_short = "太短：请至少选择 3 秒。"
+too_long = "太长：最多选择 20 秒。"
+past_end = "结束超出了文件的结尾（{{secs}} 秒）。"
+title = "选择选区"
+say = "选择三到二十秒只有这个人在说话的部分。试听后使用这个选区。"
+
+[texts.details]
+ask_name_designed = "你想给这个声音起什么名字？"
+ask_language = "这个声音{{voice}}说哪种语言？"
+ask_name = "这个声音叫什么名字？"
+ask_both = "这个声音叫什么名字，说哪种语言？"
+check = "检查名字和语言，然后继续。"
+title = "给声音命名并选择语言"
+title_designed = "给声音命名"
+name = "名字"
+name_help = "名字只给你自己看，方便以后找到这个声音。"
+language = "这个声音说哪种语言？"
+language_note = "更改语言会生成一个新样本，添加声音前可以先试听。"
+
+[texts.gallery]
+synthetic = "合成声音"
+show_all = "显示所有声音"
+title = "选择一个预设声音"
+say = "这些是{{language}}的预设声音。你想听哪一个？"
+preparing = "正在准备声音。"
+preparing_label = "正在准备“{{label}}”…（第一次大约需要十秒）"
+listen_say = "请听。"
+playing = "正在播放样本…"
+
+[texts.audition]
+say = "这是“{{label}}”。要把它添加到你的声音中，还是想听另一个？"
+add = "添加到我的声音"
+replay = "再听一次"
+other = "另一个声音"
+
+[texts.model]
+needs_transcript = "需要录音的文本。"
+no_transcript = "不需要转写文本。"
+non_commercial = " 仅限非商业用途。"
+current = "当前模型 · {{description}}"
+no_clone = "不能克隆：只提供预设声音"
+not_installed = "未安装"
+no_language = "不会说{{language}}。"
+title = "用哪个模型来创建这个声音？"
+say = "用哪个模型来创建这个声音{{voice}}？声音会一直使用这个模型。"
+none_clones = "没有已安装的模型可以克隆声音。说“安装 ZONOS3-Mini”（约 1.2 GB），或在“模型”中安装；OmniVoice 也可以克隆。"
+none_speaks = "没有已安装的模型会说这种语言。请在“模型”中安装一个后继续。"
+cloning_parts = "仅安装了现成声音：克隆需要受保护的文件（在设置中添加 Hugging Face 令牌，然后重新安装）"
+needs_token = "克隆需要 Hugging Face 令牌"
+needs_terms = "Hugging Face 拒绝了用于克隆文件的令牌：请在其页面接受条款"
+enter_token = "输入 {{model}} 的令牌"
+install_cloning = "安装 {{model}} 的克隆功能（{{size}}）"
+install_model = "安装 {{model}}（{{size}}）"
+
+[texts.record]
+title = "录制声音"
+say_script = "按“录音”，用你平常的语速把文本读出来。读完后录音会自动停止。"
+say_free = "按“录音”，自然地说十到十五秒。说完后录音会自动停止。"
+mic = "麦克风：{{device}}。你录音时我保持安静。"
+lead_script = "找一个安静的房间，用你平常说话的方式和语速朗读。数字按你自己的习惯读。请读完整段文本：大约前 10 秒会保留用于这个声音。"
+lead_free = "在安静的房间里，用{{language}}自然地说 10 到 15 秒，就像在和熟人聊天一样。"
+
+[texts.video]
+title = "从视频中获取声音"
+say = "粘贴 YouTube 链接，然后给出一个只有这个人在说话的时刻的开始和结束，3 到 20 秒。"
+link = "YouTube 链接"
+start = "开始"
+end = "结束"
+why = "克隆只需要十秒一个人清楚说话、没有音乐和其他声音的录音；更长的部分会被截掉。"
+known = "已经下载过"
+
+[texts.file]
+title = "从文件中获取声音"
+say = "选择文件：说出文件夹的名字来打开它，或说出文件的名字。"
+path = "或者粘贴文件的路径"
+formats = "MP3、M4A、WAV、FLAC、OGG、Opus、AIFF、CAF，以及 MP4、MOV、MKV 和 WebM 视频的声音。文件留在原处；Clone Studio 只读取它。"
+
+[texts.review]
+noisy = "检测到背景噪声。克隆前要降低噪声吗？"
+clean = "降低噪声"
+clean_unavailable = "检测到背景噪声。请在模型中安装音频降噪器，或继续使用原始音频。"
+title = "试听录音"
+say = "请试听。我们继续，还是重来？"
+again_record = "重新录制"
+again_video = "选择另一个时刻"
+again_file = "选择另一个选区"
+clean_recommended = "去除背景噪音（推荐）"
+clean_optional = "去除背景噪音"
+continue_as_is = "不降噪继续"
+noisy_notice = "检测到背景噪音（信噪比 {{snr}} dB）。建议在克隆前先降噪。"
+noisy_no_cleaner = "检测到背景噪音（信噪比 {{snr}} dB）。可在“模型”中安装 DeepFilterNet 3，或直接继续。"
+say_noisy = "检测到背景噪音。要先降噪还是直接继续？"
+
+[texts.cleaning]
+title = "清理"
+say = "正在清理音频。"
+label = "正在清理音频…"
+
+[texts.version]
+title = "要克隆哪个版本？"
+say = "两个都听一下。如果清理后的声音仍然像这个人，就保留清理后的，否则保留原始的。"
+cleaned = "清理后"
+original = "原始"
+as_imported = "导入时的样子"
+listen_cleaned = "试听清理后的版本"
+listen_original = "试听原始版本"
+
+[texts.transcript]
+recognition = "识别"
+recognising_say = "正在识别说的内容。"
+recognising_label = "正在识别说的内容…"
+title_excerpt = "检查说的内容"
+title_take = "检查你说的内容"
+say = "检查识别出的文本，必要时修改，然后继续。"
+label_excerpt = "选区中说的内容"
+label_take = "你说的内容"
+hint = "这段文字与音频逐字一致时，克隆效果更好。必要时请修改。"
+nothing = "什么也没识别出来。请自己输入说的内容。"
+
+[texts.cloning]
+title = "正在创建声音"
+say = "正在创建声音。"
+label = "正在创建声音配置文件…"
+
+[texts.result]
+title = "“{{name}}”已就绪"
+say = "声音“{{name}}”已就绪。你想听一下吗？"
+listen = "听一下"
+finish = "完成"
+testing_title = "正在测试“{{name}}”"
+testing_label = "正在播放测试句子…"
+listen_again = "再听一次"
+say_tested = "声音“{{name}}”已准备就绪。再听一次还是完成？"
+
+[texts.answer]
+started = "克隆已经开始。"
+no_other_note = "在这个对话中我没有找到其他足够长的语音消息。"
+no_such_note = "没有这条消息。"
+choose_note = "请选择一条消息。"
+choose_answer = "请选择一个回答。"
+give_address = "请给出网站的地址，例如 foobar.com。"
+opening = "正在打开 {{host}}。"
+choose_language = "请从列表中选择一种语言。"
+not_installed = "{{model}} 未安装。请在“模型”中安装。"
+not_spoken = "{{model}} 不会说这种语言。"
+https = "链接必须以 https:// 开头。"
+time = "请输入一个时间，例如 1:05.3。"
+old_audio_kept = "之前下载的音频已保留。"
+full_path = "请给出文件的完整路径（以 / 开头）。"
+file_too_short = "这个文件太短，无法克隆：至少需要 3 秒的说话。"
+type_transcript = "请输入说的内容以继续。"
+transcript_too_long = "文本太长（最多 1000 个字符）。"
+tick = "请勾选上面的方框来创建声音。"
+in_your_voices = "声音“{{name}}”已在你的声音中。"
+does_not_fit = "这个回答不适合这一步。"
+not_prepared = "无法准备这个声音：{{error}}"
+not_added = "无法添加这个声音：{{error}}"
+cleaned_by = "· {{cleaners}}，用时 {{secs}} 秒"
+not_cleaned = "无法清理音频。保留原始音频。"
+stt_failed = "语音识别失败：{{error}}"
+not_created = "无法创建这个声音：{{error}}"
+closed = "声音正在创建：现在什么都不能更改。取消即可重新开始。"
+late = "录音已经完成：请返回去修改。"
+designed_omnivoice = "预设声音是 OmniVoice 的声音。"
+designed_no_source = "预设声音不来自任何视频或文件。"
+
+[lexicon]
+ordinal_fillers = ["听", "试听", "播放", "那个", "声音", "个"]
+other_note_alone = ["换一个", "另一个", "再换一个"]
+other_note = ["另一个", "另一条语音", "另一条消息", "换一条", "别的"]
+recommended = ["推荐的那个", "推荐的", "最好的那个"]
+not_this_note = ["不是这个", "不是那个", "不要这个"]
+
+[lexicon.modes]
+script = ["朗读", "读文本", "文本", "读稿"]
+free = ["自由说", "随便说", "自由"]
+video = ["视频", "youtube"]
+file = ["文件", "音频文件", "音频"]
+designed = ["预设", "预设声音", "合成声音"]
+
+[lexicon.model_names]
+omnivoice = []
+zonos3_mini = []
+
+[lexicon.source]
+video = ["视频"]
+file = ["文件"]
+mic = ["麦克风", "话筒"]
+me = ["我"]
+my_voice = ["我的声音"]
+designed = ["预设"]
+site = ["网站", "网页", "网上"]
+sites = ["微信", "微博", "抖音", "qq", "钉钉", "飞书", "小红书", "b站", "哔哩哔哩"]
+said_site = ["是", "一个网站", "网站", "是网站"]
+said_file = ["一个文件", "是文件", "文件"]
+said_video = ["youtube", "一个视频", "是视频"]
+
+[texts.mic]
+no_default = "没有默认麦克风。"
+several = "有好几个麦克风符合：{{names}}。是哪一个？"
+unknown = "没有叫这个名字的麦克风。麦克风有：{{names}}。"
+in_use = "正在使用"
+keep = "保留 {{device}}"
+title = "选择麦克风"
+say = "你想用哪个麦克风录音？现在是 {{device}}。"
+lead = "说话：动画会对正在使用的麦克风作出反应。你选择的麦克风也会成为应用的麦克风。"
+
+[texts.candidates]
+none_received = "没有从页面收到语音消息文件。"
+unreadable = "语音消息已下载，但无法读取"
+label = "消息 {{n}} · {{secs}} 秒"
+recommended = " · 推荐"
+tried = " · 试过"
+by_length = "{{secs}} 秒 | {{secs}} 秒的那条"
+title = "哪条语音消息？"
+say = "我找到了 {{count}} 条语音消息。用哪一条？"
+listen = "试听消息 {{n}}"
+
+[texts.mode]
+script = "朗读建议的文本"
+free = "自由说话"
+video = "从 YouTube 视频"
+file = "从音频文件"
+designed = "预设声音"
+script_help = "一段为了体现你口音而写的短文。"
+free_help = "随便说什么；语音识别会把它写下来。"
+video_help = "选一个这个人在说话的时刻。不需要麦克风。"
+file_help = "这台电脑上已有的文件：一段录音或一个视频。"
+choose_designed = "选择一个预设声音"
+designed_help = "合成声音，无需录音：它不模仿任何人。"
+ask = "你想怎样录制这个声音{{voice}}？朗读文本、自由说话、从 YouTube 视频，还是从音频文件？"
+ask_with_designed = "你想怎样录制这个声音{{voice}}？朗读文本、自由说话、从 YouTube 视频、从音频文件，还是选择一个预设声音？"
+
+[lexicon.gallery]
+show_all = ["全部", "所有声音"]
+[lexicon.audition]
+add = ["添加", "加上", "保留", "就这个", "好"]
+replay = ["再听", "再来一次", "再放一次"]
+other = ["另一个", "换一个", "别的", "不"]
+[lexicon.mic]
+keep = ["好", "是", "就这个", "保留", "一样"]
+[lexicon.review]
+continue = ["好", "继续", "是", "下一步"]
+again = ["重来", "再来", "重录", "不"]
+clean = []
+[lexicon.version]
+cleaned = ["清理后", "清理过的"]
+original = ["原始", "原来的"]
+[lexicon.result]
+listen = ["听", "听一下", "播放", "好"]
+finish = ["完成", "好了", "不", "下一步"]
+
+[texts.discussion]
+title = "哪个对话？"
+say = "您想从哪个对话中克隆声音？"
+label = "联系人或对话的名称"
+several = "有多个对话匹配：请选择一个。"
+near = "是“{{name}}”吗？请说“是”，或者按页面显示的名称说出或输入。"
+not_found = "页面上没有找到名为“{{name}}”的对话。请按页面显示的名称输入，或在下方选择。"
+blocked = "页面显示了一个窗口：请先在页面上回应它，然后点击“重试”。它显示：“{{asks}}”"
+failed = "无法在页面上打开该对话。"
+retry = "重试"
+show_page = "我自己打开"
+opened = "已打开，继续"
+self_hint = "请在页面上打开该对话，然后回到这里点击“已打开，继续”。"
+prefer_self = "我想自己打开"
+
+[texts.token]
+title = "{{model}} 需要 Hugging Face 令牌"
+say = "使用 {{model}} 克隆需要 Hugging Face 令牌。请在模型页面接受其条款，创建一个 Read 类型的令牌，然后粘贴到设置的 Hugging Face 部分。"
+step_terms = "1. 在模型的 Hugging Face 页面接受其条款。"
+step_create = "2. 在您的 Hugging Face 账户中创建一个 Read 类型的访问令牌（Settings，Access Tokens）。"
+step_paste = "3. 将其粘贴到 Clone Studio 设置的 Hugging Face 部分，或使用 Hugging Face CLI 在这台电脑上保存的令牌。"
+never_here = "只在设置中输入令牌：不要在这里输入，也不要说出来。"
+open_page = "打开模型页面"
+open_settings = "打开设置"
+done = "完成，再次检查"
+still_missing = "尚未设置令牌：请粘贴到设置的 Hugging Face 部分。"
+
+[texts.model_install]
+title = "正在安装 {{model}}"
+say = "请在卡片上确认安装。安装完成后我会继续。"
+label = "正在等待安装…"
+not_done = "{{model}} 未安装：没有任何更改。"
+
+[texts.page_wait]
+title = "页面"
+say = "请稍候，页面正在加载。"
+loading = "页面正在加载…"
+sign_in = "请在页面上登录（例如扫描二维码），完成后我会继续。"

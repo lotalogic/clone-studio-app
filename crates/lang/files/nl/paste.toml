@@ -1,0 +1,62 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts.kind]
+url = "Link"
+youtube = "YouTube-link"
+urls = "{{n}} links"
+audio_path = "Pad van een audio- of videobestand"
+json = "JSON"
+code = "Code ({{language}})"
+email = "E-mail"
+prose = "Tekst"
+plain = "Korte tekst"
+
+[texts.actions]
+open_video = "De video openen"
+clone_video = "Een stem uit deze video klonen"
+open_page = "De pagina openen"
+summarise_page = "De pagina samenvatten"
+open_first = "De eerste link openen"
+summarise_pages = "De pagina's samenvatten"
+clone_file = "Een stem uit dit bestand klonen"
+explain = "Uitleggen"
+summarise = "Samenvatten"
+reply = "Een antwoord opstellen"
+translate = "Vertalen"
+read_aloud = "Voorlezen"
+generate_audio = "Audio met een stem maken"
+describe_image = "De afbeelding beschrijven"
+extract_text = "De tekst eruit halen"
+send = "Versturen"
+dont_send = "Niet versturen"
+switch_brain = "Een ander model kiezen"
+close = "Sluiten"
+
+[texts]
+characters = "{{n}} tekens"
+lines = "{{n}} regels"
+cut = "ingekort (van {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Geplakte afbeelding"
+pasted_text = "Geplakte tekst"
+rest_not_shown = "\n… (de rest wordt niet getoond; de assistent heeft de hele tekst)"
+image_alt = "De geplakte afbeelding"
+sent_to = "Verstuurd naar {{to}}"
+secret = "Dit lijkt op een geheim: naar de assistent sturen?"
+not_sent = "Niet verstuurd: het blijft hier, alleen op dit scherm."
+cannot_see = "Het huidige model kan geen afbeeldingen zien. Kies een model dat dat wel kan (Claude, ChatGPT…) om het te analyseren."
+analysing = "Bezig met analyseren…"
+what_to_do = "Wat moet ik ermee doen?"
+title = "Geplakt"
+shown = "(Geplakt)"
+step_on_screen = "Er staat een stap op het scherm: rond die af of annuleer hem voordat je iets anders plakt."
+say_secret = "Dit lijkt op een geheim: wil je het naar mij sturen?"
+say_cannot_see = "Met het huidige model kan ik geen afbeeldingen zien. Wil je een ander kiezen?"
+busy = "De assistent is bezig: probeer het zo nog eens."
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "Wat moet ik ermee doen?"
+
+[lexicon]
+email_headers = ["van:", "aan:", "onderwerp:"]
+email_words = ["beste ", "geachte", "groet", "groeten", "met vriendelijke groet", "hoi ", "hallo"]

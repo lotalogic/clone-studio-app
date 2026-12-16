@@ -1,0 +1,56 @@
+[texts]
+saved = "C’est enregistré."
+title = "Réglages"
+say = "Choisissez un réglage."
+user_only = "Ce réglage nécessite votre clic."
+review = "Vérifiez la valeur, puis confirmez."
+confirm = "Confirmer"
+advanced = "Options avancées"
+
+[texts.groups]
+assistant = "Assistant"
+voice = "Voix et audio"
+models = "Modèles"
+privacy = "Confidentialité et web"
+connections = "Connexions"
+advanced = "Avancé"
+
+[lexicon]
+open = ["montre-moi les réglages", "affiche les réglages", "montre-moi les options", "affiche les options"]
+
+[lexicon.groups]
+assistant = ["Assistant"]
+voice = ["Voix et audio"]
+models = ["Modèles"]
+privacy = ["Confidentialité et web"]
+connections = ["Connexions"]
+advanced = ["Avancé"]
+
+[texts.discord]
+portal = "J’ouvre le portail Discord pour créer l’application Clone Studio. Connectez-vous si nécessaire."
+terms = "Vérifiez le nom et les conditions de Discord. Si vous les acceptez, cochez la case dans Discord. Je lancerai la création."
+owner = "Vérifiez le compte affiché. Je confirme que c’est mon compte Discord et j’autorise le bot à lire le contenu des messages auxquels il a accès. Seul ce compte pourra lui répondre."
+invite = "Les permissions sont présélectionnées. Dans Discord, choisissez votre serveur et cliquez sur Autoriser. Puis cliquez sur Continuer ou dites « Continuer »."
+room = "Choisissez un salon privé pour les rapports. Tous ses membres pourront les lire."
+retry = "Vérifiez l’autorisation du bot dans Discord et réessayez. Vous pouvez aussi choisir la saisie manuelle."
+authorize = "Confirmez la génération du jeton si Discord vous le demande. Je le placerai dans le champ masqué."
+manual = "Saisie manuelle"
+filled = "Le jeton est dans le champ masqué. Il n’est pas encore enregistré. Cliquez sur Continuer ou dites « Continuer »."
+save = "Enregistrer ce jeton pour le bot Discord de Clone Studio ?"
+kept = "Le jeton est déjà enregistré. Cliquez sur Continuer ou dites « Continuer »."
+title = "Configurer le bot Discord"
+next = "Continuer"
+token = "Les rapports de tâches arriveront dans un salon Discord. Sur le portail développeur Discord, créez ou ouvrez une application. Dans Bot, activez Message Content Intent et enregistrez. Collez le jeton uniquement dans le champ masqué puis confirmez. Ne le dictez jamais. Si le jeton est déjà enregistré, choisissez Continuer."
+install = "Dans Installation, choisissez l’installation sur serveur avec la portée bot. Autorisez le bot à voir le salon, envoyer des messages, intégrer des liens, créer des fils publics et y écrire. Utilisez le lien d’installation pour l’ajouter à votre serveur, puis continuez."
+user = "Il s’agit de votre propre identifiant Discord. Dans Discord, ouvrez les paramètres utilisateur, puis Avancé et activez le mode développeur. Faites un clic droit sur votre profil et copiez votre identifiant utilisateur. Collez-le ici puis confirmez. Seul ce compte pourra répondre au bot."
+channel = "Choisissez un salon textuel privé où le bot a accès. Tous ses membres pourront lire les rapports. Faites un clic droit sur le salon, copiez son identifiant, collez-le ici puis confirmez."
+enable = "Activez le bot pour recevoir les notifications des tâches de développement. S’il est déjà activé, continuez."
+test = "Cliquez sur Envoyer un message de test, puis confirmez l’envoi dans le salon choisi."
+sent = "Discord a accepté le message de test. Vérifiez sa réception dans le salon. Les rapports des tâches de développement apparaîtront dans ce salon ou dans ses fils."
+failed = "Échec de l’envoi. Revenez en arrière pour vérifier le jeton, l’identifiant du salon et les permissions du bot, puis réessayez."
+
+[lexicon.discord]
+new_app = ["Nouvelle application", "Créer une application"]
+create = ["Créer"]
+copy = ["Copier", "Copier le jeton", "Copier le token"]
+reset = ["Réinitialiser le jeton", "Réinitialiser le token"]

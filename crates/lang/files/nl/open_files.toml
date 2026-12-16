@@ -1,0 +1,74 @@
+# De bestandskiezer (workflow open_files).
+
+[texts]
+listen_all = "Na elkaar beluisteren"
+forgotten = "Selectie vergeten."
+pick_title = "Bestanden kiezen"
+pick_say = "Kies een of meer bestanden of mappen en druk op Openen."
+pick_one_say = "Kies een bestand."
+pick_folders_title = "Mappen kiezen"
+pick_folders_say = "Kies een of meer mappen."
+what_file = "Wat wilt u met dit bestand doen?"
+what_folder = "Wat wilt u met deze map doen?"
+listen = "Beluisteren"
+send = "Versturen als spraakbericht…"
+send_too_many = "Hooguit {{max}} bestanden per keer."
+clone = "Deze stem klonen"
+edit = "Bewerken"
+transcribe = "Transcriberen"
+open_folder = "Inhoud bekijken"
+change = "Selectie wijzigen"
+close = "Sluiten"
+kind_audio = "Audio"
+kind_video = "Video"
+kind_image = "Afbeelding"
+kind_text = "Tekst"
+kind_folder = "Map"
+kind_other = "Bestand"
+to_title = "Versturen als spraakbericht"
+to_say = "Naar wie moet ik het sturen?"
+to_label = "Ontvanger"
+not_here = "Kies een van de getoonde acties."
+transcribed_by = "Getranscribeerd door {{model}} ({{language}})"
+here_transcript = "Hier is de transcriptie."
+
+[texts.what_several]
+one = "Wat wilt u met dit item doen?"
+other = "Wat wilt u met deze {{n}} items doen?"
+
+[texts.picked_title]
+one = "Geselecteerd item"
+other = "{{n}} geselecteerde items"
+
+[texts.folder_count]
+one = "1 item"
+other = "{{n}} items"
+
+[texts.more_items]
+one = "… en nog 1"
+other = "… en nog {{n}}"
+
+[lexicon]
+listen_all = ["beluister ze allemaal", "na elkaar beluisteren"]
+show_selection = ["dit bestand", "het geselecteerde bestand", "toon de selectie", "terug naar het bestand", "terug naar de selectie"]
+open = ["open een bestand", "kies een bestand", "toon mijn bestanden"]
+open_verbs = ["open", "openen", "toon", "laat", "kies", "selecteer"]
+file_words = ["bestand", "bestanden"]
+folder_words = ["map", "mappen"]
+open_not = ["niet", "finder", "sluit"]
+open_folders = ["open een map"]
+forget = ["vergeet de selectie", "wis de selectie"]
+this_words = ["dit", "deze"]
+# Words that point only as a pronoun (also articles): at the end of the request, or before a verb or one of after_pronoun.
+this_pronouns = ["het"]
+listen = ["beluisteren", "speel af"]
+send = ["versturen", "stuur het"]
+clone = ["klonen", "kloon deze stem"]
+edit = ["bewerken", "bewerk het"]
+transcribe = ["transcriberen", "transcribeer het"]
+open_folder = ["open het", "inhoud bekijken"]
+change = ["selectie wijzigen", "ander bestand"]
+close = ["sluiten", "klaar"]
+
+[patterns]
+recipient = ["{name} via {site}", "{name} op {site}"]

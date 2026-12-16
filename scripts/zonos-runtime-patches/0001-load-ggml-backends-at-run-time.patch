@@ -1,0 +1,148 @@
+Load ggml's backends at run time (for -DGGML_BACKEND_DL=ON).
+
+Why: Clone Studio ships one Windows runtime for every x64 machine. Built with
+GGML_BACKEND_DL and GGML_CPU_ALL_VARIANTS, ggml's backends are DLLs that the
+program loads when it starts: the best ggml-cpu-<level>.dll for the processor
+(SSE2 up to AVX-512), and ggml-vulkan.dll only if it loads (vulkan-1.dll, the
+GPU driver's loader, is present). Upstream links the backends statically
+(ggml_backend_dev_by_type finds them without loading anything) and calls
+ggml_backend_cpu_set_n_threads, a CPU-backend function that cannot be linked
+when the CPU backend is a module.
+
+What: backend-device.h gains zonos3_load_backends() (ggml_backend_load_all,
+once per process; harmless for a static build, where ssl-encoder-cli already
+calls ggml_backend_load_all) and zonos3_backend_set_n_threads() (the same
+thread count through the registry's "ggml_backend_set_n_threads" proc, as
+llama.cpp does). zonos3-server (zonos3_server_main) and spk-encoder-cli load
+the backends first; the four ggml_backend_cpu_set_n_threads calls go through
+the helper. Nothing else changes: device choice stays backend-device.h's
+(--gpu: a discrete GPU, else an integrated one, else the CPU).
+
+Against Zyphra/ZONOS3-Mini a50e14117d99181ba7f28047b451ba03ba1a09a9.
+
+diff --git a/servers/ggml/src/backend-device.h b/servers/ggml/src/backend-device.h
+index f607dd2..7457f9d 100644
+--- a/servers/ggml/src/backend-device.h
++++ b/servers/ggml/src/backend-device.h
+@@ -14,6 +14,30 @@ static inline ggml_backend_dev_t zonos3_backend_device(bool use_gpu) {
+     return dev;
+ }
+ 
++// Thread count of a CPU backend through the backend registry rather than
++// ggml_backend_cpu_set_n_threads: with GGML_BACKEND_DL the CPU backend is a
++// module loaded at run time (one of several ISA variants), so its functions
++// cannot be linked. A non-CPU backend has no such proc and is left alone.
++static inline void zonos3_backend_set_n_threads(ggml_backend_t backend, int n_threads) {
++    ggml_backend_dev_t dev = backend ? ggml_backend_get_device(backend) : nullptr;
++    ggml_backend_reg_t reg = dev ? ggml_backend_dev_backend_reg(dev) : nullptr;
++    auto fn = reg ? (ggml_backend_set_n_threads_t) ggml_backend_reg_get_proc_address(reg, "ggml_backend_set_n_threads")
++                  : nullptr;
++    if (fn) fn(backend, n_threads);
++}
++
++// Loads the dynamic backends next to the executable (GGML_BACKEND_DL builds:
++// the best CPU variant for this processor, and the GPU backends whose
++// libraries load; a GPU backend whose driver is missing is skipped). Once per
++// process; a no-op for statically registered backends.
++static inline void zonos3_load_backends() {
++    static bool loaded = false;
++    if (!loaded) {
++        loaded = true;
++        ggml_backend_load_all();
++    }
++}
++
+ static inline bool zonos3_backend_is_gpu(ggml_backend_dev_t dev) {
+     const enum ggml_backend_dev_type type = ggml_backend_dev_type(dev);
+     return type == GGML_BACKEND_DEVICE_TYPE_GPU || type == GGML_BACKEND_DEVICE_TYPE_IGPU;
+diff --git a/servers/ggml/src/server/main.cpp b/servers/ggml/src/server/main.cpp
+index 4cb7509..9fc7561 100644
+--- a/servers/ggml/src/server/main.cpp
++++ b/servers/ggml/src/server/main.cpp
+@@ -14,6 +14,7 @@
+ //   workers.*                    helper processes (model/src/zonos3/workers/*.py)
+ //   textnorm.*                   text normalization (third_party/zyphra-textnorm, in process)
+ #include "compat.h"
++#include "backend-device.h"
+ 
+ #include "server/capabilities.h"
+ #include "server/edit.h"
+@@ -431,6 +432,7 @@ int server_run(int argc, char ** argv, zonos3_server_ctl * ctl) {
+ } // namespace
+ 
+ int zonos3_server_main(int argc, char ** argv, zonos3_server_ctl * ctl) {
++    zonos3_load_backends();
+     const int rc = server_run(argc, argv, ctl);
+     if (rc != 0 && ctl) ctl->failed.store(true);
+     return rc;
+diff --git a/servers/ggml/src/spk-encoder-cli.cpp b/servers/ggml/src/spk-encoder-cli.cpp
+index a56f2ae..8cce304 100644
+--- a/servers/ggml/src/spk-encoder-cli.cpp
++++ b/servers/ggml/src/spk-encoder-cli.cpp
+@@ -1,5 +1,6 @@
+ // Embed mono reference audio into a 192-d ZONOS3 Mini speaker vector (float32 [192] .npy).
+ #include "spk-encoder.h"
++#include "backend-device.h"
+ #include "audio-decode.h"
+ #include "model-paths.h"
+ #include "npy.h"
+@@ -15,6 +16,7 @@ int main(int argc, char ** argv) {
+         fprintf(stderr, "usage: %s <spk-encoder.gguf> --audio <ref.mp3|pcm.npy> <out.npy> [--dump-dir DIR] [--gpu|--cpu]\n", argv[0]);
+         return 1;
+     }
++    zonos3_load_backends();
+     std::string audio_path, output, dir;
+     bool gpu = false;
+     for (int i = 2; i < argc; ++i) {
+diff --git a/servers/ggml/src/spk-encoder.cpp b/servers/ggml/src/spk-encoder.cpp
+index b8f8845..3f663dc 100644
+--- a/servers/ggml/src/spk-encoder.cpp
++++ b/servers/ggml/src/spk-encoder.cpp
+@@ -180,7 +180,7 @@ bool spk_load(spk_model & m, const char * path, bool use_gpu) {
+     {
+         // Many-core hosts: spinning ggml worker threads beyond ~64 only add barrier cost for these small ops.
+         const char * th = getenv("SPK_THREADS");
+-        ggml_backend_cpu_set_n_threads(m.backend_cpu, th ? std::max(1, atoi(th)) : (int) std::clamp(std::thread::hardware_concurrency(), 1u, 64u));
++        zonos3_backend_set_n_threads(m.backend_cpu, th ? std::max(1, atoi(th)) : (int) std::clamp(std::thread::hardware_concurrency(), 1u, 64u));
+     }
+     m.backend = m.is_gpu ? ggml_backend_dev_init(dev, nullptr) : m.backend_cpu;
+     if (!m.backend) { gguf_free(gf); ggml_free(meta); spk_free(m); return false; }
+diff --git a/servers/ggml/src/ssl-encoder.cpp b/servers/ggml/src/ssl-encoder.cpp
+index 186aaed..4a4ba35 100644
+--- a/servers/ggml/src/ssl-encoder.cpp
++++ b/servers/ggml/src/ssl-encoder.cpp
+@@ -130,7 +130,7 @@ bool ssl_load(ssl_model & m, const char * path, bool use_gpu) {
+     if (!m.backend) return fail();
+     m.buft = ggml_backend_dev_buffer_type(dev);
+     m.is_gpu = zonos3_backend_is_gpu(dev);
+-    if (!m.is_gpu) ggml_backend_cpu_set_n_threads(m.backend,std::max(1u,std::thread::hardware_concurrency()));
++    if (!m.is_gpu) zonos3_backend_set_n_threads(m.backend,std::max(1u,std::thread::hardware_concurrency()));
+     m.ctx_w = meta;
+     m.buf_w = ggml_backend_alloc_ctx_tensors(meta,m.backend);
+     if (!m.buf_w) { gguf_free(gf); ssl_free(m); return false; }
+diff --git a/servers/ggml/src/zac-encoder.cpp b/servers/ggml/src/zac-encoder.cpp
+index 7e847ef..9b6759e 100644
+--- a/servers/ggml/src/zac-encoder.cpp
++++ b/servers/ggml/src/zac-encoder.cpp
+@@ -333,7 +333,7 @@ bool zac_encoder_load(zac_encoder_model & model, const char * path, bool use_gpu
+     m.is_gpu = zonos3_backend_is_gpu(dev);
+     if (!m.is_gpu) {
+         const char * threads = getenv("ZAC_THREADS");
+-        if (threads) ggml_backend_cpu_set_n_threads(m.backend,std::max(1,atoi(threads)));
++        if (threads) zonos3_backend_set_n_threads(m.backend,std::max(1,atoi(threads)));
+     }
+     m.ctx_w = ggml_init({(size_t) gguf_get_n_tensors(file)*ggml_tensor_overhead(),nullptr,true});
+     std::map<std::string,ggml_tensor *> original;
+diff --git a/servers/ggml/src/zac.cpp b/servers/ggml/src/zac.cpp
+index aa7d29a..773274b 100644
+--- a/servers/ggml/src/zac.cpp
++++ b/servers/ggml/src/zac.cpp
+@@ -60,7 +60,7 @@ static bool zac_init_backend(zac_model & m, ggml_backend_dev_t dev) {
+     m.is_gpu = zonos3_backend_is_gpu(dev);
+     if (!m.is_gpu) {
+         const char * th = getenv("ZAC_THREADS");
+-        if (th) ggml_backend_cpu_set_n_threads(m.backend, std::max(1, atoi(th)));
++        if (th) zonos3_backend_set_n_threads(m.backend, std::max(1, atoi(th)));
+         // The decoder convs are large f32 GEMMs; ggml's CPU kernels run them ~4x slower than
+         // a BLAS backend such as Accelerate. Offload them when one is built in.
+         if (ggml_backend_dev_t accel = ggml_backend_dev_by_type(GGML_BACKEND_DEVICE_TYPE_ACCEL)) {

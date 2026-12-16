@@ -1,0 +1,7 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+preview = "你好，这是我的声音。"
+now_using = "我现在使用 {{model}}，声音是 {{voice}}。"
+install_first = "需要先安装 {{model}}：请在屏幕上确认下载。"
+already = "我已经在使用 {{model}} 了。"

@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["kloon", "klonen"]
+send = ["stuur", "sturen", "verstuur", "versturen", "deel"]
+play = ["speel", "afspelen", "luister"]
+edit = ["knip", "bewerk", "inkorten"]
+transcribe = ["transcribeer", "uitschrijven"]
+install = ["installeer", "installeren"]

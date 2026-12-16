@@ -1,0 +1,124 @@
+# What German recognises (see crates/agent/tests/recognition.rs).
+# Machine-written: to be checked by a native speaker.
+
+[cancel]
+yes = ["Abbrechen!", "brich ab", "Vergiss es.", "lass es", "abbrechen, bitte"]
+no = ["brich das Video ab", "nicht abbrechen"]
+
+[back]
+yes = ["zurück", "geh zurück", "vorheriger Schritt"]
+no = ["zurück nach Hause"]
+
+[sleep]
+yes = ["Nova, Pause", "Nova, schlaf", "hör auf zuzuhören"]
+no = ["Nova, wie lange ist die Mittagspause?"]
+
+[wake]
+yes = ["Nova", "Nova, wach auf", "Nova, bist du da?"]
+no = ["wach auf", "guten Morgen zusammen"]
+
+[stop]
+yes = ["Stopp.", "hör auf", "sei still", "genug"]
+no = ["hör auf, darüber zu reden, und sag mir die Uhrzeit"]
+
+[ordinals]
+"die erste" = 1
+"der zweite" = 2
+"die dritte" = 3
+"die letzte" = 10
+"2" = 2
+
+[numbers]
+"einundzwanzig" = 21
+"siebenundneunzig" = 97
+"siebzehn" = 17
+"dreißig" = 30
+"zwölf" = 12
+
+[device_kind]
+input = ["das Mikrofon vom MacBook", "der USB-Eingang"]
+output = ["der HDMI-Ausgang", "die Lautsprecher", "die Boxen"]
+
+
+[cancel_all]
+yes = ["alles abbrechen"]
+no = ["abbrechen"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["Ja.", "genau", "Das stimmt!", "richtig"]
+no = ["nein", "ja aber nicht ganz"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["Nein.", "falsch", "stimmt nicht"]
+no = ["ja"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["anhören", "spiel es ab", "hör es an"]
+no = ["nicht anhören"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["weiter", "mach weiter", "fortfahren"]
+no = ["nicht weiter"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["aus einem YouTube-Video bitte", "lieber ein Video"]
+no = ["aus einer Datei"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["aus einer Audiodatei", "eine Datei"]
+no = ["ein Video"]
+
+[[concept]]
+key = "slots.modes.free"
+mode = "has"
+yes = ["ich will frei sprechen"]
+no = ["den Text lesen"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["ich möchte den Text lesen"]
+no = ["frei sprechen"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["eine andere", "noch eine"]
+no = ["nicht eine andere bitte nicht"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["entferne die letzten 2 Sekunden", "schneide den Anfang"]
+no = ["behalte alles"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["mach das rückgängig", "rückgängig"]
+no = ["behalte alles"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["behalte von 3 bis 9 Sekunden"]
+no = ["entferne die letzten 2 Sekunden"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Ich heiße Jürgen"
+slot = "name"
+value = "Jürgen"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Mein Name ist Anna-Lena."
+slot = "name"
+value = "Anna-Lena"

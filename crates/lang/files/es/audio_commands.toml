@@ -1,0 +1,22 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[lexicon]
+list = [
+    "cuáles son las entradas y salidas de audio", "qué entradas y salidas de audio hay",
+    "qué dispositivos de audio hay", "enumera los dispositivos de audio",
+    "lista los dispositivos de audio", "lista las entradas y salidas de audio",
+]
+which_input = [
+    "qué micrófono usas", "qué micro usas", "qué micrófono estás usando", "qué micro estás usando",
+    "qué entrada usas", "con qué micrófono me escuchas",
+]
+which_output = [
+    "qué salida usas", "por qué salida hablas", "qué salida estás usando", "qué altavoz usas",
+]
+show = [
+    "muestra los dispositivos de audio", "enséñame los dispositivos de audio",
+    "muéstrame los dispositivos de audio",
+]
+switch = ["cambia a", "pasa a", "usa", "vuelve a", "pon", "cambia al", "pasa al", "vuelve al"]
+input_words = ["micro", "micrófono", "entrada"]
+output_words = ["salida", "altavoces", "altavoz"]

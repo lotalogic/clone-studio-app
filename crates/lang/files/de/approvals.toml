@@ -1,0 +1,79 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+quoted = "„{{name}}“"
+your_answer = "Ihre Antwort"
+listen = "Anhören"
+read_card = "Modellkarte und Lizenz lesen"
+
+[texts.clone]
+by_assistant = "Der Assistent bittet darum"
+by_agent = "Ein Agent bittet darum"
+title = "{{who}}, eine Stimme zu klonen: „{{name}}“"
+facts = "Sprache: {{language}} · Modell: {{model}} · Aufnahme: {{secs}} s. Hören Sie sie an, bevor Sie antworten."
+consent = "Das ist meine eigene Stimme, oder die Person in dieser Aufnahme hat mir erlaubt, ihre Stimme zu klonen."
+confirm = "Zustimmen und klonen"
+cancel = "Ablehnen"
+
+[texts.deletion]
+title.one = "1 Stimme löschen?"
+title.other = "{{n}} Stimmen löschen?"
+facts = "Der Assistent hat darum gebeten, diese Stimmen zu löschen. Seine eigene Stimme wird nie gelöscht. Bereits erzeugte Audios bleiben erhalten. Das lässt sich nicht rückgängig machen."
+confirm.one = "Die Stimme löschen"
+confirm.other = "{{n}} Stimmen löschen"
+cancel = "Behalten"
+
+[texts.install]
+kind_voice = "Stimmmodell (Text zu Sprache)"
+kind_speech_to_text = "Spracherkennungsmodell"
+installed_speech_to_text = "Dieses Modell transkribiert Ihre nächsten Diktate."
+installed_voice = "Dies wird das Standardmodell für neue Stimmen."
+facts = "Ein {{kind}}, Lizenz {{licence}}, auf diesen Computer heruntergeladen."
+after = "Nach der Installation können Sie wählen, ob Sie es verwenden."
+title = "{{name}} installieren?"
+title_use = "{{name}} verwenden?"
+confirm = "{{licence}} akzeptieren und herunterladen ({{size}})"
+licence_check = "Ich akzeptiere die Lizenz {{licence}}"
+licence_click = "Zum Herunterladen setzen Sie das Häkchen, um die Lizenz zu akzeptieren, und klicken Sie dann."
+confirm_use = "Verwenden"
+cancel = "Nicht jetzt"
+gate = "Bedingungen des Autors (auf Englisch): {{terms}}"
+gate_page = "Die Klon-Dateien sind geschützt: Akzeptieren Sie diese Bedingungen mit Ihrem Hugging-Face-Konto auf {{url}}."
+presets_only = "Ohne Hugging-Face-Token werden nur die fertigen Stimmen installiert; fügen Sie in den Einstellungen ein Token hinzu und installieren Sie erneut, um zu klonen."
+with_cloning = "Ihr Hugging-Face-Token wird für die geschützten Klon-Dateien verwendet."
+languages = "Sprachen: {{list}}."
+confirm_presets_only = "Nur die fertigen Stimmen installieren ({{size}})"
+also_cloning = "Auch das Klonen installieren (Token nötig)"
+runtime = "Es benötigt die Engine {{runtime}} ({{size}}), die direkt davor installiert wird."
+
+[texts.removal]
+facts = "Der Assistent hat darum gebeten, dieses Stimmmodell zu entfernen: Seine Dateien und seine Python-Umgebung ({{size}}) werden von diesem Computer gelöscht."
+voices_stay = "Diese Stimmen bleiben, können aber erst wieder sprechen, wenn es neu installiert ist: {{list}}."
+title = "{{name}} entfernen?"
+confirm = "Das Modell entfernen"
+cancel = "Behalten"
+
+[texts.entry]
+title = "{{name}} zum Modellkatalog hinzufügen?"
+unverified = "Vom Assistenten erstellt, nicht von Clone Studio geprüft."
+facts = "Ein Stimmmodell, das vom Adapter {{adapter}} von Clone Studio ausgeführt wird. Quelle: {{sources}}. Lizenz der Gewichte (aus der Modellkarte gelesen): {{licence}}; Code: {{code}}. Download: {{size}}. Sprachen: {{languages}}."
+claimed = "Der Assistent nannte die Lizenz {{claimed}}; die Modellkarte sagt etwas anderes."
+non_commercial = "Diese Lizenz erlaubt keine kommerzielle Nutzung."
+after = "Jetzt wird nichts heruntergeladen: Sobald der Eintrag hinzugefügt ist, wird die Installation angeboten."
+confirm = "Zum Katalog hinzufügen"
+cancel = "Ablehnen"
+
+[texts.stay]
+title = "Bei {{host}} auf diesem Computer angemeldet bleiben?"
+later = "Sie müssen sich beim nächsten Mal nicht erneut anmelden."
+reload = "Die Seite wird neu geladen: Melden Sie sich danach noch einmal an."
+kept = "Nur auf diesem Computer gespeichert: die Cookies und Daten der Website, in einem eigenen Speicher. Löschbar in den Einstellungen oder über die Leiste der Seite."
+confirm = "Ja, angemeldet bleiben"
+cancel = "Diesmal nicht"
+never = "Nie für diese Website"
+
+[texts.pending]
+badge = "Ausstehend ({{n}})"
+heading = "Wartet auf Ihre Antwort"
+show = "Anzeigen"
+dismiss = "Verwerfen"

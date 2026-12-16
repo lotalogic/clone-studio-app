@@ -1,0 +1,43 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+mine = "내 목소리 중 하나"
+ready_made = "기본 제공 목소리"
+female = " · 여성"
+male = " · 남성"
+clone = "이 모델로 새 목소리 복제하기"
+title = "{{model}}용 목소리"
+question = "{{model}}에서 어떤 목소리로 말할까요? 들어 보려면 “첫 번째 들려줘”라고 말하세요."
+no_voice = "이 모델에는 아직 목소리가 없습니다. 하나 복제하세요."
+listen = "{{voice}} 들어 보기"
+cloning = "좋아요, 새 목소리를 복제해 봐요."
+choose = "목소리를 선택하세요."
+later = "나중에"
+add = "{{voice}}을(를) 내 음성에 추가"
+added = "{{voice}}을(를) 내 음성에 추가했습니다."
+other_languages = "다른 언어의 음성({{n}})"
+installed_title = "{{model}} 설치 완료"
+installed_question = "사용자 언어의 음성입니다. 어떤 음성으로 말할까요? \"첫 번째 들려줘\"라고 하거나 \"나중에\"라고 말하세요."
+licence = " · 라이선스 {{licence}}"
+licence_unknown = " · 라이선스 미기재"
+default_voice = " · 기본 음성"
+section.other = "{{language}} · 음성 {{n}}개"
+use = "{{voice}} 사용"
+stop = "{{voice}} 정지"
+no_licence = "라이선스 미기재"
+female_tag = "여"
+male_tag = "남"
+default_tag = "기본"
+loading = "{{model}} 불러오는 중… 첫 미리 듣기는 몇 초 걸립니다"
+choose_short = "선택"
+not_in_use_yet = "{{model}}이(가) 설치되었지만 아직 사용되지 않습니다. 아래에서 목소리를 선택할 때까지 어시스턴트는 현재 목소리를 유지합니다."
+
+[lexicon]
+clone = ["복제", "복제해", "목소리 복제", "새 목소리 복제", "새 목소리"]
+articles = []
+female = ["여성 목소리", "여자 목소리", "여자"]
+male = ["남성 목소리", "남자 목소리", "남자"]
+voice_prefix = []
+listen = ["들려줘", "들려 줘", "들어 볼게", "재생해"]
+this_one = ["그거", "그걸로", "이거", "이걸로"]
+pick = ["선택", "골라", "할게", "선택해"]

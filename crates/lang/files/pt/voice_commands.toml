@@ -1,0 +1,72 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+all_cancelled = "Tudo cancelado."
+
+[lexicon]
+fillers = ["por favor", "obrigado", "obrigada", "ok", "tá", "ei", "olá", "oi", "agora", "já"]
+
+[lexicon.sleep]
+alone = ["vai dormir", "para de ouvir", "pare de ouvir", "pausa a escuta", "modo de espera"]
+named = ["pausa", "dorme", "durma", "vai dormir", "descansa", "faz uma pausa", "fica quieto um pouco"]
+
+[lexicon.wake]
+phrases = ["acorda", "acorde", "estás aí", "você está aí", "tá aí", "volta", "volte", "continua"]
+
+[lexicon.window]
+show = ["mostra-te", "aparece", "apareça", "mostre-se", "abre a tua janela", "abre a janela", "mostra a janela"]
+hide = ["esconde-te", "esconda-se", "some", "fecha a tua janela", "fecha a janela"]
+
+[lexicon.captions]
+show = [
+    "mostra o texto", "mostre o texto", "mostra o texto da conversa", "mostra as legendas",
+    "mostre as legendas", "liga as legendas", "ativa as legendas", "mostra o que dizes",
+    "mostra o que você diz",
+]
+hide = ["esconde o texto", "esconda o texto", "esconde as legendas", "desliga as legendas", "desativa as legendas"]
+
+[lexicon.page]
+close = [
+    "fecha a página", "feche a página", "fecha esta página", "fecha o site", "sai da página",
+    "volta", "volta ao assistente", "volte ao assistente",
+]
+cancel_all = ["cancela tudo", "cancelar tudo", "para tudo", "fecha tudo"]
+
+[lexicon.host]
+source_edit = ["podes modificar", "você pode modificar", "consegues modificar", "você pode editar", "podes editar", "pode mudar"]
+source_objects = [
+    "o teu código", "o seu código", "o teu código fonte", "o seu código fonte", "o teu próprio código",
+    "o código fonte do clone studio", "o código do clone studio",
+]
+use_voice = ["usa a voz", "use a voz", "volta à voz"]
+launch_preview = ["lança a versão de teste", "inicia a versão de teste", "compila e lança a versão de teste"]
+speech_latency = ["qual é a tua latência de voz", "qual é a latência de voz", "qual a sua latência de voz"]
+configure = ["configura o meu assistente", "configurar o meu assistente", "configura o assistente", "quero configurar o meu assistente"]
+list_brains = [
+    "que modelos podes usar", "que modelos você pode usar", "mostra os modelos", "mostre os modelos",
+    "lista os cérebros", "mostra os cérebros", "lista os modelos de inteligência", "mostra os modelos de inteligência",
+]
+list_brains_of = ["mostra-me os modelos de", "mostra os modelos de", "mostre os modelos de", "mostra os modelos do", "mostre os modelos do", "mostra os modelos de inteligência de", "mostre os modelos de inteligência de"]
+current_brain = ["que modelo estás a usar", "que modelo você está usando", "qual modelo você está usando", "que cérebro você usa", "que inteligência você usa"]
+switch = ["muda para", "mude para", "passa para", "passe para", "usa", "use"]
+
+[lexicon.use_model]
+verbs = ["usa o modelo", "use o modelo", "usa", "use", "muda para o modelo", "passa para o modelo", "muda para", "passa para", "volta ao", "volta para"]
+articles = ["o modelo", "o", "a"]
+after = ["modelo"]
+
+[lexicon.voice_models]
+omnivoice = []
+zonos3_mini = ["zonos três"]
+kokoro = []
+chatterbox = []
+qwen3_tts = []
+
+[lexicon.voice_message]
+send = ["envia", "envie", "enviar", "manda", "mande", "mandar"]
+note = ["áudio", "mensagem de voz", "nota de voz", "um áudio"]
+to = ["para", "à", "ao"]
+stops = ["com", "e", "para", "que", "dizendo", "em", "na"]
+voice_of = ["com a voz de", "com a voz da", "com a voz do", "na voz de"]
+say = ["e diz-lhe", "e diga-lhe", "e diz", "dizendo", "a dizer", "que diz", "para dizer"]
+say_open = ["e fala que", "e diz que"]

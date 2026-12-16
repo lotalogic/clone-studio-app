@@ -1,0 +1,24 @@
+# Les états des cerveaux tels que l'app les explique (quoi faire pour en utiliser un).
+
+[texts.remedy]
+api_key = "Ajoutez la clé API dans les réglages."
+model = "Choisissez un modèle dans les réglages."
+base_url = "Renseignez l’adresse du service dans les réglages."
+cli_not_logged_in = "Connectez-vous au programme puis vérifiez la connexion dans les réglages."
+cli_too_old = "Mettez le programme à jour."
+cli_untested = "Installez la version testée du programme."
+cli_not_found = "Installez le programme ou indiquez son chemin dans les réglages."
+cli_unchecked = "Vérifiez la connexion du programme dans les réglages."
+runtime_unsupported = "Le modèle local est indisponible sur cet ordinateur."
+runtime_missing = "Installez le moteur local dans les réglages."
+local_model = "Installez le modèle local dans les réglages."
+
+[texts]
+insufficient_memory = "Mémoire insuffisante. {{needed}} nécessaires, {{free}} disponibles."
+# {{model}}: a local language model's name. Said and shown once, at launch.
+hardware_changed = "Le matériel de cet ordinateur a changé. {{model}} lui convient maintenant mieux comme modèle local : vous pouvez le choisir dans les réglages de l’assistant."
+program_not_at_path = "Programme introuvable au chemin indiqué : {{path}}"
+not_installed = "{{name}} n’est pas installé."
+cli_not_a_brain_yet = "{{name}} est installé ({{version}}), mais Clone Studio ne peut pas encore l’utiliser comme intelligence de l’assistant. Choisissez-en un autre."
+cli_signed_in_not_a_brain_yet = "{{name}} est connecté, mais Clone Studio ne peut pas encore l’utiliser comme intelligence de l’assistant. Choisissez-en un autre."
+cli_signed_out_not_a_brain_yet = "{{name}} est installé mais pas connecté, et Clone Studio ne peut pas encore l’utiliser comme intelligence de l’assistant. Choisissez-en un autre."

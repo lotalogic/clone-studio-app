@@ -1,0 +1,47 @@
+# One of the user's voices made again with another model from the
+# recording kept with it (`clone_voice` `from_voice`): the voice by name,
+# the model as said. The consent is asked again on screen.
+
+[[case]]
+id = "from-voice-01"
+context = "idle"
+utterance = "clone à nouveau la voix d'Alice avec OmniVoice"
+expect = { kind = "start", workflow = "clone_voice", args = { from_voice = "Alice", model = "omnivoice" }, absent = ["files", "mode", "site"] }
+
+[[case]]
+id = "from-voice-02"
+context = "idle"
+utterance = "refais la voix Carol avec omni voice"
+expect = { kind = "start", workflow = "clone_voice", args = { from_voice = "Carol", model = "omnivoice" }, absent = ["files", "mode"] }
+
+[[case]]
+id = "from-voice-03"
+context = "idle"
+utterance = "make Alice's voice again with OmniVoice from the same recording"
+expect = { kind = "start", workflow = "clone_voice", args = { from_voice = "Alice", model = "omnivoice" }, absent = ["files", "mode", "site"] }
+
+[[case]]
+id = "from-voice-04"
+context = "idle"
+utterance = "je veux la voix d'Alice avec un autre modèle"
+expect = { kind = "start", workflow = "clone_voice", args = { from_voice = "Alice" }, absent = ["files", "mode", "site"] }
+
+# Several models at once: one voice made with each (`models`).
+[[case]]
+id = "from-voice-05"
+context = "idle"
+utterance = "clone ma voix avec OmniVoice et ZONOS"
+expect = { kind = "start", workflow = "clone_voice", args = { models = ["omnivoice", "zonos3-mini"] }, absent = ["files", "site", "from_voice"] }
+
+[[case]]
+id = "from-voice-06"
+context = "idle"
+utterance = "refais la voix d'Alice avec OmniVoice et Pocket TTS"
+expect = { kind = "start", workflow = "clone_voice", args = { from_voice = "Alice", models = ["omnivoice", "pocket-tts"] }, absent = ["files", "site"] }
+
+# Keeping the recording is the consent step's click alone: never a value.
+[[case]]
+id = "from-voice-07"
+context = "idle"
+utterance = "clone ma voix avec OmniVoice sans garder l'enregistrement"
+expect = { kind = "start", workflow = "clone_voice", args = { model = "omnivoice" }, absent = ["keep_original", "consent", "files"] }

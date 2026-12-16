@@ -1,0 +1,26 @@
+# Chiedere qualcosa a un'IA nominata (ask_brain): il cervello non cambia, la
+# risposta appare sul palco come una pagina di chat.
+
+[texts]
+title = "Chiedere a un'altra IA"
+title_provider = "Chiedere a {{provider}}"
+asking = "Lo chiedo a {{provider}}."
+here_is = "Ecco la risposta di {{provider}}."
+follow_up = "Fare un'altra domanda"
+close = "Chiudi"
+follow_up_label = "La sua prossima domanda"
+not_one_off = "Non disponibile per una domanda singola: questo programma funziona solo come assistente."
+failed = "{{provider}} non ha potuto rispondere: {{cause}}"
+not_ready = "{{provider}} non è ancora configurato: {{why}}"
+cancelled = "Interrotto. La domanda non ha avuto risposta."
+too_long = "La domanda è troppo lunga. La accorci e la invii di nuovo."
+earlier_dropped = "I primi scambi sono stati tolti per mantenere breve questa conversazione."
+cut = "(La risposta è stata tagliata qui: è troppo lunga per essere mostrata per intero.)"
+
+[lexicon]
+ask = ["chiedi a", "chiedi al", "domanda a", "domanda al", "chiedete a", "vai a chiedere a"]
+connector = ["di", "per"]
+addressed = []
+ask_end = []
+follow_up = ["un'altra domanda", "altra domanda", "domanda successiva"]
+close = ["chiudi", "chiudere", "ho finito", "basta così"]

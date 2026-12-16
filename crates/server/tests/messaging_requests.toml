@@ -1,0 +1,51 @@
+[en]
+open = "open Discord"
+channel = "open the channel general on Discord"
+clone = "clone the voice of Alice's last voice note"
+name = "Alice"
+
+[fr]
+open = "ouvre Discord"
+channel = "ouvre le salon general sur Discord"
+clone = "clone la voix de Alice depuis son dernier vocal"
+name = "Alice"
+
+[de]
+open = "öffne Discord"
+channel = "öffne den Kanal general auf Discord"
+
+[es]
+open = "abre Discord"
+channel = "abre el canal general en Discord"
+
+[it]
+open = "apri Discord"
+channel = "apri il canale general su Discord"
+
+[pt]
+open = "abre Discord"
+channel = "abre o canal general no Discord"
+
+[nl]
+open = "open Discord"
+channel = "open het kanaal general op Discord"
+
+[zh]
+open = "打开 Discord"
+channel = "在 Discord 打开频道 general"
+
+[ja]
+open = "Discord を開いて"
+channel = "Discord で general チャンネルを開いて"
+
+[ko]
+open = "Discord 열어"
+channel = "Discord 에서 general 채널 열어"
+
+[ar]
+open = "افتح Discord"
+channel = "افتح قناة general على Discord"
+
+[he]
+open = "פתח את Discord"
+channel = "פתח את הערוץ general ב Discord"

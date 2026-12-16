@@ -1,0 +1,4 @@
+# The language files are compiled into the binary (`include_str!`) and must
+# be the same bytes on every platform: a Windows checkout with
+# core.autocrlf=true would otherwise embed CRLF in multi-line texts.
+*.toml text eol=lf

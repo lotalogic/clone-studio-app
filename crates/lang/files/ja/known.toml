@@ -1,0 +1,24 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+date_format = "%Y年%-m月%-d日"
+on_date = "{{date}}"
+earlier = "以前"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "再利用する"
+again = "もう一度ダウンロード"
+question = "{{when}}にダウンロード済みです。再利用しますか、それとももう一度ダウンロードしますか？"
+audio_downloaded = " · 音声は{{when}}にダウンロード"
+voices_isolated_at = " · {{when}}に {{n}} 個のボイスを分離"
+excerpt_taken = " · {{when}}に抜粋を作成"
+gone = "{{when}}にダウンロードしたものがなくなっています：もう一度ダウンロードします。"
+older = "{{when}}に以前のバージョンで行った分離があります：現在のバージョンでやり直します。"
+reused = "音声は{{when}}にダウンロード済み：再利用しました。"
+
+[texts.question_voices]
+other = "{{when}}にダウンロード済みで、{{n}} 個のボイスを分離しています。その結果を再利用しますか、それとももう一度ダウンロードしますか？"
+
+[lexicon]
+reuse = ["再利用", "再利用して", "同じもの", "それを使って", "そのまま"]
+again = ["もう一度", "もう一度ダウンロード", "やり直し", "やり直して", "最初から"]

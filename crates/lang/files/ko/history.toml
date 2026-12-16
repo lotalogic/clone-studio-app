@@ -1,0 +1,25 @@
+# Machine-written (ko): awaits review by a native speaker.
+
+[texts]
+title = "기록"
+prompt = "지금까지 한 작업입니다. 그중 하나로 돌아갈까요?"
+close = "닫기"
+empty = "아직 없습니다."
+just_now = "방금"
+minutes_ago.other = "{{n}}분 전"
+done = "완료"
+cancelled = "취소됨"
+failed = "실패"
+open = "진행 중"
+not_restorable = "다시 표시할 수 없음"
+busy = "진행 중인 단계가 있습니다: 돌아가기 전에 취소하세요."
+nothing_before = "이전 항목이 없습니다."
+nothing_after = "다음 항목이 없습니다."
+
+[lexicon]
+back = ["뒤로", "뒤로 가기", "이전 화면", "이전 페이지"]
+forward = ["앞으로", "다음 화면", "다음 페이지"]
+list = ["기록 보여줘", "기록", "내가 뭐 했지"]
+to_files = ["파일로 돌아가", "선택으로 돌아가"]
+to_list = ["목록으로 돌아가"]
+to_editor = ["편집기로 돌아가"]

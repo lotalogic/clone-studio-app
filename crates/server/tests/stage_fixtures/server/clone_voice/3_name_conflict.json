@@ -1,0 +1,86 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "conflict-0",
+        "props": {
+          "text": "Alice · ZONOS3-Mini · Français"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "conflict-assistant",
+        "props": {
+          "text": "C’est la voix avec laquelle l’assistant parle : il parlera avec la nouvelle.",
+          "tone": "warning"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "act-keep-both",
+        "props": {
+          "icon": "pencil",
+          "label": "Garder les deux (choisir un autre nom)",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "cancelLabel": "Annuler",
+          "check": {
+            "label": "Je veux la remplacer : son enregistrement et son profil sont remplacés par les nouveaux ; ses réglages et l’audio généré restent."
+          },
+          "confirmLabel": "Écraser",
+          "title": "Remplacer « Alice » (ZONOS3-Mini) par la nouvelle voix"
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "« Alice » existe déjà"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "« Alice » existe déjà",
+  "type": "scene"
+}

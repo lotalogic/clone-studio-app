@@ -1,0 +1,17 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[lexicon]
+show = ["音量", "显示音量", "音量是多少", "现在音量是多少", "音量多大"]
+preambles = ["我想", "请", "你能", "可以"]
+verbs = ["把"]
+objects = ["音量", "声音"]
+to = ["调到", "设为", "设成", "调成"]
+homophones = []
+set_phrases = ["调高音量", "调低音量", "把音量调大", "把音量调小", "提高音量", "降低音量"]
+set_to = ["到"]
+direct = ["调到", "音量调到"]
+follow_up = ["调到", "设为"]
+percent = ["百分之", "%"]
+pronoun = []
+correction = ["不是", "我说的是", "我是说"]
+correction_split = ["不是"]

@@ -1,0 +1,35 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+or_list = "{{items}} of {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "Frans"
+en = "Engels"
+de = "Duits"
+es = "Spaans"
+it = "Italiaans"
+pt = "Portugees"
+nl = "Nederlands"
+zh = "Chinees"
+ja = "Japans"
+ko = "Koreaans"
+ar = "Arabisch"
+he = "Hebreeuws"
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "Frans"
+en = "Engels"
+de = "Duits"
+es = "Spaans"
+it = "Italiaans"
+pt = "Portugees"
+nl = "Nederlands"
+zh = "Chinees"
+ja = "Japans"
+ko = "Koreaans"
+ar = "Arabisch"
+he = "Hebreeuws"
+hi = "Hindi"

@@ -1,0 +1,10 @@
+# Telling the language of what the assistant is about to say (to speak it
+# with the right voice): the small words frequent in this language, compared
+# in lower case with their accents. Scripts (zh, ja, ko, ar, he) need none.
+
+[lexicon]
+markers = [
+    "the", "a", "an", "is", "are", "and", "you", "i", "it", "to", "of", "in", "that", "this",
+    "for", "with", "on", "not", "your", "my", "we", "be", "was", "have", "do", "can", "what",
+    "here", "yes", "there", "s", "t", "m", "ll", "re", "will", "would",
+]

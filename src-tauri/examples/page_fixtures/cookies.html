@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><title>Le Journal</title>
+<header style="position:sticky;top:0;background:#eee"><a href="#">Se connecter</a></header>
+<main><h1>Les titres du jour</h1><ul id=list></ul></main>
+<dialog id=c><h2>We value your privacy</h2><p>We use cookies to improve your experience and measure the audience.</p>
+<button>Accept all</button> <button>Reject all</button> <button>Customise</button></dialog>
+<script>
+const ul = document.getElementById('list');
+for (let i = 1; i <= 24; i++) ul.insertAdjacentHTML('beforeend', `<li><a href="#a${i}">Article numéro ${i} du jour</a></li>`);
+document.getElementById('c').showModal();
+</script>

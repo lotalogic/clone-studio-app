@@ -1,0 +1,35 @@
+# L'historique de navigation de la session : retour, suivant, la liste.
+
+[texts]
+title = "Historique"
+prompt = "Voici ce que vous avez fait. Revenir à l’une de ces actions ?"
+close = "Fermer"
+empty = "Rien pour l’instant."
+just_now = "à l’instant"
+minutes_ago.one = "il y a {{n}} minute"
+minutes_ago.other = "il y a {{n}} minutes"
+done = "fait"
+cancelled = "annulé"
+failed = "échoué"
+open = "en cours"
+not_restorable = "Ne peut pas être rouvert"
+busy = "Une étape est en cours : annulez-la avant de revenir en arrière."
+nothing_before = "Rien avant."
+nothing_after = "Rien après."
+
+[lexicon]
+back = [
+    "retour", "reviens en arrière", "revenir en arrière", "en arrière", "écran précédent",
+    "page précédente", "reviens à l'écran précédent", "retourne en arrière",
+]
+forward = ["suivant", "écran suivant", "page suivante", "en avant", "avance"]
+list = [
+    "montre l'historique", "affiche l'historique", "historique", "qu'est-ce que j'ai fait",
+    "qu'ai-je fait",
+]
+to_files = [
+    "reviens au fichier", "reviens aux fichiers", "reviens à la sélection", "retourne au fichier",
+    "retourne aux fichiers", "retourne à la sélection",
+]
+to_list = ["reviens à la liste", "retourne à la liste"]
+to_editor = ["reviens à l'éditeur", "retourne à l'éditeur"]

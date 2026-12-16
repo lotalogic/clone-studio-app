@@ -1,0 +1,20 @@
+# Installing a vendor's command-line program (Claude Code, Codex…): what
+# went wrong, what was installed.
+
+[texts.error]
+network = "No network connection to the vendor's server: the installer could not be downloaded ({{error}})."
+not_pinned = "Refused: the installer was served from {{host}}, which is not the vendor's."
+permission = "The installer has no permission to write where it installs the program (often ~/.local/bin). Last lines: {{tail}}"
+timeout = "The installation took more than 15 minutes and was stopped."
+cancelled = "Installation cancelled."
+failed = "The installer failed (exit {{code}}). Last lines: {{tail}}"
+# {{code}} when the installer was stopped by a signal.
+by_signal = "by a signal"
+missing = "The installer finished but {{program}} was not found where it should be."
+
+[texts]
+bad_path = "The path set in Settings ({{path}}) cannot be used: correct it or clear it in the assistant's settings."
+installed = "{{name}}{{version}} is installed ({{path}})."
+installed_off_path = "{{name}}{{version}} is installed at {{path}}. That folder is not on your terminal's PATH yet: Clone Studio uses the full path."
+old_copy_remove = "Note: your terminal will still run the old copy ({{old}}). To remove it: {{command}}"
+old_copy = "Note: your terminal will still run the old copy ({{old}}); Clone Studio uses the new one."

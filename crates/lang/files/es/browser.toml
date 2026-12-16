@@ -1,0 +1,66 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+no_back = "No hay carpeta anterior."
+no_forward = "No hay carpeta siguiente."
+cleared = "Selección borrada."
+nothing_selected = "Aún no hay nada seleccionado."
+use_path = "Use una ruta absoluta o un lugar conocido."
+denied = "Clone Studio no puede leer esta carpeta; elija otra."
+denied_macos = "Clone Studio no puede leer esta carpeta. macOS pide su permiso la primera vez (Ajustes del Sistema, Privacidad y seguridad, Archivos y carpetas); elija otra carpeta o permítalo."
+not_found = "Esta carpeta ya no existe."
+not_a_folder = "Esto no es una carpeta."
+unreadable = "No se puede leer esta carpeta: {{error}}"
+display_only = "Solo visualización."
+unplayable = "Este tipo de archivo no se puede leer."
+at_root = "en la raíz"
+which = "Veo {{count}}: {{list}}. ¿Cuál?"
+show_all = "Se muestran todos los archivos."
+audio_only = "Solo audio y vídeo."
+by_date = "Los más recientes primero."
+by_name = "Por nombre."
+
+[texts.places]
+home = "Inicio"
+desktop = "Escritorio"
+documents = "Documentos"
+downloads = "Descargas"
+music = "Música"
+movies = "Películas"
+videos = "Vídeos"
+
+[lexicon]
+that_one = ["ese", "esa", "este", "esta"]
+back = ["atrás", "volver", "carpeta anterior", "la carpeta anterior", "vuelve atrás"]
+forward = ["adelante", "siguiente carpeta", "la carpeta siguiente", "avanza"]
+select_all = ["selecciona todo", "seleccionar todo", "selecciónalos todos"]
+select_none = ["deselecciona todo", "borra la selección", "no selecciones nada"]
+confirm = ["ábrelos", "abre la selección", "confirma", "eso es todo", "listo"]
+select_words = ["selecciona", "seleccionar", "marca", "añade", "toma"]
+unselect_words = ["deselecciona", "desmarca", "quita"]
+also = ["también"]
+and_words = ["y", "luego"]
+up = ["sube", "subir", "sube un nivel", "carpeta superior", "carpeta de arriba", "un nivel arriba"]
+show_all = ["muestra todo", "mostrar todo", "todos los archivos", "muestra todos los archivos"]
+audio_only = ["solo audio", "solamente audio"]
+by_date = ["por fecha", "ordena por fecha", "los más recientes primero"]
+by_name = ["por nombre", "ordena por nombre"]
+newest = ["el más reciente", "la más reciente", "el último", "la última", "más reciente"]
+dir_words = ["carpeta", "directorio"]
+file_words = ["archivo", "fichero", "grabación"]
+filler = [
+    "abre", "ve", "ir", "a", "al", "en", "el", "la", "los", "las", "un", "una", "elige", "escoge",
+    "selecciona", "usa", "mi", "llamado", "llamada", "por", "favor", "vale",
+]
+
+[lexicon.places]
+home = ["inicio", "carpeta personal", "casa"]
+desktop = ["escritorio"]
+documents = ["documentos", "documento"]
+downloads = ["descargas", "descarga"]
+music = ["música"]
+movies = ["vídeos", "videos", "películas", "película"]
+
+[texts.selected]
+one = "1 elemento seleccionado."
+other = "{{n}} elementos seleccionados."

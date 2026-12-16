@@ -1,0 +1,11 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+clone_prefixes = ["klon"]
+name_before = ["stimme von", "nenn sie", "nenne sie", "nenn ihn", "nenne ihn", "nenn es"]
+name_after = ["s stimme"]
+not_names = [
+    "jemand", "jemandem", "jemanden", "dies", "diese", "das", "mein", "meine", "ihr", "ihre",
+    "sein", "seine", "der", "die", "ein", "eine", "mir", "mich",
+]
+in_language = ["auf", "in"]

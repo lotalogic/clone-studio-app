@@ -1,0 +1,25 @@
+# La mémoire des téléchargements sur la scène : un fichier déjà enregistré
+# (web_download) et la liste de ce qui est gardé (downloads_list).
+
+[texts]
+open = "L’ouvrir"
+again = "Le retélécharger"
+again_title = "Nouveau téléchargement"
+downloading = "Téléchargement…"
+known_title = "Déjà téléchargé"
+known_question = "Déjà téléchargé {{when}} dans {{folder}} : l’ouvrir ou le retélécharger ?"
+wrong_answer = "Cette réponse ne convient pas ici."
+file_from_page = "Fichier d’une page web"
+video_audio = "Audio d’une vidéo"
+voices_isolated = " · {{n}} voix isolée(s)"
+excerpts = " · {{n}} extrait(s)"
+nothing_kept = "Rien n’est gardé pour l’instant."
+kept = "Voici ce que j’ai gardé."
+close = "Fermer"
+close_the_list = "Fermez la liste."
+
+[lexicon]
+open = [
+    "ouvre", "ouvre-le", "ouvre-la", "ouvrir", "montre-le", "affiche-le", "reprends", "le même",
+]
+close = ["ferme", "c'est bon", "merci"]

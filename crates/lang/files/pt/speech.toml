@@ -1,0 +1,7 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+credits = ["legendas pela comunidade amara.org", "obrigado por assistir", "obrigada por assistir", "legendas por", "legendado por"]
+credit_marks = []
+weak = ["obrigado", "obrigada", "muito obrigado", "muito obrigada", "tchau"]
+fillers = ["hã", "hum", "hmm", "ah", "eh", "ahn", "uhm"]

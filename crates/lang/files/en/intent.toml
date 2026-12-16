@@ -1,0 +1,17 @@
+# A clone request read from the user's own words ("clone Alice's voice with
+# OmniVoice"), kept until the clone flow starts.
+
+[lexicon]
+# A word starting so asks to clone ("clone", "cloning").
+clone_prefixes = ["clon"]
+# The words right before a voice's name ("the voice of Alice", "call it Alicia").
+name_before = ["voice of", "call it", "call her", "call him", "name it", "name her", "name him"]
+# The words right after it ("Alice's voice").
+name_after = ["s voice"]
+# Never a voice's name.
+not_names = [
+    "someone", "somebody", "this", "that", "my", "her", "his", "their", "the", "a", "an", "me",
+    "whatsapp", "youtube", "telegram", "messenger",
+]
+# Before a language's name ("in English").
+in_language = ["in"]

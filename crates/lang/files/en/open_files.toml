@@ -1,0 +1,80 @@
+# The file picker (the open_files workflow): choosing files and folders, then what to do with them.
+
+[texts]
+listen_all = "Listen one after the other"
+forgotten = "Selection forgotten."
+pick_title = "Choose files"
+pick_say = "Choose one or more files or folders, then press Open."
+pick_one_say = "Choose a file."
+pick_folders_title = "Choose folders"
+pick_folders_say = "Choose one or more folders."
+what_file = "What do you want to do with this file?"
+what_folder = "What do you want to do with this folder?"
+listen = "Listen"
+send = "Send as a voice message…"
+send_file = "Send as a document…"
+send_too_many = "{{max}} files at most per send."
+clone = "Clone this voice"
+edit = "Edit"
+transcribe = "Transcribe"
+open_folder = "See its contents"
+change = "Change the selection"
+close = "Close"
+kind_audio = "Audio"
+kind_video = "Video"
+kind_image = "Image"
+kind_text = "Text"
+kind_folder = "Folder"
+kind_other = "File"
+to_title = "Send as a voice message"
+to_say = "Who should I send it to?"
+to_label = "Recipient"
+not_here = "Choose one of the actions shown."
+transcribed_by = "Transcribed by {{model}} ({{language}})"
+here_transcript = "Here is the transcript."
+
+[texts.what_several]
+one = "What do you want to do with this item?"
+other = "What do you want to do with these {{n}} items?"
+
+[texts.picked_title]
+one = "Selected item"
+other = "{{n}} selected items"
+
+[texts.folder_count]
+one = "1 item"
+other = "{{n}} items"
+
+[texts.more_items]
+one = "…and 1 more"
+other = "…and {{n}} more"
+
+[lexicon]
+listen_all = ["listen to all", "play them all", "listen one after the other", "play all"]
+show_selection = ["this file", "these files", "the selected file", "the selected files", "show the selection", "show me the selection", "back to the file", "go back to the file", "back to the selection", "go back to the selection"]
+open = ["open a file", "open files", "choose a file", "choose files", "pick a file", "select files", "show my files", "show me my files", "show me a file browser", "open a file browser", "i want to open a file"]
+open_verbs = ["open", "show", "display", "choose", "pick", "select", "browse"]
+file_words = ["file", "files"]
+folder_words = ["folder", "folders", "directory", "directories"]
+open_not = ["not", "don", "dont", "finder", "close"]
+open_folders = ["open a folder", "show a folder", "folder browser", "folder explorer", "show the folder explorer"]
+forget = ["forget the selection", "clear the selection", "forget these files", "unselect everything"]
+this_words = ["this", "these", "that"]
+# Words that point only as a pronoun (also articles): at the end of the request, or before a verb or one of after_pronoun.
+this_pronouns = ["it", "them"]
+after_pronoun = ["with", "in", "on", "to", "for", "as", "into", "from"]
+# What a pointing word may point at in the chosen files ("this recording").
+this_things = ["voice", "audio", "recording", "sound", "one", "clip"]
+# Words that name the chosen files.
+selection_words = ["selection", "selected", "chosen"]
+listen = ["listen", "play", "listen to it", "play it"]
+send = ["send", "send it", "send it as a voice message"]
+clone = ["clone", "clone it", "clone this voice", "clone the voice"]
+edit = ["edit", "edit it", "cut it"]
+transcribe = ["transcribe", "transcribe it"]
+open_folder = ["open it", "see its contents", "show its contents"]
+change = ["change", "change the selection", "another file", "other files"]
+close = ["close", "close it", "done"]
+
+[patterns]
+recipient = ["{name} on {site}", "{name} via {site}", "{name} through {site}"]

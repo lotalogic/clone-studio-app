@@ -1,0 +1,76 @@
+# בורר הקבצים (תהליך open_files).
+
+[texts]
+listen_all = "האזנה ברצף"
+forgotten = "הבחירה נשכחה."
+pick_title = "בחירת קבצים"
+pick_say = "בחרו קובץ אחד או יותר או תיקיות, ואז לחצו על פתח."
+pick_one_say = "בחרו קובץ."
+pick_folders_title = "בחירת תיקיות"
+pick_folders_say = "בחרו תיקייה אחת או יותר."
+what_file = "מה תרצו לעשות עם הקובץ הזה?"
+what_folder = "מה תרצו לעשות עם התיקייה הזו?"
+listen = "האזנה"
+send = "שליחה כהודעה קולית…"
+send_too_many = "לכל היותר {{max}} קבצים בכל שליחה."
+clone = "שכפול הקול הזה"
+edit = "עריכה"
+transcribe = "תמלול"
+open_folder = "הצגת התוכן"
+change = "שינוי הבחירה"
+close = "סגירה"
+kind_audio = "שמע"
+kind_video = "וידאו"
+kind_image = "תמונה"
+kind_text = "טקסט"
+kind_folder = "תיקייה"
+kind_other = "קובץ"
+to_title = "שליחה כהודעה קולית"
+to_say = "למי לשלוח?"
+to_label = "נמען"
+not_here = "בחרו אחת מהפעולות המוצגות."
+transcribed_by = "תומלל על ידי {{model}} ({{language}})"
+here_transcript = "הנה התמלול."
+
+[texts.what_several]
+one = "מה תרצו לעשות עם הפריט הזה?"
+two = "מה תרצו לעשות עם שני הפריטים?"
+other = "מה תרצו לעשות עם {{n}} הפריטים?"
+
+[texts.picked_title]
+one = "פריט נבחר"
+two = "שני פריטים נבחרו"
+other = "{{n}} פריטים נבחרו"
+
+[texts.folder_count]
+one = "פריט אחד"
+two = "שני פריטים"
+other = "{{n}} פריטים"
+
+[texts.more_items]
+one = "… ועוד אחד"
+two = "… ועוד שניים"
+other = "… ועוד {{n}}"
+
+[lexicon]
+listen_all = ["נגן את כולם", "האזנה ברצף"]
+show_selection = ["הקובץ הזה", "הקובץ שנבחר", "הצג את הבחירה", "חזור לקובץ"]
+open = ["פתח קובץ", "בחר קובץ", "הצג את הקבצים שלי"]
+open_verbs = ["פתח", "הצג", "בחר"]
+file_words = ["קובץ", "קבצים"]
+folder_words = ["תיקייה", "תיקיות"]
+open_not = ["אל"]
+open_folders = ["פתח תיקייה"]
+forget = ["שכח את הבחירה", "נקה את הבחירה"]
+this_words = ["הזה", "הזו", "האלה"]
+listen = ["האזנה", "נגן"]
+send = ["שליחה", "שלח"]
+clone = ["שכפול"]
+edit = ["עריכה"]
+transcribe = ["תמלול"]
+open_folder = ["הצגת התוכן"]
+change = ["שינוי הבחירה"]
+close = ["סגירה"]
+
+[patterns]
+recipient = ["{name} ב{site}"]

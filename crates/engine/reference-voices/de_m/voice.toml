@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "de_m"
+language = "de"
+gender = "male"
+# What is said in the recording.
+text = "nun ihm mit einem Mal aus den schwarzen Buchstaben Menschen und Dinge entgegentraten und Leben gewannen"
+
+[audio]
+file = "voice.wav"
+sha256 = "c89dffa7c2422c7d472245234c8159afb90d1ed6251e02b591add56f3db0933f"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS german reader 1054"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 398; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 1054. Changes: cut to a short clip."
+sha256 = "5dede29740871bbc82c010cdb552664ce86d310d9f1d54f7173dd1f02844153b"
+changes = "0.00 s to 8.86 s of the recording kept (8.86 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

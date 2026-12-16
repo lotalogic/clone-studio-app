@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><title>Chats</title>
+<!-- The two-pane messaging app with a long virtualised list: only 5 of its
+     158 chats are rendered, and a search field above the list filters them
+     300 ms after typing (a page's debounce). All names invented. -->
+<style>
+body{margin:0;font:14px sans-serif}
+#app{position:fixed;inset:0;display:flex}
+#side{width:340px;overflow:auto;border-right:1px solid #ccc}
+#conv{flex:1;padding:12px;display:flex;flex-direction:column}
+[role=row]{padding:8px;border-bottom:1px solid #eee;cursor:pointer}
+</style>
+<div id=app>
+  <div id=side>
+    <header><h1>Chats</h1><input type=text id=q aria-label="Search or start a new chat" placeholder="Search"></header>
+    <div role=grid aria-label="Chat list" aria-rowcount=158 id=grid></div>
+  </div>
+  <main id=conv><p>Select a chat to start messaging.</p>
+    <footer><div contenteditable=true role=textbox aria-label="Type a message"></div></footer></main>
+</div>
+<script>
+const all = [];
+for (let i = 0; i < 156; i++) all.push('Contact ' + (i + 1));
+all.splice(120, 0, 'Alice Taylor Miller');
+all.splice(60, 0, 'Bob Miller');
+window.opened = [];
+const grid = document.getElementById('grid');
+const draw = (list) => {
+  grid.innerHTML = '';
+  list.slice(0, 5).forEach((n, i) => grid.insertAdjacentHTML('beforeend',
+    `<div role=row aria-rowindex=${i + 1}><div role=gridcell tabindex=0 data-name="${n}">${n}<br><small>12:0${i}</small></div></div>`));
+};
+draw(all);
+let timer;
+document.getElementById('q').addEventListener('input', (e) => {
+  clearTimeout(timer);
+  const q = e.target.value.toLowerCase();
+  timer = setTimeout(() => draw(q ? all.filter((n) => n.toLowerCase().includes(q)) : all), 300);
+});
+grid.addEventListener('click', (e) => {
+  const cell = e.target.closest('[role=gridcell]');
+  if (!cell) return;
+  window.opened.push(cell.dataset.name);
+  document.querySelector('#conv p').textContent = cell.dataset.name;
+});
+</script>

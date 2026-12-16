@@ -1,0 +1,62 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+unavailable = "这里无法使用音频编辑器。"
+files_title = "我的文件"
+files_say = "这是你的文件。选择一个音频或视频文件来编辑。"
+close = "关闭"
+transcribe = "转写"
+clone = "克隆这个声音"
+export = "另存为…"
+other_file = "另一个文件"
+editor_say = "这是文件。告诉我要剪掉什么，或者试听一下。"
+editor_title = "音频编辑器"
+video_sound_only = " · 视频（仅声音）"
+opened_part = "这个文件很长：编辑器打开了它的前 {{minutes}} 分钟。"
+facts = "长度：{{length}} · 音量 {{db}} dB"
+edited = " · 已编辑（原始：{{length}}）"
+listen = "试听"
+selection = "选区"
+keep = "保留选区"
+remove = "删除选区"
+normalise = "标准化音量"
+denoise = "降低噪音"
+undo = "撤销"
+restore = "恢复原始文件"
+transcribed_by = "由 {{model}} 转写（{{language}}）"
+saved_as = "已保存：{{name}}"
+done = "完成：{{length}}。"
+here_transcript = "这是转写文本。"
+edited_name = "{{stem}}（已编辑）.wav"
+saved = "已保存。"
+preparing_clone = "好的，我正在准备克隆。"
+too_long_to_clone = "这个片段长 {{length}}：克隆声音最多 {{max}}。请保留更短的部分，例如“保留 0 到 15 秒”。"
+no_selection = "拖动手柄来选择选区，或者说，例如“保留 3 到 9 秒”。"
+how_much = "多少秒？例如说“去掉最后 2 秒”，或者选择选区。"
+no_cleaner = "没有安装音频清理工具（模型、音频清理）。"
+undone = "已撤销编辑：{{length}}。"
+restored = "原始文件已恢复：{{length}}。"
+no_isolation = "暂时无法分离文件中的声音：只能分离 YouTube 视频中的声音。"
+closed = "已关闭。"
+choose_action = "请选择一个操作。"
+not_here = "这个回答不适合这里。"
+
+[lexicon]
+open = ["显示文件浏览器", "打开文件浏览器", "显示我的文件", "打开我的文件", "打开音频编辑器"]
+open_verbs = ["显示", "打开"]
+browser = ["文件浏览器", "文件管理器", "我的文件", "音频编辑器"]
+browser_word = []
+files_word = []
+open_not = ["不", "不要", "别", "访达", "关闭"]
+listen = ["试听", "播放", "听一下", "放一下"]
+stop = ["停", "停止", "暂停", "停止播放"]
+normalise = ["标准化", "标准化音量", "音量标准化"]
+denoise = ["降噪", "降低噪音", "去除噪音", "去掉背景噪音", "清理音频"]
+save = ["另存为", "保存", "导出"]
+transcribe = ["转写", "转录"]
+isolate = ["分离", "隔离"]
+voices = ["声音", "人声"]
+clone = ["克隆", "克隆它", "克隆这个声音"]
+other_file = ["另一个文件", "换个文件"]
+close_files = ["关闭"]
+close_editor = ["关闭", "关掉"]

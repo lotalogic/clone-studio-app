@@ -1,0 +1,77 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "url",
+              "kind": "text",
+              "label": "Lien vidéo ou audio",
+              "pasteLabel": "Coller",
+              "placeholder": "https://youtu.be/…"
+            },
+            {
+              "help": "Par défaut : deux minutes à partir du t= du lien.",
+              "id": "start",
+              "kind": "text",
+              "label": "Début (facultatif)",
+              "placeholder": "0:47"
+            },
+            {
+              "id": "end",
+              "kind": "text",
+              "label": "Fin (facultatif)",
+              "placeholder": "2:47"
+            }
+          ],
+          "submitLabel": "Isoler les voix"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Isoler les voix d’une vidéo"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

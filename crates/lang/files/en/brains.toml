@@ -1,0 +1,43 @@
+# The brain (language model) as it is said: in use, switching to it.
+
+[texts]
+local_model = "the local model"
+# {{model}} running on this computer.
+locally = "{{model}} locally"
+# {{model}} run by a vendor's command-line program {{provider}}.
+through = "{{model}} through {{provider}}"
+switching_local = "Switching to {{who}}; your next requests stay on this computer."
+switching_hosted = "Switching to {{who}}; your next requests go to it."
+using = "I'm using {{who}}."
+using_effort = "I'm using {{who}}, effort {{effort}}."
+none = "No intelligence is chosen."
+
+[lexicon]
+# Before a brain's name ("the Claude"): ignored.
+articles = ["the"]
+# Between a model and its program ("opus through Claude Code").
+through = ["via", "through"]
+
+# The names a brain's provider goes by (brands are the same everywhere).
+[lexicon.providers]
+local = ["local", "local model", "this computer"]
+anthropic = ["claude", "anthropic", "api claude", "claude api"]
+openai = ["chatgpt", "chat gpt", "openai", "open ai", "gpt"]
+google = ["gemini", "google", "google gemini", "api gemini"]
+custom = ["custom", "custom endpoint"]
+claude_cli = ["claude code"]
+codex_cli = ["codex", "chatgpt codex", "chatgpt via codex", "chat gpt codex"]
+agy_cli = ["antigravity", "antigravity cli", "anti gravity", "agy"]
+opencode_cli = ["opencode", "open code"]
+
+# A reasoning effort level named in a request ("with a high effort"): with
+# the word for effort, so that "high" alone names nothing. The longer forms
+# take the joining words with them, so that what is left of "<model> with a
+# high effort" is the model.
+[lexicon.efforts]
+minimal = ["minimal effort", "minimum effort", "with a minimal effort", "with minimal effort", "at minimal effort", "at a minimal effort"]
+low = ["low effort", "effort low", "with a low effort", "with low effort", "at low effort", "at a low effort"]
+medium = ["medium effort", "effort medium", "normal effort", "with a medium effort", "with medium effort", "at medium effort", "at a medium effort"]
+high = ["high effort", "effort high", "with a high effort", "with high effort", "at high effort", "at a high effort"]
+xhigh = ["extra high effort", "very high effort", "effort xhigh", "xhigh effort", "with a very high effort", "with very high effort", "at very high effort", "at a very high effort", "with a extra high effort", "with extra high effort", "at extra high effort", "at a extra high effort"]
+max = ["maximum effort", "max effort", "effort max", "with a maximum effort", "with maximum effort", "at maximum effort", "at a maximum effort"]

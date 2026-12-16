@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "ja_m"
+language = "ja"
+gender = "male"
+# What is said in the recording.
+text = "AUのアルバート・ムシャンガ貿易産業コミッショナーは、ベナンが参加すると発表しました。"
+
+[audio]
+file = "voice.wav"
+sha256 = "731d723d84408f013c031342a988a58625113015e9ee42c070a0a1c7810645b2"
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS ja_jp train clip 10061082085012994791.wav (row id 263, male; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10061082085012994791.wav; metadata in data/ja_jp/train.tsv)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10061082085012994791.wav. Changes: cut to a short clip and converted to 16-bit."
+sha256 = "83350eb675a057c08d0e0fa894532c77bb12278cb9caf1bf009eac3b533a4b27"
+changes = "converted from 32-bit float to 16-bit PCM (16 kHz kept); 1.65 s to 11.45 s of the recording kept (9.80 s), the whole sentence kept, the silence before and after it trimmed"
+textSource = "the dataset's own transcription of this clip (raw transcription column of train.tsv), unchanged; speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06) heard the same sentence; not checked by ear"

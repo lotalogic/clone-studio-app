@@ -1,0 +1,22 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+open = "Abrir"
+again = "Baixar de novo"
+again_title = "Baixando de novo"
+downloading = "Baixando…"
+known_title = "Já baixado"
+known_question = "Já baixado {{when}} em {{folder}}: abrir ou baixar de novo?"
+wrong_answer = "Essa resposta não serve aqui."
+file_from_page = "Arquivo de uma página web"
+video_audio = "Áudio de um vídeo"
+voices_isolated = " · {{n}} voz(es) isolada(s)"
+excerpts = " · {{n}} trecho(s)"
+nothing_kept = "Ainda não há nada guardado."
+kept = "Aqui está o que guardei."
+close = "Fechar"
+close_the_list = "Fechar a lista."
+
+[lexicon]
+open = ["abrir", "abre", "abra", "abre ele", "mostra", "mostre"]
+close = ["fechar", "fecha", "feche", "pronto"]

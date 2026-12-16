@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.claude/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Rust
+target
+
+# Python
+__pycache__/
+
+# The ZONOS3-Mini runtime built by scripts/build-zonos-runtime.ps1 (bundled, not committed)
+src-tauri/resources/zonos3-mini/*/*
+!src-tauri/resources/zonos3-mini/*/.gitkeep
+
+# Staged transcribe.cpp shared libraries and dynamic backend modules (copied by src-tauri/build.rs)
+src-tauri/resources/transcribe-libs/

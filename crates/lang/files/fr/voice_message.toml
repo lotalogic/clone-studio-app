@@ -1,0 +1,94 @@
+# Un message vocal envoyé dans la discussion ouverte sur la page affichée.
+
+[texts]
+site_unsupported = "L’envoi par {{site}} n’est pas encore pris en charge : il n’a pas été essayé."
+show_page = "Afficher la page"
+page_shown = "La page est devant : répondez à sa fenêtre ou ouvrez la discussion, puis appuyez sur « C’est ouvert, continuer »."
+which_site = "Par quelle messagerie l’envoyer ?"
+site_last = "Utilisée en dernier"
+change_site = "Changer de messagerie"
+site_too_long = "Le site ne s’est pas ouvert à temps. Choisissez-le à nouveau ou un autre."
+which_file = "Quel fichier audio envoyer ? Choisissez-le dans la liste ou tapez son chemin."
+file_label = "Fichier audio"
+file_line = "Fichier : {{name}}"
+file_reminder = "Le fichier est envoyé tel quel, comme message vocal."
+file_too_long = "Ce fichier dure {{secs}} s ; un message vocal peut durer {{max}} s au plus."
+file_unreadable = "Ce fichier ne peut pas être lu comme un audio : {{why}}"
+choose_file = "Choisissez un fichier dans la liste, ou tapez son chemin complet."
+unknown = "Le message a probablement été envoyé : vérifiez dans la discussion."
+finish = "Terminer"
+send_anyway = "Renvoyer quand même"
+maybe_sent_already = "Un message a peut-être déjà été envoyé."
+listen_nth = "Écouter le message {{n}}"
+sent_some = "{{sent}} sur {{total}} envoyés ; la suite s’est arrêtée :"
+generated_reminder = "Le destinataire doit savoir qu’il s’agit d’une voix générée."
+opening_chat = "J’ouvre la discussion…"
+title = "Message vocal"
+which_voice = "Avec quelle voix ?"
+what_text = "Que doit dire le message ? Dites-le ou écrivez-le."
+the_message = "Le message"
+generating = "Génération de la voix…"
+confirm_title = "Envoyer ce message vocal dans {{where}} ?"
+where_chat = "la discussion « {{chat}} » sur {{site}}"
+where_open = "la discussion ouverte sur {{site}}"
+listen_then_confirm = "Écoutez-le, puis confirmez l’envoi à l’écran."
+check = "J’ai vérifié le message, la voix et la discussion"
+send = "Envoyer"
+cancel = "Annuler"
+listen = "Écouter"
+recording = "Enregistrement… {{done}} s / {{total}} s"
+voice_line = "Voix : {{name}}"
+chat_line = "Discussion (texte de la page) : {{chat}}"
+someone_else = "Cette voix a été clonée à partir de la voix de quelqu’un d’autre : n’envoyez ce message qu’avec son accord."
+choose_voice = "Choisissez une voix."
+no_voice_named = "Aucune de vos voix ne s’appelle {{name}}."
+# A voice of a name that exists with several models: {{model}} its model.
+voice_with_model = "{{name}} · {{model}}"
+name_models = "{{name}} existe avec plusieurs modèles : lequel ?"
+clone_named = "Cloner la voix de {{name}}…"
+tick = "Cochez la case pour confirmer l’envoi."
+not_here = "Cette réponse ne convient pas ici."
+too_long_speech = "Le message dure {{secs}} s : {{max}} s au plus. Raccourcissez-le."
+too_many = "Trop de messages vocaux envoyés en une minute : réessayez dans un moment."
+sent = "Message vocal envoyé."
+say_or_type = "Dites ou tapez le message."
+too_long_text = "Trop long : {{max}} caractères au plus."
+send_as_voice = "Envoyer comme message vocal"
+send_as_file = "Envoyer comme fichier audio"
+as_file_note = "En fichier audio, il apparaîtra dans la discussion comme un fichier joint, pas comme un message vocal."
+as_wav_note = "Ce sera un fichier WAV : plus lourd, et le site peut l’afficher comme un document."
+recording_failed_try_file = "L’enregistrement n’a pas fonctionné sur ce site. Envoyer le fichier audio à la place ?"
+attachment_name = "Message vocal"
+
+
+which_form = "L’envoyer comme message vocal ou comme document ?"
+form_voice = "Comme message vocal"
+form_document = "Comme document"
+send_as_document = "Envoyer comme document"
+document_reminder = "Le fichier est envoyé tel quel, comme document."
+document_unreadable = "Ce fichier ne peut pas être envoyé : {{why}}"
+file_too_big = "Ce fichier fait {{size}} Mo ; un fichier envoyé peut faire {{max}} Mo au plus."
+size_mb = "{{n}} Mo"
+size_kb = "{{n}} Ko"
+again = "Recommencer"
+change_voice = "Changer de voix"
+own_voice = "Ma propre voix (l’enregistrer)"
+record_say = "Dites votre message maintenant ; l’enregistrement s’arrête tout seul quand vous vous taisez."
+own_line = "Votre propre voix, telle qu’enregistrée"
+own_reminder = "C’est votre propre voix, envoyée telle qu’enregistrée."
+own_too_short = "Rien n’a été entendu : redites votre message."
+to_whom = "À qui l’envoyer ? Dites ou tapez le nom de la discussion."
+
+[texts.send_several]
+other = "Envoyer {{n}} messages vocaux"
+
+[texts.send_several_files]
+other = "Envoyer {{n}} fichiers audio"
+
+[lexicon]
+as_voice_message = ["comme message vocal", "en message vocal", "en vocal", "comme vocal", "en tant que message vocal", "comme note vocale", "en note vocale"]
+as_document = ["comme document", "en document", "comme fichier", "en fichier", "en pièce jointe", "comme pièce jointe", "en tant que document"]
+again = ["recommence", "recommencer", "on recommence", "recommençons", "refais le", "refais-le", "encore une fois", "réenregistre", "réenregistre le", "on refait"]
+change_voice = ["change la voix", "change de voix", "changer de voix", "changer la voix", "une autre voix", "autre voix"]
+instead = ["plutôt", "à la place", "finalement"]
+own_voice = ["ma voix", "ma propre voix", "avec ma voix", "avec ma propre voix"]

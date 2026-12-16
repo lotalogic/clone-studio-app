@@ -1,0 +1,2 @@
+# The sentence each model reads (tts_smoke).
+Bonjour, je suis votre nouvelle voix. Est-ce que vous m'entendez bien ?

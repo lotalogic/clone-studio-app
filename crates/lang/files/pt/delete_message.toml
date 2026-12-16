@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "Apagar uma mensagem enviada"
+reading = "Lendo a conversa…"
+no_discussion = "Nenhuma conversa está aberta num serviço de mensagens. Abra primeiro a conversa e peça de novo."
+unsupported = "Apagar uma mensagem no {{site}} não é suportado: não foi experimentado lá."
+no_sides = "Não consigo distinguir as suas mensagens das dos outros nesta conversa, por isso não apago nada."
+none_voice = "Não há nenhuma mensagem de voz sua entre as últimas mensagens desta conversa."
+none_any = "Não há nenhuma mensagem sua entre as últimas mensagens desta conversa."
+confirm_say = "É esta a mensagem a apagar para todos? Marque a caixa e confirme; não pode ser desfeito."
+confirm_title = "Apagar esta mensagem para todos?"
+check = "Quero apagar esta mensagem para todos os participantes da conversa. Não pode ser desfeito."
+confirm = "Apagar para todos"
+keep = "Mantê-la"
+tick = "Marque a caixa para confirmar a eliminação."
+discussion = "Conversa: {{name}} ({{site}})"
+kind_voice = "A sua mensagem de voz"
+kind_voice_secs = "A sua mensagem de voz, {{secs}} s"
+kind_text = "A sua mensagem: {{text}}"
+shown_at = "Mostrada às {{time}}"
+deleting = "Apagando a mensagem…"
+deleted = "A mensagem foi apagada para todos."
+unverified = "Carreguei em apagar, mas não vi a mensagem desaparecer. Verifique a conversa."
+changed = "A conversa mudou: verifique de novo a mensagem antes de confirmar."
+changed_none = "A conversa mudou e não resta nenhuma mensagem sua para apagar. Nada foi apagado."
+no_menu = "Não consegui abrir o menu da mensagem na página. Nada foi apagado."
+no_item = "O menu da mensagem não tem nenhuma opção de apagar que eu conheça. Nada foi apagado."
+no_everyone = "O site não oferece apagar esta mensagem para todos, talvez por ser antiga demais. Nada foi apagado."
+failed = "A página não respondeu. Nada foi apagado."
+# {{id}}: the act's id, as #42.
+no_act = "Não há nenhuma ação {{id}} no histórico desta sessão."
+# {{id}}: the act's id, as #42.
+not_sent = "A ação {{id}} não é uma mensagem enviada pela aplicação."
+other_discussion = "Essa mensagem foi enviada noutra conversa. Abra-a primeiro e peça de novo."
+not_last = "Essa mensagem já não é a sua última aqui, por isso não apago nada."
+
+[lexicon]
+delete = ["apaga", "apagar", "apague", "exclui", "excluir", "exclua", "elimina", "eliminar"]
+last = ["último", "última", "mais recente", "acabei de enviar"]
+sent = ["enviado", "enviada", "enviei", "que enviei"]
+voice = ["mensagem de voz", "nota de voz", "áudio de voz"]
+message = ["mensagem", "texto"]
+generated = ["gerado", "gerada", "gerados", "geradas"]

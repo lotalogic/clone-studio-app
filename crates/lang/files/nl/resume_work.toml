@@ -1,0 +1,18 @@
+# Het aanbod bij het starten om verder te gaan met wat bezig was toen
+# Clone Studio sloot (`resume_work.rs`).
+
+[texts]
+title = "Verdergaan?"
+say = "Clone Studio sloot tijdens {{task}}. Wil je verdergaan waar je gebleven was?"
+resume = "Verdergaan"
+discard = "Nee, laten"
+choose = "Verdergaan of laten?"
+some_task = "een taak"
+
+[texts.task]
+isolate_voices = "het isoleren van de stemmen in een video"
+clone_voice = "het klonen van een stem"
+
+[lexicon]
+resume = ["ja", "ga verder", "verdergaan", "doorgaan", "oké"]
+discard = ["nee", "laat maar", "vergeet het", "nee bedankt"]

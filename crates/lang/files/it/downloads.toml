@@ -1,0 +1,22 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+open = "Aprilo"
+again = "Scaricalo di nuovo"
+again_title = "Nuovo download"
+downloading = "Download in corso…"
+known_title = "Già scaricato"
+known_question = "Già scaricato {{when}} in {{folder}}: aprirlo o scaricarlo di nuovo?"
+wrong_answer = "Questa risposta qui non va bene."
+file_from_page = "File da una pagina web"
+video_audio = "Audio di un video"
+voices_isolated = " · {{n}} voce/i isolata/e"
+excerpts = " · {{n}} estratto/i"
+nothing_kept = "Non è ancora conservato nulla."
+kept = "Ecco cosa ho conservato."
+close = "Chiudi"
+close_the_list = "Chiudi l’elenco."
+
+[lexicon]
+open = ["apri", "aprilo", "aprila", "mostralo", "lo apra"]
+close = ["chiudi", "chiudilo", "fatto", "basta"]

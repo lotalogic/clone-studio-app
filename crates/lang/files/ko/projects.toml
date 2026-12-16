@@ -1,0 +1,40 @@
+# 프로젝트 (`cs_server::projects`, `new_project` 워크플로).
+
+[texts]
+title = "프로젝트"
+ask_name = "이 프로젝트의 이름을 무엇으로 할까요? 말하거나 입력하세요."
+name_field = "프로젝트 이름"
+ask_goal = "이 프로젝트에서 무엇을 할까요? 말하거나 입력하세요."
+goal_field = "목표"
+ask_brain = "이 프로젝트에서 어떤 모델을 사용할까요? 어시스턴트 모델은 그대로 유지됩니다."
+voice_hint = "“프로젝트 시작해” 또는 “프로젝트 … 다시 열어”라고 말해 보세요"
+in_use = "사용 중"
+ready = "준비됨"
+quota_left = "남은 할당량 {{pct}}%"
+quota_low_warning = "{{provider}}의 남은 할당량이 부족합니다(남은 {{pct}}%). 다른 공급자로 전환해 보세요."
+quota_low_generic = "{{provider}}의 남은 할당량이 부족합니다. 다른 공급자로 전환해 보세요."
+quota_window_five_hour = "5시간"
+quota_window_weekly = "주간"
+no_worker = "이 제공업체에는 프로젝트와 호환되는 코딩 에이전트가 없습니다."
+created = "{{brain}}(으)로 프로젝트 “{{title}}”을(를) 만들었습니다."
+resumed = "{{brain}}(으)로 프로젝트 “{{title}}”(으)로 돌아왔습니다."
+dictate = "원하는 작업을 말씀하세요."
+developer_on = "프로젝트는 별도 세션을 사용합니다. 코딩 에이전트에게 맡길 작업을 말하세요."
+choose_repository = "프로젝트 화면에서 이 프로젝트에 연결할 저장소를 선택하세요. 그런 다음 코딩 작업을 시작할 수 있습니다."
+not_app = "코딩 작업을 시작하려면 프로젝트 화면을 열고 프로젝트의 저장소를 선택하세요."
+open_projects = "프로젝트 열기"
+close = "닫기"
+no_brain = "준비된 인텔리전스가 없습니다. 먼저 어시스턴트 설정에서 하나를 설정하세요."
+watch_offer = "이 프로젝트는 {{site}}에 관한 것입니다. {{site}} 대화를 지켜볼까요, 아니면 인텔리전스를 선택할까요?"
+watch_start = "{{site}} 대화 지켜보기"
+watch_brain = "대신 인텔리전스 선택"
+
+[lexicon]
+new_project = ["새 프로젝트를 시작해", "새 프로젝트를 만들어", "프로젝트를 시작해", "프로젝트 시작해", "새 프로젝트 시작", "새 프로젝트"]
+goal_lead = ["네가", "목표는"]
+work_on = ["작업하고 싶어", "작업을 하고 싶어", "프로젝트를 다시 열어", "프로젝트로 돌아가", "다시 열어"]
+name_lead = ["프로젝트"]
+name_end = ["프로젝트", "좀"]
+app = ["clone studio", "clonestudio", "너의 코드", "네 코드"]
+watch_yes = ["예", "네", "지켜보기", "대화 지켜보기", "모니터링"]
+watch_brain_choice = ["인텔리전스", "브레인", "아니요"]

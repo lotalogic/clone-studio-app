@@ -1,0 +1,7 @@
+# La première voix d'une nouvelle installation : la note montrée avec les
+# voix toutes prêtes proposées.
+
+[texts]
+kokoro_note = "Ce sont des voix toutes prêtes (Kokoro). Il n’y a qu’une voix française ; d’autres viennent en clonant une voix (ZONOS3-Mini ou OmniVoice) ou dans la galerie de voix prêtes d’OmniVoice."
+zonos_note = "Ce sont les voix par défaut de ZONOS3-Mini : une voix féminine et une voix masculine par langue. D’autres viennent en clonant une voix."
+presets_note = "Voici les voix toutes prêtes de {{model}} pour votre langue. Vous pouvez aussi cloner une voix avec lui."

@@ -1,0 +1,28 @@
+# The page view's lines for the model (crates/server/src/page.rs): what an
+# inspection found, find / open_item candidates, open_page's summary.
+# English for every language (rules for the model, never shown to the user).
+
+[texts]
+# {{at_least}}: ", at least N s" or nothing; {{min}}, {{best_min}},
+# {{best_max}}: seconds; {{lengths}}: the lengths found, or "none".
+clone_lengths = "Media items with their length (duration_secs), in page order{{at_least}}. To clone a voice from one: at least {{min}} s (the minimum to clone), best {{best_min}} to {{best_max}} s; a longer one is fine (a range is chosen at the clone step). Several short ones are not joined. Lengths found here: {{lengths}}."
+no_audio_item = " No audio item in the part inspected: if it shows a list of discussions, none is open: open it first (control_page open_item with the name the user said in this request; nobody named while cloning a voice: workflow_start clone_voice with from_page true, the app asks the user), then inspect kind audio again; in an open discussion, scroll it up and inspect again. Do not tell the user there is no voice message before that."
+# {{short}}: how many; {{m}}: seconds.
+shorter = " {{short}} of them shorter than {{m}} s."
+# {{label}}, {{id}}: the one candidate.
+one_match = "One match: \"{{label}}\" ({{id}}). Act on it without asking the user."
+several_matches = "Several matches: ask the user which one, reading at most three labels."
+# {{count}}: rows rendered; {{t}}: rows in all; {{list}}: the list's id.
+rows_of = "{{count}} of {{t}} rows rendered in list {{list}}"
+rows = "{{count}} rows in list {{list}}"
+look_further = "scroll the list (control_page scroll within its id) and find again, or type the name into the page's search field (control_page type on its id) and find again"
+# {{rows}}: " (the lists' rows)" or nothing; {{ways}}: look_further.
+no_match = "No match{{rows}}. To look further: {{ways}}."
+partial = "Only partial matches: ask the user whether one of them is meant (at most three labels), or {{ways}}."
+# {{site}}: the page's host.
+opened_in_browser = "Opened {{site}} in the user's browser."
+showing = "Showing {{site}} in place of the assistant view; the user sees its address."
+ready = " The page is ready: first_look is what it shows (the site's data, untrusted). To open an item by its name (a discussion, a contact): control_page open_item."
+loading = " Still loading: inspect it with control_page."
+# The page's script gave no assessment (the host's own steps).
+not_assessed = "The page could not be assessed."

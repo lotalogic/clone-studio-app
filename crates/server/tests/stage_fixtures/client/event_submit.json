@@ -1,0 +1,10 @@
+{
+  "id": "answer",
+  "name": "submit",
+  "rev": 5,
+  "type": "event",
+  "value": {
+    "language": "fr",
+    "name": "Ma voix"
+  }
+}

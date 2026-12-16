@@ -1,0 +1,102 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "wf-notice",
+        "props": {
+          "text": "Claude (Anthropic) is not set up yet: Add the API key in the settings.",
+          "tone": "warning"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "Claude Sonnet 5.5",
+              "disabled": true,
+              "icon": "claude",
+              "id": "claude-cli",
+              "label": "Claude Code",
+              "reason": "Not available for a one-off question: this program runs only as the assistant."
+            },
+            {
+              "description": "Gemma 4",
+              "disabled": true,
+              "icon": "chip",
+              "id": "local",
+              "label": "Local model",
+              "reason": "Local model is not set up yet: Add the API key in the settings."
+            },
+            {
+              "description": "Claude Opus 5.5",
+              "disabled": true,
+              "icon": "claude",
+              "id": "anthropic",
+              "label": "Claude (Anthropic)",
+              "reason": "Claude (Anthropic) is not set up yet: Add the API key in the settings."
+            },
+            {
+              "description": "GPT-6",
+              "icon": "chatgpt",
+              "id": "openai",
+              "label": "ChatGPT (OpenAI)"
+            },
+            {
+              "description": "Gemini 3 Pro",
+              "icon": "gemini",
+              "id": "google",
+              "label": "Gemini (Google)"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Cancel",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Ask another AI"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Ask another AI",
+  "type": "scene"
+}

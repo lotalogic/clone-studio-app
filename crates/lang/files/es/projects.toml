@@ -1,0 +1,47 @@
+# Proyectos (`cs_server::projects`, el flujo `new_project`).
+
+[texts]
+title = "Proyecto"
+ask_name = "¿Cómo debe llamarse este proyecto? Dilo o escríbelo."
+name_field = "Nombre del proyecto"
+ask_goal = "¿Qué debe hacer este proyecto? Dilo o escríbelo."
+goal_field = "El objetivo"
+ask_brain = "¿Qué modelo quieres usar para este proyecto? El modelo de tu asistente no cambiará."
+voice_hint = "Di: «empieza un proyecto» o «retoma el proyecto …»"
+in_use = "en uso"
+ready = "listo"
+quota_left = "{{pct}} % de cuota restante"
+quota_low_warning = "Poca cuota restante para {{provider}} ({{pct}} % restante). Considera cambiar a otro proveedor."
+quota_low_generic = "La cuota restante de {{provider}} es baja. Considera cambiar a otro proveedor."
+quota_window_five_hour = "5 h"
+quota_window_weekly = "semana"
+no_worker = "Este proveedor no tiene un agente de programación compatible con proyectos."
+created = "Proyecto «{{title}}» creado con {{brain}}."
+resumed = "De vuelta al proyecto «{{title}}» con {{brain}}."
+dictate = "Dicta lo que quieres que se haga."
+developer_on = "El proyecto usará una sesión independiente. Dicta la tarea para su agente."
+choose_repository = "En Proyectos, elige el repositorio que quieres asociar a este proyecto. Luego podrás lanzar una tarea de código."
+not_app = "Para lanzar una tarea de código, abre Proyectos y elige el repositorio del proyecto."
+open_projects = "Abrir Proyectos"
+close = "Cerrar"
+no_brain = "Ninguna inteligencia está lista. Configura una primero en los ajustes del asistente."
+watch_offer = "Este proyecto menciona {{site}}. ¿Vigilar una conversación en {{site}} o elegir una inteligencia en su lugar?"
+watch_start = "Vigilar una conversación en {{site}}"
+watch_brain = "Elegir una inteligencia en su lugar"
+
+[lexicon]
+new_project = [
+    "empieza un nuevo proyecto", "inicia un nuevo proyecto", "crea un nuevo proyecto",
+    "empieza un proyecto", "inicia un proyecto", "crea un proyecto",
+    "un nuevo proyecto", "nuevo proyecto",
+]
+goal_lead = ["quiero que", "me gustaría que", "el objetivo es", "para que", "para"]
+work_on = [
+    "quiero trabajar en", "me gustaría trabajar en", "deseo trabajar en", "trabajemos en",
+    "trabajar en", "retoma el proyecto", "vuelve al proyecto", "retoma el", "retoma",
+]
+name_lead = ["el proyecto", "proyecto", "el", "la", "mi"]
+name_end = ["proyecto", "por favor"]
+app = ["clone studio", "clonestudio", "tu código", "tu propio código", "tu código fuente"]
+watch_yes = ["sí", "si", "vigilar", "vigilar la conversación", "empezar a vigilar", "adelante"]
+watch_brain_choice = ["cerebro", "inteligencia", "elegir una inteligencia", "ia", "no"]

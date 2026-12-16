@@ -1,0 +1,12 @@
+# The operating system's own names in a button: macOS's Finder, Windows'
+# File Explorer, a Linux desktop's file manager. Use the name the system
+# itself shows in this language.
+
+[texts]
+# Opens the folder shown in the system's file manager.
+open_finder = "Open in Finder"
+open_explorer = "Open in File Explorer"
+open_file_manager = "Open in the file manager"
+# Opens the system's file dialog to pick an audio file.
+browse_finder = "Browse with the Finder"
+browse_files = "Browse files"

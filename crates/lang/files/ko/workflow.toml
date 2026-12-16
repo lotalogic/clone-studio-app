@@ -1,0 +1,11 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+continue = "계속"
+one_moment = "잠시만요…"
+cancelled = "취소했습니다."
+under_way = "진행 중입니다. 끝나면 알려 드리겠습니다."
+ends_by_itself = "이 작업은 중단할 수 없습니다. 저절로 끝납니다."
+# For the model: English in every language.
+context = "A workflow is running: {{name}} (id {{id}}). Step shown: {{step}}. Values: {{values}}. The app says the shown step's question aloud itself: do not repeat it, ask nothing else about the workflow, and write nothing but one very short sentence if the user asked you something else. If the user gives values (mode, name, language, model…), in any order and whatever step is shown, call workflow_answer with values (no step id needed); to answer the step shown, answer. Never start the workflow again (workflow_start finds it if it runs) and cancel it only if the user asks. Never perform what the steps do with other tools."
+context_files = "This step shows the user's folders and files; their names are not given to you, and the app understands spoken names itself. If the user talks about a file or folder, only tell them you did not understand and that they can say the name as shown, or click it."

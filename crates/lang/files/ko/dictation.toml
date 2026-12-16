@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["지워", "전부 지워", "다시 시작"]
+
+[patterns]
+replace = ["{text}로 바꿔"]

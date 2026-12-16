@@ -1,0 +1,27 @@
+{
+  "rev": 2,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "cancellable": true,
+          "detail": "50,0 Mo / 200 Mo · model.ckpt",
+          "fraction": 0.25,
+          "install": "mel-roformer",
+          "label": "Téléchargement des fichiers…"
+        },
+        "trusted": true,
+        "type": "progress"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Installation de Mel-Band RoFormer"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Installation de Mel-Band RoFormer",
+  "type": "scene"
+}

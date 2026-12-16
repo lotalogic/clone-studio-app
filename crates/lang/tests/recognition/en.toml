@@ -1,0 +1,123 @@
+# What English recognises (see crates/agent/tests/recognition.rs).
+
+[cancel]
+yes = ["Cancel.", "cancel it", "never mind", "forget it"]
+no = ["cancel the video", "don't cancel"]
+
+[back]
+yes = ["back", "go back", "previous step"]
+no = ["back home"]
+
+[sleep]
+yes = ["Nova, pause", "Nova, go to sleep", "stop listening"]
+no = ["Nova, what is a good pause between sentences?"]
+
+[wake]
+yes = ["Nova", "wake up Nova"]
+no = ["wake up", "good morning everyone"]
+
+[stop]
+yes = ["Stop.", "shut up", "enough"]
+no = ["stop talking about that and tell me the time"]
+
+[ordinals]
+"the first" = 1
+"second" = 2
+"the third" = 3
+"last" = 10
+"2" = 2
+
+[numbers]
+"twenty one" = 21
+"ninety-seven" = 97
+"seventeen" = 17
+
+[device_kind]
+input = ["the MacBook mic", "the USB input"]
+output = ["the HDMI output", "the speakers", "the loudspeakers"]
+
+
+[models]
+yes = ["Show me the speech recognition models", "Nova, list the voice models", "show the models", "what are the transcription models?", "the STT models", "speech to text models", "speech recognition models", "transcription models", "available transcription models"]
+no = ["show me the voice", "install the speech recognition models", "show me the models I used yesterday for the video", "models", "install the STT models"]
+
+[cancel_all]
+yes = ["Cancel everything", "Nova, stop everything", "close it all"]
+no = ["cancel", "cancel everything I said yesterday", "close the page"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["listen", "play it"]
+no = ["don't listen"]
+
+[[concept]]
+key = "isolate_voices.clone_this"
+yes = ["clone this voice", "Clone it.", "clone that one"]
+no = ["clone Alice's voice", "don't clone it"]
+
+[[concept]]
+key = "clone_voice.link_use.isolate"
+mode = "has"
+yes = ["clone a voice from this link by isolating the voices", "separate the voices"]
+no = ["clone Alice's voice"]
+
+[[concept]]
+key = "clone_voice.link_use.range"
+mode = "has"
+yes = ["I'll choose an excerpt", "I give the start and end"]
+no = ["isolate the voices"]
+
+[[concept]]
+key = "clone_voice.keep_both"
+mode = "has"
+yes = ["keep both", "keep both of them", "another name"]
+no = ["keep it", "overwrite it"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "My name is Zoë"
+slot = "name"
+value = "Zoë"
+
+# A voice message read in code: what each field took (absent: nothing).
+[[voice_message]]
+text = "send a voice message to Alice with the voice of Alice"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Send Alice a voice message with Alice's voice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Nova, send a voice note to Alyce with the voice of Alice."
+to = "Alyce"
+voice = "Alice"
+
+[[voice_message]]
+text = "send a voice message to Alice with her voice"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "I want to send a voice message to Alice using the voice of Bob"
+to = "Alice"
+voice = "Bob"
+
+[[voice_message]]
+text = "Please send a voice message to Alice in Alice's voice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "send a message to Alice with the voice of Bob"
+to = "Alice"
+voice = "Bob"
+
+[[voice_message]]
+text = "send a voice message to Alice"
+to = "Alice"
+
+[voice_message_none]
+no = ["send a message to Alice", "clone Alice's voice", "send the file to Bob and tell him it is a voice recording"]

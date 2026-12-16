@@ -1,0 +1,80 @@
+# Les cartes d'approbation de la scène (cloner, supprimer des voix,
+# installer ou supprimer un modèle).
+
+[texts]
+quoted = "« {{name}} »"
+your_answer = "Votre réponse"
+listen = "Écouter"
+read_card = "Consulter la fiche et la licence"
+
+[texts.clone]
+by_assistant = "L’assistant demande"
+by_agent = "Un agent demande"
+title = "{{who}} de cloner une voix : « {{name}} »"
+facts = "Langue : {{language}} · Modèle : {{model}} · Enregistrement : {{secs}} s. Écoutez-le avant de répondre."
+consent = "C’est ma propre voix, ou la personne qui parle dans cet enregistrement m’a donné l’autorisation de cloner sa voix."
+confirm = "Approuver et cloner"
+cancel = "Refuser"
+
+[texts.deletion]
+title.one = "Supprimer 1 voix ?"
+title.other = "Supprimer {{n}} voix ?"
+facts = "L’assistant a demandé de supprimer ces voix. Sa propre voix n’est jamais supprimée. Les audios déjà générés sont conservés. C’est définitif."
+confirm.one = "Supprimer la voix"
+confirm.other = "Supprimer les {{n}} voix"
+cancel = "Les garder"
+
+[texts.install]
+kind_voice = "modèle de voix (synthèse vocale)"
+kind_speech_to_text = "modèle de transcription"
+installed_speech_to_text = "Ce modèle transcrira vos prochaines dictées."
+installed_voice = "Ce modèle sera proposé par défaut pour vos nouvelles voix."
+facts = "Un {{kind}}, licence {{licence}}, téléchargé sur cet ordinateur."
+after = "Après l’installation, vous pourrez choisir de l’utiliser."
+title = "Installer {{name}} ?"
+title_use = "Utiliser {{name}} ?"
+confirm = "Accepter la licence {{licence}} et télécharger ({{size}})"
+licence_check = "J’accepte la licence {{licence}}"
+licence_click = "Pour le télécharger, cochez la case pour accepter sa licence, puis cliquez."
+confirm_use = "L’utiliser"
+cancel = "Pas maintenant"
+gate = "Conditions de l’auteur (en anglais) : {{terms}}"
+gate_page = "Les fichiers de clonage sont protégés : acceptez ces conditions avec votre compte Hugging Face sur {{url}}."
+presets_only = "Sans jeton Hugging Face, seules ses voix toutes prêtes sont installées ; ajoutez un jeton dans les Réglages, puis réinstallez-le pour cloner."
+with_cloning = "Votre jeton Hugging Face sert pour les fichiers de clonage protégés."
+languages = "Langues : {{list}}."
+confirm_presets_only = "Installer les voix toutes prêtes seulement ({{size}})"
+also_cloning = "Installer aussi le clonage (jeton requis)"
+runtime = "Il nécessite le moteur {{runtime}} ({{size}}), installé juste avant lui."
+
+[texts.removal]
+facts = "L’assistant a demandé de supprimer ce modèle de voix : ses fichiers et son environnement Python ({{size}}) sont effacés de cet ordinateur."
+voices_stay = "Ces voix restent mais ne pourront plus parler tant qu’il n’est pas réinstallé : {{list}}."
+title = "Supprimer {{name}} ?"
+confirm = "Supprimer le modèle"
+cancel = "Le garder"
+
+[texts.entry]
+title = "Ajouter {{name}} au catalogue des modèles ?"
+unverified = "Créée par l’assistant, non vérifiée par Clone Studio."
+facts = "Un modèle de voix exécuté par l’adaptateur {{adapter}} de Clone Studio. Source : {{sources}}. Licence des poids (lue sur la fiche du modèle) : {{licence}} ; code : {{code}}. Téléchargement : {{size}}. Langues : {{languages}}."
+claimed = "L’assistant a indiqué la licence {{claimed}} ; la fiche du modèle dit autre chose."
+non_commercial = "Cette licence n’autorise pas l’usage commercial."
+after = "Rien n’est téléchargé maintenant : une fois la fiche ajoutée, son installation vous est proposée."
+confirm = "Ajouter au catalogue"
+cancel = "Refuser"
+
+[texts.stay]
+title = "Rester connecté à {{host}} sur cet ordinateur ?"
+later = "Vous n’aurez plus à vous reconnecter la prochaine fois."
+reload = "La page va se recharger : connectez-vous ensuite une dernière fois."
+kept = "Gardé sur cet ordinateur seulement : les cookies et les données du site, dans un espace à part. À oublier dans les réglages ou avec la barre de la page."
+confirm = "Oui, rester connecté"
+cancel = "Non, pas cette fois"
+never = "Jamais pour ce site"
+
+[texts.pending]
+badge = "En attente ({{n}})"
+heading = "En attente de votre réponse"
+show = "Afficher"
+dismiss = "Écarter"

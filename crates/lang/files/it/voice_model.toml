@@ -1,0 +1,7 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+preview = "Ciao, questa è la mia voce."
+now_using = "Ora uso {{model}}, con la voce {{voice}}."
+install_first = "Prima bisogna installare {{model}}: confermi il download sullo schermo."
+already = "Uso già {{model}}."

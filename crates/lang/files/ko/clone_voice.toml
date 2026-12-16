@@ -1,0 +1,377 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+first_words = "안녕하세요, 제 새 목소리입니다."
+# Not offered as a voice language for a scripted take yet (src/lib/scripts.ts).
+script = "토요일에 우리는 항구까지 차를 타고 갔어요. 지수는 뜨거운 물주머니와 빵 6개를 사고 웃으며 말했죠. “4시 이후에는 여기 주차할 수 없어.”"
+default_name = "목소리 {{n}}"
+isolated_name = "영상의 목소리 {{n}}"
+no_long_note = "열린 대화에서 충분히 긴 음성 메시지를 찾지 못했습니다."
+no_download = "다운로드한 오디오 파일을 찾지 못했습니다."
+title = "새 목소리"
+continue = "계속"
+listen = "들어 보기"
+use_selection = "이 선택 영역 사용"
+quoted = "“{{name}}”"
+understood = "알겠습니다: {{what}}"
+voice_of = " “{{name}}”"
+my_voice_name = "내 목소리"
+change_model = "모델 변경"
+change_language = "언어 변경"
+
+[texts.look]
+woman = "여성"
+man = "남성"
+child = "어린이"
+teenager = "청소년"
+young_adult = "청년"
+middle_aged = "중년"
+elderly_female = "노년"
+elderly_male = "노년"
+very_low = "아주 낮은 목소리"
+low = "낮은 목소리"
+moderate = "중간 목소리"
+high = "높은 목소리"
+very_high = "아주 높은 목소리"
+
+[texts.quality]
+line = "말소리 {{speech}}초({{speech_verdict}}) · 배경 소음: {{noise_verdict}}({{snr}}dB) · 클리핑: {{clipping}} · 무음: {{silence}}"
+good = "좋음"
+fair = "보통"
+poor = "나쁨"
+
+[texts.source]
+site = "네, 웹사이트예요"
+file = "아니요, 파일이에요"
+video = "아니요, 영상이에요"
+ask = "“{{word}}”: 웹사이트인가요?"
+address = "“{{word}}”의 주소는 무엇인가요?"
+address_label = "사이트 주소"
+
+[texts.design]
+synthetic = "OmniVoice에 설명으로 만든 합성 목소리입니다. 누구도 흉내 내지 않습니다."
+licence = "OmniVoice의 가중치는 CC-BY-NC 라이선스입니다. 비상업적 용도로만 사용할 수 있습니다."
+unchecked = "OmniVoice는 영어와 중국어로 목소리 디자인을 학습했습니다. 이 언어에서는 결과가 검증되지 않아 불안정할 수 있으니, 추가하기 전에 들어 보세요."
+refused = "기본 제공 목소리에는 OmniVoice가 필요하지만 설치되어 있지 않습니다. 모델에서 설치하세요."
+no_fit = "그 설명에 맞는 기본 제공 목소리가 없습니다."
+
+[texts.look_said]
+female = "여성"
+male = "남성"
+young_adult = "젊은"
+middle_aged = "중년"
+elderly = "나이 든"
+low = "낮은"
+high = "높은"
+
+[texts.consent]
+speaker = "제 목소리이거나, 화자에게 복제 허락을 받았습니다."
+video = "제 목소리이거나, 이 영상 속 화자가 목소리 복제를 허락했습니다."
+file = "제 목소리이거나, 이 녹음 속 화자가 목소리 복제를 허락했습니다."
+title = "동의"
+say = "목소리를 만들려면 화면의 동의 상자를 선택한 뒤 확인하세요."
+summary = "« {{name}} » · {{language}} · {{model}}"
+confirm = "목소리 만들기"
+rule = "허락 없이 다른 사람의 목소리를 복제하는 것은 허용되지 않습니다."
+
+[texts.facts]
+kept = "목소리에 사용할 부분: {{secs}}초."
+trimmed = "시작과 끝의 무음을 제거했습니다."
+cut = "목소리에는 처음 약 10초만 사용합니다. 그것으로 충분하고 생성도 빨라집니다."
+capped = "녹음이 30초 제한에서 멈춰서 끝부분이 잘렸을 수 있습니다."
+warn = "선택 영역에 음악, 소음, 여러 목소리가 있으면 복제 품질이 나빠집니다. 들어 보고 한 사람의 말소리 외에 다른 소리가 들리면 다른 부분을 선택하세요."
+too_short_take = "복제하기엔 너무 짧습니다. 말소리가 최소 3초 필요합니다. 다시 녹음하세요."
+too_short_range = "복제하기엔 너무 짧습니다. 말소리가 최소 3초 필요합니다. 더 긴 부분을 선택하세요."
+
+[texts.range]
+end_before_start = "끝은 시작보다 뒤여야 합니다."
+too_short = "너무 짧습니다. 최소 3초를 선택하세요."
+too_long = "너무 깁니다. 최대 20초를 선택하세요."
+past_end = "끝이 파일의 끝({{secs}}초)보다 뒤입니다."
+title = "선택 영역 정하기"
+say = "그 사람이 혼자 말하는 3초에서 20초 사이 구간을 고르세요. 들어 본 뒤 선택 영역을 사용하세요."
+
+[texts.details]
+ask_name_designed = "이 목소리의 이름을 무엇으로 할까요?"
+ask_language = "목소리{{voice}}은(는) 어떤 언어로 말하나요?"
+ask_name = "이 목소리의 이름은 무엇인가요?"
+ask_both = "이 목소리의 이름은 무엇이고, 어떤 언어로 말하나요?"
+check = "이름과 언어를 확인한 뒤 계속하세요."
+title = "목소리 이름과 언어 정하기"
+title_designed = "목소리 이름 정하기"
+name = "이름"
+name_help = "이름은 나중에 목소리를 찾기 위한 것으로, 사용자님만 봅니다."
+language = "이 목소리는 어떤 언어로 말하나요?"
+language_note = "언어를 바꾸면 새 샘플이 만들어지니, 목소리를 추가하기 전에 들어 보세요."
+
+[texts.gallery]
+synthetic = "합성 목소리"
+show_all = "모든 목소리 보기"
+title = "기본 제공 목소리 선택"
+say = "{{language}} 기본 제공 목소리입니다. 어떤 걸 들어 볼까요?"
+preparing = "목소리를 준비하고 있습니다."
+preparing_label = "“{{label}}” 준비 중… (처음에는 약 10초)"
+listen_say = "들어 보세요."
+playing = "샘플 재생 중…"
+
+[texts.audition]
+say = "“{{label}}”이었습니다. 목소리 목록에 추가할까요, 아니면 다른 걸 들어 볼까요?"
+add = "내 목소리에 추가"
+replay = "다시 듣기"
+other = "다른 목소리"
+
+[texts.model]
+needs_transcript = "녹음의 텍스트가 필요합니다."
+no_transcript = "받아쓰기 필요 없음."
+non_commercial = " 비상업적 용도로만 사용할 수 있습니다."
+current = "현재 모델 · {{description}}"
+no_clone = "복제하지 않음: 기본 제공 목소리만 제공"
+not_installed = "설치되지 않음"
+no_language = "{{language}}를 말하지 않습니다."
+title = "어떤 모델로 목소리를 만들까요?"
+say = "어떤 모델로 목소리{{voice}}을(를) 만들까요? 목소리는 이 모델에 남습니다."
+none_clones = "목소리를 복제할 수 있는 모델이 설치되어 있지 않습니다. “ZONOS3-Mini 설치해 줘”(약 1.2GB)라고 말하거나 모델에서 설치하세요. OmniVoice도 복제할 수 있습니다."
+none_speaks = "이 언어를 말하는 모델이 설치되어 있지 않습니다. 계속하려면 모델에서 하나를 설치하세요."
+cloning_parts = "기본 음성용으로만 설치됨: 복제하려면 보호된 파일이 필요합니다(설정에서 Hugging Face 토큰을 추가한 뒤 다시 설치하세요)"
+needs_token = "복제하려면 Hugging Face 토큰이 필요합니다"
+needs_terms = "Hugging Face가 복제 파일용 토큰을 거부했습니다. 모델 페이지에서 약관에 동의하세요"
+enter_token = "{{model}} 토큰 입력"
+install_cloning = "{{model}} 복제 기능 설치({{size}})"
+install_model = "{{model}} 설치({{size}})"
+
+[texts.record]
+title = "목소리 녹음"
+say_script = "녹음을 누르고 평소 속도로 텍스트를 소리 내어 읽으세요. 다 읽으면 녹음이 저절로 멈춥니다."
+say_free = "녹음을 누르고 10초에서 15초 동안 자연스럽게 말하세요. 다 말하면 녹음이 저절로 멈춥니다."
+mic = "마이크: {{device}}. 녹음하는 동안 저는 조용히 있을게요."
+lead_script = "조용한 방에서 평소 말하는 속도로 읽으세요. 숫자는 평소대로 읽으세요. 텍스트 전체를 읽으세요. 목소리에는 처음 약 10초가 사용됩니다."
+lead_free = "조용한 방에서 아는 사람과 이야기하듯 {{language}}로 10초에서 15초 동안 자연스럽게 말하세요."
+
+[texts.video]
+title = "영상에서 목소리 가져오기"
+say = "YouTube 링크를 붙여 넣고, 그 사람이 혼자 말하는 3초에서 20초 구간의 시작과 끝을 알려 주세요."
+link = "YouTube 링크"
+start = "시작"
+end = "끝"
+why = "음악이나 다른 목소리 없이 한 사람이 또렷하게 말하는 10초면 복제에 충분하고, 더 긴 부분은 잘립니다."
+known = "이미 다운로드함"
+
+[texts.file]
+title = "파일에서 목소리 가져오기"
+say = "파일을 선택하세요. 폴더 이름을 말하면 열리고, 파일 이름을 말하면 선택됩니다."
+path = "또는 파일 경로를 붙여 넣으세요"
+formats = "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF, 그리고 MP4, MOV, MKV, WebM 동영상의 소리. 파일은 그대로 있으며 Clone Studio는 읽기만 합니다."
+
+[texts.review]
+noisy = "배경 소음이 감지되었습니다. 복제 전에 줄일까요?"
+clean = "소음 줄이기"
+clean_unavailable = "배경 소음이 감지되었습니다. 모델에서 오디오 소음 제거기를 설치하거나 원본으로 계속하세요."
+title = "녹음 들어 보기"
+say = "들어 보세요. 계속할까요, 아니면 다시 할까요?"
+again_record = "다시 녹음"
+again_video = "다른 구간 선택"
+again_file = "다른 선택 영역 선택"
+clean_recommended = "배경 소음 제거 (권장)"
+clean_optional = "배경 소음 제거"
+continue_as_is = "정리 없이 계속"
+noisy_notice = "배경 소음이 감지되었습니다(SNR {{snr}} dB). 복제 전에 소음을 제거하는 것이 좋습니다."
+noisy_no_cleaner = "배경 소음이 감지되었습니다(SNR {{snr}} dB). 모델에서 DeepFilterNet 3을 설치하거나 그대로 계속할 수 있습니다."
+say_noisy = "배경 소음이 감지되었습니다. 소음을 제거할까요, 아니면 그대로 계속할까요?"
+
+[texts.cleaning]
+title = "정리"
+say = "오디오를 정리하고 있습니다."
+label = "오디오 정리 중…"
+
+[texts.version]
+title = "어떤 버전을 복제할까요?"
+say = "둘 다 들어 보세요. 정리한 버전이 여전히 그 사람처럼 들리면 그것을, 아니면 원본을 남기세요."
+cleaned = "정리됨"
+original = "원본"
+as_imported = "가져온 그대로"
+listen_cleaned = "정리한 버전 들어 보기"
+listen_original = "원본 들어 보기"
+
+[texts.transcript]
+recognition = "인식"
+recognising_say = "말한 내용을 인식하고 있습니다."
+recognising_label = "말한 내용 인식 중…"
+title_excerpt = "말한 내용 확인"
+title_take = "말씀하신 내용 확인"
+say = "인식된 텍스트를 확인하고 필요하면 고친 뒤 계속하세요."
+label_excerpt = "선택 영역에서 말한 내용"
+label_take = "말씀하신 내용"
+hint = "이 텍스트가 오디오와 한 단어씩 일치할수록 복제가 좋아집니다. 필요하면 고치세요."
+nothing = "아무것도 인식되지 않았습니다. 말한 내용을 직접 입력하세요."
+
+[texts.cloning]
+title = "목소리 만드는 중"
+say = "목소리를 만들고 있습니다."
+label = "목소리 프로필 만드는 중…"
+
+[texts.result]
+title = "“{{name}}” 준비 완료"
+say = "“{{name}}” 목소리가 준비되었습니다. 들어 볼까요?"
+listen = "들어 보기"
+finish = "마치기"
+testing_title = "“{{name}}” 테스트 중"
+testing_label = "테스트 문장을 재생하는 중…"
+listen_again = "다시 듣기"
+say_tested = "“{{name}}” 목소리가 준비되었습니다. 다시 들으시겠어요, 아니면 완료할까요?"
+
+[texts.answer]
+started = "복제를 시작했습니다."
+no_other_note = "이 대화에서 충분히 긴 다른 음성 메시지를 찾지 못했습니다."
+no_such_note = "그런 메시지는 없습니다."
+choose_note = "메시지를 선택하세요."
+choose_answer = "답변을 선택하세요."
+give_address = "사이트 주소를 알려 주세요. 예: foobar.com."
+opening = "{{host}}을(를) 여는 중입니다."
+choose_language = "목록에서 언어를 선택하세요."
+not_installed = "{{model}}이(가) 설치되어 있지 않습니다. 모델에서 설치하세요."
+not_spoken = "{{model}}은(는) 이 언어를 말하지 않습니다."
+https = "링크는 https://로 시작해야 합니다."
+time = "1:05.3처럼 시간을 입력하세요."
+old_audio_kept = "이전에 다운로드한 오디오는 유지됩니다."
+full_path = "파일의 전체 경로를 알려 주세요(/로 시작)."
+file_too_short = "이 파일은 복제하기에 너무 짧습니다. 말소리가 최소 3초 필요합니다."
+type_transcript = "계속하려면 말한 내용을 입력하세요."
+transcript_too_long = "텍스트가 너무 깁니다(최대 1000자)."
+tick = "목소리를 만들려면 위의 상자를 선택하세요."
+in_your_voices = "“{{name}}” 목소리가 내 목소리에 추가되었습니다."
+does_not_fit = "이 단계에 맞지 않는 답변입니다."
+not_prepared = "목소리를 준비할 수 없었습니다: {{error}}"
+not_added = "목소리를 추가할 수 없었습니다: {{error}}"
+cleaned_by = "· {{cleaners}}, {{secs}}초"
+not_cleaned = "오디오를 정리할 수 없었습니다. 원본 오디오를 유지합니다."
+stt_failed = "음성 인식에 실패했습니다: {{error}}"
+not_created = "목소리를 만들 수 없었습니다: {{error}}"
+closed = "목소리를 만드는 중이라 이제 바꿀 수 없습니다. 다시 시작하려면 취소하세요."
+late = "녹음은 이미 끝났습니다. 바꾸려면 뒤로 가세요."
+designed_omnivoice = "기본 제공 목소리는 OmniVoice 목소리입니다."
+designed_no_source = "기본 제공 목소리는 영상이나 파일에서 오지 않습니다."
+
+[lexicon]
+ordinal_fillers = ["들려줘", "들려", "목소리", "거", "재생"]
+other_note_alone = ["다른 거", "다른 메시지", "다른 음성 메시지"]
+other_note = ["다른 거", "다른 음성 메시지", "다른 메시지", "다른 녹음"]
+recommended = ["추천한 거", "추천", "제일 좋은 거"]
+not_this_note = ["이거 말고", "그거 말고"]
+
+[lexicon.modes]
+script = ["읽기", "텍스트 읽기", "텍스트", "대본"]
+free = ["자유롭게", "그냥 말하기"]
+video = ["영상", "동영상", "유튜브"]
+file = ["파일", "오디오 파일", "오디오"]
+designed = ["기본 제공", "기본 제공 목소리", "프리셋"]
+
+[lexicon.model_names]
+omnivoice = ["옴니보이스", "옴니"]
+zonos3_mini = ["조노스", "조노스 미니"]
+
+[lexicon.source]
+video = ["영상", "동영상"]
+file = ["파일"]
+mic = ["마이크"]
+me = ["나", "내", "저", "제"]
+my_voice = ["내 목소리", "제 목소리"]
+designed = ["기본 제공"]
+site = ["사이트", "웹사이트", "웹"]
+sites = ["왓츠앱", "텔레그램", "메신저", "페이스북", "인스타그램", "카카오톡", "카톡", "라인", "디스코드", "슬랙", "틱톡", "위챗"]
+said_site = ["네", "웹사이트", "사이트", "웹사이트예요"]
+said_file = ["파일", "파일이에요"]
+said_video = ["유튜브", "영상", "영상이에요"]
+
+[texts.mic]
+no_default = "기본 마이크가 없습니다."
+several = "여러 마이크가 해당됩니다: {{names}}. 어느 것인가요?"
+unknown = "그런 이름의 마이크가 없습니다. 마이크 목록: {{names}}."
+in_use = "지금 사용 중"
+keep = "{{device}} 유지"
+title = "마이크 선택"
+say = "어떤 마이크로 녹음할까요? 지금은 {{device}}입니다."
+lead = "말해 보세요. 사용 중인 마이크에 애니메이션이 반응합니다. 선택한 마이크가 앱의 마이크가 됩니다."
+
+[texts.candidates]
+none_received = "페이지에서 음성 메시지 파일을 받지 못했습니다."
+unreadable = "음성 메시지를 다운로드했지만 읽을 수 없었습니다"
+label = "메시지 {{n}} · {{secs}}초"
+recommended = " · 추천"
+tried = " · 시도함"
+by_length = "{{secs}}초 | {{secs}}초짜리"
+title = "어떤 음성 메시지인가요?"
+say = "음성 메시지 {{count}}개를 찾았습니다. 어떤 걸 사용할까요?"
+listen = "메시지 {{n}} 들어 보기"
+
+[texts.mode]
+script = "제시된 텍스트 읽기"
+free = "자유롭게 말하기"
+video = "YouTube 영상에서"
+file = "오디오 파일에서"
+designed = "기본 제공 목소리"
+script_help = "억양이 잘 드러나도록 쓴 짧은 텍스트입니다."
+free_help = "하고 싶은 말을 하면 음성 인식이 받아씁니다."
+video_help = "그 사람이 말하는 구간을 고르세요. 마이크가 필요 없습니다."
+file_help = "이 컴퓨터에 이미 있는 파일: 녹음이나 동영상."
+choose_designed = "기본 제공 목소리 선택"
+designed_help = "녹음 없는 합성 목소리로, 누구도 흉내 내지 않습니다."
+ask = "목소리{{voice}}을(를) 어떻게 녹음할까요? 텍스트 읽기, 자유롭게 말하기, YouTube 영상에서, 아니면 오디오 파일에서?"
+ask_with_designed = "목소리{{voice}}을(를) 어떻게 녹음할까요? 텍스트 읽기, 자유롭게 말하기, YouTube 영상에서, 오디오 파일에서, 아니면 기본 제공 목소리 선택?"
+
+[lexicon.gallery]
+show_all = ["전부", "모든 목소리", "전부 보여 줘"]
+[lexicon.audition]
+add = ["추가", "추가해", "이걸로", "그걸로", "네", "응"]
+replay = ["다시 듣기", "다시", "한 번 더"]
+other = ["다른 거", "다른 목소리", "아니", "아니요"]
+[lexicon.mic]
+keep = ["네", "응", "좋아", "이거", "유지", "그대로"]
+[lexicon.review]
+continue = ["네", "응", "좋아", "계속", "다음"]
+again = ["다시", "다시 할게", "아니"]
+clean = []
+[lexicon.version]
+cleaned = ["정리된 거", "정리됨", "정리한 버전"]
+original = ["원본"]
+[lexicon.result]
+listen = ["들어 보기", "들려줘", "들려", "재생", "네", "응"]
+finish = ["마치기", "끝", "완료", "아니", "다음"]
+
+[texts.discussion]
+title = "어느 대화인가요?"
+say = "어느 대화에서 목소리를 복제할까요?"
+label = "상대 또는 대화 이름"
+several = "여러 대화가 일치합니다. 하나를 선택하세요."
+near = "“{{name}}”인가요? 예라고 말하거나, 페이지에 표시된 이름을 말하거나 입력하세요."
+not_found = "페이지에서 “{{name}}” 대화를 찾지 못했습니다. 페이지에 표시된 이름을 입력하거나 아래에서 선택하세요."
+blocked = "페이지에 창이 표시되어 있습니다. 먼저 페이지에서 응답한 뒤 다시 시도를 누르세요. 내용: “{{asks}}”"
+failed = "페이지에서 대화를 열 수 없었습니다."
+retry = "다시 시도"
+show_page = "직접 열게요"
+opened = "열었어요, 계속"
+self_hint = "페이지에서 대화를 연 다음 여기로 돌아와 “열었어요, 계속”을 누르세요."
+prefer_self = "직접 열게요"
+
+[texts.token]
+title = "{{model}}용 Hugging Face 토큰"
+say = "{{model}}(으)로 복제하려면 Hugging Face 토큰이 필요합니다. 모델 페이지에서 약관에 동의하고 Read 유형의 토큰을 만든 뒤 설정의 Hugging Face에 붙여 넣으세요."
+step_terms = "1. 모델의 Hugging Face 페이지에서 약관에 동의하세요."
+step_create = "2. Hugging Face 계정에서 Read 유형의 액세스 토큰을 만드세요(Settings, Access Tokens)."
+step_paste = "3. Clone Studio 설정의 Hugging Face 섹션에 붙여 넣거나, Hugging Face CLI가 이 컴퓨터에 저장한 토큰을 사용하세요."
+never_here = "토큰은 설정에만 입력하세요. 여기에 입력하거나 소리 내어 말하지 마세요."
+open_page = "모델 페이지 열기"
+open_settings = "설정 열기"
+done = "완료, 다시 확인"
+still_missing = "아직 토큰이 없습니다. 설정의 Hugging Face에 붙여 넣으세요."
+
+[texts.model_install]
+title = "{{model}} 설치 중"
+say = "카드에서 설치를 확인하세요. 설치가 끝나면 계속하겠습니다."
+label = "설치를 기다리는 중…"
+not_done = "{{model}}이(가) 설치되지 않았습니다. 바뀐 것은 없습니다."
+
+[texts.page_wait]
+title = "페이지"
+say = "잠시만요, 페이지를 불러오는 중입니다."
+loading = "페이지를 불러오는 중…"
+sign_in = "페이지에서 로그인하세요(예: QR 코드 스캔). 완료되면 계속하겠습니다."

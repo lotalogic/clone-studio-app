@@ -1,0 +1,62 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+unavailable = "ここでは音声エディタを使えません。"
+files_title = "マイファイル"
+files_say = "あなたのファイルです。編集する音声または動画ファイルを選んでください。"
+close = "閉じる"
+transcribe = "文字起こし"
+clone = "このボイスをクローン"
+export = "名前を付けて保存…"
+other_file = "別のファイル"
+editor_say = "ファイルです。どこをカットするか言うか、試聴してください。"
+editor_title = "音声エディタ"
+video_sound_only = " · 動画（音声のみ）"
+opened_part = "このファイルは長いため、エディタは最初の {{minutes}} 分を開きました。"
+facts = "長さ：{{length}} · レベル {{db}} dB"
+edited = " · 編集済み（元：{{length}}）"
+listen = "試聴"
+selection = "選択範囲"
+keep = "選択範囲を残す"
+remove = "選択範囲を削除"
+normalise = "音量を正規化"
+denoise = "ノイズを減らす"
+undo = "元に戻す"
+restore = "元のファイルに戻す"
+transcribed_by = "{{model}} による文字起こし（{{language}}）"
+saved_as = "保存しました：{{name}}"
+done = "完了：{{length}}。"
+here_transcript = "文字起こしです。"
+edited_name = "{{stem}}（編集済み）.wav"
+saved = "保存しました。"
+preparing_clone = "わかりました、クローンを準備します。"
+too_long_to_clone = "この抜粋の長さは {{length}} です：ボイスのクローンは最大 {{max}} です。もっと短い部分を残してください。例：「0秒から15秒まで残して」。"
+no_selection = "ハンドルをドラッグして選択範囲を選ぶか、例えば「3秒から9秒まで残して」と言ってください。"
+how_much = "何秒ですか？例えば「最後の2秒を削除して」と言うか、選択範囲を選んでください。"
+no_cleaner = "音声クリーナーがインストールされていません（モデル、音声のクリーニング）。"
+undone = "編集を元に戻しました：{{length}}。"
+restored = "元のファイルに戻しました：{{length}}。"
+no_isolation = "ファイルのボイスの分離はまだできません：YouTube 動画のボイスのみです。"
+closed = "閉じました。"
+choose_action = "操作を選んでください。"
+not_here = "その答えはここでは使えません。"
+
+[lexicon]
+open = ["ファイルブラウザを表示して", "ファイルブラウザを開いて", "マイファイルを表示して", "マイファイルを開いて", "音声エディタを開いて"]
+open_verbs = ["表示", "開いて", "見せて"]
+browser = ["ファイルブラウザ", "ファイルマネージャー", "マイファイル", "音声エディタ"]
+browser_word = []
+files_word = []
+open_not = ["ない", "しないで", "finder", "閉じて"]
+listen = ["試聴", "再生", "聞かせて", "再生して"]
+stop = ["停止", "止めて", "一時停止", "再生を止めて"]
+normalise = ["正規化", "音量を正規化", "正規化して"]
+denoise = ["ノイズを減らして", "ノイズ除去", "ノイズを消して", "背景ノイズを消して", "音声をきれいにして"]
+save = ["名前を付けて保存", "保存", "書き出し", "エクスポート"]
+transcribe = ["文字起こし"]
+isolate = ["分離"]
+voices = ["ボイス", "声"]
+clone = ["クローン", "クローンして", "このボイスをクローン"]
+other_file = ["別のファイル"]
+close_files = ["閉じて"]
+close_editor = ["閉じて", "閉じる"]

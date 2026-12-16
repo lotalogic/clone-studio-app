@@ -1,0 +1,35 @@
+{
+  "name": "clone-studio",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE AND COMMERCIAL.md",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "installers": "node scripts/build-installers.mjs",
+    "stage:dev": "vite stage --config stage/vite.config.ts",
+    "stage:build": "tsc -p stage && vite build stage --config stage/vite.config.ts",
+    "stage:check": "node stage/scripts/check.mjs",
+    "stage:narrow": "node stage/scripts/narrow.mjs",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "page:check": "node tests/page-new-window.mjs && node tests/page-layout.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-opener": "^2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^6.0.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16"
+  }
+}

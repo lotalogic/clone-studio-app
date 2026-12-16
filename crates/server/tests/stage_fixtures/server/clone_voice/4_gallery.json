@@ -1,0 +1,140 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Voix toute prête · Français",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "synthetic",
+        "props": {
+          "text": "Ce sont des voix synthétiques, décrites à OmniVoice : elles n’imitent personne."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "licence",
+        "props": {
+          "text": "Les poids d’OmniVoice sont sous licence CC-BY-NC : usage non commercial uniquement.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "woman-young",
+              "label": "Femme · jeune adulte"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "woman-middle",
+              "label": "Femme · d’âge moyen"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "woman-elderly",
+              "label": "Femme · âgée"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "woman-high",
+              "label": "Femme · jeune adulte · voix aiguë"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "man-young",
+              "label": "Homme · jeune adulte"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "man-middle",
+              "label": "Homme · d’âge moyen"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "man-elderly",
+              "label": "Homme · âgé"
+            },
+            {
+              "description": "Voix synthétique",
+              "icon": "voice",
+              "id": "man-deep",
+              "label": "Homme · d’âge moyen · voix très grave"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Choisissez une voix toute prête"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Choisissez une voix toute prête",
+  "type": "scene"
+}

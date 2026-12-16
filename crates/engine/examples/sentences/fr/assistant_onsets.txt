@@ -1,0 +1,21 @@
+# Answers of the kind the assistant says (omnivoice_onset).
+Bonjour, comment puis-je vous aider ?
+D'accord, je m'en occupe.
+Voilà, c'est fait.
+Je n'ai pas trouvé de voix portant ce nom.
+Bien sûr, je vous écoute.
+C'est noté.
+Votre voix a bien été supprimée.
+Il fait beau aujourd'hui à Paris.
+Pouvez-vous répéter, s'il vous plaît ?
+Le réglage a été enregistré.
+Merci, à bientôt !
+Je n'ai pas compris votre demande.
+Ouvrez les réglages pour choisir un autre micro.
+Souhaitez-vous que je continue ?
+C'est parti.
+Bonne nuit, et à demain.
+Salut Alice, tu vas bien ?
+Je lance le téléchargement.
+Quelle voix voulez-vous utiliser ?
+Très bien, on continue.

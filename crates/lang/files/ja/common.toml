@@ -1,0 +1,35 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+or_list = "{{items}}、または{{last}}"
+list_separator = "、"
+
+[texts.language_names]
+fr = "フランス語"
+en = "英語"
+de = "ドイツ語"
+es = "スペイン語"
+it = "イタリア語"
+pt = "ポルトガル語"
+nl = "オランダ語"
+zh = "中国語"
+ja = "日本語"
+ko = "韓国語"
+ar = "アラビア語"
+he = "ヘブライ語"
+hi = "ヒンディー語"
+
+[texts.language_names_mid]
+fr = "フランス語"
+en = "英語"
+de = "ドイツ語"
+es = "スペイン語"
+it = "イタリア語"
+pt = "ポルトガル語"
+nl = "オランダ語"
+zh = "中国語"
+ja = "日本語"
+ko = "韓国語"
+ar = "アラビア語"
+he = "ヘブライ語"
+hi = "ヒンディー語"

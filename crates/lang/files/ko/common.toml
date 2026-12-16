@@ -1,0 +1,35 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+or_list = "{{items}} 또는 {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "프랑스어"
+en = "영어"
+de = "독일어"
+es = "스페인어"
+it = "이탈리아어"
+pt = "포르투갈어"
+nl = "네덜란드어"
+zh = "중국어"
+ja = "일본어"
+ko = "한국어"
+ar = "아랍어"
+he = "히브리어"
+hi = "힌디어"
+
+[texts.language_names_mid]
+fr = "프랑스어"
+en = "영어"
+de = "독일어"
+es = "스페인어"
+it = "이탈리아어"
+pt = "포르투갈어"
+nl = "네덜란드어"
+zh = "중국어"
+ja = "일본어"
+ko = "한국어"
+ar = "아랍어"
+he = "히브리어"
+hi = "힌디어"

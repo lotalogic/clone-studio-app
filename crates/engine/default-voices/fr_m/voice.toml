@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-fr-m"
+name = "Voix masculine (français)"
+language = "fr"
+gender = "male"
+candidate = "fr_m_don_2181"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "2fdd07e46486b805fc35fe884444ea25c22d4aca8a83313119feabd460ffae65"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 23.747
+fmaxHz = 11912.0
+loudnessLufs = -24.68
+
+[source]
+dataset = "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations"
+speaker = "voice-donations/2181.wav"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/2181.wav"
+licence = "CC0 1.0"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+referenceSha256 = "fc76ba5e8d2bfd8f265a17d46fcb7b6f66a2c8593f3c554bbaf200b48134e71a"

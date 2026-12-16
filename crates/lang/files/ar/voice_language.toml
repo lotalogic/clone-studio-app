@@ -1,0 +1,14 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+question = "هل تريد أن أستخدم صوتًا عربيًا، {{voice}}، عندما أتكلم العربية؟"
+use = "نعم، استخدم {{voice}}"
+keep = "لا، أبقِ {{main}}"
+later = "لاحقًا"
+listen = "استماع"
+
+[lexicon]
+use = ["نعم", "نعم من فضلك", "استخدمه", "أجل"]
+keep = ["لا", "أبق صوتك", "لا شكرا"]
+later = ["لاحقا", "ليس الآن", "فيما بعد"]
+listen = ["استمع", "أسمعني", "دعني أسمعه"]

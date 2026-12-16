@@ -1,0 +1,70 @@
+# Something pasted into the assistant view: its card, its facts, what can
+# be done with it.
+
+[texts.kind]
+url = "Link"
+youtube = "Video link"
+urls = "{{n}} links"
+audio_path = "Path of an audio or video file"
+json = "JSON"
+code = "Code ({{language}})"
+email = "Email"
+prose = "Text"
+plain = "Short text"
+
+[texts.actions]
+open_video = "Open the video"
+clone_video = "Clone a voice from this link"
+open_page = "Open the page"
+summarise_page = "Summarise the page"
+open_first = "Open the first link"
+summarise_pages = "Summarise the pages"
+clone_file = "Clone a voice from this file"
+explain = "Explain"
+summarise = "Summarise"
+reply = "Draft a reply"
+translate = "Translate"
+read_aloud = "Read it aloud"
+generate_audio = "Generate audio with a voice"
+describe_image = "Describe the image"
+extract_text = "Extract the text"
+send = "Send"
+dont_send = "Do not send"
+switch_brain = "Choose another model"
+close = "Close"
+
+[texts]
+# {{n}}: grouped digits ("1,234").
+characters = "{{n}} characters"
+lines = "{{n}} lines"
+cut = "cut (of {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Pasted image"
+pasted_text = "Pasted text"
+rest_not_shown = "\n… (the rest is not shown; the assistant has the whole text)"
+image_alt = "The pasted image"
+sent_to = "Sent to {{to}}"
+secret = "This looks like a secret: send it to the assistant?"
+not_sent = "Not sent: it stays here, on this screen only."
+cannot_see = "The current model cannot see images. Choose a model that can (Claude, ChatGPT…) to analyse it."
+analysing = "Analysing…"
+what_to_do = "What should I do with it?"
+# The stage's title while a paste is shown.
+title = "Pasted"
+# Before the facts, in the conversation.
+shown = "(Pasted)"
+step_on_screen = "A step is on screen: finish or cancel it before pasting something else."
+say_secret = "This looks like a secret: do you want to send it to me?"
+say_cannot_see = "I cannot see images with the current model. Do you want to choose another one?"
+busy = "The assistant is busy: try again in a moment."
+# Given to the brain after a click on an action.
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+# The one question the brain asks after its analysis, as an example.
+question_example = "What should I do with it?"
+
+[lexicon]
+# A pasted mail: a line starting with one of these (as written)...
+email_headers = ["from:", "to:", "subject:"]
+# ...or an address and one of these words (as written, spaces counted).
+email_words = ["dear ", "regards", "best,", "hi ", "hello"]

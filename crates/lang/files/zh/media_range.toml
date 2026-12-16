@@ -1,0 +1,12 @@
+# Machine-written (zh): awaits review by a native speaker.
+# 用户选择的文件或视频片段的问题。
+
+[texts]
+not_positive = "所选片段的开始和结束时间必须为正数。"
+length = "所选片段长 {{secs}} 秒；请选择 {{min}} 到 {{max}} 秒。"
+ends_after_file = "所选片段结束于 {{end}}，但文件只有 {{length}}。"
+ends_after_video = "所选片段结束于 {{end}}，但视频只有 {{length}}。"
+too_little_file = "{{start}} 到 {{end}} 之间只有 {{secs}} 秒音频；请在文件范围内选择片段。"
+too_little_video = "{{start}} 到 {{end}} 之间只有 {{secs}} 秒音频；请在视频范围内选择片段。"
+no_audio = "{{start}} 到 {{end}} 之间没有音频。"
+listen_too_long = "最多选择 {{max}} 秒来试听。"

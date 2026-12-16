@@ -1,0 +1,17 @@
+# عرض، عند التشغيل، لاستئناف ما كان جاريًا عندما أُغلق Clone Studio (`resume_work.rs`).
+
+[texts]
+title = "هل تريد الاستئناف؟"
+say = "أُغلق Clone Studio أثناء {{task}}. هل تريد الاستئناف من حيث توقفت؟"
+resume = "استئناف"
+discard = "لا، اتركه"
+choose = "الاستئناف أم الترك؟"
+some_task = "مهمة"
+
+[texts.task]
+isolate_voices = "عزل الأصوات في فيديو"
+clone_voice = "استنساخ صوت"
+
+[lexicon]
+resume = ["نعم", "استأنف", "تابع", "حسنًا"]
+discard = ["لا", "اتركه", "انسَ الأمر"]

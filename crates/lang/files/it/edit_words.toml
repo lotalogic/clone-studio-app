@@ -1,0 +1,45 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "Non resterebbe nulla: l’estratto dura {{clip}}."
+past_end = "{{at}} è oltre la fine: l’estratto dura {{clip}}."
+bad_range = "La fine deve venire dopo l’inizio."
+no_amount = "Dica quanti secondi tagliare, per esempio «togli gli ultimi 2 secondi»."
+nothing_to_undo = "Non c’è nulla da annullare."
+silent = "L’estratto è silenzioso."
+same_as_source = "Non sostituisco mai il file originale: scelga un altro nome."
+gone = "Questo estratto non c’è più."
+too_short_to_clone = "Questo estratto dura {{clip}}: per clonare una voce serve almeno {{min}}. Dica «annulla modifica» o scelga una parte più lunga."
+too_short_mark = "Troppo breve per clonare ({{clip}}: serve almeno {{min}})."
+
+[texts.secs_words]
+one = "{{n}} secondo"
+other = "{{n}} secondi"
+
+[lexicon]
+cut = ["togli", "togliere", "taglia", "tagliare", "elimina", "eliminare", "rimuovi", "rimuovere", "cancella", "accorcia"]
+keep = ["tieni", "tenere", "conserva", "conservare", "mantieni", "lascia"]
+negations = ["non", "mai"]
+end = ["ultimo", "ultimi", "ultima", "ultime", "fine"]
+start = ["primo", "primi", "prima", "prime", "inizio", "principio"]
+last_one = ["ultimo", "ultima"]
+first_one = ["primo", "prima"]
+second_word = ["secondo"]
+undo = ["annulla modifica", "annulla l'ultima modifica", "annulla l'ultimo cambiamento", "disfa", "torna come prima", "annulla quello"]
+undo_anywhere = []
+restore = [
+    "ripristina l'originale", "torna all'originale", "tornare all'originale", "recupera l'originale",
+]
+focus = ["modifica", "modificare", "cambia", "edita"]
+voice = ["voce"]
+number = ["numero", "num"]
+range_from = ["da", "dal", "tra", "fra"]
+range_to = ["a", "al", "e"]
+cut_from = ["dopo", "a partire da"]
+article = ["un", "uno", "una", "mezzo"]
+
+[lexicon.units]
+seconds = ["s", "sec", "secondo", "secondi"]
+milliseconds = ["ms", "millisecondo", "millisecondi"]
+minutes = ["min", "minuto", "minuti"]

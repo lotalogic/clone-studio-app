@@ -1,0 +1,5 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+stop = ["para", "pare", "parar", "chega", "cala a boca", "cale-se", "silêncio", "cancela", "cancele", "basta"]
+barge_in = ["espera", "espere", "um momento", "um segundo", "pausa", "desculpa"]

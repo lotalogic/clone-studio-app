@@ -1,0 +1,17 @@
+# ההצעה, בהפעלה, להמשיך את מה שהיה בתהליך כש-Clone Studio נסגר (`resume_work.rs`).
+
+[texts]
+title = "להמשיך?"
+say = "Clone Studio נסגר במהלך {{task}}. להמשיך מהמקום שבו עצרתם?"
+resume = "להמשיך"
+discard = "לא, לוותר"
+choose = "להמשיך או לוותר?"
+some_task = "משימה"
+
+[texts.task]
+isolate_voices = "הפרדת הקולות של סרטון"
+clone_voice = "שיבוט קול"
+
+[lexicon]
+resume = ["כן", "תמשיך", "להמשיך", "בסדר"]
+discard = ["לא", "תוותר", "עזוב"]

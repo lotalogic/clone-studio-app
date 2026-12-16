@@ -1,0 +1,7 @@
+# Un dossier montré sur la scène (le workflow browse_directory).
+
+[texts]
+title = "Explorateur de dossiers"
+say = "Voici l’explorateur de dossiers."
+close = "Fermer"
+choose = "Choisissez une action."

@@ -1,0 +1,123 @@
+# Isolating the voices of a video (isolate_voices): the link, the models to
+# download, the work, the voices found and their edits.
+
+[texts]
+background_strip = "In the background: {{label}}"
+background_going = "All right, the isolation goes on in the background. I will tell you when it is ready."
+background_failed = "The isolation in the background did not finish: {{error}}"
+listen = "Listen"
+edit = "Edit"
+listen_what_cloned = "Listen to what will be cloned"
+selection = "Selection"
+keep_selection = "Keep the selection"
+remove_selection = "Remove the selection"
+undo = "Undo"
+restore_original = "Restore the original"
+there_no_such_voice = "There is no such voice."
+which_voice_say_example = "Which voice? Say for example “remove the last 2 seconds of voice 2”."
+which_voice_would_like = "Which voice would you like to hear?"
+drag_handles_choose_selection = "Drag the handles to choose the selection, or say for example “keep from 3 to 9 seconds”."
+how_many_seconds_say = "How many seconds? Say for example “remove the last 2 seconds”, or choose the selection."
+getting_ready = "Getting ready…"
+another_part = "Another part"
+done = "Done"
+voices_video = "The voices of the video"
+separation_automatic_may_confuse = "The separation is automatic: it may confuse voices (shouts, overlapping speech). Check the transcript before cloning."
+original = "Original"
+isolated_voices = "Isolated voices"
+youtube_link = "Video or audio link"
+start_optional = "Start (optional)"
+default_two_minutes_from = "By default: two minutes from the link’s t=."
+end_optional = "End (optional)"
+isolate_voices_video = "Isolate the voices of a video"
+give_me_youtube_link = "Give me the link of the video or audio: paste it with the Paste button, type it, or say it."
+isolate_voices = "Isolate the voices"
+already_done = "Already done"
+long_part = "A long part"
+continue = "Continue"
+choose_shorter_part = "Choose a shorter part"
+go_without = "Go on without it"
+not_now = "Not now"
+model_download = "A model to download"
+preparing = "Preparing…"
+isolating_voices = "Isolating the voices"
+am_isolating_voices_takes = "I am isolating the voices. It takes a while; you can cancel."
+no_voice = "No voice"
+found_no_clear_enough = "I found no clear enough voice in this part: only shouts or too few words. Would you like to try another part?"
+start_not_time_example = "The start is not a time (for example 0:47)."
+end_not_time_example = "The end is not a time (for example 2:47)."
+result_gone_am_isolating = "That result is gone: I am isolating again."
+all_right_another_time = "All right, another time."
+done_said = "Done."
+answer_does_not_fit = "That answer does not fit here."
+isolation_cancelled = "Isolation cancelled."
+isolation_has_already_started = "The isolation has already started."
+downloading_audio = "Downloading the audio"
+separating_voices_from_music = "Separating the voices from the music"
+finding_speech = "Finding the speech"
+telling_voices_apart = "Telling the voices apart"
+transcribing = "Transcribing"
+gigabytes = "{{n}} GB"
+megabytes = "{{n}} MB"
+voice_n = "Voice {{n}}"
+voice_edited = "Voice {{n}} · edited"
+to_clone = "To clone: {{length}} ({{speech}} of speech)"
+original_length = " · original: {{length}}"
+edit_done = "Done: {{length}}."
+edit_undone = "Edit undone: {{length}}."
+edit_restored = "The original is back: {{length}}."
+clone_voice = "Clone voice {{n}}"
+pitch_low = " · low voice"
+pitch_high = " · high voice"
+pitch_medium = " · medium voice"
+voice_line = "{{secs}} s of speech{{pitch}} · {{ranges}}{{more}}"
+set_aside = "Set aside: {{groups}} group(s), {{secs}} s (shouts, exclamations or too few words), not offered as voices."
+long_ask = "This part lasts {{length}}. Isolating it will take about {{minutes}} minutes. Go on?"
+estimate = "{{start}} → {{end}} · about {{minutes}} min of work on this computer."
+optional_ask = "{{model}} helps find overlapping speech ({{size}}). It is optional."
+required_ask = "I first need {{model}} ({{size}})."
+offer_facts = "{{model}} · {{size}} · licence {{licence}}. It runs on this computer; nothing is sent."
+installing = "Installing {{model}}"
+preparing_voice = "All right, I am preparing voice {{n}}."
+download_failed = "{{model}} could not be downloaded: {{error}}"
+previous_kept = "{{error}} The previous result is kept."
+time_left = "{{what}}… about {{left}} left"
+minutes_short = "{{n}} min"
+seconds_short = "{{n}} s"
+what_overlap = "Optional: finds overlapping speech, which is then left out."
+what_separator = "Separates the voices from the music and the sound effects."
+what_speaker = "Recognises voices to tell them apart (the same model as the “my voice” filter)."
+failed_title = "The isolation did not work"
+failed_memory_say = "There is not enough free memory to separate the voices."
+retry = "Try again"
+try_anyway = "Try anyway…"
+choose_excerpt_instead = "Choose an excerpt instead (start and end)"
+choose_excerpt_said = "All right: choose the start and end of the excerpt."
+anyway_title = "Separate the voices anyway?"
+anyway_say = "This computer may become very slow while it runs, and it may fail. Tick the box, then press Try anyway."
+anyway_confirm_title = "The separation needs more memory than is free now."
+anyway_check = "I understand it may be very slow or fail"
+anyway_confirm = "Try anyway"
+anyway_back = "Back"
+
+# {{n}}: the number of voices found.
+[texts.found_voices]
+one = "I found one voice. Would you like to listen to it or clone it?"
+other = "I found {{n}} voices. Which one would you like to clone?"
+
+# Words read in code on the result step (numbers and ordinals come from
+# language.toml).
+[lexicon]
+clone_this = ["clone it", "clone this voice", "clone this one", "clone that one", "clone that voice"]
+listen_alone = ["listen", "play", "play it", "listen to it"]
+listen_words = ["listen", "play"]
+negations = ["not", "no"]
+another_part = ["another part"]
+done = ["done", "finish"]
+continue = ["yes", "continue", "go on"]
+shorten = ["no", "shorter"]
+try_again = ["yes", "another"]
+retry = ["try again", "again", "retry"]
+anyway = ["anyway", "try anyway"]
+excerpt = ["excerpt", "an excerpt", "choose an excerpt"]
+none_done = ["no", "done"]

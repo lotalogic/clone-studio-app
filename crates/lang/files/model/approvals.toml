@@ -1,0 +1,5 @@
+# Approval cards: refusals the model may read. English for every language
+# (rules for the model, never shown to the user).
+
+[texts]
+no_settings = "No settings here."

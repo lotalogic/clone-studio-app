@@ -1,0 +1,119 @@
+# Machine-translated; needs native review.
+# 监控网页对话并用所选声音起草回复 (`watch_discussion.rs`, `reply_draft.rs`)。
+
+[texts]
+title = "监控对话"
+site = "我应该监控哪个通讯服务？"
+who = "我应该监控哪个对话？"
+voice = "回复时应该使用哪个声音？"
+voice_missing = "没有名为“{{name}}”的声音。请在下方选择一个。"
+voice_which_model = "您有多个名为 {{name}} 的声音。使用哪一个？"
+voice_model_disabled = "不同模型（此设备需要使用 {{model}}）"
+voice_different_model = "此设备内存不足，无法同时加载两个语音模型。请选择 {{model}} 的声音。"
+context_ask = "起草回复时应遵循什么指示？请说出来或输入。"
+context_default = "根据对话内容，自然地代我回复。"
+context_label = "回复指示"
+no_voice = "您还没有声音。请先克隆或创建一个声音。"
+no_page = "此处无法使用网页。"
+strip = "正在监控：{{name}}"
+started = "我正在监控此对话。每当有新消息到达时，我都会起草一条回复。"
+stopped = "已停止监控该对话。"
+stopped_navigated = "已停止监控：该对话已不再打开。"
+stopped_idle = "30 分钟未收到新消息，已停止监控。"
+
+[texts.reply]
+title = "来自 {{name}} 的新消息"
+received_text = "收到的消息"
+received_voice = "语音消息（已转写）"
+received_voice_unreadable = "收到语音消息（无法转写）"
+voice_line = "回复声音：{{voice}}"
+field_label = "建议回复"
+send_voice = "作为语音消息发送"
+skip = "不回复"
+stop_watching = "停止监控"
+say_text = "来自 {{name}} 的新消息：“{{received}}”。建议回复：“{{draft}}”。"
+say_voice = "来自 {{name}} 的新语音消息，已转写：“{{received}}”。建议回复：“{{draft}}”。"
+say_text_no_draft = "来自 {{name}} 的新消息：“{{received}}”。请输入或口述您的回复。"
+say_voice_no_draft = "来自 {{name}} 的新语音消息，已转写：“{{received}}”。请输入或口述您的回复。"
+say_voice_unreadable = "来自 {{name}} 的新语音消息，无法转写。请输入或口述您的回复。"
+draft_failed = "无法自动起草回复。请在下方输入或口述您的回复。"
+empty_reply = "请先说出或输入回复。"
+skipped = "未发送回复。继续监控。"
+
+[texts.auto]
+enable_start = "自动回复…"
+enable_from_draft = "从现在起自动回复"
+confirm_title = "启用自动回复"
+confirm_say = "请核对信息并勾选复选框以启用自动回复。"
+confirm_check = "我明白 Clone Studio 将在这些限制内于此对话中自动发送语音回复"
+confirm_start = "开始自动回复"
+tick = "请勾选复选框以启用自动回复。"
+fact_discussion = "对话：{{name}}（{{site}}）"
+fact_voice = "回复声音：{{voice}}"
+fact_context = "指示：{{context}}"
+fact_limits = "时长：{{mins}} 分钟（最多 4 小时）· 最多 {{max}} 条回复（最多 50 条）"
+duration_label = "时长：{{mins}} 分钟"
+duration_less = "−15 分钟"
+duration_more = "+15 分钟"
+replies_label = "最多回复：{{max}}"
+replies_less = "−5"
+replies_more = "+5"
+strip = "自动回复：{{name}}，剩余 {{left}} 条，至 {{until}}"
+stop_button = "停止"
+started = "已为此对话启用自动回复。"
+replied = "已回复 {{name}}：“{{preview}}”。"
+stopped = "已停止自动回复。"
+stopped_time = "自动回复已停止：已到达时长限制。"
+stopped_count = "自动回复已停止：已到达回复次数限制。"
+stopped_navigated = "自动回复已停止：该对话已不再打开。"
+preselected = "已请求自动回复：确认说明后将打开确认界面。在您勾选复选框并确认前，不会自动发送任何内容。"
+draft_only = "仅起草回复"
+
+[lexicon]
+stop = [
+    "停止监控",
+    "停止监控对话",
+    "停止监视",
+    "不再监控",
+    "停止关注对话",
+]
+stop_auto = [
+    "停止自动回复",
+    "关闭自动回复",
+    "取消自动回复",
+    "不要自动回复了",
+]
+person_before = [
+    "与",
+    "和",
+    "来自",
+    "回复",
+    "联系人",
+]
+auto_reply = [
+    "替我回复",
+    "帮我回复",
+    "自动回复",
+    "用我的声音自动回复",
+]
+
+[texts.paused]
+strip = "正在关注 {{name}}：麦克风使用期间已暂停"
+resumed = "重新关注 {{name}}。暂停期间收到的消息：{{n}}。"
+set_aside = "来自 {{name}} 的新消息：已保存在待处理列表中。"
+
+[texts.edit]
+button = "编辑"
+title = "编辑回复设置"
+say = "修改回复指令或更换声音，然后保存。"
+change_voice = "更换声音"
+save = "保存"
+saved = "回复设置已更新。"
+inactive = "当前没有正在监听的对话。"
+
+[texts.phase]
+transcribing = "{{name}} · 正在转写语音消息…"
+drafting = "{{name}} · 正在起草回复…"
+generating = "{{name}} · 正在生成语音…"
+sending = "{{name}} · 正在发送语音消息…"
+waiting = "{{name}} · 几秒后发送…"

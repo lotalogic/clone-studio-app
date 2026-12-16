@@ -1,0 +1,378 @@
+# Machine-written (Dutch): awaits review by a native speaker. The first
+# words of a new voice and the text read for a scripted take are this
+# language's own (src/lib/scripts.ts).
+
+[texts]
+first_words = "Hallo, dit is mijn nieuwe stem."
+script = "Gisteren fietsten we met z’n vieren naar Scheveningen. Het waaide hard, maar in een huisje aan de duinen dronken we warme chocolademelk."
+default_name = "Stem {{n}}"
+isolated_name = "Stem {{n}} van de video"
+no_long_note = "Er is geen spraakbericht gevonden dat lang genoeg is in het geopende gesprek."
+no_download = "Er is geen gedownload audiobestand gevonden."
+title = "Nieuwe stem"
+continue = "Doorgaan"
+listen = "Luisteren"
+use_selection = "Deze selectie gebruiken"
+quoted = "‘{{name}}’"
+understood = "Begrepen: {{what}}"
+voice_of = " ‘{{name}}’"
+my_voice_name = "Mijn stem"
+change_model = "Model wijzigen"
+change_language = "Taal wijzigen"
+
+[texts.look]
+woman = "Vrouw"
+man = "Man"
+child = "kind"
+teenager = "tiener"
+young_adult = "jongvolwassen"
+middle_aged = "van middelbare leeftijd"
+elderly_female = "ouder"
+elderly_male = "ouder"
+very_low = "zeer lage stem"
+low = "lage stem"
+moderate = "gemiddelde stem"
+high = "hoge stem"
+very_high = "zeer hoge stem"
+
+[texts.quality]
+line = "Spraak {{speech}} s ({{speech_verdict}}) · achtergrondgeluid: {{noise_verdict}} ({{snr}} dB) · oversturing: {{clipping}} · stilte: {{silence}}"
+good = "goed"
+fair = "redelijk"
+poor = "slecht"
+
+[texts.source]
+site = "Ja, een website"
+file = "Nee, een bestand"
+video = "Nee, een video"
+ask = "‘{{word}}’: is dat een website?"
+address = "Wat is het adres van ‘{{word}}’?"
+address_label = "Het adres van de site"
+
+[texts.design]
+synthetic = "Dit zijn synthetische stemmen, beschreven aan OmniVoice: ze imiteren niemand."
+licence = "De gewichten van OmniVoice vallen onder CC-BY-NC: alleen niet-commercieel gebruik."
+unchecked = "OmniVoice leerde stemontwerp in het Engels en Chinees; in deze taal is het resultaat niet gecontroleerd en kan het onstabiel zijn. Luister voordat je toevoegt."
+refused = "Kant-en-klare stemmen hebben OmniVoice nodig, dat niet is geïnstalleerd. Installeer het via Modellen."
+no_fit = "Geen kant-en-klare stem past bij die beschrijving."
+
+[texts.look_said]
+female = "vrouw"
+male = "man"
+young_adult = "jong"
+middle_aged = "van middelbare leeftijd"
+elderly = "ouder"
+low = "laag"
+high = "hoog"
+
+[texts.consent]
+speaker = "Dit is mijn eigen stem, of ik heb toestemming van de spreker om die te klonen."
+video = "Dit is mijn eigen stem, of de persoon in deze video heeft me toestemming gegeven om zijn of haar stem te klonen."
+file = "Dit is mijn eigen stem, of de persoon in deze opname heeft me toestemming gegeven om zijn of haar stem te klonen."
+title = "Toestemming"
+say = "Vink het toestemmingsvakje op het scherm aan en bevestig om de stem te maken."
+summary = "‘{{name}}’ · {{language}} · {{model}}"
+confirm = "De stem maken"
+rule = "De stem van iemand klonen zonder toestemming is niet toegestaan."
+
+[texts.facts]
+kept = "Bewaard voor de stem: {{secs}} s."
+trimmed = "Stilte aan het begin en einde is verwijderd."
+cut = "Alleen ongeveer de eerste 10 seconden worden voor de stem bewaard: dat is genoeg en houdt het genereren snel."
+capped = "De opname stopte bij de limiet van 30 seconden, dus het einde kan ontbreken."
+warn = "Muziek, geluid of meerdere stemmen in de selectie geven een slechte kloon. Luister ernaar: hoor je iets anders dan één sprekende persoon, kies dan een ander moment."
+too_short_take = "Te kort om te klonen: er is minstens 3 seconden spraak nodig. Neem opnieuw op."
+too_short_range = "Te kort om te klonen: er is minstens 3 seconden spraak nodig. Kies een langer moment."
+
+[texts.range]
+end_before_start = "Het einde moet na het begin komen."
+too_short = "Te kort: selecteer minstens 3 s."
+too_long = "Te lang: selecteer hoogstens 20 s."
+past_end = "Het einde ligt na het einde van het bestand ({{secs}} s)."
+title = "De selectie kiezen"
+say = "Kies drie tot twintig seconden waarin de persoon alleen spreekt. Luister en gebruik dan de selectie."
+
+[texts.details]
+ask_name_designed = "Hoe wil je deze stem noemen?"
+ask_language = "Welke taal spreekt de stem{{voice}}?"
+ask_name = "Hoe heet deze stem?"
+ask_both = "Hoe heet deze stem, en welke taal spreekt ze?"
+check = "Controleer de naam en de taal, en ga dan door."
+title = "De stem een naam geven en de taal kiezen"
+title_designed = "De stem een naam geven"
+name = "Naam"
+name_help = "De naam is alleen voor jou, om de stem later terug te vinden."
+language = "Welke taal spreekt deze stem?"
+language_note = "Als je de taal verandert, wordt er een nieuw voorbeeld gemaakt om te beluisteren voordat je de stem toevoegt."
+
+[texts.gallery]
+synthetic = "Synthetische stem"
+show_all = "Alle stemmen tonen"
+title = "Een kant-en-klare stem kiezen"
+say = "Hier zijn de kant-en-klare stemmen in het {{language}}. Welke wil je horen?"
+preparing = "Ik bereid de stem voor."
+preparing_label = "‘{{label}}’ wordt voorbereid… (de eerste keer ongeveer tien seconden)"
+listen_say = "Luister."
+playing = "Het voorbeeld wordt afgespeeld…"
+
+[texts.audition]
+say = "Dat was ‘{{label}}’. Zal ik hem aan je stemmen toevoegen, of wil je een andere horen?"
+add = "Aan mijn stemmen toevoegen"
+replay = "Nog eens beluisteren"
+other = "Een andere stem"
+
+[texts.model]
+needs_transcript = "Heeft de tekst van de opname nodig."
+no_transcript = "Geen transcriptie nodig."
+non_commercial = " Alleen niet-commercieel gebruik."
+current = "Huidig model · {{description}}"
+no_clone = "Kloont niet: biedt alleen kant-en-klare stemmen"
+not_installed = "Niet geïnstalleerd"
+no_language = "Spreekt geen {{language}}."
+title = "Welk model moet de stem maken?"
+say = "Welk model moet de stem{{voice}} maken? De stem blijft bij dit model."
+none_clones = "Geen geïnstalleerd model kan een stem klonen. Zeg ‘installeer ZONOS3-Mini’ (ongeveer 1,2 GB) of installeer het via Modellen; OmniVoice kloont ook."
+none_speaks = "Geen geïnstalleerd model spreekt deze taal. Installeer er een via Modellen om door te gaan."
+cloning_parts = "Alleen geïnstalleerd voor de kant-en-klare stemmen: klonen vraagt de beschermde bestanden (voeg een Hugging Face-token toe in Instellingen en installeer opnieuw)"
+needs_token = "Klonen vraagt een Hugging Face-token"
+needs_terms = "Hugging Face heeft het token voor de kloonbestanden geweigerd: accepteer de voorwaarden op de modelpagina"
+enter_token = "Token invoeren voor {{model}}"
+install_cloning = "Klonen voor {{model}} installeren ({{size}})"
+install_model = "{{model}} installeren ({{size}})"
+
+[texts.record]
+title = "De stem opnemen"
+say_script = "Druk op Opnemen en lees de tekst hardop voor in je gewone tempo. De opname stopt vanzelf als je klaar bent."
+say_free = "Druk op Opnemen en spreek tien tot vijftien seconden natuurlijk. De opname stopt vanzelf als je klaar bent."
+mic = "Microfoon: {{device}}. Ik ben stil terwijl je opneemt."
+lead_script = "Zoek een rustige ruimte en lees in je gewone tempo, zoals je normaal praat. Zeg de getallen op jouw manier. Lees de hele tekst: ongeveer de eerste 10 seconden worden voor de stem bewaard."
+lead_free = "Spreek 10 tot 15 seconden natuurlijk in het {{language}}, in een rustige ruimte, alsof je met iemand praat die je kent."
+
+[texts.video]
+title = "De stem uit een video halen"
+say = "Plak de YouTube-link en geef dan het begin en einde van een moment waarop de persoon alleen spreekt, 3 tot 20 seconden."
+link = "YouTube-link"
+start = "Begin"
+end = "Einde"
+why = "Tien seconden van één persoon die duidelijk spreekt, zonder muziek of andere stemmen, is alles wat de kloon nodig heeft; wat langer is, wordt ingekort."
+known = "Al gedownload"
+
+[texts.file]
+title = "De stem uit een bestand halen"
+say = "Kies het bestand: zeg de naam van een map om die te openen, of de naam van het bestand."
+path = "Of plak het pad van het bestand"
+formats = "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF en het geluid van MP4-, MOV-, MKV- en WebM-video's. Het bestand blijft waar het is; Clone Studio leest het alleen."
+
+[texts.review]
+noisy = "Er is achtergrondruis gedetecteerd. Verminderen vóór het klonen?"
+clean = "Ruis verminderen"
+clean_unavailable = "Er is achtergrondruis gedetecteerd. Installeer een audiofilter bij Modellen of ga door met het origineel."
+title = "De opname beluisteren"
+say = "Luister ernaar. Gaan we door, of doen we het opnieuw?"
+again_record = "Opnieuw opnemen"
+again_video = "Een ander moment kiezen"
+again_file = "Een andere selectie kiezen"
+clean_recommended = "Achtergrondruis verwijderen (aanbevolen)"
+clean_optional = "Achtergrondruis verwijderen"
+continue_as_is = "Doorgaan zonder opschonen"
+noisy_notice = "Achtergrondruis gedetecteerd (SNR {{snr}} dB). Opschonen wordt aanbevolen voor het klonen."
+noisy_no_cleaner = "Achtergrondruis gedetecteerd (SNR {{snr}} dB). Installeer DeepFilterNet 3 onder Modellen of ga zo door."
+say_noisy = "Er is achtergrondruis gedetecteerd. Zal ik die verwijderen of doorgaan?"
+
+[texts.cleaning]
+title = "Reiniging"
+say = "De audio wordt gereinigd."
+label = "De audio wordt gereinigd…"
+
+[texts.version]
+title = "Welke versie moet worden gekloond?"
+say = "Luister naar beide. Houd de gereinigde als de stem nog als de persoon klinkt, anders het origineel."
+cleaned = "Gereinigd"
+original = "Origineel"
+as_imported = "zoals geïmporteerd"
+listen_cleaned = "De gereinigde versie beluisteren"
+listen_original = "Het origineel beluisteren"
+
+[texts.transcript]
+recognition = "Herkenning"
+recognising_say = "Ik herken wat er gezegd wordt."
+recognising_label = "Wat er gezegd wordt, wordt herkend…"
+title_excerpt = "Controleren wat er gezegd wordt"
+title_take = "Controleren wat je zei"
+say = "Controleer de herkende tekst, verbeter hem als het nodig is, en ga dan door."
+label_excerpt = "Wat er in de selectie gezegd wordt"
+label_take = "Wat je zei"
+hint = "De kloon is beter als deze tekst woord voor woord overeenkomt met de audio. Verbeter hem als het nodig is."
+nothing = "Er is niets herkend. Typ zelf wat er gezegd wordt."
+
+[texts.cloning]
+title = "De stem wordt gemaakt"
+say = "Ik maak de stem."
+label = "Het stemprofiel wordt gemaakt…"
+
+[texts.result]
+title = "‘{{name}}’ is klaar"
+say = "De stem ‘{{name}}’ is klaar. Wil je hem horen?"
+listen = "Beluisteren"
+finish = "Afronden"
+testing_title = "„{{name}}“ testen"
+testing_label = "Testzin wordt afgespeeld…"
+listen_again = "Opnieuw beluisteren"
+say_tested = "De stem „{{name}}“ is klaar. Opnieuw beluisteren of afronden?"
+
+[texts.answer]
+started = "Het klonen is begonnen."
+no_other_note = "Ik heb in dit gesprek geen ander spraakbericht gevonden dat lang genoeg is."
+no_such_note = "Dat bericht bestaat niet."
+choose_note = "Kies een bericht."
+choose_answer = "Kies een antwoord."
+give_address = "Geef het adres van de site, bijvoorbeeld foobar.com."
+opening = "Ik open {{host}}."
+choose_language = "Kies een taal uit de lijst."
+not_installed = "{{model}} is niet geïnstalleerd. Installeer het via Modellen."
+not_spoken = "{{model}} spreekt deze taal niet."
+https = "De link moet beginnen met https://."
+time = "Typ een tijd zoals 1:05.3."
+old_audio_kept = "De eerder gedownloade audio blijft bewaard."
+full_path = "Geef het volledige pad van het bestand (beginnend met /)."
+file_too_short = "Dit bestand is te kort om te klonen: er is minstens 3 seconden spraak nodig."
+type_transcript = "Typ wat er gezegd wordt om door te gaan."
+transcript_too_long = "De tekst is te lang (hoogstens 1000 tekens)."
+tick = "Vink het vakje hierboven aan om de stem te maken."
+in_your_voices = "De stem ‘{{name}}’ staat bij je stemmen."
+does_not_fit = "Dat antwoord past niet bij deze stap."
+not_prepared = "De stem kon niet worden voorbereid: {{error}}"
+not_added = "De stem kon niet worden toegevoegd: {{error}}"
+cleaned_by = "· {{cleaners}}, in {{secs}} s"
+not_cleaned = "De audio kon niet worden gereinigd. De originele audio blijft bewaard."
+stt_failed = "Spraakherkenning is mislukt: {{error}}"
+not_created = "De stem kon niet worden gemaakt: {{error}}"
+closed = "De stem wordt gemaakt: er kan nu niets meer veranderen. Annuleer om opnieuw te beginnen."
+late = "De opname is al gemaakt: ga terug om dat te veranderen."
+designed_omnivoice = "Kant-en-klare stemmen zijn OmniVoice-stemmen."
+designed_no_source = "Een kant-en-klare stem komt niet uit een video of bestand."
+
+[lexicon]
+ordinal_fillers = ["luister", "naar", "de", "het", "stem", "speel", "die"]
+other_note_alone = ["een andere", "nog een", "andere"]
+other_note = ["een ander spraakbericht", "een ander bericht", "een andere opname", "nog een bericht", "een andere"]
+recommended = ["de aanbevolen", "aanbevolen", "de beste"]
+not_this_note = ["niet deze", "niet die"]
+
+[lexicon.modes]
+script = ["lezen", "een tekst lezen", "de tekst", "voorlezen"]
+free = ["vrij", "vrij spreken"]
+video = ["video", "youtube"]
+file = ["bestand", "een bestand", "audiobestand"]
+designed = ["kant-en-klaar", "een kant-en-klare stem", "kant-en-klare stem", "voorinstelling"]
+
+[lexicon.model_names]
+omnivoice = []
+zonos3_mini = []
+
+[lexicon.source]
+video = ["video", "video's", "videos"]
+file = ["bestand"]
+mic = ["micro", "microfoon"]
+me = ["mij", "me", "ik"]
+my_voice = ["mijn stem"]
+designed = ["kant-en-klare", "kant-en-klaar"]
+site = ["site", "website", "web", "sites"]
+sites = []
+said_site = ["ja", "een website", "website", "het is een website"]
+said_file = ["een bestand", "het is een bestand", "bestand"]
+said_video = ["youtube", "een video", "het is een video"]
+
+[texts.mic]
+no_default = "Geen standaardmicrofoon."
+several = "Meerdere microfoons passen: {{names}}. Welke?"
+unknown = "Geen microfoon met die naam. De microfoons: {{names}}."
+in_use = "Nu in gebruik"
+keep = "{{device}} houden"
+title = "De microfoon kiezen"
+say = "Met welke microfoon wil je opnemen? Op dit moment is het {{device}}."
+lead = "Spreek: de animatie reageert op de gebruikte microfoon. De gekozen microfoon wordt ook de microfoon van de app."
+
+[texts.candidates]
+none_received = "Er is geen spraakberichtbestand van de pagina ontvangen."
+unreadable = "De spraakberichten zijn gedownload, maar konden niet worden gelezen"
+label = "Bericht {{n}} · {{secs}} s"
+recommended = " · aanbevolen"
+tried = " · geprobeerd"
+by_length = "{{secs}} seconden | die van {{secs}} seconden"
+title = "Welk spraakbericht?"
+say = "Ik heb {{count}} spraakberichten gevonden. Welke zal ik gebruiken?"
+listen = "Bericht {{n}} beluisteren"
+
+[texts.mode]
+script = "De voorgestelde tekst lezen"
+free = "Vrij spreken"
+video = "Uit een YouTube-video"
+file = "Uit een audiobestand"
+designed = "Kant-en-klare stem"
+script_help = "Een korte tekst die je accent laat horen."
+free_help = "Zeg wat je wilt; de spraakherkenning schrijft het op."
+video_help = "Kies een moment waarop de persoon spreekt. Geen microfoon nodig."
+file_help = "Een bestand dat al op deze computer staat: een opname of een video."
+choose_designed = "Een kant-en-klare stem kiezen"
+designed_help = "Een synthetische stem, zonder opname: ze imiteert niemand."
+ask = "Hoe wil je de stem{{voice}} opnemen? Een tekst lezen, vrij spreken, uit een YouTube-video of uit een audiobestand?"
+ask_with_designed = "Hoe wil je de stem{{voice}} opnemen? Een tekst lezen, vrij spreken, uit een YouTube-video, uit een audiobestand, of een kant-en-klare stem kiezen?"
+
+[lexicon.gallery]
+show_all = ["alle", "alle stemmen"]
+[lexicon.audition]
+add = ["toevoegen", "voeg toe", "houd hem", "deze", "ja"]
+replay = ["nog eens", "opnieuw", "speel nog eens af"]
+other = ["een andere", "andere", "nee"]
+[lexicon.mic]
+keep = ["ok", "ja", "deze", "houden", "houd hem", "dezelfde"]
+[lexicon.review]
+continue = ["ok", "doorgaan", "ja", "verder", "ga door"]
+again = ["opnieuw", "nog eens", "overnieuw", "nee"]
+clean = []
+[lexicon.version]
+cleaned = ["gereinigd", "gereinigde", "de gereinigde"]
+original = ["origineel", "het origineel", "originele"]
+[lexicon.result]
+listen = ["luisteren", "beluister", "speel af", "ja"]
+finish = ["afronden", "klaar", "nee", "verder"]
+
+[texts.discussion]
+title = "Welk gesprek?"
+say = "Uit welk gesprek wilt u een stem klonen?"
+label = "Naam van de persoon of het gesprek"
+several = "Meerdere gesprekken passen: kies er een."
+near = "Is het „{{name}}”? Zeg ja, of zeg of typ de naam zoals de pagina hem toont."
+not_found = "Geen gesprek „{{name}}” gevonden op de pagina. Typ de naam zoals de pagina hem toont, of kies hieronder."
+blocked = "De pagina toont een venster: beantwoord het eerst op de pagina en druk dan op Opnieuw. Er staat: „{{asks}}”"
+failed = "Het gesprek kon niet worden geopend op de pagina."
+retry = "Opnieuw"
+show_page = "Ik open het zelf"
+opened = "Het is open, doorgaan"
+self_hint = "Open het gesprek op de pagina, kom terug en druk op „Het is open, doorgaan”."
+prefer_self = "Ik open het liever zelf"
+
+[texts.token]
+title = "Een Hugging Face-token voor {{model}}"
+say = "Klonen met {{model}} vraagt een Hugging Face-token. Accepteer de voorwaarden van het model op de pagina, maak een token van het type Read aan en plak het in Instellingen, Hugging Face."
+step_terms = "1. Accepteer de voorwaarden van het model op de Hugging Face-pagina."
+step_create = "2. Maak in uw Hugging Face-account een toegangstoken van het type Read aan (Settings, Access Tokens)."
+step_paste = "3. Plak het in de Instellingen van Clone Studio, sectie Hugging Face, of gebruik het token dat de Hugging Face-CLI op deze computer heeft opgeslagen."
+never_here = "Typ het token alleen in de instellingen: nooit hier en nooit hardop."
+open_page = "De modelpagina openen"
+open_settings = "De instellingen openen"
+done = "Klaar, opnieuw controleren"
+still_missing = "Er is nog geen token opgeslagen: plak het in Instellingen, Hugging Face."
+
+[texts.model_install]
+title = "{{model}} wordt geïnstalleerd"
+say = "Bevestig de installatie op de kaart. Ik ga verder zodra het is geïnstalleerd."
+label = "Wachten op de installatie…"
+not_done = "{{model}} is niet geïnstalleerd: er is niets veranderd."
+
+[texts.page_wait]
+title = "De pagina"
+say = "Een ogenblik, de pagina wordt geladen."
+loading = "De pagina wordt geladen…"
+sign_in = "Meld u aan op de pagina (bijvoorbeeld met de QR-code): ik ga verder zodra dat gedaan is."

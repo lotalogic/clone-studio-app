@@ -1,0 +1,47 @@
+# Projecten (`cs_server::projects`, de workflow `new_project`).
+
+[texts]
+title = "Project"
+ask_name = "Hoe moet dit project heten? Zeg het of typ het."
+name_field = "Projectnaam"
+ask_goal = "Wat moet dit project doen? Zeg het of typ het."
+goal_field = "Het doel"
+ask_brain = "Welk model wil je voor dit project gebruiken? Het model van je assistent blijft ongewijzigd."
+voice_hint = "Zeg: ‘start een project’ of ‘hervat het project …’"
+in_use = "in gebruik"
+ready = "klaar"
+quota_left = "{{pct}}% quotum over"
+quota_low_warning = "Weinig resterend quotum voor {{provider}} ({{pct}}% over). Overweeg om van aanbieder te wisselen."
+quota_low_generic = "Het resterende quotum voor {{provider}} is laag. Overweeg om van aanbieder te wisselen."
+quota_window_five_hour = "5 u"
+quota_window_weekly = "week"
+no_worker = "Deze aanbieder heeft geen geschikte programmeeragent voor projecten."
+created = "Project ‘{{title}}’ gemaakt met {{brain}}."
+resumed = "Terug naar project ‘{{title}}’ met {{brain}}."
+dictate = "Dicteer wat er moet gebeuren."
+developer_on = "Het project gebruikt een aparte sessie. Dicteer de taak voor de programmeeragent."
+choose_repository = "Kies in Projecten de repository om aan dit project te koppelen. Daarna kun je daar een codeertaak starten."
+not_app = "Open Projecten en kies de repository van het project om een codeertaak te starten."
+open_projects = "Projecten openen"
+close = "Sluiten"
+no_brain = "Er is geen intelligentie klaar. Stel er eerst een in bij de assistentinstellingen."
+watch_offer = "Dit project gaat over {{site}}. Een gesprek op {{site}} volgen of in plaats daarvan een intelligentie kiezen?"
+watch_start = "Een gesprek op {{site}} volgen"
+watch_brain = "In plaats daarvan een intelligentie kiezen"
+
+[lexicon]
+new_project = [
+    "start een nieuw project", "begin een nieuw project", "maak een nieuw project",
+    "start een project", "begin een project", "maak een project",
+    "een nieuw project", "nieuw project",
+]
+goal_lead = ["ik wil dat je", "ik zou willen dat je", "het doel is", "zodat je", "om"]
+work_on = [
+    "ik wil werken aan", "ik zou willen werken aan", "laten we werken aan", "werken aan",
+    "hervat het project", "terug naar het project", "hervat het", "hervat",
+]
+name_lead = ["het project", "project", "het", "de", "mijn"]
+name_end = ["project", "alsjeblieft", "werken"]
+app = ["clone studio", "clonestudio", "je code", "je eigen code", "je broncode"]
+watch_yes = ["ja", "volgen", "gesprek volgen", "ga door"]
+watch_brain_choice = ["brein", "intelligentie", "een intelligentie kiezen", "ai", "nee"]

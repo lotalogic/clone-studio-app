@@ -1,0 +1,180 @@
+{
+  "rev": 4,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Depuis un fichier audio · « F » · Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "files",
+        "props": {
+          "canBack": false,
+          "canForward": false,
+          "canUp": true,
+          "crumbs": [
+            {
+              "id": "c1-0",
+              "label": "Dossier personnel"
+            },
+            {
+              "id": "c1-1",
+              "label": "Téléchargements"
+            }
+          ],
+          "entries": [
+            {
+              "id": "e1-0",
+              "kind": "dir",
+              "link": true,
+              "modified": 1763000000,
+              "name": "Ailleurs"
+            },
+            {
+              "id": "e1-1",
+              "kind": "dir",
+              "modified": 1763000000,
+              "name": "Interviews"
+            },
+            {
+              "id": "e1-2",
+              "kind": "dir",
+              "modified": 1763000000,
+              "name": "Verrou"
+            },
+            {
+              "duration": 42.0,
+              "id": "e1-3",
+              "kind": "file",
+              "modified": 1763000000,
+              "name": "annonce.m4a",
+              "size": 1
+            }
+          ],
+          "folder": "d0",
+          "hidden": 1,
+          "multiple": false,
+          "page": 0,
+          "pages": 1,
+          "pick": "audio",
+          "places": [
+            {
+              "id": "p-home",
+              "kind": "home",
+              "label": "Dossier personnel"
+            },
+            {
+              "id": "p-desktop",
+              "kind": "desktop",
+              "label": "Bureau"
+            },
+            {
+              "id": "p-downloads",
+              "kind": "downloads",
+              "label": "Téléchargements"
+            },
+            {
+              "id": "p-music",
+              "kind": "music",
+              "label": "Musique"
+            }
+          ],
+          "showAll": false,
+          "sort": "name",
+          "total": 4
+        },
+        "trusted": true,
+        "type": "files"
+      },
+      {
+        "id": "act-finder",
+        "props": {
+          "icon": "file",
+          "label": "Parcourir avec le Finder",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "formats",
+        "props": {
+          "text": "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF, et le son des vidéos MP4, MOV, MKV et WebM. Le fichier reste où il est ; Clone Studio le lit seulement."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "path",
+              "kind": "text",
+              "label": "Ou collez le chemin du fichier",
+              "placeholder": "/Users/…/message.m4a",
+              "value": ""
+            }
+          ],
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Prenez la voix dans un fichier"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Prenez la voix dans un fichier",
+  "type": "scene"
+}

@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "fr_m"
+language = "fr"
+gender = "male"
+# What is said in the recording.
+text = "De sécurité paramètre. Je suis d'accord pour que ma voix soit utilisée pour le clonage vocal. Il y avait un électeur inscrit dans d'autres parties. L'avantage est spécifié en fonction du paramètre de sécurité."
+
+[audio]
+file = "voice.wav"
+sha256 = "fc76ba5e8d2bfd8f265a17d46fcb7b6f66a2c8593f3c554bbaf200b48134e71a"
+
+[source]
+dataset = "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations"
+speaker = "voice-donations/2181.wav"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/2181.wav"
+licence = "CC0-1.0"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+sha256 = "fc76ba5e8d2bfd8f265a17d46fcb7b6f66a2c8593f3c554bbaf200b48134e71a"
+changes = "none"
+textSource = "speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-04), one word corrected by hand (\"clonage\"); the recording starts in the middle of a sentence; not checked by ear"

@@ -1,0 +1,46 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "تركيب الكلام"
+section_speech_to_text = "التعرّف على الكلام"
+section_language = "الذكاء"
+section_cleaner = "تنظيف الصوت"
+section_voice_detector = "اكتشاف الصوت"
+count_installed.zero = "{{n}} مثبّت"
+count_installed.one = "مثبّت واحد"
+count_installed.two = "مثبّتان"
+count_installed.few = "{{n}} مثبّتة"
+count_installed.many = "{{n}} مثبّتًا"
+count_installed.other = "{{n}} مثبّت"
+count_available.zero = "{{n}} للتثبيت"
+count_available.one = "واحد للتثبيت"
+count_available.two = "اثنان للتثبيت"
+count_available.few = "{{n}} للتثبيت"
+count_available.many = "{{n}} للتثبيت"
+count_available.other = "{{n}} للتثبيت"
+count_ready.zero = "{{n}} نموذج ذكاء"
+count_ready.one = "نموذج ذكاء واحد"
+count_ready.two = "نموذجا ذكاء"
+count_ready.few = "{{n}} نماذج ذكاء"
+count_ready.many = "{{n}} نموذج ذكاء"
+count_ready.other = "{{n}} نموذج ذكاء"
+brains_title = "نماذج ذكاء المساعد"
+local_installed = "النماذج المحلية المثبّتة"
+nothing_installed_local = "لا يوجد نموذج محلي مثبّت."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "الإصدار: {{family}}"
+variant_installed = "مثبّت"
+
+[lexicon]
+show = ["اعرض", "أرني", "اعرض فقط", "أرني فقط", "اعرض لي فقط"]
+language = ["llm", "llms", "النماذج اللغوية", "نماذج اللغة"]
+brain = ["دماغ", "الدماغ", "الأدمغة", "ذكاء", "الذكاء", "نماذج الذكاء", "نموذج الذكاء"]

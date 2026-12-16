@@ -1,0 +1,105 @@
+{
+  "rev": 3,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Depuis un lien vidéo ou audio · « V » · Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "why",
+        "props": {
+          "text": "Dix secondes d’une seule personne qui parle clairement, sans musique ni autres voix, suffisent au clone ; au-delà, c’est coupé."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "url",
+              "kind": "text",
+              "label": "Lien vidéo ou audio",
+              "pasteLabel": "Coller",
+              "placeholder": "https://…",
+              "value": ""
+            },
+            {
+              "id": "start",
+              "kind": "text",
+              "label": "Début",
+              "placeholder": "1:05",
+              "value": ""
+            },
+            {
+              "id": "end",
+              "kind": "text",
+              "label": "Fin",
+              "placeholder": "1:15",
+              "value": ""
+            }
+          ],
+          "submitLabel": "Utiliser cette sélection"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Prenez la voix dans une vidéo"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Prenez la voix dans une vidéo",
+  "type": "scene"
+}

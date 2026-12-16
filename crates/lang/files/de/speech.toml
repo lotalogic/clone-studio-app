@@ -1,0 +1,7 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+credits = ["untertitel im auftrag des zdf", "untertitel von", "untertitelung", "danke fürs zuschauen", "vielen dank fürs zuschauen"]
+credit_marks = []
+weak = ["danke", "vielen dank", "tschüss"]
+fillers = ["äh", "ähm", "öhm", "hm", "hmm", "mhm"]

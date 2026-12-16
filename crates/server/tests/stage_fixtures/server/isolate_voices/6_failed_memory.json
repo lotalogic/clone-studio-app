@@ -1,0 +1,87 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "iso-failed-why",
+        "props": {
+          "text": "Pas assez de mémoire libre pour séparer les voix : il faut environ 3,8 Go et 2,3 Go sont libres. Fermez d’autres applications, puis réessayez.",
+          "tone": "warning"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "id": "retry",
+              "label": "Réessayer"
+            },
+            {
+              "id": "anyway",
+              "label": "Essayer quand même…"
+            },
+            {
+              "id": "excerpt",
+              "label": "Choisir plutôt un extrait (début et fin)"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "L’isolation n’a pas fonctionné"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

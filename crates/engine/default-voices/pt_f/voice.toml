@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-pt-f"
+name = "Voz feminina (português)"
+language = "pt"
+gender = "female"
+candidate = "pt_f_cml_11247"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "93785c7e31bc3d6f86e4e578a413408d77b605655240a843631bf917f33b0277"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 12.547
+fmaxHz = 12000.0
+loudnessLufs = -24.74
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS portuguese reader 11247"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 384; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 11247. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "b5a86ec5b503daa70426b30d83faf7e08aeb7f3dfe43a56d3d322540d2aa9b0a"

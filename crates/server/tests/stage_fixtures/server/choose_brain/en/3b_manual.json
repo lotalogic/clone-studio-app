@@ -1,0 +1,274 @@
+{
+  "rev": 7,
+  "root": {
+    "children": [
+      {
+        "id": "manual-intro",
+        "props": {
+          "text": "Run one of these commands in a terminal (the first is the recommended method):"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-os-0",
+        "props": {
+          "level": 3,
+          "text": "macOS (this computer)"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "manual-0-0-method",
+        "props": {
+          "size": "sm",
+          "text": "Official install script",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-0-0",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-0-1-method",
+        "props": {
+          "size": "sm",
+          "text": "Homebrew",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-0-1",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "brew install --cask codex"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-0-2-method",
+        "props": {
+          "size": "sm",
+          "text": "npm",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-0-2",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "npm install -g @openai/codex"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-os-1",
+        "props": {
+          "level": 3,
+          "text": "Linux"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "manual-1-0-method",
+        "props": {
+          "size": "sm",
+          "text": "Official install script",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-1-0",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-1-1-method",
+        "props": {
+          "size": "sm",
+          "text": "npm",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-1-1",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "npm install -g @openai/codex"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-os-2",
+        "props": {
+          "level": 3,
+          "text": "Windows"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "manual-2-0-method",
+        "props": {
+          "size": "sm",
+          "text": "Official install script",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-2-0",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "irm https://chatgpt.com/codex/install.ps1 | iex"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-2-1-method",
+        "props": {
+          "size": "sm",
+          "text": "npm",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-2-1",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "npm install -g @openai/codex"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-sign-in-label",
+        "props": {
+          "text": "Then sign in to your account:"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-sign-in",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "codex login"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "manual-docs",
+        "props": {
+          "text": "Install page: https://github.com/openai/codex#installation",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "id": "check",
+              "label": "Done, check"
+            },
+            {
+              "id": "open-terminal",
+              "label": "Open a terminal"
+            },
+            {
+              "id": "open-docs",
+              "label": "Open the install page"
+            },
+            {
+              "id": "install",
+              "label": "Let Clone Studio install it"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Install Codex yourself"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Install Codex yourself",
+  "type": "scene"
+}

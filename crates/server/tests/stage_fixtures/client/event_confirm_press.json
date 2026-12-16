@@ -1,0 +1,7 @@
+{
+  "id": "answer",
+  "name": "press",
+  "rev": 9,
+  "type": "event",
+  "value": "confirm"
+}

@@ -1,0 +1,76 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "vm-unknown-text",
+        "props": {
+          "text": "Le message a probablement été envoyé : vérifiez dans la discussion.",
+          "tone": "warning"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "check",
+              "id": "done",
+              "label": "Terminer"
+            },
+            {
+              "icon": "warning",
+              "id": "again",
+              "label": "Renvoyer quand même"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Message vocal"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

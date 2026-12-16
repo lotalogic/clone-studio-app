@@ -1,0 +1,106 @@
+{
+  "rev": 10,
+  "root": {
+    "children": [
+      {
+        "id": "hear",
+        "props": {
+          "clip": "reference",
+          "label": "Écouter"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "facts",
+        "props": {
+          "text": "Durée gardée pour la voix : 9.2 s."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "trimmed",
+        "props": {
+          "text": "Les silences du début et de la fin ont été supprimés."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "check",
+              "id": "continue",
+              "label": "Continuer"
+            },
+            {
+              "icon": "sparkle",
+              "id": "clean",
+              "label": "Nettoyer le bruit de fond"
+            },
+            {
+              "icon": "mic",
+              "id": "again",
+              "label": "Recommencer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Écoutez la prise"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Écoutez la prise",
+  "type": "scene"
+}

@@ -1,0 +1,11 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+continue = "继续"
+one_moment = "请稍等…"
+cancelled = "已取消。"
+under_way = "正在进行。完成后我会告诉您。"
+ends_by_itself = "此操作无法中断，它会自行结束。"
+# For the model: its prompt is English in every language.
+context = "A workflow is running: {{name}} (id {{id}}). Step shown: {{step}}. Values: {{values}}. The app says the shown step's question aloud itself: do not repeat it, ask nothing else about the workflow, and write nothing but one very short sentence if the user asked you something else. If the user gives values (mode, name, language, model…), in any order and whatever step is shown, call workflow_answer with values (no step id needed); to answer the step shown, answer. Never start the workflow again (workflow_start finds it if it runs) and cancel it only if the user asks. Never perform what the steps do with other tools."
+context_files = "This step shows the user's folders and files; their names are not given to you, and the app understands spoken names itself. If the user talks about a file or folder, only tell them you did not understand and that they can say the name as shown, or click it."

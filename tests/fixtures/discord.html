@@ -1,0 +1,43 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Messaging fixture</title>
+<!-- Synthetic accessible structure, not a capture of an authenticated page. -->
+<style>
+body { margin: 0; font: 16px sans-serif; display: flex; height: 700px; }
+nav { width: 260px; padding: 16px; }
+main { flex: 1; padding: 16px; display: flex; flex-direction: column; }
+[role=treeitem], article { display: block; padding: 12px; }
+[role=log] { flex: 1; }
+footer { display: flex; gap: 12px; }
+[contenteditable] { min-height: 36px; border: 1px solid; flex: 1; }
+[role=slider] { display: inline-block; width: 120px; height: 16px; background: #ccc; }
+</style>
+<nav>
+  <input type="search" aria-label="Search">
+  <div role="tree" aria-label="Direct messages and channels">
+    <a role="treeitem" href="#alice-taylor" aria-label="Alice Taylor">Alice Taylor</a>
+    <a role="treeitem" href="#alice-miller" aria-label="Alice Miller">Alice Miller</a>
+    <a role="treeitem" href="#general" aria-label="general">general</a>
+  </div>
+</nav>
+<main>
+  <header><h1>Alice Taylor</h1></header>
+  <div role="log" aria-label="Messages">
+    <article><button aria-label="Play">Play</button><span role="slider" aria-valuetext="0:00 / 0:12"></span><span>0:12</span><button aria-haspopup="menu" aria-label="More">More</button></article>
+    <article><button aria-label="Play">Play</button><span role="slider" aria-valuetext="0:00 / 0:17"></span><span>0:17</span><button aria-haspopup="menu" aria-label="More">More</button></article>
+    <article><button aria-label="Play">Play</button><span role="slider" aria-valuetext="0:00 / 0:08"></span><span>0:08</span><button aria-haspopup="menu" aria-label="More">More</button></article>
+  </div>
+  <footer><div role="textbox" contenteditable="true" aria-label="Message"></div><button id="record" aria-label="Record voice message">Record</button><input type="file" accept="audio/*" hidden></footer>
+</main>
+<script>
+document.querySelectorAll('[role=treeitem]').forEach(row => row.addEventListener('click', event => {
+  event.preventDefault();
+  document.querySelector('h1').textContent = row.getAttribute('aria-label');
+}));
+document.querySelectorAll('[aria-haspopup]').forEach(button => button.addEventListener('click', () => {
+  const menu = document.createElement('div');
+  menu.setAttribute('role', 'menu');
+  menu.innerHTML = '<button role="menuitem">Download</button>';
+  button.after(menu);
+}));
+</script>

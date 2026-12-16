@@ -1,0 +1,17 @@
+# The question the app asks when a request may mean several kinds of
+# thing ("show the list of AIs"): one line per kind, keyed by the
+# capability and its arguments (`which_kind.rs`).
+
+[texts]
+title = "Which ones?"
+say = "Several kinds match. Which ones do you want?"
+close = "Close"
+
+[texts.capability]
+choose_brain = "The assistant's intelligence models (language models)"
+models_list = "All the models"
+models_list_voice = "The voice models"
+models_list_speech_to_text = "The speech recognition models"
+models_list_language = "The local language models"
+models_list_cleaner = "The audio cleaning models"
+models_list_voice_detector = "The voice detection models"

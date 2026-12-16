@@ -1,0 +1,123 @@
+{
+  "rev": 2,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Lire le texte proposé · Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "help": "« Voix 1 », c’est bien ça ?",
+              "id": "text",
+              "kind": "text",
+              "label": "Nom de la voix",
+              "value": "Voix 1"
+            }
+          ],
+          "focus": 1,
+          "submitLabel": "Oui"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "id": "act-correct",
+            "props": {
+              "label": "Non, le corriger",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "confirm-actions",
+        "props": {
+          "direction": "row",
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "id": "act-change-model",
+        "props": {
+          "icon": "model",
+          "label": "Changer de modèle",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "act-change-language",
+        "props": {
+          "icon": "globe",
+          "label": "Changer de langue",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Nommez la voix"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Nommez la voix",
+  "type": "scene"
+}

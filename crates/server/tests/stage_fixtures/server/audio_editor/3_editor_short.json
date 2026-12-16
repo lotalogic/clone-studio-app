@@ -1,0 +1,202 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "wb-file",
+        "props": {
+          "text": "Entretien secret.wav · 10,0 s · PCM"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "wb-len",
+        "props": {
+          "size": "sm",
+          "text": "Longueur : 1,0 s · niveau -13 dB · modifié (original : 10,0 s)",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "wb-short",
+        "props": {
+          "size": "sm",
+          "text": "Trop court pour cloner (1,0 s : il en faut au moins 3).",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "wb-play",
+        "props": {
+          "clip": "edit-0123456789abcdef-3",
+          "durationSecs": 1.0,
+          "label": "Écouter",
+          "state": "idle"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "wb-range-5",
+        "props": {
+          "durationSecs": 1.0,
+          "end": 1.0,
+          "label": "Sélection",
+          "start": 0.0
+        },
+        "trusted": true,
+        "type": "range"
+      },
+      {
+        "children": [
+          {
+            "id": "act-keep",
+            "props": {
+              "icon": "check",
+              "label": "Garder la sélection",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-remove",
+            "props": {
+              "icon": "scissors",
+              "label": "Enlever la sélection",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-normalise",
+            "props": {
+              "icon": "wave",
+              "label": "Normaliser le volume",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-undo",
+            "props": {
+              "icon": "close",
+              "label": "Défaire",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-restore",
+            "props": {
+              "icon": "wave",
+              "label": "Rétablir l’original",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "wb-edit",
+        "props": {
+          "direction": "row",
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "pencil",
+              "id": "transcribe",
+              "label": "Transcrire"
+            },
+            {
+              "icon": "voice",
+              "id": "clone",
+              "label": "Cloner cette voix"
+            },
+            {
+              "icon": "download",
+              "id": "export",
+              "label": "Enregistrer sous…"
+            },
+            {
+              "icon": "file",
+              "id": "other",
+              "label": "Un autre fichier"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Éditeur audio"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

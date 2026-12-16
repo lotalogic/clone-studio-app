@@ -1,0 +1,379 @@
+{
+  "format": "chatterbox.cpp voice file (.cbv), for the voice_file field of chatterbox-server",
+  "madeWith": {
+    "repo": "https://github.com/vricosti/chatterbox.cpp",
+    "tag": "v0.1.0",
+    "commit": "355eadfecde99410418e454d15c53d6bb64ded15",
+    "backend": "cpu",
+    "weights": {
+      "repo": "vricosti/chatterbox-multilingual-gguf",
+      "revision": "39f292db4f3c6295e0cdd41afe14cc227b8baae3",
+      "files": [
+        "chatterbox-t3-mtl-q4_0.gguf",
+        "chatterbox-s3gen-mtl-q4_0.gguf"
+      ]
+    }
+  },
+  "voices": [
+    {
+      "id": "default-de-f",
+      "name": "Weibliche Stimme (Deutsch)",
+      "language": "de",
+      "gender": "female",
+      "file": "default-de-f.cbv",
+      "size": 163467,
+      "sha256": "546dec16b0e11989a9c0de5b09c64a5a82151512d2eaab010933c0f205d04c67",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS german reader 8223",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 33; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8223. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "084872e4fce4c0bcfafcc9eb4241235bc07438b2eb2022add538edab7ff886dc"
+      }
+    },
+    {
+      "id": "default-de-m",
+      "name": "Männliche Stimme (Deutsch)",
+      "language": "de",
+      "gender": "male",
+      "file": "default-de-m.cbv",
+      "size": 163467,
+      "sha256": "6ad36b113a32c55d1277680e7a9e3fe972edc73b705b010d0e6b8b768fa54299",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS german reader 1054",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 398; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 1054. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "5dede29740871bbc82c010cdb552664ce86d310d9f1d54f7173dd1f02844153b"
+      }
+    },
+    {
+      "id": "default-en-f",
+      "name": "Female voice (English)",
+      "language": "en",
+      "gender": "female",
+      "file": "default-en-f.cbv",
+      "size": 163467,
+      "sha256": "6b165c0a89142089efb49d4fb78d7cfa2f5a3e20a435081b2f1a2c4f6749f064",
+      "source": {
+        "dataset": "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations",
+        "speaker": "voice-donations/Blake.wav",
+        "url": "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav",
+        "licence": "CC0 1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy).",
+        "referenceSha256": "e36629db536078cd75cfd619d095515de6659961738b2e34e8b70234b13a2dfb"
+      }
+    },
+    {
+      "id": "default-en-m",
+      "name": "Male voice (English)",
+      "language": "en",
+      "gender": "male",
+      "file": "default-en-m.cbv",
+      "size": 138355,
+      "sha256": "0d44ea912d27e279397d6e1db7e33f1d678d001edfdaf90ce147eb09931964d9",
+      "source": {
+        "dataset": "Voice-Zero (LibriVox selection) via kyutai/tts-voices voice-zero",
+        "speaker": "voice-zero/stuart_bell (LibriVox reader)",
+        "url": "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav",
+        "licence": "CC0 1.0 (public-domain LibriVox recording)",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0).",
+        "referenceSha256": "00c7baeb2fb7a8c1c6198e045b5e853a7ccc04002a51a09b4be3dd7c96994f73"
+      }
+    },
+    {
+      "id": "default-es-f",
+      "name": "Voz femenina (español)",
+      "language": "es",
+      "gender": "female",
+      "file": "default-es-f.cbv",
+      "size": 163467,
+      "sha256": "588ecf2156958c241e4f0ba1d94610114b62f1b61b34a5f5f04f3fa6a01f13e2",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS spanish reader 4747",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 13; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 4747. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "6a4ad1663350d36e0d657dba0711849fc77efc994a9ebe92661d4802386fe245"
+      }
+    },
+    {
+      "id": "default-es-m",
+      "name": "Voz masculina (español)",
+      "language": "es",
+      "gender": "male",
+      "file": "default-es-m.cbv",
+      "size": 163467,
+      "sha256": "150604055a52c4611b30f55e340cbad56a51bc424869dc3e327ebe12e586188c",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS spanish reader 3468",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 151; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 3468. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "35ce02205c6f23aed8b0b59e8e3253351a05ac0514a192ca311a34e370c74a56"
+      }
+    },
+    {
+      "id": "default-fr-f",
+      "name": "Voix féminine (français)",
+      "language": "fr",
+      "gender": "female",
+      "file": "default-fr-f.cbv",
+      "size": 142215,
+      "sha256": "31eeaa81f3010c60e50295763b5c7ec80f03c7e3c0ddf233d2d337d9c1fa85b7",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146), French selection in kyutai/tts-voices cml-tts/fr",
+        "speaker": "CML-TTS french reader 12080",
+        "url": "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/cml-tts/fr/12080_11650_000047-0001.wav",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12080. Changes: voice profile computed for Chatterbox. Clip selected by Kyutai (kyutai/tts-voices).",
+        "referenceSha256": "367011e670894516bf169cbd464546bf007f761b3d23a8b4be9c6c6e858aab69"
+      }
+    },
+    {
+      "id": "default-fr-m",
+      "name": "Voix masculine (français)",
+      "language": "fr",
+      "gender": "male",
+      "file": "default-fr-m.cbv",
+      "size": 163467,
+      "sha256": "cb036f372abe26e97274f3aedbe890c3d9973d06618cc18b3a4a26a2a15ed92a",
+      "source": {
+        "dataset": "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations",
+        "speaker": "voice-donations/2181.wav",
+        "url": "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/2181.wav",
+        "licence": "CC0 1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy).",
+        "referenceSha256": "fc76ba5e8d2bfd8f265a17d46fcb7b6f66a2c8593f3c554bbaf200b48134e71a"
+      }
+    },
+    {
+      "id": "default-it-f",
+      "name": "Voce femminile (italiano)",
+      "language": "it",
+      "gender": "female",
+      "file": "default-it-f.cbv",
+      "size": 163467,
+      "sha256": "a687551549edb224a9600aa561182089a95676b96cc4062fb609d6e9c3a24f85",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS italian reader 7458",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 181; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 7458. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "7baa5c6ee8198d6b20545c26cb90b65973814d9212a2bc43411b6c842f0e7eae"
+      }
+    },
+    {
+      "id": "default-it-m",
+      "name": "Voce maschile (italiano)",
+      "language": "it",
+      "gender": "male",
+      "file": "default-it-m.cbv",
+      "size": 163467,
+      "sha256": "80e5f8a8689f62b7c84124b68162b9e7539dbf709a2076292b5a65ea83ba92a9",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS italian reader 8582",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 62; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8582. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "68b2cef32562cc89394ab2fa60955e5c0e98135cc93315f0f41bf861c5fbced4"
+      }
+    },
+    {
+      "id": "default-ja-f",
+      "name": "女性の声（日本語）",
+      "language": "ja",
+      "gender": "female",
+      "file": "default-ja-f.cbv",
+      "size": 163467,
+      "sha256": "078ec6584aada183e70a6ac0736cbd55c781e479acabb3be85acb10e86a86032",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS ja_jp train clip 10137455817059523569.wav (row id 117, female; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10137455817059523569.wav; metadata in data/ja_jp/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10137455817059523569.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "d924626a9eb8fe484e6ab3c397b4c0c561366beda4ba22aa20f29ef92f97bfd1"
+      }
+    },
+    {
+      "id": "default-ja-m",
+      "name": "男性の声（日本語）",
+      "language": "ja",
+      "gender": "male",
+      "file": "default-ja-m.cbv",
+      "size": 163467,
+      "sha256": "94b59a2620a52872f075fb9cb8e9af796882ab280d0787f339c9c1b043086db9",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS ja_jp train clip 10061082085012994791.wav (row id 263, male; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10061082085012994791.wav; metadata in data/ja_jp/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10061082085012994791.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "83350eb675a057c08d0e0fa894532c77bb12278cb9caf1bf009eac3b533a4b27"
+      }
+    },
+    {
+      "id": "default-ko-f",
+      "name": "여성 음성 (한국어)",
+      "language": "ko",
+      "gender": "female",
+      "file": "default-ko-f.cbv",
+      "size": 163467,
+      "sha256": "7906b14a3ec99d3cad72d9ab8a55376fa0dc1fa51425e52aab9d1d7c48e6dbc7",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS ko_kr train clip 10030969438461356594.wav (row id 1433, female; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10030969438461356594.wav; metadata in data/ko_kr/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10030969438461356594.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "8b4fd3b5f1b8d1e32bafda7fccc27f08a7245ade2bbbb2af783323914c20c211"
+      }
+    },
+    {
+      "id": "default-ko-m",
+      "name": "남성 음성 (한국어)",
+      "language": "ko",
+      "gender": "male",
+      "file": "default-ko-m.cbv",
+      "size": 163467,
+      "sha256": "f4a76f5e5d0032c265d9fbe33007a57eb057fbfc98f82498e34c7739dfc9b5dc",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS ko_kr train clip 10169671885861298393.wav (row id 1311, male; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10169671885861298393.wav; metadata in data/ko_kr/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10169671885861298393.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "d4fce3f1b5c7927d40ce120cb97cdcd37dcd63e51a5326481af7b9654d7660d5"
+      }
+    },
+    {
+      "id": "default-nl-f",
+      "name": "Vrouwelijke stem (Nederlands)",
+      "language": "nl",
+      "gender": "female",
+      "file": "default-nl-f.cbv",
+      "size": 163467,
+      "sha256": "dc3fca79630cc4e2d41c551a20f01559b2884ef2aa49fc8ce53bb659b7123713",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS nl_nl train clip 10001762917384736681.wav (row id 994, female; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz (member 10001762917384736681.wav; metadata in data/nl_nl/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10001762917384736681.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "40ac85da04ec49417e54396e081b8ebed007e35b7674ca38c9e3d13a12cf93ff"
+      }
+    },
+    {
+      "id": "default-nl-m",
+      "name": "Mannelijke stem (Nederlands)",
+      "language": "nl",
+      "gender": "male",
+      "file": "default-nl-m.cbv",
+      "size": 152199,
+      "sha256": "b517a142ff6dfe1f188722cd73778b7458f1f62232aa13ac424ea49190fe5e6f",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS nl_nl train clip 10035466137726558965.wav (row id 478, male; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz (member 10035466137726558965.wav; metadata in data/nl_nl/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10035466137726558965.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "0048f63b2e7591df5aff47097b5741d96ef6333fe89f6637c41a66211a2345c6"
+      }
+    },
+    {
+      "id": "default-pt-f",
+      "name": "Voz feminina (português)",
+      "language": "pt",
+      "gender": "female",
+      "file": "default-pt-f.cbv",
+      "size": 163467,
+      "sha256": "065f3bd4d32482efc1d2382c7d30b7616f52b58dbbbe57488c28a68cc134c704",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS portuguese reader 11247",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 384; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 11247. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "b5a86ec5b503daa70426b30d83faf7e08aeb7f3dfe43a56d3d322540d2aa9b0a"
+      }
+    },
+    {
+      "id": "default-pt-m",
+      "name": "Voz masculina (português)",
+      "language": "pt",
+      "gender": "male",
+      "file": "default-pt-m.cbv",
+      "size": 163467,
+      "sha256": "8e39b355f2621e09abc5ceadf91fe6606c96971b73bdff6309ce6d8760a0ef14",
+      "source": {
+        "dataset": "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts",
+        "speaker": "CML-TTS portuguese reader 12670",
+        "url": "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 301; fetched through datasets-server.huggingface.co rows API)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12670. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "77a7fdebb42c5b5c942bac3a0a42a50d5f3f285073a0aaa558858dd2be1e5398"
+      }
+    },
+    {
+      "id": "default-zh-f",
+      "name": "女声（中文）",
+      "language": "zh",
+      "gender": "female",
+      "file": "default-zh-f.cbv",
+      "size": 163467,
+      "sha256": "c0cdbe7f1b7b0c9ef86f7f92dcdf4928741000cc33a3d33d074c9d472f12a6cc",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS cmn_hans_cn train clip 10118314636464153280.wav (row id 631, female; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10118314636464153280.wav; metadata in data/cmn_hans_cn/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10118314636464153280.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "0257c970eb43b790c8bfab5817bcf9781b7cf7814466d694f01490afc8b66ded"
+      }
+    },
+    {
+      "id": "default-zh-m",
+      "name": "男声（中文）",
+      "language": "zh",
+      "gender": "male",
+      "file": "default-zh-m.cbv",
+      "size": 128047,
+      "sha256": "06992d7022b25fbf8a798078ce83349a11c3ca79a2d4362d3739453b9495232b",
+      "source": {
+        "dataset": "FLEURS (google/fleurs on Hugging Face)",
+        "speaker": "FLEURS cmn_hans_cn train clip 10009480476880474721.wav (row id 23, male; FLEURS gives no speaker ids)",
+        "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10009480476880474721.wav; metadata in data/cmn_hans_cn/train.tsv)",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: voice profile computed for Chatterbox.",
+        "referenceSha256": "445c1afef03f26dd4076cdb5ceaeb39aa1831c3a4afc64c882ab7cced56ea200"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1289 @@
+{
+ "base": {
+  "language": "fr",
+  "capabilities": [
+   {
+    "name": "clone_voice",
+    "summary": "Make a new voice: the user records it, or takes it from a video or audio link (YouTube or another public site), an audio file, a voice message on a messaging site (site, person: the app opens the site and the discussion) or the recording kept with one of their voices to make it again with another model (from_voice, model), then consents on screen; or picks a ready-made synthetic voice (mode designed, no consent needed: nobody's voice is cloned).",
+    "params": [
+     {
+      "key": "name",
+      "type": "voice-name"
+     },
+     {
+      "key": "model",
+      "type": "voice-model"
+     },
+     {
+      "key": "language",
+      "type": "language",
+      "options": [
+       "fr",
+       "en",
+       "de",
+       "es",
+       "it",
+       "pt",
+       "nl"
+      ]
+     },
+     {
+      "key": "mode",
+      "type": "choice",
+      "options": [
+       "script",
+       "free",
+       "video",
+       "file",
+       "designed"
+      ]
+     },
+     {
+      "key": "url",
+      "type": "url"
+     },
+     {
+      "key": "link_use",
+      "type": "link-use",
+      "options": [
+       "isolate",
+       "range"
+      ]
+     },
+     {
+      "key": "start",
+      "type": "text"
+     },
+     {
+      "key": "end",
+      "type": "text"
+     },
+     {
+      "key": "from_page",
+      "type": "flag"
+     },
+     {
+      "key": "person",
+      "type": "person"
+     },
+     {
+      "key": "site",
+      "type": "site"
+     },
+     {
+      "key": "from_voice",
+      "type": "voice"
+     },
+     {
+      "key": "models",
+      "type": "voice-models"
+     },
+     {
+      "key": "consent",
+      "type": "choice",
+      "required": true,
+      "user_only": true
+     },
+     {
+      "key": "keep_original",
+      "type": "flag",
+      "user_only": true
+     }
+    ],
+    "intents": [
+     "clone"
+    ]
+   },
+   {
+    "name": "isolate_voices",
+    "summary": "Isolates the voices of a video or audio link (YouTube or another public site): removes the music and effects, tells the voices apart and numbers them (Voix 1, Voix 2…), each with a player; the user then picks one to clone (handed to clone_voice, which asks for consent on screen).",
+    "params": [
+     {
+      "key": "url",
+      "type": "url",
+      "required": true
+     },
+     {
+      "key": "start",
+      "type": "text"
+     },
+     {
+      "key": "end",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "name": "browse_directory",
+    "summary": "Display a local directory or open it directly in Finder / the OS file manager."
+   },
+   {
+    "name": "audio_workbench",
+    "summary": "Shows a file browser on the stage; an audio or video file the user picks opens in an audio editor (listen, cut the start or the end, keep or remove a range, undo, normalise, reduce noise, transcribe, save as WAV, hand over to clone_voice)."
+   },
+   {
+    "name": "audio_devices",
+    "summary": "Shows the audio inputs and outputs on the stage; the user clicks one to switch to it, or tests the output."
+   },
+   {
+    "name": "choose_brain",
+    "summary": "Show the assistant’s brains by provider for selection by voice or click."
+   },
+   {
+    "name": "owner_voice",
+    "summary": "Records the user's voice print anew (their first name, then about 30 s of sentences to read): only when the user asks to record or redo their voice print, never to turn the voice filter on."
+   },
+   {
+    "name": "forget_owner_voice",
+    "summary": "Deletes the user's voice print after their confirmation on a trusted card: only when the user asks to delete or forget their voice print, never to turn the voice filter off."
+   },
+   {
+    "name": "downloads_list",
+    "summary": "Shows on the stage what the app has already downloaded (videos' audio, isolated voices, files from web pages), with dates and sizes."
+   },
+   {
+    "name": "models_list",
+    "summary": "Shows the user on the stage the models of a family: the installed ones first (the one in use marked), then the ones that can be installed, with their download size and licence, those made for the user's language first, then the general ones, then those that do",
+    "params": [
+     {
+      "key": "family",
+      "type": "choice",
+      "options": [
+       "voice",
+       "speech_to_text",
+       "language",
+       "cleaner",
+       "voice_detector"
+      ]
+     },
+     {
+      "key": "query",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "name": "generated_audio",
+    "summary": "Shows the user's generated audio (the Generate tab's list) on the stage, most recent first, with listen, send, export and delete.",
+    "intents": [
+     "send",
+     "play"
+    ]
+   },
+   {
+    "name": "send_voice_message",
+    "summary": "Sends a voice message spoken with one of the user's voices into the conversation open on the web page shown (a voice note recorded through the page's own record control, as if the user recorded it).",
+    "params": [
+     {
+      "key": "to",
+      "type": "recipient"
+     },
+     {
+      "key": "site",
+      "type": "site"
+     },
+     {
+      "key": "form",
+      "type": "send-form"
+     },
+     {
+      "key": "voice",
+      "type": "voice"
+     },
+     {
+      "key": "text",
+      "type": "text"
+     },
+     {
+      "key": "consent",
+      "type": "choice",
+      "required": true,
+      "user_only": true
+     }
+    ],
+    "intents": [
+     "send"
+    ]
+   },
+   {
+    "name": "open_discussion",
+    "summary": "Opens a messaging site in place of your view, and a discussion there when a person is named: the site opened if it is not shown, the page awaited (loading, the user signing in), then the discussion found by the name as the user said it; the user is asked only when several or none match.",
+    "params": [
+     {
+      "key": "site",
+      "type": "site"
+     },
+     {
+      "key": "person",
+      "type": "person"
+     }
+    ]
+   },
+   {
+    "name": "open_files",
+    "summary": "The file picker: shows the user's folders and files on the stage, where they choose one or several files or folders (names are never given to you), then shows what was chosen with a preview and asks what to do with it; the user's choice hands over to the workflow that does it, with the file already given.",
+    "params": [
+     {
+      "key": "folder",
+      "type": "place"
+     },
+     {
+      "key": "pick",
+      "type": "choice",
+      "options": [
+       "any",
+       "files",
+       "folders"
+      ]
+     },
+     {
+      "key": "multiple",
+      "type": "choice",
+      "options": [
+       "true",
+       "false"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "history",
+    "summary": "Shows the session's history on the stage: the recent actions (most recent first) with their outcome, the places among them shown again on a click."
+   }
+  ],
+  "voices": [
+   {
+    "name": "Alice",
+    "language": "fr",
+    "model": "zonos3-mini"
+   },
+   {
+    "name": "Bob",
+    "language": "fr",
+    "model": "pocket-tts"
+   },
+   {
+    "name": "Carol",
+    "language": "en",
+    "model": "zonos3-mini"
+   },
+   {
+    "name": "Voix féminine (français)",
+    "language": "fr",
+    "model": "zonos3-mini"
+   }
+  ],
+  "voice_models": [
+   {
+    "id": "zonos3-mini",
+    "name": "ZONOS3-Mini",
+    "installed": true,
+    "clones": true
+   },
+   {
+    "id": "pocket-tts",
+    "name": "Pocket TTS",
+    "installed": true,
+    "clones": true
+   },
+   {
+    "id": "kokoro",
+    "name": "Kokoro",
+    "installed": true,
+    "clones": false
+   },
+   {
+    "id": "omnivoice",
+    "name": "OmniVoice",
+    "clones": true
+   },
+   {
+    "id": "chatterbox-mtl",
+    "name": "Chatterbox Multilingual",
+    "clones": true
+   },
+   {
+    "id": "qwen3-tts-audiocpp",
+    "name": "Qwen3-TTS 0.6B (audio.cpp)",
+    "clones": true
+   }
+  ],
+  "stt_models": [
+   {
+    "id": "qwen3-asr-0.6b-q8_0",
+    "name": "Qwen3-ASR 0.6B Q8_0",
+    "installed": true
+   },
+   {
+    "id": "voxtral-mini-3b-2507-q4_k_m",
+    "name": "Voxtral Mini 3B 2507 Q4_K_M",
+    "installed": true
+   },
+   {
+    "id": "whisper-base",
+    "name": "Whisper base"
+   },
+   {
+    "id": "whisper-small-q5_1",
+    "name": "Whisper small q5_1"
+   },
+   {
+    "id": "whisper-small",
+    "name": "Whisper small"
+   },
+   {
+    "id": "whisper-medium-q5_0",
+    "name": "Whisper medium q5_0"
+   },
+   {
+    "id": "whisper-medium",
+    "name": "Whisper medium"
+   },
+   {
+    "id": "whisper-large-v3-turbo-q5_0",
+    "name": "Whisper large-v3-turbo q5_0",
+    "installed": true
+   },
+   {
+    "id": "whisper-large-v3-turbo-q8_0",
+    "name": "Whisper large-v3-turbo q8_0"
+   },
+   {
+    "id": "whisper-large-v3-turbo",
+    "name": "Whisper large-v3-turbo"
+   },
+   {
+    "id": "whisper-large-v3-q5_0",
+    "name": "Whisper large-v3 q5_0"
+   },
+   {
+    "id": "whisper-large-v3",
+    "name": "Whisper large-v3"
+   },
+   {
+    "id": "whisper-large-v3-french-distil-dec2-v0.2-q5_0",
+    "name": "Whisper large-v3 French distil-dec2 v0.2 q5_0"
+   },
+   {
+    "id": "whisper-large-v3-french-distil-dec4-q5_0",
+    "name": "Whisper large-v3 French distil-dec4 q5_0"
+   },
+   {
+    "id": "whisper-large-v3-french-distil-dec16-q5_0",
+    "name": "Whisper large-v3 French distil-dec16 q5_0"
+   },
+   {
+    "id": "whisper-large-v3-french-q5_0",
+    "name": "Whisper large-v3 French q5_0"
+   },
+   {
+    "id": "parakeet-tdt-0.6b-v3-q8_0",
+    "name": "Parakeet TDT 0.6B v3 Q8_0"
+   },
+   {
+    "id": "parakeet-ultra-q8_0",
+    "name": "Parakeet Ultra Q8_0"
+   }
+  ],
+  "sites": [
+   {
+    "id": "whatsapp",
+    "name": "WhatsApp"
+   }
+  ],
+  "flags": {}
+ },
+ "contexts": {
+  "idle": {},
+  "idle_en": {
+   "language": "en"
+  },
+  "idle_de": {
+   "language": "de"
+  },
+  "idle_es": {
+   "language": "es"
+  },
+  "whatsapp_chat": {
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   }
+  },
+  "whatsapp_chat_selection": {
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true,
+    "selection": {
+     "audio": 1
+    }
+   }
+  },
+  "whatsapp_no_chat": {
+   "flags": {
+    "page_site": "whatsapp"
+   }
+  },
+  "whatsapp_chat_en": {
+   "language": "en",
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   }
+  },
+  "selection_audio": {
+   "flags": {
+    "selection": {
+     "audio": 1
+    }
+   }
+  },
+  "playing": {
+   "flags": {
+    "playback": "playing"
+   }
+  },
+  "models_stt": {
+   "step": {
+    "workflow": "models_list",
+    "id": "models-list",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "close",
+      "label": "Fermer"
+     }
+    ],
+    "actions": [
+     {
+      "id": "use-1",
+      "kind": "item",
+      "label": "Utiliser Whisper large-v3-turbo q5_0",
+      "item": "Whisper large-v3-turbo q5_0"
+     },
+     {
+      "id": "use-2",
+      "kind": "item",
+      "label": "Utiliser Voxtral Mini 3B 2507 Q4_K_M",
+      "item": "Voxtral Mini 3B 2507 Q4_K_M"
+     },
+     {
+      "id": "install-0",
+      "kind": "item",
+      "label": "Installer Whisper base",
+      "item": "Whisper base"
+     },
+     {
+      "id": "install-1",
+      "kind": "item",
+      "label": "Installer Whisper small",
+      "item": "Whisper small"
+     },
+     {
+      "id": "install-2",
+      "kind": "item",
+      "label": "Installer Whisper medium q5_0",
+      "item": "Whisper medium q5_0"
+     },
+     {
+      "id": "install-3",
+      "kind": "item",
+      "label": "Installer Whisper large-v3 q5_0",
+      "item": "Whisper large-v3 q5_0"
+     },
+     {
+      "id": "install-4",
+      "kind": "item",
+      "label": "Installer Whisper large-v3 French q5_0",
+      "item": "Whisper large-v3 French q5_0"
+     },
+     {
+      "id": "install-5",
+      "kind": "item",
+      "label": "Installer Parakeet TDT 0.6B v3 Q8_0",
+      "item": "Parakeet TDT 0.6B v3 Q8_0"
+     },
+     {
+      "id": "install-6",
+      "kind": "item",
+      "label": "Installer Parakeet Ultra Q8_0",
+      "item": "Parakeet Ultra Q8_0"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "models_stt_en": {
+   "language": "en",
+   "step": {
+    "workflow": "models_list",
+    "id": "models-list",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "close",
+      "label": "Fermer"
+     }
+    ],
+    "actions": [
+     {
+      "id": "use-1",
+      "kind": "item",
+      "label": "Utiliser Whisper large-v3-turbo q5_0",
+      "item": "Whisper large-v3-turbo q5_0"
+     },
+     {
+      "id": "use-2",
+      "kind": "item",
+      "label": "Utiliser Voxtral Mini 3B 2507 Q4_K_M",
+      "item": "Voxtral Mini 3B 2507 Q4_K_M"
+     },
+     {
+      "id": "install-0",
+      "kind": "item",
+      "label": "Installer Whisper base",
+      "item": "Whisper base"
+     },
+     {
+      "id": "install-1",
+      "kind": "item",
+      "label": "Installer Whisper small",
+      "item": "Whisper small"
+     },
+     {
+      "id": "install-2",
+      "kind": "item",
+      "label": "Installer Whisper medium q5_0",
+      "item": "Whisper medium q5_0"
+     },
+     {
+      "id": "install-3",
+      "kind": "item",
+      "label": "Installer Whisper large-v3 q5_0",
+      "item": "Whisper large-v3 q5_0"
+     },
+     {
+      "id": "install-4",
+      "kind": "item",
+      "label": "Installer Whisper large-v3 French q5_0",
+      "item": "Whisper large-v3 French q5_0"
+     },
+     {
+      "id": "install-5",
+      "kind": "item",
+      "label": "Installer Parakeet TDT 0.6B v3 Q8_0",
+      "item": "Parakeet TDT 0.6B v3 Q8_0"
+     },
+     {
+      "id": "install-6",
+      "kind": "item",
+      "label": "Installer Parakeet Ultra Q8_0",
+      "item": "Parakeet Ultra Q8_0"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "models_voice": {
+   "step": {
+    "workflow": "models_list",
+    "id": "models-list",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "close",
+      "label": "Fermer"
+     }
+    ],
+    "actions": [
+     {
+      "id": "use-0",
+      "kind": "item",
+      "label": "Utiliser ZONOS3-Mini",
+      "item": "ZONOS3-Mini"
+     },
+     {
+      "id": "use-1",
+      "kind": "item",
+      "label": "Utiliser Pocket TTS",
+      "item": "Pocket TTS"
+     },
+     {
+      "id": "use-2",
+      "kind": "item",
+      "label": "Utiliser Kokoro",
+      "item": "Kokoro"
+     },
+     {
+      "id": "install-0",
+      "kind": "item",
+      "label": "Installer OmniVoice",
+      "item": "OmniVoice"
+     },
+     {
+      "id": "install-1",
+      "kind": "item",
+      "label": "Installer Chatterbox Multilingual",
+      "item": "Chatterbox Multilingual"
+     },
+     {
+      "id": "install-2",
+      "kind": "item",
+      "label": "Installer Qwen3-TTS 0.6B (audio.cpp)",
+      "item": "Qwen3-TTS 0.6B (audio.cpp)"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_model": {
+   "step": {
+    "workflow": "clone_voice",
+    "id": "model",
+    "kind": "choice",
+    "asks": "model",
+    "options": [
+     {
+      "id": "zonos3-mini",
+      "label": "ZONOS3-Mini"
+     },
+     {
+      "id": "pocket-tts",
+      "label": "Pocket TTS"
+     }
+    ],
+    "actions": [
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_mode": {
+   "step": {
+    "workflow": "clone_voice",
+    "id": "mode",
+    "kind": "choice",
+    "asks": "mode",
+    "options": [
+     {
+      "id": "script",
+      "label": "Lire le texte proposé"
+     },
+     {
+      "id": "free",
+      "label": "Parler librement"
+     },
+     {
+      "id": "video",
+      "label": "Depuis une vidéo YouTube"
+     },
+     {
+      "id": "file",
+      "label": "Depuis un fichier audio"
+     },
+     {
+      "id": "designed",
+      "label": "Choisir une voix toute prête"
+     }
+    ],
+    "actions": [
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_details": {
+   "step": {
+    "workflow": "clone_voice",
+    "id": "details",
+    "kind": "form",
+    "asks": "name",
+    "takes": [
+     {
+      "key": "name",
+      "type": "voice-name"
+     },
+     {
+      "key": "language",
+      "type": "language",
+      "options": [
+       "fr",
+       "en",
+       "de",
+       "es",
+       "it",
+       "pt",
+       "nl"
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "id": "submit",
+      "kind": "submit"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_details_en": {
+   "language": "en",
+   "step": {
+    "workflow": "clone_voice",
+    "id": "details",
+    "kind": "form",
+    "asks": "name",
+    "takes": [
+     {
+      "key": "name",
+      "type": "voice-name"
+     },
+     {
+      "key": "language",
+      "type": "language",
+      "options": [
+       "fr",
+       "en",
+       "de",
+       "es",
+       "it",
+       "pt",
+       "nl"
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "id": "submit",
+      "kind": "submit"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "vm_who": {
+   "step": {
+    "workflow": "send_voice_message",
+    "id": "vm-who",
+    "kind": "text",
+    "asks": "to",
+    "actions": [
+     {
+      "id": "continue",
+      "kind": "continue"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   },
+   "flags": {
+    "page_site": "whatsapp"
+   }
+  },
+  "vm_voice": {
+   "step": {
+    "workflow": "send_voice_message",
+    "id": "vm-voice",
+    "kind": "choice",
+    "asks": "voice",
+    "options": [
+     {
+      "id": "v-alice",
+      "label": "Alice"
+     },
+     {
+      "id": "v-bob",
+      "label": "Bob"
+     },
+     {
+      "id": "own",
+      "label": "Ma propre voix (enregistrée)"
+     }
+    ],
+    "actions": [
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   },
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   }
+  },
+  "vm_text": {
+   "step": {
+    "workflow": "send_voice_message",
+    "id": "vm-text",
+    "kind": "text",
+    "asks": "text",
+    "actions": [
+     {
+      "id": "continue",
+      "kind": "continue"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   },
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   }
+  },
+  "vm_confirm": {
+   "step": {
+    "workflow": "send_voice_message",
+    "id": "vm-confirm",
+    "kind": "confirm",
+    "user_only": true,
+    "actions": [
+     {
+      "id": "confirm",
+      "kind": "confirm"
+     }
+    ]
+   },
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   }
+  },
+  "iso_result": {
+   "step": {
+    "workflow": "isolate_voices",
+    "id": "iso-result",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "voice-1",
+      "label": "Voix 1"
+     },
+     {
+      "id": "voice-2",
+      "label": "Voix 2"
+     }
+    ],
+    "actions": [
+     {
+      "id": "listen-1",
+      "kind": "button"
+     },
+     {
+      "id": "listen-2",
+      "kind": "button"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_details_de": {
+   "language": "de",
+   "step": {
+    "workflow": "clone_voice",
+    "id": "details",
+    "kind": "form",
+    "asks": "name",
+    "takes": [
+     {
+      "key": "name",
+      "type": "voice-name"
+     },
+     {
+      "key": "language",
+      "type": "language",
+      "options": [
+       "fr",
+       "en",
+       "de",
+       "es",
+       "it",
+       "pt",
+       "nl"
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "id": "submit",
+      "kind": "submit"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_details_es": {
+   "language": "es",
+   "step": {
+    "workflow": "clone_voice",
+    "id": "details",
+    "kind": "form",
+    "asks": "name",
+    "takes": [
+     {
+      "key": "name",
+      "type": "voice-name"
+     },
+     {
+      "key": "language",
+      "type": "language",
+      "options": [
+       "fr",
+       "en",
+       "de",
+       "es",
+       "it",
+       "pt",
+       "nl"
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "id": "submit",
+      "kind": "submit"
+     },
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "other_page": {
+   "flags": {
+    "page_site": "other"
+   }
+  },
+  "other_page_en": {
+   "language": "en",
+   "flags": {
+    "page_site": "other"
+   }
+  },
+  "clone_video_way": {
+   "step": {
+    "workflow": "clone_voice",
+    "id": "video-way",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "isolate",
+      "label": "Isoler les voix et en choisir une"
+     },
+     {
+      "id": "range",
+      "label": "Choisir un extrait (début et fin)"
+     }
+    ],
+    "actions": [
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "clone_video_way_en": {
+   "language": "en",
+   "step": {
+    "workflow": "clone_voice",
+    "id": "video-way",
+    "kind": "choice",
+    "options": [
+     {
+      "id": "isolate",
+      "label": "Isolate the voices and choose one"
+     },
+     {
+      "id": "range",
+      "label": "Choose an excerpt (start and end)"
+     }
+    ],
+    "actions": [
+     {
+      "id": "back",
+      "kind": "back"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "iso_result_edit": {
+   "step": {
+    "workflow": "isolate_voices",
+    "id": "iso-result",
+    "kind": "choice",
+    "asks": "edit",
+    "takes": [
+     {
+      "key": "edit",
+      "type": "choice",
+      "options": [
+       "trim_start",
+       "trim_end",
+       "keep",
+       "remove",
+       "undo",
+       "restore"
+      ]
+     },
+     {
+      "key": "seconds",
+      "type": "seconds"
+     },
+     {
+      "key": "from",
+      "type": "seconds"
+     },
+     {
+      "key": "to",
+      "type": "seconds"
+     },
+     {
+      "key": "voice_number",
+      "type": "index"
+     }
+    ],
+    "options": [
+     {
+      "id": "clone-1",
+      "label": "Cloner la voix 1"
+     },
+     {
+      "id": "clone-2",
+      "label": "Cloner la voix 2"
+     },
+     {
+      "id": "again",
+      "label": "Un autre passage"
+     },
+     {
+      "id": "done",
+      "label": "Terminer"
+     }
+    ],
+    "actions": [
+     {
+      "id": "act-edit-1",
+      "kind": "button"
+     },
+     {
+      "id": "act-edit-2",
+      "kind": "button"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   }
+  },
+  "iso_result_edit_en": {
+   "step": {
+    "workflow": "isolate_voices",
+    "id": "iso-result",
+    "kind": "choice",
+    "asks": "edit",
+    "takes": [
+     {
+      "key": "edit",
+      "type": "choice",
+      "options": [
+       "trim_start",
+       "trim_end",
+       "keep",
+       "remove",
+       "undo",
+       "restore"
+      ]
+     },
+     {
+      "key": "seconds",
+      "type": "seconds"
+     },
+     {
+      "key": "from",
+      "type": "seconds"
+     },
+     {
+      "key": "to",
+      "type": "seconds"
+     },
+     {
+      "key": "voice_number",
+      "type": "index"
+     }
+    ],
+    "options": [
+     {
+      "id": "clone-1",
+      "label": "Clone voice 1"
+     },
+     {
+      "id": "clone-2",
+      "label": "Clone voice 2"
+     },
+     {
+      "id": "again",
+      "label": "Another part"
+     },
+     {
+      "id": "done",
+      "label": "Done"
+     }
+    ],
+    "actions": [
+     {
+      "id": "act-edit-1",
+      "kind": "button"
+     },
+     {
+      "id": "act-edit-2",
+      "kind": "button"
+     },
+     {
+      "id": "cancel",
+      "kind": "cancel"
+     }
+    ]
+   },
+   "language": "en"
+  },
+  "whatsapp_chat_two_alices": {
+   "flags": {
+    "page_site": "whatsapp",
+    "discussion_open": true
+   },
+   "voices": [
+    {
+     "name": "Alice",
+     "language": "fr",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Bob",
+     "language": "fr",
+     "model": "pocket-tts"
+    },
+    {
+     "name": "Carol",
+     "language": "en",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Voix féminine (français)",
+     "language": "fr",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Alice",
+     "language": "fr",
+     "model": "omnivoice"
+    }
+   ]
+  },
+  "idle_two_alices": {
+   "voices": [
+    {
+     "name": "Alice",
+     "language": "fr",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Bob",
+     "language": "fr",
+     "model": "pocket-tts"
+    },
+    {
+     "name": "Carol",
+     "language": "en",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Voix féminine (français)",
+     "language": "fr",
+     "model": "zonos3-mini"
+    },
+    {
+     "name": "Alice",
+     "language": "fr",
+     "model": "omnivoice"
+    }
+   ]
+  }
+ }
+}

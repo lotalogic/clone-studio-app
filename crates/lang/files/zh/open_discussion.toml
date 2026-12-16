@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "打开对话"
+who = "要打开哪个对话？"
+opened = "已打开与{{name}}的对话。"
+site_open = "已打开{{site}}。"
+no_site = "要打开哪个网站？"
+
+[patterns]
+open = ["{_} 在 {site} 打开频道 {person}","{_} 在 {site} 打开与 {person} 的对话"]
+site = ["{_} 打开 {site}"]

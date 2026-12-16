@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["استنسخ", "نسخ الصوت"]
+send = ["أرسل", "ارسل", "ابعث"]
+play = ["شغل", "اسمع"]
+edit = ["قص", "عدل"]
+transcribe = ["فرغ", "انسخ النص"]
+install = ["ثبت"]

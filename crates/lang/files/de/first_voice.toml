@@ -1,0 +1,6 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "Das sind fertige Stimmen (Kokoro). Es gibt nur eine französische Stimme; weitere entstehen durch das Klonen einer Stimme (ZONOS3-Mini oder OmniVoice) oder aus der Galerie fertiger Stimmen von OmniVoice."
+zonos_note = "Das sind die Standardstimmen von ZONOS3-Mini: eine weibliche und eine männliche Stimme pro Sprache. Weitere entstehen durch das Klonen einer Stimme."
+presets_note = "Das sind die fertigen Stimmen von {{model}} für Ihre Sprache. Sie können damit auch eine Stimme klonen."

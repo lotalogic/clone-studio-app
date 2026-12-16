@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-it-m"
+name = "Voce maschile (italiano)"
+language = "it"
+gender = "male"
+candidate = "it_m_cml_8582"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "78b4e183cb64d0267e519490bc5dc1b957129b0b589742d9222bd3535682ec3b"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 14.819
+fmaxHz = 8467.0
+loudnessLufs = -23.66
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS italian reader 8582"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 62; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8582. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "68b2cef32562cc89394ab2fa60955e5c0e98135cc93315f0f41bf861c5fbced4"

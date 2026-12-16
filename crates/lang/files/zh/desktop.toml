@@ -1,0 +1,10 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+previous = "上一个"
+next = "下一个"
+done = "完成"
+windows = "窗口"
+applications = "应用程序"
+empty = "列表是空的。"
+which = "要把哪个应用程序切换到前台？"

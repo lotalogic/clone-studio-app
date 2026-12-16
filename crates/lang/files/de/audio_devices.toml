@@ -1,0 +1,57 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+input = "Eingang"
+output = "Ausgang"
+in_use = "{{kind}}: {{device}}."
+none = "{{kind}}: keiner."
+unplugged = "Das gewählte Gerät ist nicht angeschlossen: Das des Systems wird verwendet."
+[texts.other_inputs]
+one = "{{count}} weiterer Eingang verfügbar."
+other = "{{count}} weitere Eingänge verfügbar."
+[texts.other_outputs]
+one = "{{count}} weiterer Ausgang verfügbar."
+other = "{{count}} weitere Ausgänge verfügbar."
+
+[lexicon]
+filler = [
+    "der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "mein", "meine", "meinen",
+    "dein", "deine", "von", "vom", "auf", "zu", "zum", "zur", "mit", "dieser", "diese", "dieses",
+    "am", "an",
+]
+generic = [
+    "mikro", "mikrofon", "mikrofone", "eingang", "eingänge", "ausgang", "ausgänge", "ausgabe",
+    "lautsprecher", "audio", "gerät", "ton", "eingebaut", "eingebaute", "eingebauten", "intern",
+    "interne",
+]
+default = ["standard", "standardgerät", "system", "voreinstellung"]
+previous = ["vorherige", "vorherigen", "vorheriges", "alte", "alten", "altes", "vorher", "frühere", "früheren"]
+back = ["zurück", "geh"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["mikro", "mikrofon", "eingang"]
+output_words = ["ausgang", "ausgabe", "lautsprecher", "boxen"]
+
+[lexicon.headphones]
+said = ["kopfhörer", "headset", "ohrhörer"]
+names = ["kopfhörer"]
+[lexicon.screen]
+said = ["bildschirm", "monitor", "fernseher", "display"]
+names = ["bildschirm"]
+[lexicon.speakers]
+said = ["boxen"]
+names = ["lautsprecher"]
+
+[texts.workflow]
+title = "Audiogeräte"
+say = "Hier sind die Audiogeräte."
+microphone = "Mikrofon"
+output = "Ausgang"
+in_use = " · in Verwendung"
+system_default = " · Systemstandard"
+test = "Ausgang testen"
+done = "Fertig"
+unknown = "Unbekanntes Gerät."
+choose = "Wählen Sie ein Gerät."
+
+[lexicon.workflow]
+done = ["fertig", "schließen", "schließ"]

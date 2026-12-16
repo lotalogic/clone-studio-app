@@ -1,0 +1,14 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+question = "Vuole che usi una voce di questa lingua, {{voice}}, quando la parlo?"
+use = "Sì, usa {{voice}}"
+keep = "No, tieni {{main}}"
+later = "Più tardi"
+listen = "Ascolta"
+
+[lexicon]
+use = ["sì", "sì grazie", "usala", "sì usala", "va bene"]
+keep = ["no", "tieni la tua voce", "no grazie", "resta con la tua voce"]
+later = ["più tardi", "non ora", "dopo"]
+listen = ["ascolta", "ascoltare", "fammela sentire", "voglio sentirla"]

@@ -1,0 +1,17 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[lexicon]
+show = ["音量", "音量を表示して", "音量はいくつ", "今の音量は"]
+preambles = []
+verbs = []
+objects = ["音量"]
+to = []
+homophones = []
+set_phrases = ["音量を上げて", "音量を下げて", "音量を大きくして", "音量を小さくして"]
+set_to = []
+direct = []
+follow_up = []
+percent = ["パーセント", "%"]
+pronoun = []
+correction = ["違う", "いや"]
+correction_split = ["いや"]

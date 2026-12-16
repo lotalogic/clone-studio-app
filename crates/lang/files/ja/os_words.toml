@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "Finder で開く"
+open_explorer = "エクスプローラーで開く"
+open_file_manager = "ファイルマネージャーで開く"
+browse_finder = "Finder で参照"
+browse_files = "ファイルを参照"

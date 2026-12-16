@@ -1,0 +1,94 @@
+{
+  "rev": 3,
+  "root": {
+    "children": [
+      {
+        "id": "ab-thread",
+        "props": {
+          "format": "markdown",
+          "icon": "chatgpt",
+          "model": "GPT-6",
+          "name": "ChatGPT (OpenAI)",
+          "turns": [
+            {
+              "role": "user",
+              "text": "make me a summary of Dune"
+            },
+            {
+              "role": "assistant",
+              "text": "## Dune\n\n- **Paul** <img src=x onerror=alert(1)>\n\n| a | b |\n|---|---|\n| 1 | 2 |"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "transcript"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Your follow-up question",
+              "value": ""
+            }
+          ],
+          "focus": 1,
+          "submitLabel": "Continue"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Cancel",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "ChatGPT (OpenAI)"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "ChatGPT (OpenAI)",
+  "type": "scene"
+}

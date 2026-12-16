@@ -1,0 +1,25 @@
+# The owner's voice filter, as the app tells about it.
+
+[texts]
+clone_of_owner = "The voice filter is off: the assistant speaks with your own voice. Choose another assistant voice to turn it back on."
+filter_off_done = "Voice filter off. Turn it back on in the settings."
+# A spoken order to turn the filter on or off (the interpreter's
+# `voice_filter_on` / `voice_filter_off` commands).
+filter_on_done = "Voice filter on: I'm using the voice print you already recorded."
+filter_on_already = "The voice filter is already on, with your voice print."
+filter_on_awaiting_model = "Your voice print is kept; the filter turns on once the speaker recognition model is installed."
+filter_on_no_print = "You have no voice print yet: let's record it, and the filter will turn on."
+filter_on_reenrol = "Your voice print was made with another speaker recognition model and its recordings are gone: let's record it again."
+filter_on_failed = "The voice filter could not be changed. Use the settings."
+filter_off_spoken = "Voice filter off: I listen to everyone. Your voice print is kept."
+filter_off_already = "The voice filter is already off."
+filter_off_click = "I'm not sure enough it's you to turn the voice filter off by voice: click “Turn off the voice filter” on screen, or use the settings."
+
+[lexicon]
+# Words of a request about the voice filter: the interpreter's filter
+# commands are carried out only when one of these was said.
+filter_said = [
+    "filter", "filters", "filtering", "voice filter", "my voice", "only me",
+    "only to me", "everyone", "everybody", "anyone", "anybody", "all voices",
+    "other voices",
+]

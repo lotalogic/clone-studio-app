@@ -1,0 +1,85 @@
+# The file browser and the audio editor on the stage (audio_workbench):
+# what they show and say, and the words read in code on them.
+
+[texts]
+unavailable = "The audio editor is not available here."
+files_title = "My files"
+files_say = "Here are your files. Pick an audio or video file to edit."
+close = "Close"
+transcribe = "Transcribe"
+clone = "Clone this voice"
+export = "Save as…"
+other_file = "Another file"
+editor_say = "Here is the file. Tell me what to cut, or listen to it."
+editor_title = "Audio editor"
+# After the file's name, length and codec.
+video_sound_only = " · video (sound only)"
+# {{minutes}}: whole minutes.
+opened_part = "This file is long: the editor opened its first {{minutes}} minutes."
+# {{length}}: "9.4 s"; {{db}}: whole decibels.
+facts = "Length: {{length}} · level {{db}} dB"
+edited = " · edited (original: {{length}})"
+listen = "Listen"
+selection = "Selection"
+keep = "Keep the selection"
+remove = "Remove the selection"
+normalise = "Normalise the volume"
+denoise = "Reduce the noise"
+undo = "Undo"
+restore = "Restore the original"
+# {{language}}: the language's name mid-sentence.
+transcribed_by = "Transcribed by {{model}} ({{language}})"
+saved_as = "Saved: {{name}}"
+# {{length}}: said in words ("nine point four seconds").
+done = "Done: {{length}}."
+here_transcript = "Here is the transcript."
+# The name proposed for the saved file.
+edited_name = "{{stem}} (edited).wav"
+saved = "Saved."
+preparing_clone = "All right, I am preparing the clone."
+# {{length}}: "42 s"; {{max}}: whole seconds.
+too_long_to_clone = "This excerpt lasts {{length}}: cloning a voice takes {{max}} at most. Keep a shorter part, for example “keep from 0 to 15 seconds”."
+no_selection = "Drag the handles to choose the selection, or say for example “keep from 3 to 9 seconds”."
+how_much = "How many seconds? Say for example “remove the last 2 seconds”, or choose the selection."
+no_cleaner = "No audio cleaner is installed (Models, Audio cleaning)."
+undone = "Edit undone: {{length}}."
+restored = "The original is back: {{length}}."
+no_isolation = "Isolating the voices of a file is not possible yet: only those of a video or audio link."
+closed = "Closed."
+choose_action = "Choose an action."
+not_here = "That answer does not fit here."
+
+[lexicon]
+# The whole utterance opens the workbench.
+open = [
+    "show me a file browser", "show a file browser", "show the file browser",
+    "open a file browser", "open the file browser", "show my files", "show me my files",
+    "open my files", "open the audio editor",
+]
+# A short request with one of these verbs and a browser opens it too…
+open_verbs = ["show", "open", "display"]
+# …a browser named whole…
+browser = ["file browser", "file explorer", "my files", "audio editor"]
+# …or with both words, wherever they are ("explorateur … fichiers").
+browser_word = []
+files_word = []
+# Never the workbench: a negation, the system's own file manager, closing.
+open_not = ["not", "don", "dont", "finder", "close"]
+# Said whole on the editor.
+listen = ["listen", "play", "play it", "listen to it"]
+stop = ["stop", "pause", "stop playing"]
+normalise = ["normalize", "normalize it", "normalize the volume", "normalise", "normalise the volume"]
+denoise = [
+    "reduce the noise", "reduce noise", "remove the noise", "remove the background noise",
+    "denoise", "clean the audio",
+]
+save = ["save as", "save it", "export", "export it"]
+# One of these words in a short utterance.
+transcribe = ["transcribe"]
+isolate = ["isolate", "separate"]
+voices = ["voices", "voice"]
+# Aliases of the options.
+clone = ["clone", "clone it", "clone this voice", "clone the voice"]
+other_file = ["another file"]
+close_files = ["close"]
+close_editor = ["close", "close it"]

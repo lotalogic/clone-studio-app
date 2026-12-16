@@ -1,0 +1,168 @@
+# Glossary (machine-written, as in src/i18n/zh.ts): voice 声音 · voice model
+# 语音模型 · clone 克隆 · take 录音 · excerpt 片段 · selection 选区 ·
+# transcript 转写文本 · speech-to-text 语音转文字 · assistant 助手 · stage 舞台 ·
+# install 安装 · download 下载 · remove 移除 · delete 删除 · consent 同意 ·
+# voice print 声纹 · brain 大脑 · provider 提供商 · settings 设置 · ready-made
+# voice 预设声音 · licence 许可证 · effort 推理强度 · listen 试听.
+# Assistant language: Chinese (Mandarin, simplified characters).
+# Machine-written: to be reviewed by a native speaker (the phrases are
+# spoken aloud). Same keys as en.toml.
+code = "zh"
+name = "中文"
+english_name = "Chinese"
+machine_written = true
+date_format = "%m月%d日"
+
+[prompt]
+answer = "The user speaks Chinese: answer in Mandarin Chinese with simplified characters, unless they address you in another language, and write numbers, dates and times as they are said in Chinese."
+
+[examples]
+voice_change = "“换个声音”、“用X的声音说话”、“用声音X”"
+this_video_voice = "“这个视频里的声音”"
+authorisation_question = "“您有这个人的授权来克隆他的声音吗？”"
+isolate = "“把这个视频里的声音分开”、“去掉音乐，保留人声”、“克隆飞行员的声音”"
+delete_all = "“删除所有声音”"
+speed = "“我的声音X太慢了”、“快一点”、“恢复正常语速”"
+speed_a_bit = "“一点”"
+speed_much = "“很多”"
+speed_normal = "“正常”"
+is_that_better = "“这样好些了吗？”"
+models_which = "“有哪些语音模型，我能安装哪些？”"
+models_in_use = "“现在用的是哪个？”"
+install_kokoro = "“安装 Kokoro”"
+where_installed = "“……装在哪里？”、“它的许可证？”、“它有多大？”"
+load_chatterbox = "“加载 Chatterbox”"
+remove_qwen = "“删除 Qwen”"
+switch_model = "“换成 Kokoro，用声音X”或“用 Qwen 和我的声音 John”"
+show_something = "“显示我的声音”、“出来吧”"
+window = "“出来吧”、“隐藏起来”"
+scene_question = "哪个声音？"
+scene_item = "我的声音"
+clone_with_values = "“克隆我的声音，John，中文”"
+captions_on = "“显示文字”、“显示对话的文字”、“显示你说的话”、“打开字幕”"
+captions_off = "“隐藏文字”、“关闭字幕”"
+history = "“显示历史记录”、“看看我们说过什么”"
+display_ack = "“这是模型列表。”"
+read_them = "“读给我听”"
+open_page = "“打开 baidu.com”、“给我看上海的维基百科页面”、“搜索……然后给我看那个页面”"
+cookie_options = "“全部接受”、“全部拒绝”"
+close_page = "“关闭页面”、“回来”"
+
+[phrases]
+greeting = "你好！有什么可以帮您？"
+sleep = "好的，我先暂停。"
+wake = "我在。"
+or = "还是"
+
+[phrases.error]
+blocked = "我无法回答：{{cause}}需要在设置里修正。"
+blocked_cli = "我无法回答：{{cause}}"
+still_blocked = "我仍然无法回答：{{cause}}"
+busy = "服务现在很忙。请稍后再试。"
+unreachable = "我连不上服务。请稍后再试。"
+other = "出了错误，我没能回答。"
+
+[phrases.cause]
+quota_exceeded = "服务账户已经没有余额了。"
+auth = "服务拒绝了访问密钥。"
+permission_denied = "这个账户无权使用这个模型。"
+model_not_found = "所选模型不可用。"
+unsupported_effort = "模型不接受所选的思考强度。"
+insufficient_memory = "空闲内存不足，无法运行本地模型。"
+local_model = "本地模型还没准备好。"
+cli_not_found = "找不到命令行程序。"
+cli_not_logged_in = "命令行程序没有登录。"
+cli_too_old = "命令行程序版本太旧。"
+cli_untested = "此版本的命令行程序未经测试。"
+no_model = "没有准备好的语言模型。"
+
+[phrases.cli]
+not_logged_in = "{{program}} 命令没有登录。请在终端里运行一次来登录。"
+not_found = "这台电脑上没有 {{program}} 命令。请安装它，或在设置里填写它的路径。"
+too_old = "{{program}} 命令版本太旧。请在终端里更新它。"
+untested = "此版本的 {{program}} 命令未经 Clone Studio 测试。请在终端中安装经过测试的版本。"
+quota_exceeded = "您订阅的 {{program}} 用量已达上限。请在额度重置后再试。"
+
+[phrases.turn]
+step_limit = "我没能在合理的步骤内完成这个请求。"
+malformed = "我没能正确使用工具来完成这个请求。"
+refused = "这个请求我无法帮忙。"
+
+[phrases.quota]
+until = "已达上限，{{date}} {{time}} 恢复。您可以换一个智能，或者再试一次。"
+reached = "已达上限。您可以换一个智能，或者再试一次。"
+
+[phrases.device]
+no_previous = "没有之前的设备：启动以来没有切换过。"
+already = "我已经在用 {{device}} 了。"
+open_failed = "{{device}} 打不开（{{error}}）；我继续用 {{previous}}。"
+hear_me = "您能通过 {{device}} 听到我吗？"
+record_with = "我用 {{device}} 录音。"
+listening_on = "我现在通过 {{device}} 听。请说句话让我确认一下。"
+now_using = "我现在用 {{device}}。"
+heard_nothing = "我在 {{device}} 上什么也没听到；换回 {{previous}}。"
+listening_with = "我在用 {{device}} 听。"
+speaking_on = "我在用 {{device}} 说话。"
+which = "哪一个：{{choices}}？"
+default = "默认设备"
+previous = "之前的设备"
+
+[phrases.volume]
+unavailable = "无法获取系统音量。{{error}}"
+level = "音量是百分之{{percent}}。"
+ask = "你想要多少，零到一百之间？"
+
+[phrases.voice]
+several = "有几个声音叫这个名字。请在设置里选择你的声音。"
+using = "我现在用声音 {{voice}}。"
+
+[phrases.brains]
+enable_stage = "请打开舞台来显示模型。"
+
+[phrases.developer]
+active = "可以。开发者模式已开启。我可以直接在你的仓库里修改 Clone Studio 的代码。你想改什么？"
+choose_repository = "可以，在开发者模式下。Codex 已经启用。在助手设置里打开开发者模式，选择 Clone Studio 的仓库，然后告诉我要改什么。"
+choose_codex = "可以，用 Codex。仓库已经选好了。在助手设置里选择 Codex，就可以让我修改。"
+set_up = "可以，用开发者模式下的 Codex。在助手设置里选择 Codex，然后在开发者模式中选择 Clone Studio 的仓库。"
+preview = "我开始编译测试版本。"
+
+[phrases.owner]
+unsure = "我不确定是不是您：请说一句稍长一点的话。"
+
+# Chinese characters are matched one by one: no spaces are needed in forms.
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = "."
+and = ["零"]
+ten = ["十"]
+half = ["半"]
+last = ["最后一个", "最后", "最后的", "最后那个"]
+
+[numbers.words]
+0 = ["零"]
+1 = ["一"]
+2 = ["二", "两"]
+3 = ["三"]
+4 = ["四"]
+5 = ["五"]
+6 = ["六"]
+7 = ["七"]
+8 = ["八"]
+9 = ["九"]
+10 = ["十"]
+100 = ["一百", "百"]
+
+[numbers.ordinals]
+1 = ["第一", "第一个", "第一条"]
+2 = ["第二", "第二个", "第二条"]
+3 = ["第三", "第三个", "第三条"]
+4 = ["第四", "第四个", "第四条"]
+5 = ["第五", "第五个", "第五条"]
+6 = ["第六", "第六个"]
+7 = ["第七", "第七个"]
+8 = ["第八", "第八个"]
+9 = ["第九", "第九个"]
+10 = ["第十", "第十个"]

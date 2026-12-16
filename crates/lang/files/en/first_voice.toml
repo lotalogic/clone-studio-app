@@ -1,0 +1,7 @@
+# The first voice of a fresh installation: the note shown with the
+# ready-made voices offered.
+
+[texts]
+kokoro_note = "These are ready-made voices (Kokoro). There is only one French voice; more come by cloning a voice (ZONOS3-Mini or OmniVoice) or from OmniVoice's gallery of ready-made voices."
+zonos_note = "These are ZONOS3-Mini's default voices: a female and a male voice per language. More come by cloning a voice."
+presets_note = "These are {{model}}'s ready-made voices for your language. You can also clone a voice with it."

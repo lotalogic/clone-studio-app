@@ -1,0 +1,377 @@
+# Machine-written (ja): awaits review by a native speaker. The first words
+# and the script are this language's own (no script in src/lib/scripts.ts yet).
+
+[texts]
+first_words = "こんにちは、これが私の新しい声です。"
+script = "土曜日、私たちは車で港へ行きました。さくらさんは湯たんぽとスコーンを六つ買って、笑いながら言いました。「四時を過ぎたら、ここには車を止められないよ。」"
+default_name = "ボイス {{n}}"
+isolated_name = "動画のボイス {{n}}"
+no_long_note = "開いている会話に、十分な長さのボイスメッセージが見つかりませんでした。"
+no_download = "ダウンロードした音声ファイルが見つかりませんでした。"
+title = "新しいボイス"
+continue = "続ける"
+listen = "試聴"
+use_selection = "この選択範囲を使う"
+quoted = "「{{name}}」"
+understood = "了解しました：{{what}}"
+voice_of = "「{{name}}」"
+my_voice_name = "自分の声"
+change_model = "モデルを変更"
+change_language = "言語を変更"
+
+[texts.look]
+woman = "女性"
+man = "男性"
+child = "子ども"
+teenager = "十代"
+young_adult = "若い大人"
+middle_aged = "中年"
+elderly_female = "年配"
+elderly_male = "年配"
+very_low = "とても低い声"
+low = "低い声"
+moderate = "中くらいの声"
+high = "高い声"
+very_high = "とても高い声"
+
+[texts.quality]
+line = "発話 {{speech}} 秒（{{speech_verdict}}） · 背景雑音：{{noise_verdict}}（{{snr}} dB） · クリッピング：{{clipping}} · 無音：{{silence}}"
+good = "良い"
+fair = "普通"
+poor = "悪い"
+
+[texts.source]
+site = "はい、ウェブサイトです"
+file = "いいえ、ファイルです"
+video = "いいえ、動画です"
+ask = "「{{word}}」：これはウェブサイトですか？"
+address = "「{{word}}」のアドレスは何ですか？"
+address_label = "サイトのアドレス"
+
+[texts.design]
+synthetic = "これらは OmniVoice に説明して作った合成ボイスです：誰の真似でもありません。"
+licence = "OmniVoice の重みは CC-BY-NC ライセンスです：非商用のみ。"
+unchecked = "OmniVoice は英語と中国語でボイスデザインを学びました。この言語での結果は確認されておらず、不安定な場合があります。追加する前に試聴してください。"
+refused = "プリセットボイスには OmniVoice が必要ですが、インストールされていません。「モデル」からインストールしてください。"
+no_fit = "その説明に合うプリセットボイスはありません。"
+
+[texts.look_said]
+female = "女性"
+male = "男性"
+young_adult = "若い"
+middle_aged = "中年"
+elderly = "年配"
+low = "低い"
+high = "高い"
+
+[texts.consent]
+speaker = "これは私自身の声です。または、話者からクローン作成の許可を得ています。"
+video = "これは私自身の声です。または、この動画で話している人から声のクローン作成の許可を得ています。"
+file = "これは私自身の声です。または、この録音で話している人から声のクローン作成の許可を得ています。"
+title = "同意"
+say = "ボイスを作成するには、画面の同意のチェックを入れてから確認してください。"
+summary = "「{{name}}」 · {{language}} · {{model}}"
+confirm = "ボイスを作成"
+rule = "許可なく他人の声をクローンすることは禁止されています。"
+
+[texts.facts]
+kept = "ボイス用に残した長さ：{{secs}} 秒。"
+trimmed = "最初と最後の無音を取り除きました。"
+cut = "ボイスには最初の約10秒だけを使います：それで十分で、生成も速くなります。"
+capped = "録音は30秒の上限で止まったため、最後が切れている可能性があります。"
+warn = "選択範囲に音楽や雑音、複数の声があると、クローンの質が下がります。試聴して、一人の話し声以外が聞こえたら別の場面を選んでください。"
+too_short_take = "クローンには短すぎます：最低3秒の発話が必要です。もう一度録音してください。"
+too_short_range = "クローンには短すぎます：最低3秒の発話が必要です。もっと長い場面を選んでください。"
+
+[texts.range]
+end_before_start = "終わりは始まりより後でなければなりません。"
+too_short = "短すぎます：3秒以上選んでください。"
+too_long = "長すぎます：20秒以内で選んでください。"
+past_end = "終わりがファイルの終わり（{{secs}} 秒）より後です。"
+title = "選択範囲を選ぶ"
+say = "その人だけが話している3〜20秒を選んでください。試聴してから、その選択範囲を使ってください。"
+
+[texts.details]
+ask_name_designed = "このボイスを何と呼びますか？"
+ask_language = "ボイス{{voice}}は何語を話しますか？"
+ask_name = "このボイスの名前は何ですか？"
+ask_both = "このボイスの名前は何で、何語を話しますか？"
+check = "名前と言語を確認してから、続けてください。"
+title = "ボイスに名前を付けて言語を選ぶ"
+title_designed = "ボイスに名前を付ける"
+name = "名前"
+name_help = "名前はあとでボイスを見つけるためだけのものです。"
+language = "このボイスは何語を話しますか？"
+language_note = "言語を変えると新しいサンプルを作ります。ボイスを追加する前に聞けます。"
+
+[texts.gallery]
+synthetic = "合成ボイス"
+show_all = "すべてのボイスを表示"
+title = "プリセットボイスを選ぶ"
+say = "{{language}}のプリセットボイスです。どれを聞きますか？"
+preparing = "ボイスを準備しています。"
+preparing_label = "「{{label}}」を準備中…（初回は約10秒）"
+listen_say = "お聞きください。"
+playing = "サンプルを再生中…"
+
+[texts.audition]
+say = "今のは「{{label}}」でした。あなたのボイスに追加しますか、それとも別のものを聞きますか？"
+add = "マイボイスに追加"
+replay = "もう一度聞く"
+other = "別のボイス"
+
+[texts.model]
+needs_transcript = "録音のテキストが必要です。"
+no_transcript = "文字起こしは不要です。"
+non_commercial = " 非商用のみ。"
+current = "現在のモデル · {{description}}"
+no_clone = "クローンできません：プリセットボイスのみ"
+not_installed = "未インストール"
+no_language = "{{language}}を話せません。"
+title = "どのモデルでボイスを作成しますか？"
+say = "どのモデルでボイス{{voice}}を作成しますか？ボイスはこのモデルで使い続けます。"
+none_clones = "ボイスをクローンできるモデルがインストールされていません。「ZONOS3-Mini をインストールして」と言うか（約1.2 GB）、「モデル」からインストールしてください。OmniVoice もクローンできます。"
+none_speaks = "この言語を話せるモデルがインストールされていません。「モデル」から1つインストールして続けてください。"
+cloning_parts = "既成の声のみインストール済み：クローンには保護されたファイルが必要です（設定で Hugging Face トークンを追加し、再インストールしてください）"
+needs_token = "クローンには Hugging Face トークンが必要です"
+needs_terms = "Hugging Face がクローン用ファイルのトークンを拒否しました：モデルのページで利用条件に同意してください"
+enter_token = "{{model}} のトークンを入力"
+install_cloning = "{{model}} のクローン機能をインストール（{{size}}）"
+install_model = "{{model}} をインストール（{{size}}）"
+
+[texts.record]
+title = "ボイスを録音"
+say_script = "「録音」を押して、いつもの速さでテキストを読み上げてください。終わると録音は自動で止まります。"
+say_free = "「録音」を押して、10〜15秒ほど自然に話してください。終わると録音は自動で止まります。"
+mic = "マイク：{{device}}。録音中は静かにしています。"
+lead_script = "静かな部屋で、普段話すときと同じ速さで読んでください。数字は自分の読み方で。テキストは最後まで読んでください：最初の約10秒をボイスに使います。"
+lead_free = "静かな部屋で、知り合いと話すように、{{language}}で10〜15秒自然に話してください。"
+
+[texts.video]
+title = "動画からボイスを取る"
+say = "YouTube のリンクを貼り付けてから、その人だけが話している場面の開始と終了を3〜20秒で指定してください。"
+link = "YouTube のリンク"
+start = "開始"
+end = "終了"
+why = "クローンに必要なのは、音楽やほかの声のない、一人がはっきり話している10秒だけです。それより長い部分はカットします。"
+known = "ダウンロード済み"
+
+[texts.file]
+title = "ファイルからボイスを取る"
+say = "ファイルを選んでください：フォルダ名を言うと開き、ファイル名を言うと選べます。"
+path = "またはファイルのパスを貼り付け"
+formats = "MP3、M4A、WAV、FLAC、OGG、Opus、AIFF、CAF、および MP4、MOV、MKV、WebM 動画の音声。ファイルはその場所のまま、Clone Studio は読むだけです。"
+
+[texts.review]
+noisy = "背景ノイズが検出されました。クローン作成前に低減しますか？"
+clean = "ノイズを低減"
+clean_unavailable = "背景ノイズが検出されました。「モデル」で音声ノイズ除去をインストールするか、元の音声で続行してください。"
+title = "テイクを試聴"
+say = "聞いてみてください。続けますか、それともやり直しますか？"
+again_record = "録音し直す"
+again_video = "別の場面を選ぶ"
+again_file = "別の選択範囲を選ぶ"
+clean_recommended = "背景ノイズを除去（推奨）"
+clean_optional = "背景ノイズを除去"
+continue_as_is = "そのまま続行"
+noisy_notice = "背景ノイズが検出されました（SNR {{snr}} dB）。クローン前のノイズ除去をおすすめします。"
+noisy_no_cleaner = "背景ノイズが検出されました（SNR {{snr}} dB）。モデル画面で DeepFilterNet 3 をインストールするか、そのまま続行できます。"
+say_noisy = "背景ノイズが検出されました。除去しますか、それともそのまま続けますか？"
+
+[texts.cleaning]
+title = "クリーニング"
+say = "音声をクリーニングしています。"
+label = "音声をクリーニング中…"
+
+[texts.version]
+title = "どちらのバージョンをクローンしますか？"
+say = "両方聞いてください。クリーニング後でもその人らしい声ならクリーニング版を、そうでなければオリジナルを残してください。"
+cleaned = "クリーニング版"
+original = "オリジナル"
+as_imported = "読み込んだまま"
+listen_cleaned = "クリーニング版を試聴"
+listen_original = "オリジナルを試聴"
+
+[texts.transcript]
+recognition = "認識"
+recognising_say = "話している内容を認識しています。"
+recognising_label = "話している内容を認識中…"
+title_excerpt = "話している内容を確認"
+title_take = "話した内容を確認"
+say = "認識したテキストを確認し、必要なら修正してから続けてください。"
+label_excerpt = "選択範囲で話している内容"
+label_take = "あなたが話した内容"
+hint = "このテキストが音声と一語一語一致するほど、クローンの質は上がります。必要なら修正してください。"
+nothing = "何も認識できませんでした。話している内容をご自身で入力してください。"
+
+[texts.cloning]
+title = "ボイスを作成中"
+say = "ボイスを作成しています。"
+label = "ボイスのプロファイルを作成中…"
+
+[texts.result]
+title = "「{{name}}」の準備ができました"
+say = "ボイス「{{name}}」の準備ができました。聞いてみますか？"
+listen = "聞く"
+finish = "終了"
+testing_title = "「{{name}}」をテスト中"
+testing_label = "テスト文を再生しています…"
+listen_again = "もう一度聴く"
+say_tested = "声「{{name}}」の準備ができました。もう一度聴きますか、それとも完了しますか？"
+
+[texts.answer]
+started = "クローン作成を開始しました。"
+no_other_note = "この会話には、ほかに十分な長さのボイスメッセージが見つかりませんでした。"
+no_such_note = "そのメッセージはありません。"
+choose_note = "メッセージを選んでください。"
+choose_answer = "答えを選んでください。"
+give_address = "サイトのアドレスを教えてください。例：foobar.com。"
+opening = "{{host}} を開いています。"
+choose_language = "リストから言語を選んでください。"
+not_installed = "{{model}} はインストールされていません。「モデル」からインストールしてください。"
+not_spoken = "{{model}} はこの言語を話せません。"
+https = "リンクは https:// で始まる必要があります。"
+time = "1:05.3 のような時刻を入力してください。"
+old_audio_kept = "以前ダウンロードした音声は残してあります。"
+full_path = "ファイルのフルパスを教えてください（/ で始まるもの）。"
+file_too_short = "このファイルはクローンには短すぎます：最低3秒の発話が必要です。"
+type_transcript = "続けるには、話している内容を入力してください。"
+transcript_too_long = "テキストが長すぎます（最大1000文字）。"
+tick = "ボイスを作成するには、上のチェックを入れてください。"
+in_your_voices = "ボイス「{{name}}」はあなたのボイスに入っています。"
+does_not_fit = "その答えはこのステップでは使えません。"
+not_prepared = "ボイスを準備できませんでした：{{error}}"
+not_added = "ボイスを追加できませんでした：{{error}}"
+cleaned_by = "· {{cleaners}}、{{secs}} 秒"
+not_cleaned = "音声をクリーニングできませんでした。元の音声を残します。"
+stt_failed = "音声認識に失敗しました：{{error}}"
+not_created = "ボイスを作成できませんでした：{{error}}"
+closed = "ボイスを作成中です：今は何も変更できません。やり直すにはキャンセルしてください。"
+late = "テイクはもう作成済みです：変更するには戻ってください。"
+designed_omnivoice = "プリセットボイスは OmniVoice のボイスです。"
+designed_no_source = "プリセットボイスは動画やファイルから作るものではありません。"
+
+[lexicon]
+ordinal_fillers = ["聞かせて", "再生", "の", "ボイス", "を"]
+other_note_alone = ["別のもの", "ほかのもの", "別のにして", "違うの"]
+other_note = ["別のもの", "別のボイスメッセージ", "別のメッセージ", "違うメッセージ", "ほかの"]
+recommended = ["おすすめのもの", "おすすめ", "一番いいもの"]
+not_this_note = ["これじゃない", "それじゃない"]
+
+[lexicon.modes]
+script = ["読む", "文章を読む", "文章", "読み上げ"]
+free = ["自由に", "フリー"]
+video = ["動画", "youtube"]
+file = ["ファイル", "音声ファイル", "音声"]
+designed = ["プリセット", "プリセットボイス", "合成ボイス"]
+
+[lexicon.model_names]
+omnivoice = ["オムニボイス"]
+zonos3_mini = ["ゾノス"]
+
+[lexicon.source]
+video = ["動画", "ビデオ"]
+file = ["ファイル"]
+mic = ["マイク"]
+me = ["私", "自分"]
+my_voice = ["自分の声", "私の声"]
+designed = ["プリセット"]
+site = ["サイト", "ウェブ", "ウェブサイト"]
+sites = ["line", "ライン", "インスタ", "ツイッター"]
+said_site = ["はい", "ウェブサイト", "サイト", "ウェブサイトです"]
+said_file = ["ファイル", "ファイルです"]
+said_video = ["youtube", "動画", "動画です"]
+
+[texts.mic]
+no_default = "デフォルトのマイクがありません。"
+several = "当てはまるマイクが複数あります：{{names}}。どれですか？"
+unknown = "その名前のマイクはありません。マイク：{{names}}。"
+in_use = "使用中"
+keep = "{{device}} のまま"
+title = "マイクを選ぶ"
+say = "どのマイクで録音しますか？今は {{device}} です。"
+lead = "話してください：使用中のマイクにアニメーションが反応します。選んだマイクはアプリのマイクにもなります。"
+
+[texts.candidates]
+none_received = "ページからボイスメッセージのファイルを受け取れませんでした。"
+unreadable = "ボイスメッセージはダウンロードしましたが、読めませんでした"
+label = "メッセージ {{n}} · {{secs}} 秒"
+recommended = " · おすすめ"
+tried = " · 試し済み"
+by_length = "{{secs}} 秒 | {{secs}} 秒のもの"
+title = "どのボイスメッセージ？"
+say = "ボイスメッセージが {{count}} 件見つかりました。どれを使いますか？"
+listen = "メッセージ {{n}} を試聴"
+
+[texts.mode]
+script = "提案されたテキストを読む"
+free = "自由に話す"
+video = "YouTube の動画から"
+file = "音声ファイルから"
+designed = "プリセットボイス"
+script_help = "あなたのアクセントが出るように書かれた短いテキスト。"
+free_help = "好きなことを話してください。音声認識が書き取ります。"
+video_help = "その人が話している場面を選びます。マイクは不要です。"
+file_help = "このコンピュータにあるファイル：録音または動画。"
+choose_designed = "プリセットボイスを選ぶ"
+designed_help = "録音不要の合成ボイス：誰の真似でもありません。"
+ask = "ボイス{{voice}}をどう録りますか？テキストを読む、自由に話す、YouTube の動画から、音声ファイルから、のどれにしますか？"
+ask_with_designed = "ボイス{{voice}}をどう録りますか？テキストを読む、自由に話す、YouTube の動画から、音声ファイルから、またはプリセットボイスを選ぶ、のどれにしますか？"
+
+[lexicon.gallery]
+show_all = ["全部", "すべてのボイス"]
+[lexicon.audition]
+add = ["追加", "追加して", "これにする", "これで", "はい"]
+replay = ["もう一度", "もう一回", "もう一度再生"]
+other = ["別の", "ほかの", "違うの", "いいえ"]
+[lexicon.mic]
+keep = ["ok", "はい", "これで", "そのまま", "同じ"]
+[lexicon.review]
+continue = ["ok", "続けて", "はい", "次へ"]
+again = ["もう一度", "やり直し", "いいえ"]
+clean = []
+[lexicon.version]
+cleaned = ["クリーニング版", "きれいな方"]
+original = ["オリジナル", "元の"]
+[lexicon.result]
+listen = ["聞く", "聞かせて", "再生", "はい"]
+finish = ["終了", "完了", "いいえ", "次へ"]
+
+[texts.discussion]
+title = "どのトークですか？"
+say = "どのトークから声をクローンしますか？"
+label = "相手またはトークの名前"
+several = "複数のトークが一致しました。1つ選んでください。"
+near = "「{{name}}」ですか？「はい」と言うか、ページに表示されている名前を言うか入力してください。"
+not_found = "ページに「{{name}}」というトークは見つかりませんでした。ページに表示されている名前を入力するか、下から選んでください。"
+blocked = "ページにウィンドウが表示されています。先にページで応答してから「再試行」を押してください。内容：「{{asks}}」"
+failed = "ページでトークを開けませんでした。"
+retry = "再試行"
+show_page = "自分で開く"
+opened = "開きました、続ける"
+self_hint = "ページでトークを開き、ここに戻って「開きました、続ける」を押してください。"
+prefer_self = "自分で開きます"
+
+[texts.token]
+title = "{{model}} 用の Hugging Face トークン"
+say = "{{model}} でクローンするには Hugging Face トークンが必要です。モデルのページで利用条件に同意し、Read タイプのトークンを作成して、設定の Hugging Face に貼り付けてください。"
+step_terms = "1. モデルの Hugging Face ページで利用条件に同意します。"
+step_create = "2. Hugging Face アカウントで Read タイプのアクセストークンを作成します（Settings、Access Tokens）。"
+step_paste = "3. Clone Studio の設定の Hugging Face セクションに貼り付けるか、Hugging Face CLI がこのコンピューターに保存したトークンを使います。"
+never_here = "トークンは設定にだけ入力してください。ここには入力せず、声にも出さないでください。"
+open_page = "モデルのページを開く"
+open_settings = "設定を開く"
+done = "完了、もう一度確認"
+still_missing = "トークンがまだ設定されていません：設定の Hugging Face に貼り付けてください。"
+
+[texts.model_install]
+title = "{{model}} をインストール中"
+say = "カードでインストールを確認してください。インストールが終わり次第続けます。"
+label = "インストールを待っています…"
+not_done = "{{model}} はインストールされませんでした：何も変更されていません。"
+
+[texts.page_wait]
+title = "ページ"
+say = "少々お待ちください。ページを読み込んでいます。"
+loading = "ページを読み込んでいます…"
+sign_in = "ページでログインしてください（QRコードを読み取るなど）。完了したら続けます。"

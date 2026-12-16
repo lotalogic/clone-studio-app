@@ -1,0 +1,8 @@
+# Ce qui est affiché sur la scène n'est pas lu, sauf si la demande le demande.
+
+[lexicon]
+read_it = [
+    "lis-les-moi", "lis-le-moi", "lis-la-moi", "lis-moi", "lis-les", "lis à voix haute",
+    "lire à voix haute", "à voix haute", "dis-moi lesquels", "dis-moi lesquelles",
+    "dis-moi lequel", "dis-moi laquelle", "énumère", "énumère-les",
+]

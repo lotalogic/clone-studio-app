@@ -1,0 +1,62 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts.kind]
+url = "קישור"
+youtube = "קישור ליוטיוב"
+urls = "{{n}} קישורים"
+audio_path = "נתיב של קובץ שמע או וידאו"
+json = "JSON"
+code = "קוד ({{language}})"
+email = "דוא״ל"
+prose = "טקסט"
+plain = "טקסט קצר"
+
+[texts.actions]
+open_video = "לפתוח את הסרטון"
+clone_video = "לשבט קול מהסרטון הזה"
+open_page = "לפתוח את הדף"
+summarise_page = "לסכם את הדף"
+open_first = "לפתוח את הקישור הראשון"
+summarise_pages = "לסכם את הדפים"
+clone_file = "לשבט קול מהקובץ הזה"
+explain = "להסביר"
+summarise = "לסכם"
+reply = "לנסח תשובה"
+translate = "לתרגם"
+read_aloud = "להקריא בקול"
+generate_audio = "להפיק שמע עם קול"
+describe_image = "לתאר את התמונה"
+extract_text = "לחלץ את הטקסט"
+send = "לשלוח"
+dont_send = "לא לשלוח"
+switch_brain = "לבחור מודל אחר"
+close = "לסגור"
+
+[texts]
+characters = "{{n}} תווים"
+lines = "{{n}} שורות"
+cut = "קוצץ (מתוך {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "תמונה שהודבקה"
+pasted_text = "טקסט שהודבק"
+rest_not_shown = "\n… (השאר לא מוצג; לעוזר יש את הטקסט כולו)"
+image_alt = "התמונה שהודבקה"
+sent_to = "נשלח אל {{to}}"
+secret = "זה נראה כמו סוד: לשלוח את זה לעוזר?"
+not_sent = "לא נשלח: זה נשאר כאן, רק במסך הזה."
+cannot_see = "המודל הנוכחי לא יכול לראות תמונות. כדי לנתח אותה יש לבחור מודל שיכול (Claude, ChatGPT…)."
+analysing = "מנתח…"
+what_to_do = "מה לעשות עם זה?"
+title = "הודבק"
+shown = "(הודבק)"
+step_on_screen = "יש שלב על המסך: יש לסיים או לבטל אותו לפני שמדביקים משהו אחר."
+say_secret = "זה נראה כמו סוד: לשלוח לי את זה?"
+say_cannot_see = "אני לא יכול לראות תמונות עם המודל הנוכחי. לבחור מודל אחר?"
+busy = "העוזר עסוק: אפשר לנסות שוב בעוד רגע."
+chose = "(לגבי התוכן שהודבק, המשתמש בחר: \"{{label}}\".)"
+question_example = "מה לעשות עם זה?"
+
+[lexicon]
+email_headers = ["מאת:", "אל:", "נושא:"]
+email_words = ["שלום ", "בברכה", "היי ", "תודה,"]

@@ -1,0 +1,12 @@
+# Machine-written (German): awaits review by a native speaker.
+# Probleme mit einem gewählten Abschnitt einer Datei oder eines Videos.
+
+[texts]
+not_positive = "Anfang und Ende der Auswahl müssen positive Zeiten sein."
+length = "Die Auswahl ist {{secs}} s lang; wählen Sie {{min}} bis {{max}} Sekunden."
+ends_after_file = "Die Auswahl endet bei {{end}}, aber die Datei ist {{length}} lang."
+ends_after_video = "Die Auswahl endet bei {{end}}, aber das Video ist {{length}} lang."
+too_little_file = "Zwischen {{start}} und {{end}} wurden nur {{secs}} s Audio gefunden; wählen Sie einen Abschnitt innerhalb der Datei."
+too_little_video = "Zwischen {{start}} und {{end}} wurden nur {{secs}} s Audio gefunden; wählen Sie einen Abschnitt innerhalb des Videos."
+no_audio = "Zwischen {{start}} und {{end}} wurde kein Audio gefunden."
+listen_too_long = "Wählen Sie höchstens {{max}} Sekunden zum Anhören."

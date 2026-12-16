@@ -1,0 +1,10 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+previous = "Zurück"
+next = "Weiter"
+done = "Fertig"
+windows = "Fenster"
+applications = "Programme"
+empty = "Die Liste ist leer."
+which = "Welches Programm soll in den Vordergrund?"

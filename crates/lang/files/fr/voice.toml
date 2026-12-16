@@ -1,0 +1,52 @@
+# Les réponses dites à une étape : annuler, revenir, lancer l'enregistrement,
+# et les formes dites des boutons qu'une étape montre.
+
+[texts]
+background = "Continuer en arrière-plan"
+back = "Retour"
+cancel = "Annuler"
+ok = "OK"
+
+[lexicon]
+background = ["en arrière-plan", "en arrière plan", "continue en arrière-plan", "continue en arrière plan", "fais-le en arrière-plan", "en tâche de fond"]
+cancel = [
+    "annule", "annuler", "annule tout", "annule ça", "laisse tomber", "on arrête",
+    "on laisse tomber", "abandonne",
+]
+close = [
+    "ferme", "fermer", "fermez", "ferme ça", "ferme-le", "ferme-la", "ferme cette fenêtre",
+    "quitte", "quitter", "sors",
+]
+back = [
+    "retour", "reviens", "reviens en arrière", "revenir en arrière", "précédent",
+    "étape précédente",
+]
+record = ["enregistre", "enregistrer", "commence", "commencer", "vas-y", "démarre", "c'est parti"]
+polite = ["s'il te plaît", "s'il vous plaît", "merci"]
+choice_negations = ["pas", "ne", "non", "annule", "sauf", "plutôt"]
+action_negations = ["ne", "pas", "n", "jamais"]
+ordinal_articles = ["le", "la"]
+
+# Un libellé est un infinitif (« Annuler ») : il est dit à l'impératif
+# (« annule », « annulez »), avec « on … », « j'… ».
+[lexicon.verbs]
+cancel = [
+    "annuler", "annule", "annulez", "annules", "annulée", "j'annule", "on annule",
+    "annule tout", "annule ça", "a nul", "annulle",
+]
+back = ["retour", "reviens", "retourne", "revenir", "en arrière", "reviens en arrière", "on revient"]
+skip = ["passer", "passe", "passez", "saute", "on passe", "je passe"]
+listen = ["écouter", "écoute", "écoutez", "écoutes", "fais écouter", "fais-moi écouter", "je veux écouter"]
+continue = ["continuer", "continue", "continuez", "continues", "on continue", "je continue"]
+stop = ["arrêter", "arrête", "arrêtez", "on arrête"]
+retry = ["réessayer", "réessaie", "réessaye", "réessayez", "on réessaie"]
+finish = ["terminer", "termine", "terminez", "on termine", "c'est terminé", "fini", "c'est fini"]
+redo = ["refaire", "refais", "refaites", "on refait"]
+choose = ["choisir", "choisis", "choisissez", "je choisis"]
+start = ["commencer", "commence", "commencez", "on commence"]
+keep = ["garder", "garde", "gardez", "je garde"]
+test = ["tester", "teste", "testez"]
+download = ["télécharger", "télécharge", "téléchargez"]
+install = ["installer", "installe", "installez"]
+record = ["enregistrer", "enregistre", "enregistrez"]
+use = ["utiliser", "utilise", "utilisez"]

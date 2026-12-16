@@ -1,0 +1,42 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+secs_short = "{{n}} 秒"
+empty = "什么都不会剩下：这段音频长 {{clip}}。"
+past_end = "{{at}} 超出了结尾：这段音频长 {{clip}}。"
+bad_range = "结束必须在开始之后。"
+no_amount = "请说要剪掉多少秒，例如“去掉最后 2 秒”。"
+nothing_to_undo = "没有可以撤销的操作。"
+silent = "这段音频是静音的。"
+same_as_source = "我从不替换原始文件：请选择另一个名字。"
+gone = "这段音频已不存在。"
+too_short_to_clone = "这个片段长 {{clip}}：克隆声音至少需要 {{min}}。请说“撤销”或选择更长的部分。"
+too_short_mark = "太短，无法克隆（{{clip}}：至少需要 {{min}}）。"
+
+[texts.secs_words]
+other = "{{n}} 秒"
+
+[lexicon]
+cut = ["去掉", "删掉", "剪掉", "删除", "裁掉", "切掉"]
+keep = ["保留", "留下"]
+negations = ["不", "不要", "别"]
+end = ["最后", "结尾", "末尾"]
+start = ["开头", "前面", "开始"]
+last_one = ["最后"]
+first_one = ["开头"]
+second_word = []
+undo = ["撤销", "撤销一下", "撤销刚才的", "撤销上一次修改", "撤回"]
+undo_anywhere = []
+restore = ["恢复原始", "恢复原来的", "回到原始", "还原"]
+focus = ["编辑", "修改"]
+voice = ["声音"]
+number = ["号", "第"]
+range_from = ["从"]
+range_to = ["到"]
+cut_from = ["之后"]
+article = []
+
+[lexicon.units]
+seconds = ["秒", "秒钟", "s"]
+milliseconds = ["毫秒", "ms"]
+minutes = ["分钟", "分"]

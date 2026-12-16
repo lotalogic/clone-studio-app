@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "Áudios gerados"
+say = "Aqui estão os seus áudios gerados. Qual?"
+empty = "Ainda não há áudios gerados."
+listen = "Ouvir"
+send = "Enviar…"
+export = "Exportar"
+delete = "Apagar"
+done = "Concluir"
+play_label = "Ouvir: {{voice}}, {{secs}} s"
+to_title = "Enviar este áudio"
+to_say = "Para quem devo enviá-lo e por qual app de mensagens?"
+to_label = "Destinatário"
+site_label = "App de mensagens"
+to_submit = "Continuar"
+delete_title = "Apagar este áudio?"
+delete_yes = "Apagar"
+delete_no = "Manter"
+deleted = "Áudio apagado."
+exported = "Áudio exportado."
+choose_first = "Escolha primeiro um áudio."
+meta = "{{secs}} s · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "gerado em {{secs}} s"
+unknown = "Este áudio já não existe."
+
+[lexicon]
+show = ["mostra os áudios gerados", "mostra-me os áudios gerados", "lista os áudios gerados"]
+
+[patterns]
+send = ["envia {_} para {name} pelo {site}", "envia {_} para {name}"]

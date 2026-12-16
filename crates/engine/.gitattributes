@@ -1,0 +1,9 @@
+# Files compiled into the binary (`include_str!`: the Python projects, their
+# locks and adapters, the manifests, the default voices' descriptions) must
+# be the same bytes on every platform: a Windows checkout with
+# core.autocrlf=true would otherwise embed CRLF, which the manifest checks
+# refuse and which changes what the app writes to disk.
+*.py text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+default-voices/ATTRIBUTION.md text eol=lf

@@ -1,0 +1,128 @@
+# What Hebrew recognises (see crates/agent/tests/recognition.rs).
+# Machine-written: awaits review by a native speaker.
+
+name_spellings = ["נובה", "נובא"]
+
+gaps = [
+    "\"הקולות באנגלית\" (the English voices): owner_voice compares the language's name whole, so the ב glued to it is not stripped there (Lexicon prefixes apply to concepts, not to that comparison).",
+    "A ל glued to a brain's or model's name (\"תעבור לקלוד\") is not split: the name must follow as its own word (\"תעבור ל-Claude\" works, the hyphen separates).",
+    "Final letters (ך ם ן ף ץ) are not unified with their medial forms by cs_lang::fold.",
+    "clone_voice.other_note_alone is empty in English too, so the table checks clone_voice.other_note instead.",
+]
+
+[cancel]
+yes = ["בטל!", "תבטל", "תבטל את זה בבקשה", "עזוב", "לא משנה"]
+no = ["תבטל את הסרטון", "אל תבטל", "בטלן"]
+
+[back]
+yes = ["חזרה", "תחזור", "השלב הקודם"]
+no = ["תחזור הביתה"]
+
+[sleep]
+yes = ["נובה, הפסקה", "נובה, לך לישון", "נובא תשהה", "תפסיק להקשיב"]
+no = ["נובה, מתי הפסקת הצהריים?"]
+
+[wake]
+yes = ["נובה", "נובה, תתעורר", "נובא, אתה פה?"]
+no = ["תתעורר", "בוקר טוב לכולם"]
+
+[stop]
+yes = ["עצור.", "די", "מספיק", "די, די"]
+no = ["תפסיק לדבר על זה ותגיד לי מה השעה"]
+
+[ordinals]
+"הראשון" = 1
+"השנייה" = 2
+"השלישי" = 3
+"האחרון" = 10
+"2" = 2
+
+[numbers]
+"עשרים ואחת" = 21
+"תשעים ושבע" = 97
+"שבע עשרה" = 17
+"חמישים" = 50
+"שלוש" = 3
+
+[device_kind]
+input = ["המיקרופון של המקבוק", "הכניסה של USB"]
+output = ["היציאה HDMI", "הרמקולים"]
+
+
+[cancel_all]
+yes = ["בטל הכל"]
+no = ["בטל"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["כן", "נכון", "זה נכון"]
+no = ["לא נכון", "לא"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["לא", "לא נכון", "טעות"]
+no = ["כן", "נכון"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["תשמיע", "להאזין", "האזיני"]
+no = ["אל תשמיע", "תעצור"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["תמשיך", "המשך", "להמשיך"]
+no = ["תעצור"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["מסרטון יוטיוב בבקשה", "קח את זה מהסרטון"]
+no = ["מקובץ"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["מקובץ שמע"]
+no = ["מסרטון יוטיוב"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["לקרוא את הטקסט המוצע"]
+no = ["לדבר חופשי"]
+
+[[concept]]
+key = "clone_voice.other_note"
+mode = "has"
+yes = ["תביא הודעה אחרת", "עוד אחת בבקשה"]
+no = ["ההודעה הזאת"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["תמחק את 2 השניות האחרונות", "תחתוך את ההתחלה"]
+no = ["תשאיר הכל"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["בטל את השינוי האחרון", "תבטל את זה"]
+no = ["תשאיר הכל"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["תשאיר מ-3 עד 9 שניות", "תשמור את ההתחלה"]
+no = ["תמחק הכל"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "קוראים לי נועה"
+slot = "name"
+value = "נועה"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "שמי דניאל."
+slot = "name"
+value = "דניאל"

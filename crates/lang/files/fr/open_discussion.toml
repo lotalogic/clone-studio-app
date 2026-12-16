@@ -1,0 +1,56 @@
+# Ouvrir une discussion sur une messagerie en une phrase (« va sur WhatsApp
+# et ouvre la discussion avec Alice ») : le workflow open_discussion.
+
+[texts]
+title = "Ouvrir une discussion"
+who = "Quelle discussion dois-je ouvrir ?"
+opened = "La discussion avec {{name}} est ouverte."
+site_open = "{{site}} est ouvert."
+no_site = "Sur quel site ? Dites par exemple : va sur WhatsApp et ouvre la discussion avec Alice."
+
+[patterns]
+open = [
+    "{_} ouvre le salon {person} sur {site}",
+    "{_} ouvre le canal {person} sur {site}",
+    "{_} va sur {site} et ouvre la discussion avec {person}",
+    "{_} va sur {site} et ouvre la conversation avec {person}",
+    "{_} va sur {site} et ouvre le chat avec {person}",
+    "{_} va sur {site} et ouvre ma discussion avec {person}",
+    "{_} va sur {site} et ouvre la discussion de {person}",
+    "{_} va sur {site} et ouvre la discussion d {person}",
+    "{_} aller sur {site} et ouvrir la discussion avec {person}",
+    "{_} aller sur {site} et ouvrir la conversation avec {person}",
+    "{_} aller sur {site} et ouvrir la discussion de {person}",
+    "{_} aller sur {site} et ouvrir la discussion d {person}",
+    "{_} allez sur {site} et ouvrez la discussion avec {person}",
+    "{_} ouvre {site} et ouvre la discussion avec {person}",
+    "{_} ouvre {site} et la discussion avec {person}",
+    "{_} ouvre {site} et ouvre la conversation avec {person}",
+    "{_} ouvrir {site} et ouvrir la discussion avec {person}",
+    "{_} ouvre la discussion avec {person} sur {site}",
+    "{_} ouvre la conversation avec {person} sur {site}",
+    "{_} ouvrir la discussion avec {person} sur {site}",
+    "{_} ouvre la discussion avec {person}",
+    "{_} ouvre la conversation avec {person}",
+    "{_} ouvre le chat avec {person}",
+    "{_} ouvre ma discussion avec {person}",
+    "{_} ouvre ma conversation avec {person}",
+    "{_} ouvre la discussion de {person}",
+    "{_} ouvre la discussion d {person}",
+    "{_} ouvre la conversation de {person}",
+    "{_} ouvre la conversation d {person}",
+    "{_} ouvrir la discussion avec {person}",
+    "{_} ouvrir la conversation avec {person}",
+    "{_} ouvrir la discussion de {person}",
+    "{_} ouvrir la discussion d {person}",
+    "{_} ouvrez la discussion avec {person}",
+]
+site = [
+    "{_} va sur {site}",
+    "{_} aller sur {site}",
+    "{_} ouvre {site}",
+    "{_} ouvrir {site}",
+    "{_} ouvrez {site}",
+    "{_} allez sur {site}",
+    "{_} emmène moi sur {site}",
+]

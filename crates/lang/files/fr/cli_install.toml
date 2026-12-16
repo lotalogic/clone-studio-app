@@ -1,0 +1,18 @@
+# L'installation du programme en ligne de commande d'un éditeur.
+
+[texts.error]
+network = "Pas de connexion au serveur de l’éditeur : l’installateur n’a pas pu être téléchargé ({{error}})."
+not_pinned = "Refusé : l’installateur venait de {{host}}, qui n’est pas un serveur de l’éditeur."
+permission = "L’installateur n’a pas le droit d’écrire là où il installe le programme (souvent ~/.local/bin). Dernières lignes : {{tail}}"
+timeout = "L’installation a pris plus de 15 minutes : elle a été arrêtée."
+cancelled = "Installation annulée."
+failed = "L’installateur a échoué (code {{code}}). Dernières lignes : {{tail}}"
+by_signal = "signal"
+missing = "L’installation s’est terminée mais {{program}} est introuvable."
+
+[texts]
+bad_path = "Le chemin indiqué dans les réglages ({{path}}) ne convient pas : corrigez-le ou videz-le dans les réglages de l’assistant."
+installed = "{{name}}{{version}} est installé ({{path}})."
+installed_off_path = "{{name}}{{version}} est installé dans {{path}}. Ce dossier n’est pas encore dans le PATH de votre terminal : Clone Studio utilise le chemin complet."
+old_copy_remove = "Attention : votre terminal lancera encore l’ancienne copie ({{old}}). Pour la retirer : {{command}}"
+old_copy = "Attention : votre terminal lancera encore l’ancienne copie ({{old}}) ; Clone Studio utilise la nouvelle."

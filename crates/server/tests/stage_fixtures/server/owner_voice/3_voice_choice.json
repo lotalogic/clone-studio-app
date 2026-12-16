@@ -1,0 +1,146 @@
+{
+  "rev": 5,
+  "root": {
+    "children": [
+      {
+        "id": "lead",
+        "props": {
+          "text": "Une seule voix française ici."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "voices-first",
+        "props": {
+          "level": 3,
+          "text": "Voix en français"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "act-voices",
+        "props": {
+          "density": "compact",
+          "items": [
+            {
+              "actions": [
+                {
+                  "icon": "play",
+                  "id": "listen",
+                  "label": "Écouter Siwis"
+                },
+                {
+                  "icon": "check",
+                  "id": "pick",
+                  "label": "Utiliser Siwis",
+                  "tone": "primary"
+                }
+              ],
+              "badge": "Proposée",
+              "id": "0",
+              "meta": "F",
+              "title": "Siwis"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "list"
+      },
+      {
+        "id": "voices-others",
+        "props": {
+          "level": 3,
+          "text": "D’autres langues"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "act-group-en",
+        "props": {
+          "icon": "plus",
+          "label": "Anglais · 2 voix",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "act-group-es",
+        "props": {
+          "icon": "plus",
+          "label": "Espagnol · 1 voix",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "check",
+              "id": "v0",
+              "label": "Continuer avec Siwis"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Ma voix d’assistant"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Ma voix d’assistant",
+  "type": "scene"
+}

@@ -1,0 +1,25 @@
+# Machine-written (he): awaits review by a native speaker.
+
+[texts]
+title = "היסטוריה"
+prompt = "זה מה שעשית. לחזור לאחת הפעולות?"
+close = "סגירה"
+empty = "עדיין כלום."
+just_now = "עכשיו"
+minutes_ago.other = "לפני {{n}} דקות"
+done = "בוצע"
+cancelled = "בוטל"
+failed = "נכשל"
+open = "בתהליך"
+not_restorable = "לא ניתן להציג שוב"
+busy = "שלב נמצא בעבודה: בטל אותו לפני שתחזור."
+nothing_before = "אין כלום לפני."
+nothing_after = "אין כלום אחרי."
+
+[lexicon]
+back = ["חזור", "חזרה", "המסך הקודם", "העמוד הקודם"]
+forward = ["קדימה", "המסך הבא", "העמוד הבא"]
+list = ["הצג את ההיסטוריה", "היסטוריה", "מה עשיתי"]
+to_files = ["חזור לקובץ", "חזור לקבצים", "חזור לבחירה"]
+to_list = ["חזור לרשימה"]
+to_editor = ["חזור לעורך"]

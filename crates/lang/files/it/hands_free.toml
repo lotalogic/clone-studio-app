@@ -1,0 +1,5 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[lexicon]
+stop = ["stop", "basta", "fermati", "zitto", "silenzio", "taci", "smettila", "annulla", "si fermi", "basta così"]
+barge_in = ["aspetta", "aspetti", "un attimo", "un momento", "un secondo", "pausa", "scusa"]

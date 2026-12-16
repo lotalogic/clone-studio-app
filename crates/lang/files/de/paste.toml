@@ -1,0 +1,62 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts.kind]
+url = "Link"
+youtube = "YouTube-Link"
+urls = "{{n}} Links"
+audio_path = "Pfad einer Audio- oder Videodatei"
+json = "JSON"
+code = "Code ({{language}})"
+email = "E-Mail"
+prose = "Text"
+plain = "Kurzer Text"
+
+[texts.actions]
+open_video = "Das Video öffnen"
+clone_video = "Eine Stimme aus diesem Video klonen"
+open_page = "Die Seite öffnen"
+summarise_page = "Die Seite zusammenfassen"
+open_first = "Den ersten Link öffnen"
+summarise_pages = "Die Seiten zusammenfassen"
+clone_file = "Eine Stimme aus dieser Datei klonen"
+explain = "Erklären"
+summarise = "Zusammenfassen"
+reply = "Eine Antwort entwerfen"
+translate = "Übersetzen"
+read_aloud = "Vorlesen"
+generate_audio = "Audio mit einer Stimme erzeugen"
+describe_image = "Das Bild beschreiben"
+extract_text = "Den Text herausziehen"
+send = "Senden"
+dont_send = "Nicht senden"
+switch_brain = "Ein anderes Modell wählen"
+close = "Schließen"
+
+[texts]
+characters = "{{n}} Zeichen"
+lines = "{{n}} Zeilen"
+cut = "gekürzt (von {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Eingefügtes Bild"
+pasted_text = "Eingefügter Text"
+rest_not_shown = "\n… (der Rest wird nicht angezeigt; der Assistent hat den ganzen Text)"
+image_alt = "Das eingefügte Bild"
+sent_to = "Gesendet an {{to}}"
+secret = "Das sieht nach einem Geheimnis aus: an den Assistenten senden?"
+not_sent = "Nicht gesendet: Es bleibt hier, nur auf diesem Bildschirm."
+cannot_see = "Das aktuelle Modell kann keine Bilder sehen. Wählen Sie ein Modell, das es kann (Claude, ChatGPT…), um es zu analysieren."
+analysing = "Wird analysiert…"
+what_to_do = "Was soll ich damit tun?"
+title = "Eingefügt"
+shown = "(Eingefügt)"
+step_on_screen = "Ein Schritt ist auf dem Bildschirm: Schließen Sie ihn ab oder brechen Sie ihn ab, bevor Sie etwas anderes einfügen."
+say_secret = "Das sieht nach einem Geheimnis aus: Möchten Sie es mir senden?"
+say_cannot_see = "Mit dem aktuellen Modell kann ich keine Bilder sehen. Möchten Sie ein anderes wählen?"
+busy = "Der Assistent ist beschäftigt: Versuchen Sie es gleich noch einmal."
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "Was soll ich damit tun?"
+
+[lexicon]
+email_headers = ["von:", "an:", "betreff:"]
+email_words = ["sehr geehrte", "liebe ", "lieber ", "hallo", "grüße", "gruß", "viele grüße", "mit freundlichen grüßen"]

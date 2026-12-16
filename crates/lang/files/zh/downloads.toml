@@ -1,0 +1,22 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+open = "打开它"
+again = "重新下载"
+again_title = "正在重新下载"
+downloading = "正在下载…"
+known_title = "已经下载过"
+known_question = "{{when}}已下载到 {{folder}}：打开它还是重新下载？"
+wrong_answer = "这个回答不适合这里。"
+file_from_page = "来自网页的文件"
+video_audio = "视频的音频"
+voices_isolated = " · 已分离 {{n}} 个声音"
+excerpts = " · {{n}} 个片段"
+nothing_kept = "还没有保存任何内容。"
+kept = "这是我保存的内容。"
+close = "关闭"
+close_the_list = "关闭列表。"
+
+[lexicon]
+open = ["打开", "打开它", "显示它"]
+close = ["关闭", "关掉", "好了"]

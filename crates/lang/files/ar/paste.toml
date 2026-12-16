@@ -1,0 +1,62 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts.kind]
+url = "رابط"
+youtube = "رابط يوتيوب"
+urls = "{{n}} روابط"
+audio_path = "مسار ملف صوتي أو فيديو"
+json = "JSON"
+code = "شيفرة ({{language}})"
+email = "بريد إلكتروني"
+prose = "نص"
+plain = "نص قصير"
+
+[texts.actions]
+open_video = "فتح الفيديو"
+clone_video = "استنساخ صوت من هذا الفيديو"
+open_page = "فتح الصفحة"
+summarise_page = "تلخيص الصفحة"
+open_first = "فتح الرابط الأول"
+summarise_pages = "تلخيص الصفحات"
+clone_file = "استنساخ صوت من هذا الملف"
+explain = "شرح"
+summarise = "تلخيص"
+reply = "صياغة رد"
+translate = "ترجمة"
+read_aloud = "قراءته بصوت عالٍ"
+generate_audio = "توليد صوت بأحد الأصوات"
+describe_image = "وصف الصورة"
+extract_text = "استخراج النص"
+send = "إرسال"
+dont_send = "عدم الإرسال"
+switch_brain = "اختيار نموذج آخر"
+close = "إغلاق"
+
+[texts]
+characters = "{{n}} حرف"
+lines = "{{n}} سطر"
+cut = "مقتطع (من {{n}})"
+megabytes = "{{n}} ميغابايت"
+kilobytes = "{{n}} كيلوبايت"
+pasted_image = "صورة ملصقة"
+pasted_text = "نص ملصق"
+rest_not_shown = "\n… (الباقي غير معروض؛ لدى المساعد النص كاملًا)"
+image_alt = "الصورة الملصقة"
+sent_to = "أُرسل إلى {{to}}"
+secret = "يبدو هذا سرًا: هل ترسله إلى المساعد؟"
+not_sent = "لم يُرسل: يبقى هنا، على هذه الشاشة فقط."
+cannot_see = "لا يستطيع النموذج الحالي رؤية الصور. اختر نموذجًا يستطيع ذلك (Claude، ChatGPT…) لتحليلها."
+analysing = "جارٍ التحليل…"
+what_to_do = "ماذا أفعل به؟"
+title = "ملصق"
+shown = "(ملصق)"
+step_on_screen = "توجد خطوة على الشاشة: أنهها أو ألغها قبل لصق شيء آخر."
+say_secret = "يبدو هذا سرًا: هل تريد أن ترسله إليّ؟"
+say_cannot_see = "لا أستطيع رؤية الصور بالنموذج الحالي. هل تريد اختيار نموذج آخر؟"
+busy = "المساعد مشغول: حاول مرة أخرى بعد لحظة."
+chose = "(بخصوص المحتوى الملصق، اختار المستخدم: \"{{label}}\".)"
+question_example = "ماذا أفعل به؟"
+
+[lexicon]
+email_headers = ["من:", "إلى:", "الموضوع:"]
+email_words = ["عزيزي ", "عزيزتي ", "تحياتي", "مع التحية", "مرحبا", "السلام عليكم"]

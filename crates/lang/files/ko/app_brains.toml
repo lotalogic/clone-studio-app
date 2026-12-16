@@ -1,0 +1,22 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts.remedy]
+api_key = "설정에서 API 키를 추가하세요."
+model = "설정에서 모델을 선택하세요."
+base_url = "설정에서 엔드포인트 URL을 입력하세요."
+cli_not_logged_in = "프로그램에 로그인한 뒤 설정에서 연결을 확인하세요."
+cli_too_old = "명령줄 프로그램을 업데이트하세요."
+cli_untested = "테스트된 버전의 프로그램을 설치하세요."
+cli_not_found = "프로그램을 설치하거나 설정에서 경로를 지정하세요."
+cli_unchecked = "설정에서 프로그램 연결을 확인하세요."
+runtime_unsupported = "이 컴퓨터에서는 로컬 런타임을 사용할 수 없습니다."
+runtime_missing = "설정에서 로컬 런타임을 설치하세요."
+local_model = "설정에서 로컬 모델을 설치하세요."
+
+[texts]
+insufficient_memory = "메모리가 부족합니다. {{needed}}이(가) 필요하지만 {{free}}만 사용할 수 있습니다."
+program_not_at_path = "설정된 실행 파일을 찾을 수 없습니다: {{path}}"
+not_installed = "{{name}}이(가) 설치되어 있지 않습니다."
+cli_not_a_brain_yet = "{{name}}이(가) 설치되어 있지만({{version}}), Clone Studio는 아직 이를 어시스턴트의 인텔리전스로 사용할 수 없습니다. 다른 것을 선택하세요."
+cli_signed_in_not_a_brain_yet = "{{name}}에 로그인되어 있지만, Clone Studio는 아직 이를 어시스턴트의 인텔리전스로 사용할 수 없습니다. 다른 것을 선택하세요."
+cli_signed_out_not_a_brain_yet = "{{name}}이(가) 설치되어 있지만 로그인되어 있지 않으며, Clone Studio는 아직 이를 어시스턴트의 인텔리전스로 사용할 수 없습니다. 다른 것을 선택하세요."

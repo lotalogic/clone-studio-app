@@ -1,0 +1,12 @@
+# Machine-written (ja): awaits review by a native speaker.
+# ユーザーが選んだファイルや動画の範囲の問題。
+
+[texts]
+not_positive = "選択範囲の開始と終了は正の時間にしてください。"
+length = "選択範囲は {{secs}} 秒です。{{min}}〜{{max}} 秒を選んでください。"
+ends_after_file = "選択範囲は {{end}} で終わりますが、ファイルの長さは {{length}} です。"
+ends_after_video = "選択範囲は {{end}} で終わりますが、動画の長さは {{length}} です。"
+too_little_file = "{{start}} から {{end}} の間に音声が {{secs}} 秒しかありません。ファイル内の範囲を選んでください。"
+too_little_video = "{{start}} から {{end}} の間に音声が {{secs}} 秒しかありません。動画内の範囲を選んでください。"
+no_audio = "{{start}} から {{end}} の間に音声がありません。"
+listen_too_long = "試聴できるのは最大 {{max}} 秒です。"

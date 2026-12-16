@@ -1,0 +1,62 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+unavailable = "여기에서는 오디오 편집기를 사용할 수 없습니다."
+files_title = "내 파일"
+files_say = "파일 목록입니다. 편집할 오디오나 동영상 파일을 고르세요."
+close = "닫기"
+transcribe = "받아쓰기"
+clone = "이 목소리 복제"
+export = "다른 이름으로 저장…"
+other_file = "다른 파일"
+editor_say = "파일을 열었습니다. 무엇을 자를지 말하거나 들어 보세요."
+editor_title = "오디오 편집기"
+video_sound_only = " · 동영상(소리만)"
+opened_part = "파일이 길어서 편집기에 처음 {{minutes}}분만 열었습니다."
+facts = "길이: {{length}} · 레벨 {{db}}dB"
+edited = " · 편집됨(원본: {{length}})"
+listen = "들어 보기"
+selection = "선택 영역"
+keep = "선택 영역 남기기"
+remove = "선택 영역 삭제"
+normalise = "음량 평준화"
+denoise = "잡음 줄이기"
+undo = "실행 취소"
+restore = "원본 복원"
+transcribed_by = "{{model}}이(가) 받아씀({{language}})"
+saved_as = "저장됨: {{name}}"
+done = "완료: {{length}}."
+here_transcript = "받아쓴 내용입니다."
+edited_name = "{{stem}} (편집됨).wav"
+saved = "저장했습니다."
+preparing_clone = "좋아요, 복제를 준비하고 있습니다."
+too_long_to_clone = "이 발췌는 {{length}}입니다. 목소리 복제는 최대 {{max}}까지 가능합니다. 더 짧은 부분을 남기세요. 예: “0초부터 15초까지 남겨 줘”."
+no_selection = "핸들을 끌어 선택 영역을 정하거나, 예를 들어 “3초부터 9초까지 남겨 줘”라고 말하세요."
+how_much = "몇 초인가요? 예를 들어 “마지막 2초 잘라 줘”라고 말하거나 선택 영역을 정하세요."
+no_cleaner = "설치된 오디오 정리 도구가 없습니다(모델, 오디오 정리)."
+undone = "편집을 되돌렸습니다: {{length}}."
+restored = "원본으로 돌아왔습니다: {{length}}."
+no_isolation = "파일의 목소리 분리는 아직 지원되지 않습니다. YouTube 영상만 가능합니다."
+closed = "닫았습니다."
+choose_action = "동작을 선택하세요."
+not_here = "여기에 맞지 않는 답변입니다."
+
+[lexicon]
+open = ["파일 탐색기 보여 줘", "파일 탐색기 열어 줘", "내 파일 보여 줘", "내 파일 열어 줘", "오디오 편집기 열어 줘", "파일 탐색기 보여줘", "내 파일 보여줘"]
+open_verbs = ["보여", "보여 줘", "열어", "열어 줘", "띄워"]
+browser = ["파일 탐색기", "내 파일", "오디오 편집기"]
+browser_word = ["탐색기"]
+files_word = ["파일"]
+open_not = ["안", "마", "말고", "finder", "파인더", "닫아"]
+listen = ["들어 보기", "들려", "들려줘", "들려 줘", "재생", "재생해"]
+stop = ["멈춰", "정지", "일시정지", "그만"]
+normalise = ["음량 평준화", "평준화", "평준화해", "음량 맞춰"]
+denoise = ["잡음 줄여", "잡음 줄이기", "잡음 제거", "노이즈 제거", "배경 소음 제거", "오디오 정리"]
+save = ["다른 이름으로 저장", "저장해", "저장", "내보내기", "내보내"]
+transcribe = ["받아써", "받아쓰기", "텍스트로"]
+isolate = ["분리", "분리해"]
+voices = ["목소리"]
+clone = ["복제", "복제해", "이 목소리 복제", "목소리 복제"]
+other_file = ["다른 파일"]
+close_files = ["닫아", "닫기"]
+close_editor = ["닫아", "닫기", "닫아 줘"]

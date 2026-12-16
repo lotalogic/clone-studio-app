@@ -1,0 +1,10 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+previous = "Precedente"
+next = "Successiva"
+done = "Fatto"
+windows = "Finestre"
+applications = "Applicazioni"
+empty = "L’elenco è vuoto."
+which = "Quale applicazione vuole portare in primo piano?"

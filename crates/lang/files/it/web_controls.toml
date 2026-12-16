@@ -1,0 +1,15 @@
+# Machine-written (Italian); awaits a native speaker. A site's controls, as stems.
+
+[lexicon]
+pause = ["pausa", "riprendi"]
+send = ["invia"]
+discard = ["elimina", "annulla", "cancella", "scarta"]
+download = ["scarica", "salva"]
+options = ["altro", "opzioni", "menu"]
+sign_in = ["accedi", "entra", "effettua l'accesso"]
+qr = ["scansiona", "collega un dispositivo", "dispositivi collegati"]
+close = ["chiudi", "non ora", "più tardi", "salta", "forse più tardi"]
+ack = ["continua", "capito", "ok", "va bene", "fatto"]
+choice = ["accetta", "consenso", "privacy", "dati personali", "termini", "condizioni", "informativa", "notifiche", "posizione", "fotocamera", "microfono", "iscriviti", "registrati", "pagamento", "scarica l'app", "apri l'app", "esci", "password"]
+consent = ["cookie", "cookies", "consenso", "gdpr", "tracciamento"]
+refuse = ["rifiuta", "rifiuta tutto", "rifiuta tutti", "solo necessari", "solo essenziali", "continua senza accettare"]

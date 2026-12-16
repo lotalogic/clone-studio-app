@@ -1,0 +1,128 @@
+# What Korean recognises (machine-written; see crates/agent/tests/recognition.rs).
+
+name_spellings = ["노바"]
+
+gaps = [
+    "Ordinals said in two words (\"두 번째\") are read only by matchers that read the whole step, not by voice::ordinal, which takes the utterance as one word: \"두번째\" and \"둘째\" work.",
+    "Numbers written in one word are read only when listed in [numbers.words] (11-19 and the tens); \"이십일\" or \"스물하나\" are not (two words, \"이십 일\", are).",
+    "A name glued to its copula (\"지수예요\", \"민준입니다\", as speech to text writes it) is taken whole by the name pattern: a slot cannot end inside a word; the name is confirmed on screen, where it can be corrected.",
+    "Korean puts the verb last: matchers that look for a verb before its object (use model X, send a voice message to X) do not read \"X 모델로 바꿔 줘\" or \"X에게 음성 메시지 보내 줘\"; the model gets them.",
+]
+
+[cancel]
+yes = ["취소.", "취소해", "취소해 주세요", "됐어", "그만둬", "관둬"]
+no = ["영상 취소해", "취소하지 마", "취소 안 해"]
+
+[back]
+yes = ["뒤로", "뒤로 가", "이전 단계", "돌아가"]
+no = ["집으로 돌아가"]
+
+[sleep]
+yes = ["노바, 쉬어", "노바 잠깐 쉬어", "듣기 중지"]
+no = ["노바, 점심시간에 쉬어도 돼?"]
+
+[wake]
+yes = ["노바", "노바, 일어나", "노바 거기 있어?"]
+no = ["일어나", "다들 안녕하세요"]
+
+[stop]
+yes = ["멈춰.", "그만해", "그만", "조용히 해"]
+no = ["그 얘기는 그만하고 지금 몇 시인지 알려 줘"]
+
+[ordinals]
+"두번째" = 2
+"둘째" = 2
+"첫번째" = 1
+"세번째" = 3
+"마지막" = 10
+"2" = 2
+
+[numbers]
+"스물 하나" = 21
+"이십 오" = 25
+"열일곱" = 17
+"십칠" = 17
+"마흔 다섯" = 45
+"42" = 42
+
+[device_kind]
+input = ["맥북 마이크", "USB 입력", "마이크를 바꿔"]
+output = ["HDMI 출력", "스피커로"]
+
+
+[cancel_all]
+yes = ["전부 취소"]
+no = ["취소"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["네", "응", "맞아요", "맞아"]
+no = ["아니요"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["아니요", "아니야", "틀렸어"]
+no = ["맞아요"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["들려줘", "재생해", "들어 볼게"]
+no = ["계속"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["계속", "계속해", "계속하자"]
+no = ["취소"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["유튜브 영상에서 할게", "영상으로 해 줘"]
+no = ["파일에서 할게"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["오디오 파일에서", "파일로 할게"]
+no = ["유튜브 영상에서"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["텍스트 읽기로 할게"]
+no = ["자유롭게 말할게"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["다른 거", "다른 음성 메시지"]
+no = ["이거"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["마지막 2초 잘라 줘", "앞부분 삭제해"]
+no = ["그대로 둬"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["방금 거 취소", "되돌려 줘"]
+no = ["저장해"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["3초부터 9초까지 남겨 줘"]
+no = ["잘라 줘"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "제 이름은 지수"
+slot = "name"
+value = "지수"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "저는 민준."
+slot = "name"
+value = "민준"

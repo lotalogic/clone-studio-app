@@ -1,0 +1,28 @@
+# La domanda che richiede un parametro di un flusso in base al tipo.
+
+[texts.ask]
+site = "Tramite quale servizio di messaggistica inviarlo?"
+recipient = "A chi inviarlo? Di' o scrivi il nome della chat."
+voice = "Con quale voce?"
+text = "Cosa deve dire il messaggio? Dillo o scrivilo."
+send_form = "Inviarlo come messaggio vocale o come documento?"
+value = "Quale valore? Dillo o scrivilo."
+brain = "A quale IA devo chiederlo?"
+question = "Cosa vuoi chiedere? Dillo o scrivilo."
+project = "Come si deve chiamare questo progetto? Dillo o scrivilo."
+voice_name = "Come si dovrebbe chiamare questa voce? Dillo o scrivilo."
+
+[texts.field]
+recipient = "Nome della persona o della chat"
+text = "Il messaggio"
+question = "La tua domanda"
+project = "Nome del progetto"
+voice_name = "Nome della voce"
+value = "La risposta"
+
+[texts.confirm]
+is_that_right = "«{{value}}», è giusto?"
+say_or_type_again = "Va bene. Dillo o scrivilo di nuovo."
+yes = "Sì"
+continue_label = "Continua"
+no_change = "No, modificalo"

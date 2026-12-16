@@ -1,0 +1,6 @@
+# Machine-written (de): awaits review by a native speaker. Wiedergabebefehle, während ein angeforderter Ton spielt.
+
+[lexicon]
+stop = ["stopp", "stop", "halt", "aufhören", "hör auf", "beenden", "ruhe", "genug"]
+pause = ["pause", "pausieren", "anhalten", "warte"]
+resume = ["weiter", "fortsetzen", "weiterspielen", "abspielen", "mach weiter"]

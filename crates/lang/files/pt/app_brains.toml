@@ -1,0 +1,22 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts.remedy]
+api_key = "Adicione a chave de API nas Definições."
+model = "Escolha um modelo nas Definições."
+base_url = "Indique a URL do endpoint nas Definições."
+cli_not_logged_in = "Inicie sessão no programa e verifique a ligação nas Definições."
+cli_too_old = "Atualize o programa de linha de comando."
+cli_untested = "Instale a versão testada do programa."
+cli_not_found = "Instale o programa ou escolha o caminho dele nas Definições."
+cli_unchecked = "Verifique a ligação do programa nas Definições."
+runtime_unsupported = "O runtime local não está disponível neste computador."
+runtime_missing = "Instale o runtime local nas Definições."
+local_model = "Instale o modelo local nas Definições."
+
+[texts]
+insufficient_memory = "Memória insuficiente. São necessários {{needed}}, {{free}} disponíveis."
+program_not_at_path = "Executável configurado não encontrado: {{path}}"
+not_installed = "{{name}} não está instalado."
+cli_not_a_brain_yet = "{{name}} está instalado ({{version}}), mas o Clone Studio ainda não o consegue usar como inteligência do assistente. Escolha outro."
+cli_signed_in_not_a_brain_yet = "{{name}} tem sessão iniciada, mas o Clone Studio ainda não o consegue usar como inteligência do assistente. Escolha outro."
+cli_signed_out_not_a_brain_yet = "{{name}} está instalado mas sem sessão iniciada, e o Clone Studio ainda não o consegue usar como inteligência do assistente. Escolha outro."

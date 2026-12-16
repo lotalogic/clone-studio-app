@@ -1,0 +1,405 @@
+# Kokoro-82M (hexgrad) through kokoro-onnx. Facts checked on 2026-11-21
+# against the model card, VOICES.md, PyPI and the GitHub releases API.
+id = "kokoro"
+name = "Kokoro"
+description = "A small (82M parameters) fast speech model with ready-made voices, one of them French (Siwis); it does not clone voices."
+upstream = [
+    "https://huggingface.co/hexgrad/Kokoro-82M",
+    "https://github.com/hexgrad/kokoro",
+    "https://github.com/thewh1teagle/kokoro-onnx",
+]
+engine_tag = "kokoro-onnx-0.6.1-v1.0"
+profile_file = "voice.preset"
+sample_rate = 24000
+# 0.35 GB of ONNX weights on the CPU: it coexists with the local language model.
+residency = "light"
+devices = ["cpu"]
+# Offered by the first-run wizard (the fallback when ZONOS3-Mini cannot be installed).
+first_run = true
+python = { range = ">=3.10, <3.13", managed = "3.12" }
+notes = [
+    "ONNX route (kokoro-onnx 0.6.1, ONNX Runtime on the CPU) rather than torch: no torch, no spacy, espeak-ng from the espeakng-loader wheel (no system install).",
+    "French phonemes: misaki's espeak-ng G2P, as in kokoro-onnx's examples/french.py.",
+    "phonemizer (GPL-3.0) and the espeak-ng library (GPL-3) are installed from PyPI into this model's environment on the user's machine; the app does not ship them.",
+    "Smoke run of 2026-11-21 on the M2 Pro (CPU): load 1.9 s, 3.8 s of French (ff_siwis) in 1.2 s (3 times faster than real time); Whisper read the sentence back exactly.",
+    "VOICES.md advises 100 to 200 tokens per call: weak under 10 to 20 tokens, rushed over 400.",
+]
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/hexgrad/kokoro/blob/main/LICENSE"
+weights = "Apache-2.0"
+weights_url = "https://huggingface.co/hexgrad/Kokoro-82M"
+commercial_use = true
+notice = "The French voice ff_siwis was trained on the SIWIS corpus (CC BY 4.0, https://datashare.ed.ac.uk/handle/10283/2353): credit it when you publish its audio. kokoro-onnx is MIT; its phonemiser stack (phonemizer, espeak-ng) is GPL-3."
+
+[capabilities]
+clones = false
+needs_transcript = false
+languages = ["en", "es", "fr", "hi", "it", "ja", "pt", "zh"]
+streaming = false
+speed = true
+style_controls = []
+watermark = false
+
+# Every voice of VOICES.md (hexgrad/Kokoro-82M), with upstream's overall grade.
+[[presets]]
+id = "ff_siwis"
+name = "Siwis"
+language = "fr"
+gender = "female"
+note = "the only French voice; grade B-, under 11 hours of training data"
+[[presets]]
+id = "af_heart"
+name = "Heart"
+language = "en"
+gender = "female"
+note = "American English, grade A"
+[[presets]]
+id = "af_bella"
+name = "Bella"
+language = "en"
+gender = "female"
+note = "American English, grade A-"
+[[presets]]
+id = "af_nicole"
+name = "Nicole"
+language = "en"
+gender = "female"
+note = "American English, grade B-"
+[[presets]]
+id = "af_aoede"
+name = "Aoede"
+language = "en"
+gender = "female"
+note = "American English, grade C+"
+[[presets]]
+id = "af_kore"
+name = "Kore"
+language = "en"
+gender = "female"
+note = "American English, grade C+"
+[[presets]]
+id = "af_sarah"
+name = "Sarah"
+language = "en"
+gender = "female"
+note = "American English, grade C+"
+[[presets]]
+id = "af_alloy"
+name = "Alloy"
+language = "en"
+gender = "female"
+note = "American English, grade C"
+[[presets]]
+id = "af_nova"
+name = "Nova"
+language = "en"
+gender = "female"
+note = "American English, grade C"
+[[presets]]
+id = "af_sky"
+name = "Sky"
+language = "en"
+gender = "female"
+note = "American English, grade C-"
+[[presets]]
+id = "af_jessica"
+name = "Jessica"
+language = "en"
+gender = "female"
+note = "American English, grade D"
+[[presets]]
+id = "af_river"
+name = "River"
+language = "en"
+gender = "female"
+note = "American English, grade D"
+[[presets]]
+id = "am_fenrir"
+name = "Fenrir"
+language = "en"
+gender = "male"
+note = "American English, grade C+"
+[[presets]]
+id = "am_michael"
+name = "Michael"
+language = "en"
+gender = "male"
+note = "American English, grade C+"
+[[presets]]
+id = "am_puck"
+name = "Puck"
+language = "en"
+gender = "male"
+note = "American English, grade C+"
+[[presets]]
+id = "am_echo"
+name = "Echo"
+language = "en"
+gender = "male"
+note = "American English, grade D"
+[[presets]]
+id = "am_eric"
+name = "Eric"
+language = "en"
+gender = "male"
+note = "American English, grade D"
+[[presets]]
+id = "am_liam"
+name = "Liam"
+language = "en"
+gender = "male"
+note = "American English, grade D"
+[[presets]]
+id = "am_onyx"
+name = "Onyx"
+language = "en"
+gender = "male"
+note = "American English, grade D"
+[[presets]]
+id = "am_santa"
+name = "Santa"
+language = "en"
+gender = "male"
+note = "American English, grade D-"
+[[presets]]
+id = "am_adam"
+name = "Adam"
+language = "en"
+gender = "male"
+note = "American English, grade F+"
+[[presets]]
+id = "bf_emma"
+name = "Emma"
+language = "en"
+gender = "female"
+note = "British English, grade B-"
+[[presets]]
+id = "bf_isabella"
+name = "Isabella"
+language = "en"
+gender = "female"
+note = "British English, grade C"
+[[presets]]
+id = "bf_alice"
+name = "Alice"
+language = "en"
+gender = "female"
+note = "British English, grade D"
+[[presets]]
+id = "bf_lily"
+name = "Lily"
+language = "en"
+gender = "female"
+note = "British English, grade D"
+[[presets]]
+id = "bm_fable"
+name = "Fable"
+language = "en"
+gender = "male"
+note = "British English, grade C"
+[[presets]]
+id = "bm_george"
+name = "George"
+language = "en"
+gender = "male"
+note = "British English, grade C"
+[[presets]]
+id = "bm_lewis"
+name = "Lewis"
+language = "en"
+gender = "male"
+note = "British English, grade D+"
+[[presets]]
+id = "bm_daniel"
+name = "Daniel"
+language = "en"
+gender = "male"
+note = "British English, grade D"
+[[presets]]
+id = "ef_dora"
+name = "Dora"
+language = "es"
+gender = "female"
+note = "Spanish, no grade given"
+[[presets]]
+id = "em_alex"
+name = "Alex"
+language = "es"
+gender = "male"
+note = "Spanish, no grade given"
+[[presets]]
+id = "em_santa"
+name = "Santa"
+language = "es"
+gender = "male"
+note = "Spanish, no grade given"
+[[presets]]
+id = "if_sara"
+name = "Sara"
+language = "it"
+gender = "female"
+note = "Italian, grade C"
+[[presets]]
+id = "im_nicola"
+name = "Nicola"
+language = "it"
+gender = "male"
+note = "Italian, grade C"
+[[presets]]
+id = "pf_dora"
+name = "Dora"
+language = "pt"
+gender = "female"
+note = "Brazilian Portuguese, no grade given"
+[[presets]]
+id = "pm_alex"
+name = "Alex"
+language = "pt"
+gender = "male"
+note = "Brazilian Portuguese, no grade given"
+[[presets]]
+id = "pm_santa"
+name = "Santa"
+language = "pt"
+gender = "male"
+note = "Brazilian Portuguese, no grade given"
+[[presets]]
+id = "hf_alpha"
+name = "Alpha"
+language = "hi"
+gender = "female"
+note = "Hindi, grade C"
+[[presets]]
+id = "hf_beta"
+name = "Beta"
+language = "hi"
+gender = "female"
+note = "Hindi, grade C"
+[[presets]]
+id = "hm_omega"
+name = "Omega"
+language = "hi"
+gender = "male"
+note = "Hindi, grade C"
+[[presets]]
+id = "hm_psi"
+name = "Psi"
+language = "hi"
+gender = "male"
+note = "Hindi, grade C"
+[[presets]]
+id = "jf_alpha"
+name = "Alpha"
+language = "ja"
+gender = "female"
+note = "Japanese, grade C+"
+[[presets]]
+id = "jf_gongitsune"
+name = "Gongitsune"
+language = "ja"
+gender = "female"
+note = "Japanese, grade C"
+[[presets]]
+id = "jf_nezumi"
+name = "Nezumi"
+language = "ja"
+gender = "female"
+note = "Japanese, grade C-"
+[[presets]]
+id = "jf_tebukuro"
+name = "Tebukuro"
+language = "ja"
+gender = "female"
+note = "Japanese, grade C"
+[[presets]]
+id = "jm_kumo"
+name = "Kumo"
+language = "ja"
+gender = "male"
+note = "Japanese, grade C-"
+[[presets]]
+id = "zf_xiaobei"
+name = "Xiaobei"
+language = "zh"
+gender = "female"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zf_xiaoni"
+name = "Xiaoni"
+language = "zh"
+gender = "female"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zf_xiaoxiao"
+name = "Xiaoxiao"
+language = "zh"
+gender = "female"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zf_xiaoyi"
+name = "Xiaoyi"
+language = "zh"
+gender = "female"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zm_yunjian"
+name = "Yunjian"
+language = "zh"
+gender = "male"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zm_yunxi"
+name = "Yunxi"
+language = "zh"
+gender = "male"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zm_yunxia"
+name = "Yunxia"
+language = "zh"
+gender = "male"
+note = "Mandarin Chinese, grade D"
+[[presets]]
+id = "zm_yunyang"
+name = "Yunyang"
+language = "zh"
+gender = "male"
+note = "Mandarin Chinese, grade D"
+
+[[family]]
+name = "Kokoro-82M (PyTorch weights)"
+offers = "the same voices through the kokoro package and torch; not shipped (the ONNX route needs no torch)"
+download_bytes = 327212226
+url = "https://huggingface.co/hexgrad/Kokoro-82M"
+
+# GitHub release model-files-v1.1 of kokoro-onnx (sizes and digests from the
+# releases API).
+[[files]]
+path = "kokoro-v1.0.onnx"
+url = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx"
+size = 325505369
+sha256 = "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a"
+[[files]]
+path = "voices-v1.0.bin"
+url = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"
+size = 28214398
+sha256 = "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+
+[memory]
+source = "measured"
+min_bytes = 478000000
+max_bytes = 650000000
+note = "one smoke run on 2026-11-21 on the M2 Pro (CPU, ONNX Runtime; other builds running): physical footprint of the adapter process 0.48 GB after loading, 0.59 GB at the peak of a 3.8 s French sentence; max rounded up"
+
+[environment]
+estimate_bytes = 170000000
+note = "measured in the same smoke run on macOS arm64 (kokoro-onnx, onnxruntime, numpy, phonemizer, espeakng-loader, misaki): 0.17 GB"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = []
+cpu = true
+note = "ONNX Runtime on the processor by design (no graphics backend is used): smoke run of 2026-11-21 on the M2 Pro."

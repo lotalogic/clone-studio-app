@@ -1,0 +1,25 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+title = "历史记录"
+prompt = "这是您做过的操作。要回到其中一个吗？"
+close = "关闭"
+empty = "还没有。"
+just_now = "刚刚"
+minutes_ago.other = "{{n}} 分钟前"
+done = "已完成"
+cancelled = "已取消"
+failed = "失败"
+open = "进行中"
+not_restorable = "无法再次显示"
+busy = "有步骤正在进行：请先取消再返回。"
+nothing_before = "之前没有了。"
+nothing_after = "之后没有了。"
+
+[lexicon]
+back = ["返回", "后退", "上一页", "上一个屏幕"]
+forward = ["前进", "下一页", "下一个屏幕"]
+list = ["显示历史记录", "历史记录", "我做了什么"]
+to_files = ["回到文件", "回到选择"]
+to_list = ["回到列表"]
+to_editor = ["回到编辑器"]

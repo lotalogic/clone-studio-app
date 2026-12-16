@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "en_f"
+language = "en"
+gender = "female"
+# What is said in the recording.
+text = "My voice being used for voice cloning. Wes was the fifth of seven children, all boys."
+
+[audio]
+file = "voice.wav"
+sha256 = "9ebe7bf8b1291ada41447bd9f1592663305982d354a7239749a4fac0fbccbd02"
+
+[source]
+dataset = "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations"
+speaker = "voice-donations/Blake.wav"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav"
+licence = "CC0-1.0"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+sha256 = "e36629db536078cd75cfd619d095515de6659961738b2e34e8b70234b13a2dfb"
+changes = "cut at 6.82 s, in a pause, so that it ends on a finished sentence"
+textSource = "speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-04), the reading of the whole recording kept where the two runs differed; the recording starts in the middle of a sentence; not checked by ear"

@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["クローン"]
+send = ["送って", "送信"]
+play = ["再生", "聞かせて"]
+edit = ["編集", "カット"]
+transcribe = ["文字起こし"]
+install = ["インストール"]

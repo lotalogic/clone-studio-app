@@ -1,0 +1,7 @@
+# Files compiled into the binary (`include_str!`: the scripts evaluated in
+# the page view, the AppleScript, the test fixtures) are the same bytes on
+# every platform: a Windows checkout with core.autocrlf=true would otherwise
+# embed CRLF (harmless to JavaScript, but a different binary per platform).
+src/*.js text eol=lf
+src/*.applescript text eol=lf
+tests/*.json text eol=lf

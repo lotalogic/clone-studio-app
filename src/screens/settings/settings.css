@@ -1,0 +1,151 @@
+/* Settings drawn from the backend's settings document. */
+
+.setting-switch-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.setting-switch-label {
+  font-weight: 550;
+}
+
+.setting-select {
+  max-width: 100%;
+}
+
+.setting-reason {
+  font-style: italic;
+}
+
+.setting-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.setting-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 2px 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.setting-chip .button-icon {
+  width: 26px;
+  min-height: 26px;
+}
+
+.settings-provider {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0 14px;
+}
+
+.settings-provider > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-provider[open] > summary {
+  margin-bottom: 4px;
+}
+
+.settings-provider .settings-section {
+  border: 0;
+  padding-top: 0;
+}
+
+.settings-provider .settings-section > .section-title {
+  display: none;
+}
+
+.settings-section > .section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* The voice of each language: one thin line per language. */
+.vpl-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vpl-info {
+  display: inline-flex;
+  color: var(--muted);
+  cursor: help;
+}
+
+.vpl-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--border);
+}
+
+.vpl-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding-block: 5px;
+  border-block-end: 1px solid var(--border);
+}
+
+.vpl-name {
+  flex: 0 1 14em;
+  min-inline-size: 0;
+}
+
+.vpl-select {
+  flex: 1 1 14em;
+  min-inline-size: 0;
+  max-inline-size: 28rem;
+}
+
+.vpl-error {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.vpl-none {
+  margin: 0;
+}
+
+/* A bounded navigation rail keeps the controls readable in either direction. */
+.modal:has(.settings-browser) { width: min(1050px, calc(100vw - 32px)); max-width: none; }
+.settings-browser { min-inline-size: 0; }
+.settings-browser > .voice-hint-card { margin-block-end: 20px; }
+.settings-search { margin-block-end: 20px; }
+.settings-layout { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; align-items: start; }
+.settings-nav { display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; }
+.settings-nav .button { justify-content: flex-start; text-align: start; white-space: normal; }
+.settings-nav [aria-current] { background: var(--accent-soft); color: var(--accent); box-shadow: inset 3px 0 var(--accent); }
+.settings-content { min-inline-size: 0; display: flex; flex-direction: column; gap: 16px; }
+.settings-content .settings-section { padding: 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); margin: 0; }
+.settings-content .settings-provider .settings-section { border: 0; padding: 8px 0; }
+.settings-content .setting { margin-block-start: 18px; }
+.setting-help { color: var(--muted); font-size: 0.85rem; }
+.setting-help summary, .settings-advanced > summary { cursor: pointer; padding-block: 6px; }
+.setting-help p { margin-block: 8px 0; }
+.settings-advanced > summary { font-weight: 600; }
+.settings-advanced .settings-section { margin-block-start: 12px; }
+@media (max-width: 700px) {
+  .settings-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .settings-nav { position: static; flex-direction: row; flex-wrap: wrap; }
+  .settings-nav .button { flex: 1 1 auto; }
+}
+
+.settings-nav:dir(rtl) [aria-current] { box-shadow: inset -3px 0 var(--accent); }

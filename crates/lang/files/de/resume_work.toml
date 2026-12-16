@@ -1,0 +1,18 @@
+# Das Angebot beim Start, fortzusetzen, was lief, als Clone Studio
+# geschlossen wurde (`resume_work.rs`).
+
+[texts]
+title = "Fortsetzen?"
+say = "Clone Studio wurde während {{task}} geschlossen. Möchten Sie dort weitermachen, wo Sie aufgehört haben?"
+resume = "Fortsetzen"
+discard = "Nein, verwerfen"
+choose = "Fortsetzen oder verwerfen?"
+some_task = "einer Aufgabe"
+
+[texts.task]
+isolate_voices = "der Isolierung der Stimmen eines Videos"
+clone_voice = "des Klonens einer Stimme"
+
+[lexicon]
+resume = ["ja", "fortsetzen", "weitermachen", "mach weiter", "ok"]
+discard = ["nein", "verwerfen", "vergiss es", "nein danke"]

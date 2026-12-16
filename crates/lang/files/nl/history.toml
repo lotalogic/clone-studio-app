@@ -1,0 +1,26 @@
+# Machine-written (nl): awaits review by a native speaker.
+
+[texts]
+title = "Geschiedenis"
+prompt = "Dit hebt u gedaan. Terug naar een van deze acties?"
+close = "Sluiten"
+empty = "Nog niets."
+just_now = "zojuist"
+minutes_ago.one = "{{n}} minuut geleden"
+minutes_ago.other = "{{n}} minuten geleden"
+done = "klaar"
+cancelled = "geannuleerd"
+failed = "mislukt"
+open = "bezig"
+not_restorable = "Kan niet opnieuw worden getoond"
+busy = "Er loopt een stap: annuleer die voordat u teruggaat."
+nothing_before = "Niets ervoor."
+nothing_after = "Niets erna."
+
+[lexicon]
+back = ["terug", "ga terug", "vorig scherm", "vorige pagina"]
+forward = ["vooruit", "volgend scherm", "volgende pagina"]
+list = ["toon de geschiedenis", "geschiedenis", "wat heb ik gedaan"]
+to_files = ["terug naar het bestand", "terug naar de bestanden", "terug naar de selectie"]
+to_list = ["terug naar de lijst"]
+to_editor = ["terug naar de editor"]

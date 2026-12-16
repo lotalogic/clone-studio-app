@@ -1,0 +1,337 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "id": "assistant",
+              "label": "Assistant"
+            },
+            {
+              "id": "voice",
+              "label": "Voice & audio"
+            },
+            {
+              "id": "models",
+              "label": "Models"
+            },
+            {
+              "id": "privacy",
+              "label": "Privacy & web"
+            },
+            {
+              "id": "connections",
+              "label": "Connections"
+            },
+            {
+              "id": "advanced",
+              "label": "Advanced"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "id": "act-advanced",
+        "props": {
+          "label": "Advanced options"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "settings-0",
+        "props": {
+          "document": {
+            "advanced": false,
+            "advancedKeys": [
+              "localApi.port"
+            ],
+            "group": "assistant",
+            "id": "assistant",
+            "label": "Assistant",
+            "labelKey": "settings.section.assistant",
+            "settings": [
+              {
+                "confirm": null,
+                "descriptor": {
+                  "type": "boolean"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "assistant.speak",
+                "label": "assistant.speak",
+                "labelKey": "settings.assistant.speak",
+                "reason": null,
+                "value": true,
+                "who": "user-and-assistant",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "options": [
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "local",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "local",
+                      "who": "user-and-assistant"
+                    },
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "anthropic",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "anthropic",
+                      "who": "user"
+                    }
+                  ],
+                  "style": "select",
+                  "type": "enum"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "assistant.provider",
+                "label": "assistant.provider",
+                "labelKey": "settings.assistant.provider",
+                "reason": null,
+                "value": "local",
+                "who": "user-and-assistant",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "options": [
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "quick",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "quick",
+                      "who": "user-and-assistant"
+                    },
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "balanced",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "balanced",
+                      "who": "user-and-assistant"
+                    },
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "patient",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "patient",
+                      "who": "user-and-assistant"
+                    }
+                  ],
+                  "style": "select",
+                  "type": "enum"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "handsFree.responsiveness",
+                "label": "handsFree.responsiveness",
+                "labelKey": "settings.handsFree.responsiveness",
+                "reason": null,
+                "value": "balanced",
+                "who": "user-and-assistant",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "hint": "sk-ant-…1234",
+                  "set": true,
+                  "type": "secret"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "assistant.anthropic.apiKey",
+                "label": "assistant.anthropic.apiKey",
+                "labelKey": "settings.assistant.anthropic.apiKey",
+                "reason": null,
+                "value": null,
+                "who": "user",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "type": "action"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "localApi.regenerateToken",
+                "label": "localApi.regenerateToken",
+                "labelKey": "settings.localApi.regenerateToken",
+                "reason": null,
+                "value": null,
+                "who": "user",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "maxLength": 40,
+                  "pattern": null,
+                  "placeholder": null,
+                  "suggestions": [],
+                  "type": "string"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "owner.name",
+                "label": "owner.name",
+                "labelKey": "settings.owner.name",
+                "reason": null,
+                "value": "John",
+                "who": "user",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "options": [
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "present",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "present",
+                      "who": "user"
+                    },
+                    {
+                      "confirm": null,
+                      "disabled": false,
+                      "group": null,
+                      "hint": null,
+                      "hintKey": null,
+                      "label": "absent",
+                      "labelKey": null,
+                      "reason": null,
+                      "value": "absent",
+                      "who": "user"
+                    }
+                  ],
+                  "style": "select",
+                  "type": "enum"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "owner.voicePrint",
+                "label": "owner.voicePrint",
+                "labelKey": "settings.owner.voicePrint",
+                "reason": null,
+                "value": "present",
+                "who": "user",
+                "writable": true
+              },
+              {
+                "confirm": null,
+                "descriptor": {
+                  "type": "boolean"
+                },
+                "help": null,
+                "helpKey": null,
+                "key": "owner.voiceGate",
+                "label": "owner.voiceGate",
+                "labelKey": "settings.owner.voiceGate",
+                "reason": null,
+                "value": true,
+                "who": "user",
+                "writable": true
+              }
+            ]
+          },
+          "editable": true,
+          "focus": ""
+        },
+        "trusted": true,
+        "type": "settings"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Cancel",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Settings"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "type": "scene"
+}

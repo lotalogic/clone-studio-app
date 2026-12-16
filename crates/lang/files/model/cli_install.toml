@@ -1,0 +1,46 @@
+# Installing a vendor CLI (crates/agent/src/cli/install.rs): the errors the
+# model reads, and the installers' own output the app looks for.
+# English for every language, not translated.
+
+[texts]
+# A prerequisite that is missing, in the list of methods skipped.
+need_downloader = "curl or wget"
+# {{name}}: the program; {{docs}}: its install page.
+no_method = "{{name}} has no supported automatic installation on this system; see {{docs}}."
+# {{skipped}}: the methods skipped and why, "; "-separated.
+cannot_install = "{{name}} cannot be installed automatically here ({{skipped}}); see {{docs}}."
+web_page_not_installer = "the server answered a web page, not an installer"
+# A vendor's program archive (cli/install.rs, `Method::Archive`).
+not_an_archive = "the server did not answer a zip archive"
+# {{program}}: the file the archive must hold, `opencode.exe`.
+archive_without_program = "the archive does not hold {{program}}"
+no_terminal = "no terminal program found"
+
+# What curl, npm and PowerShell print (always in English) for a network or
+# a permission failure: one sign per line, matched in lower case.
+[texts.signs]
+network = """
+could not resolve host
+failed to connect
+network is unreachable
+connection refused
+temporary failure in name resolution
+enotfound
+econnrefused
+etimedout
+the remote name could not be resolved
+no such host is known
+unable to connect to the remote server"""
+permission = """
+permission denied
+eacces
+operation not permitted
+access is denied
+unauthorizedaccess"""
+
+# The app's install, sign-in and install-page commands (src-tauri/src/cli_install.rs).
+[texts.app]
+not_a_cli = "Not a command-line program."
+# {{name}}: the program.
+unusable = "{{name}} was installed but cannot be used."
+not_found = "{{name}} was not found."

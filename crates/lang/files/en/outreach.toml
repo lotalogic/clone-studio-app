@@ -1,0 +1,158 @@
+# Outreach campaign from a contacts CSV file (`outreach.rs`,
+# `workflows/outreach.rs`).
+
+[texts]
+title = "Outreach campaign"
+pick_file = "Choose the CSV contacts file to use."
+file_unreadable = "Could not read this file. Choose a readable CSV contacts file."
+file_too_large = "This file is too large. Choose a smaller CSV contacts file."
+file_empty = "No contacts were found in this CSV file."
+# {{count}}: number of contacts loaded from the CSV file.
+contacts_loaded = "{{count}} contacts loaded."
+site = "Which messaging service should I use for this campaign?"
+form = "How should I send the messages: as voice messages or as text messages?"
+form_voice = "Voice messages"
+form_text = "Text messages"
+voice = "Which voice should I use for the voice messages?"
+# {{name}}: voice name said, not found.
+voice_missing = "No voice is named “{{name}}”. Choose one below."
+# {{name}}: voice name shared by several models.
+voice_which_model = "You have several voices named {{name}}. Which one?"
+goal_ask = "What is the goal of this outreach campaign? Say or type it."
+goal_label = "Campaign goal"
+drafting = "Drafting the message template…"
+draft_failed = "Could not draft a template automatically. Type or dictate your message template below."
+template_title = "Message template"
+template_say = "Here is the drafted message template. Edit it if needed, then start reviewing each contact or choose batch mode."
+template_label = "Message template"
+template_empty = "Say or type a message template first."
+# {{max}}: maximum characters allowed.
+template_too_long = "The message template is too long (at most {{max}} characters)."
+placeholder_hint = "Placeholders filled in code for each contact: {first_name}, {name}, {company}."
+# {{name}}: first contact's display name (shown on stage only, never logged).
+preview_title = "Preview for {{name}}"
+start_review = "Review contact by contact"
+redraft = "Draft again"
+batch_open = "Send in batch…"
+# {{current}}: 1-based index; {{total}}: total contacts.
+opening_contact = "Opening contact {{current}} of {{total}}…"
+# {{current}}: 1-based index; {{total}}: total contacts; {{name}}: contact display name.
+contact_title = "Contact {{current}} of {{total}}: {{name}}"
+# {{name}}: contact display name.
+contact_say = "Message ready for {{name}}. Send, skip, or stop."
+contact_message_label = "Message to send"
+send_voice = "Send as a voice message"
+send_text = "Send text message"
+next = "Next"
+skip = "Skip"
+stop = "Stop"
+open_page = "Open the page myself"
+retry_open = "Try opening again"
+# {{name}}: contact name not found on the messaging site.
+contact_not_found = "Could not find a discussion for {{name}}. Choose a row, open it yourself, or skip."
+contact_several = "Several discussions match. Choose the right one below or skip."
+text_confirm_title = "Send text message"
+text_confirm_say = "Check the recipient and message, then tick the box and confirm to send."
+text_confirm_check = "I want to send this text message to this contact now"
+text_confirm_send = "Send text message"
+text_confirm_tick = "Tick the box to send this text message."
+# {{name}}: recipient display name; {{site}}: site label.
+fact_recipient = "Recipient: {{name}} ({{site}})"
+# {{name}}: contact display name.
+contact_sent = "Message sent to {{name}}."
+text_send_failed = "Could not send the text message on this page."
+# {{sent}}: sent count; {{skipped}}: skipped count.
+finished = "Outreach campaign finished: {{sent}} sent, {{skipped}} skipped."
+# {{sent}}: sent count; {{skipped}}: skipped count.
+stopped = "Outreach campaign stopped: {{sent}} sent, {{skipped}} skipped."
+# {{count}}: total contacts; {{form}}: form label; {{site}}: site label.
+summary_line = "{{count}} contacts · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Start batch outreach"
+confirm_say = "Check the contact count, template, form, and limits, then tick the box to start batch mode."
+confirm_check = "I understand Clone Studio will send this message to contacts from the file within these limits and pace"
+confirm_start = "Start batch mode"
+tick = "Tick the box to start batch mode."
+# {{count}}: number of contacts in file.
+fact_contacts = "Contacts in file: {{count}}"
+# {{template}}: message template text.
+fact_template = "Template: {{template}}"
+# {{voice}}: chosen voice name; {{site}}: site label.
+fact_form_voice = "Form: voice message with {{voice}} ({{site}})"
+# {{site}}: site label.
+fact_form_text = "Form: text message ({{site}})"
+# {{max}}: max contacts; {{mins}}: minimum minutes between contacts.
+fact_limits = "At most {{max}} contacts (max 100) · Pace: 1 contact every {{mins}} min (min 2 min)"
+# {{max}}: max contacts limit.
+contacts_label = "Max contacts: {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+# {{mins}}: minutes per contact.
+pace_label = "Pace: {{mins}} min / contact"
+pace_less = "−1 min"
+pace_more = "+1 min"
+# {{done}}: processed/sent count; {{limit}}: max contacts; {{site}}: site label.
+strip = "Outreach: {{done}} / {{limit}} ({{site}})"
+stop_button = "Stop"
+started = "Batch outreach started. You can stop it at any time."
+stopped = "Batch outreach stopped."
+# {{sent}}: sent count; {{failed}}: failed count.
+finished = "Batch outreach finished: {{sent}} sent, {{failed}} skipped."
+# {{sent}}: sent count; {{failed}}: failed count.
+stopped_limit = "Batch outreach reached its limit: {{sent}} sent, {{failed}} skipped."
+stopped_page = "Batch outreach stopped: the messaging page is no longer available."
+
+[lexicon]
+campaign = [
+    "outreach campaign",
+    "outreach",
+    "contact the people",
+    "contact people",
+    "contact everyone",
+    "contact my contacts",
+    "contacts file",
+    "contact list",
+    "contacts list",
+    "reach out to the people",
+    "reach out to my contacts",
+    "message the people",
+]
+form_voice = [
+    "voice",
+    "voice message",
+    "voice messages",
+    "by voice",
+    "as voice",
+    "as a voice message",
+    "audio",
+]
+form_text = [
+    "text",
+    "text message",
+    "text messages",
+    "by text",
+    "as text",
+    "as a text message",
+    "written",
+]
+stop = [
+    "stop outreach",
+    "stop the outreach",
+    "stop the campaign",
+    "stop batch",
+    "stop batch mode",
+    "stop contacting",
+    "stop sending",
+]
+action_next = ["next", "next contact"]
+action_skip = ["skip", "skip this contact", "skip contact", "pass"]
+action_stop = ["stop", "stop campaign", "stop outreach", "end campaign"]
+goal_conj = ["and", "to"]
+col_first_name = ["first name", "first_name", "firstname", "given name", "given_name"]
+col_last_name = ["last name", "last_name", "lastname", "surname", "family name", "family_name"]
+col_name = ["name", "full name", "full_name", "fullname", "contact", "contact name", "display name", "person", "recipient"]
+col_phone = ["phone", "phone number", "phone_number", "tel", "telephone", "mobile", "cell", "number", "whatsapp"]
+col_handle = ["handle", "username", "user", "account", "tag", "discord", "id"]
+col_site = ["site", "platform", "service", "channel", "messenger", "app", "network"]
+col_company = ["company", "organization", "organisation", "org", "business", "firm"]

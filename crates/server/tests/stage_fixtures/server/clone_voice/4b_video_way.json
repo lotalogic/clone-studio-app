@@ -1,0 +1,78 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "L’application sépare chaque voix ; utile avec de la musique ou plusieurs personnes.",
+              "icon": "voice",
+              "id": "isolate",
+              "label": "Isoler les voix et en choisir une"
+            },
+            {
+              "description": "Vous indiquez le moment où la personne parle seule, de 3 à 20 secondes.",
+              "icon": "scissors",
+              "id": "range",
+              "label": "Choisir un extrait (début et fin)"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Isoler les voix, ou choisir un extrait ?"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

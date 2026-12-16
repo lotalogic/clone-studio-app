@@ -1,0 +1,24 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+show = [
+    "lautstärke", "wie laut ist es", "wie hoch ist die lautstärke", "zeig die lautstärke",
+    "zeige die lautstärke", "zeig den lautstärkeregler", "wie ist die lautstärke",
+]
+preambles = ["ich möchte", "ich hätte gern", "kannst du", "könntest du", "bitte"]
+verbs = [
+    "stell", "stelle", "setz", "setze", "mach", "dreh", "regle", "ändere", "erhöhe", "senke",
+    "verringere",
+]
+objects = ["die lautstärke", "die systemlautstärke", "den ton", "lautstärke", "den lautstärkepegel"]
+to = ["auf"]
+homophones = []
+set_phrases = ["lauter", "leiser", "mach lauter", "mach leiser", "dreh lauter", "dreh leiser"]
+set_to = ["auf"]
+direct = ["erhöhe auf", "senke auf", "stell auf", "stelle auf"]
+follow_up = ["stell sie auf", "stelle sie auf", "mach sie auf", "auf"]
+percent = ["prozent"]
+
+pronoun = ["stell sie", "stelle sie", "setz sie"]
+correction = ["nein ich habe gesagt", "ich sagte", "ich meinte", "nein"]
+correction_split = ["nein"]

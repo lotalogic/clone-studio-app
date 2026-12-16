@@ -1,0 +1,16 @@
+# Machine-written (German): awaits review by a native speaker. A site's
+# controls, as stems.
+
+[lexicon]
+pause = ["pause", "pausieren", "fortsetzen"]
+send = ["senden", "absenden", "schicken"]
+discard = ["löschen", "verwerfen", "abbrechen", "entfernen"]
+download = ["herunterladen", "speichern"]
+options = ["optionen", "menü", "mehr", "aktionen"]
+sign_in = ["anmelden", "einloggen", "login"]
+qr = ["scannen", "gerät verknüpfen", "verknüpfte geräte", "qr"]
+close = ["schließen", "nicht jetzt", "später", "vielleicht später", "überspringen"]
+ack = ["weiter", "verstanden", "ok", "fertig", "alles klar"]
+choice = ["cookies", "einwilligung", "zustimmen", "datenschutz", "personenbezogene daten", "nutzungsbedingungen", "bedingungen", "richtlinie", "akzeptieren", "benachrichtigungen", "standort", "kamera", "mikrofon", "abonnieren", "registrieren", "upgrade", "zahlung", "app herunterladen", "app öffnen", "abmelden", "löschen", "passwort"]
+consent = ["cookies", "einwilligung", "zustimmung", "datenschutz", "dsgvo"]
+refuse = ["nur notwendige", "alle ablehnen", "ablehnen", "nur erforderliche", "nur notwendige cookies", "nur essenzielle", "ohne zustimmung fortfahren"]

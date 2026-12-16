@@ -1,0 +1,31 @@
+# The one question that asks a workflow's parameter, by its type
+# (`cs_server::workflows::params::ask_step`): the same words for every
+# workflow that asks a value of that type.
+
+[texts.ask]
+site = "Which messaging service should it go through?"
+recipient = "Who should it go to? Say or type the name of the discussion."
+voice = "With which voice?"
+text = "What should the message say? Say it or type it."
+send_form = "Send it as a voice message or as a document?"
+value = "What should it be? Say it or type it."
+brain = "Which AI should I ask?"
+question = "What do you want to ask? Say it or type it."
+project = "What should this project be called? Say it or type it."
+voice_name = "What should this voice be called? Say or type it."
+
+[texts.field]
+recipient = "Name of the person or discussion"
+text = "The message"
+question = "Your question"
+project = "Project name"
+voice_name = "Voice name"
+value = "The answer"
+
+[texts.confirm]
+# {{value}}: the value understood from speech, shown in the field for confirmation.
+is_that_right = "“{{value}}”, is that right?"
+say_or_type_again = "All right. Say or type it again."
+yes = "Yes"
+continue_label = "Continue"
+no_change = "No, change it"

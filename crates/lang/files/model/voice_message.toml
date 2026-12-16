@@ -1,0 +1,10 @@
+# Sending a voice message on the page shown (src-tauri/src/voice_message.rs):
+# the errors the model reads. English for every language, not translated.
+
+[texts]
+none = "no voice message"
+none_generated = "no voice message was generated"
+no_conversation = "No conversation is open on the page (no message box was found): open the discussion first (control_page open_item with the name the user said), then start send_voice_message again. Do not start another workflow instead."
+no_record_control = "The page's record (voice message) control could not be found: open the conversation first (control_page open_item), or inspect the page and give record_control (and chat, its header's id)."
+record_control_stale = "record_control is not a control of your latest inspection of this page: inspect it again and give the record (voice message) control's id."
+chat_stale = "chat is not an element of your latest inspection of this page: inspect it again, or leave chat out."

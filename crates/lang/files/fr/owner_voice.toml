@@ -1,0 +1,147 @@
+# L'empreinte de voix de l'utilisateur (owner_voice) et sa suppression
+# (forget_owner_voice) : le prénom, la voix de l'assistant, les phrases à lire.
+
+[texts]
+recording_was_stopped_before = "L’enregistrement a été arrêté avant la fin de la phrase. Recommencez et lisez-la jusqu’au bout : l’enregistrement s’arrêtera tout seul."
+heard_too_faintly_move = "Je vous ai entendu trop faiblement. Rapprochez-vous du micro ou parlez un peu plus fort, puis recommencez."
+sound_clips_voice_comes = "Le son sature : votre voix arrive trop fort. Éloignez-vous un peu du micro, puis recommencez."
+too_much_noise_around = "Trop de bruit autour : votre voix ne ressort pas assez du bruit. Trouvez un endroit plus calme si vous pouvez, ou rapprochez-vous du micro, puis recommencez."
+if_still_does_not = " Si ça ne passe toujours pas, je garderai la prochaine prise si elle est utilisable, ou vous pouvez passer cette phrase."
+one_more_sentence_have = "Encore une phrase, pour avoir assez de votre voix."
+no_sentence_was_kept = "Aucune phrase n’a été gardée, donc pas d’empreinte pour l’instant. Vous pouvez réessayer, peut-être dans un endroit plus calme, ou choisir Plus tard."
+say_type_first_name = "Dites ou tapez votre prénom."
+usable_limits_some_words = " · Utilisable avec des limites : certains mots sont mal prononcés"
+current_voice = " · Voix actuelle"
+suggested = " · Proposée"
+listen = "Écouter"
+choose_voice = "Choisir cette voix"
+voice_print_ready_listen = "Votre empreinte de voix est prête : je n’écouterai plus que vous. Voulez-vous faire un essai ?"
+voice_recorded_filter_turn = "Votre voix est enregistrée. Le filtre s’activera quand le modèle de reconnaissance du locuteur sera installé."
+what_first_name = "Comment vous appelez-vous ?"
+what_assistant_name = "Comment voulez-vous m’appeler ?"
+all_right_say_type_assistant = "D’accord. Dites ou tapez le nom que vous voulez me donner."
+assistant_name = "Nom de l’assistant"
+assistant_name_title = "Mon nom"
+assistant_name_lead = "Vous le direz pour me parler, me mettre en veille et me réveiller. Tapez-le ou dites-le."
+say_type_assistant_name = "Dites ou tapez le nom que vous voulez me donner."
+assistant_name_invalid = "Ce nom ne peut pas être utilisé : un nom compte de 1 à 24 lettres (espaces, traits d’union et apostrophes à l’intérieur). Tapez-en ou dites-en un autre."
+all_right_say_type = "D’accord. Dites ou tapez votre prénom."
+first_name = "Prénom"
+name_title = "Votre prénom"
+yes = "Oui"
+continue = "Continuer"
+use_address_type_say = "Je l’utiliserai pour m’adresser à vous. Tapez-le ou dites-le."
+no_change = "Non, le corriger"
+cancel = "Annuler"
+later = "Plus tard"
+my_assistant_voice = "Ma voix d’assistant"
+choose_my_voice_say = "Choisissez ma voix. Dites « écoute la deuxième » pour l’entendre, ou cliquez sur Écouter."
+other_languages = "D’autres langues"
+listen_only = "N’écouter que vous"
+can_learn_recognise_voice = "Je peux apprendre à reconnaître votre voix pour ignorer celle des autres. Il suffit de lire six phrases, une trentaine de secondes. On y va ?"
+start = "Commencer"
+what_kept_recorded_sentences = "Ce qui est gardé : vos phrases enregistrées et une empreinte de votre voix (des nombres), dans le dossier de l’application, sur cet ordinateur. Rien n’est envoyé, à aucun assistant ni service. Vous pouvez tout supprimer à tout moment : Assistant → Réglages → Ma voix → Supprimer, ou en me le demandant."
+filter_not_lock_recording = "C’est un filtre, pas un verrou : un enregistrement de votre voix passerait, et une voix très proche aussi parfois."
+use_now = "Utilisé maintenant"
+choose_microphone = "Choisissez le micro"
+press_record_read_sentence = "Appuyez sur Enregistrer et lisez la phrase à voix haute, comme vous parlez d’habitude. Prenez le temps de la lire d’abord : l’enregistrement attend que vous commenciez et s’arrête tout seul à la fin."
+next_sentence = "Phrase suivante."
+stay_quiet_while_record = "Je me tais pendant l’enregistrement."
+redo_previous_sentence = "Refaire la phrase précédente"
+skip_sentence = "Passer cette phrase"
+my_own_voice = "Ma propre voix"
+am_memorising_my_own = "Je mémorise ma propre voix pour ne pas me confondre avec vous."
+memorising_my_own_voice = "Je mémorise ma propre voix pour ne pas me confondre avec vous…"
+voice_recognition = "Reconnaissance de la voix"
+later_sentences_are_kept = "Plus tard : vos phrases sont gardées et l’empreinte se calculera toute seule une fois le modèle installé (Modèles → Reconnaissance de la voix)."
+preparing = "Préparation…"
+voice_print = "Votre empreinte de voix"
+computing_print = "Calcul de l’empreinte…"
+try = "Faire un essai"
+record_again = "Tout refaire"
+done = "Terminer"
+some_sentences_do_not = "Une partie des phrases ne ressemble pas aux autres (bruit, autre voix ?). Si le filtre vous reconnaît mal, choisissez Tout refaire dans un endroit calme."
+test_title = "Essai"
+press_record_say_any = "Appuyez sur Enregistrer et dites une phrase, n’importe laquelle."
+all_right_another_time = "D’accord, ce sera pour plus tard."
+done_said = "C’est noté."
+answer_does_not_fit = "Cette réponse ne convient pas ici."
+model_could_not_downloaded = "Le modèle n’a pas pu être téléchargé. Vos phrases sont gardées : l’empreinte se fera une fois le modèle installé."
+delete_voice_print = "Supprimer votre empreinte de voix"
+delete_voice_print_tick = "Pour supprimer votre empreinte de voix, cochez la case et confirmez à l’écran."
+delete_print_recorded_sentences = "Supprimer l’empreinte et les phrases enregistrées ?"
+understand_assistant_listen_every = "Je comprends que l’assistant écoutera de nouveau toutes les voix."
+delete = "Supprimer"
+keep = "Garder"
+voice_print_deleted = "Votre empreinte de voix est supprimée."
+tick_box_confirm = "Cochez la case pour confirmer."
+take_ended_early = "La prise a été coupée trop tôt : je n’ai entendu qu’environ {{heard}} s de voix, il en faut au moins {{need}} s pour cette phrase. Recommencez en la lisant d’une traite, jusqu’au bout."
+heard_part = "Je n’ai entendu qu’une partie de la phrase (environ {{heard}} s de voix, il en faut au moins {{need}} s). Recommencez en la lisant en entier."
+female_voice = "voix féminine"
+male_voice = "voix masculine"
+megabytes = "{{n}} Mo"
+is_that_right = "{{name}}, c’est bien ça ?"
+continue_with = "Continuer avec {{voice}}"
+no_voice_for_language = "Il n’y a pas encore de voix toute prête en {{language}} : voici d’abord les voix anglaises. Vous pourrez ensuite cloner une voix en {{language}}."
+voices_in = "Voix en {{language}}"
+keep_mic = "Garder {{device}}"
+which_mic = "Avec quel micro voulez-vous enregistrer ? En ce moment, c’est {{device}}."
+one_more_title = "Une phrase de plus"
+sentence_of = "Phrase {{i}} sur {{n}}"
+sentences_done = "{{i}} phrase(s) sur {{n}}"
+quiet_with_mic = "Micro : {{device}}. Je me tais pendant l’enregistrement."
+download_ask = "Pour reconnaître votre voix, je dois télécharger un petit modèle de {{size}}."
+install_facts = "{{model}} · {{size}} · licence {{licence}}. Il fonctionne sur cet ordinateur ; rien n’est envoyé."
+installing = "Installation de {{model}}"
+recognised = "Reconnu : c’est bien vous."
+not_recognised = "Pas reconnu. Réessayez dans un endroit plus calme, ou refaites l’enregistrement."
+
+# {{language}}: a language's name; {{n}}: its number of voices.
+[texts.group]
+one = "{{language}} · 1 voix"
+other = "{{language}} · {{n}} voix"
+
+# The sentences read for the print: about 5 s each, varied sounds; 7 and 8
+# only when the first six hold too little speech.
+[texts.phrases]
+p1 = "Le petit chat gris joue tranquillement avec une pelote de laine sous la grande table."
+p2 = "Je voudrais un grand bol de chocolat chaud, deux croissants et un verre de jus de pomme."
+p3 = "Le dimanche matin, les enfants chantent des chansons douces avec leur grand-mère."
+p4 = "Une vieille voiture rouge roule lentement sur la route qui mène au village voisin."
+p5 = "Peux-tu fermer la fenêtre de la cuisine ? Il fait vraiment très froid ce soir."
+p6 = "Zoé a bu un grand verre de jus d’orange bien frais au bord de la plage, sous le soleil."
+p7 = "Mon voisin répare son vélo bleu dans le jardin pendant que le chien attend sa promenade."
+p8 = "Nous partirons à huit heures pour visiter le musée, puis nous déjeunerons près du fleuve."
+
+[lexicon]
+name_yes = ["oui", "oui oui", "c'est ça", "c'est bien ça", "oui c'est ça", "oui c'est bien ça", "exact", "exactement", "c'est exact", "tout à fait", "parfait", "c'est bon", "d'accord", "ok"]
+name_skip = ["passe", "passer", "on passe", "passe cette étape", "plus tard", "pas maintenant", "je ne veux pas le dire", "je préfère ne pas le dire"]
+name_no = ["c'est pas ça", "c'est faux", "pas du tout", "corrige-le", "corrige", "corriger", "change-le", "faux", "non"]
+yes_lead = ["oui"]
+keep_suggested = ["continuer", "garde-la", "celle proposée", "la voix proposée"]
+start = ["oui", "on y va", "vas-y", "d'accord", "commence", "ok"]
+later = ["plus tard", "non", "pas maintenant"]
+keep_mic = ["oui", "garde", "le même", "ok"]
+try = ["essai", "essayer", "teste", "oui"]
+record_again = ["refaire", "recommencer"]
+done = ["termine", "terminer", "fini", "c'est bon", "non"]
+skip_phrase = ["passe", "passer", "passe-la", "passe cette phrase", "phrase suivante", "suivante"]
+redo_phrase = ["refais", "refaire", "recommence", "encore", "refais-la"]
+gender_articles = ["la", "une"]
+male = ["voix d'homme", "voix masculine", "voix de l'homme", "homme"]
+female = ["voix de femme", "voix féminine", "voix de la femme", "femme"]
+next_voice = ["la suivante", "suivante"]
+other_voice = ["l'autre", "l'autre voix"]
+listen_lead = ["écoute", "fais-moi écouter"]
+that_one = ["celle-là", "celle-ci", "cette voix"]
+pick_lead = ["choisis", "prends", "je prends", "je choisis"]
+show_lead = ["montre", "montre-moi", "ouvre"]
+voices_lead = ["les voix", "voix"]
+voices_tail = []
+name_endings = ["e", "es", "ne", "nes", "s"]
+
+# The first name said: {name} is kept as said (case, hyphens).
+[patterns]
+name = ["je m'appelle {name}", "moi c'est {name}", "c'est {name}", "mon prénom est {name}", "mon prénom c'est {name}", "mon nom est {name}", "appelle-moi {name}"]
+# Le nom donné à l’assistant, dit : {name} est gardé tel qu’il est dit.
+assistant_name = ["appelle-toi {name}", "tu t'appelles {name}", "tu t'appelleras {name}", "ton nom est {name}", "ton nom sera {name}", "je vais t'appeler {name}", "je t'appelle {name}"]

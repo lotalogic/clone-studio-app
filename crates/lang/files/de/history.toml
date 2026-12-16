@@ -1,0 +1,26 @@
+# Machine-written (de): awaits review by a native speaker.
+
+[texts]
+title = "Verlauf"
+prompt = "Das haben Sie getan. Zu einem davon zurückkehren?"
+close = "Schließen"
+empty = "Noch nichts."
+just_now = "gerade eben"
+minutes_ago.one = "vor {{n}} Minute"
+minutes_ago.other = "vor {{n}} Minuten"
+done = "erledigt"
+cancelled = "abgebrochen"
+failed = "fehlgeschlagen"
+open = "läuft"
+not_restorable = "Kann nicht erneut angezeigt werden"
+busy = "Ein Schritt läuft: brechen Sie ihn ab, bevor Sie zurückgehen."
+nothing_before = "Nichts davor."
+nothing_after = "Nichts danach."
+
+[lexicon]
+back = ["zurück", "geh zurück", "vorheriger bildschirm", "vorherige seite"]
+forward = ["vor", "weiter vor", "nächster bildschirm", "nächste seite"]
+list = ["zeig den verlauf", "verlauf", "was habe ich gemacht"]
+to_files = ["zurück zur datei", "zurück zu den dateien", "zurück zur auswahl"]
+to_list = ["zurück zur liste"]
+to_editor = ["zurück zum editor"]

@@ -1,0 +1,86 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "known-file",
+        "props": {
+          "clamp": 2,
+          "text": "rapport.pdf"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "known-facts",
+        "props": {
+          "size": "sm",
+          "text": "Clone Studio · le 24/11/2025 · 2 Mo",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "file",
+              "id": "open",
+              "label": "L’ouvrir"
+            },
+            {
+              "icon": "download",
+              "id": "again",
+              "label": "Le retélécharger"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Déjà téléchargé"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

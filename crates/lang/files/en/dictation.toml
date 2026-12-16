@@ -1,0 +1,7 @@
+# Dictation fields: clearing and replacing what was dictated by voice.
+
+[lexicon]
+clear = ["clear", "clear it", "clear all", "erase", "erase it", "start over"]
+
+[patterns]
+replace = ["replace with {text}", "replace it with {text}"]

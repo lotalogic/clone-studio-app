@@ -1,0 +1,29 @@
+{
+  "ops": [
+    {
+      "id": "answer",
+      "op": "set",
+      "props": {
+        "state": "recording"
+      }
+    },
+    {
+      "node": {
+        "id": "n",
+        "props": {
+          "text": "Prêt."
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      "op": "append",
+      "parent": "root"
+    },
+    {
+      "id": "old",
+      "op": "remove"
+    }
+  ],
+  "rev": 7,
+  "type": "patch"
+}

@@ -1,0 +1,6 @@
+# Machine-written (es): awaits review by a native speaker. Órdenes de reproducción mientras suena un audio pedido.
+
+[lexicon]
+stop = ["para", "detente", "detén", "basta", "silencio", "cállate", "alto"]
+pause = ["pausa", "pon pausa", "pausar", "espera"]
+resume = ["continúa", "sigue", "reanuda", "reproduce", "reproducir", "quita la pausa"]

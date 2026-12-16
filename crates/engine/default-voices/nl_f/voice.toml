@@ -1,0 +1,29 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-nl-f"
+name = "Vrouwelijke stem (Nederlands)"
+language = "nl"
+gender = "female"
+candidate = "nl_f_fl_10001762"
+status = "limited"
+statusNote = "Greeting and digits heard right; paragraph WER 0.16 (CER 0.05) only from 'alstublieft' and 'perron', which every Dutch voice of both days fails. 16 kHz source: output has little energy above 8 kHz (duller). Listen first."
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "feb4d62f11a6e80f76ff1b96bed2f276bdfff79399db970231b794571c434f23"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 14.798
+fmaxHz = 7695.0
+loudnessLufs = -24.25
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS nl_nl train clip 10001762917384736681.wav (row id 994, female; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz (member 10001762917384736681.wav; metadata in data/nl_nl/train.tsv)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10001762917384736681.wav. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "40ac85da04ec49417e54396e081b8ebed007e35b7674ca38c9e3d13a12cf93ff"

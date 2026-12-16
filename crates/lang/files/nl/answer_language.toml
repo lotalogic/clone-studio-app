@@ -1,0 +1,8 @@
+# Frequent small words of this language (see en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "de", "het", "een", "en", "is", "ik", "je", "niet", "van", "dat", "op", "te", "zijn",
+    "met", "voor", "u", "wij", "we", "er", "ja", "hier", "maar", "ook", "wat", "kan", "dit",
+    "dank",
+]

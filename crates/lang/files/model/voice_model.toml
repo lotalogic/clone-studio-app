@@ -1,0 +1,22 @@
+# use_voice_model and choosing a voice for a model (src-tauri/src/voice_model.rs):
+# its notes and errors as the model reads them.
+# English for every language (rules for the model, never shown to the user).
+
+[texts]
+# {{id}}: the id given, quoted.
+no_such_model = "No voice model {{id}}."
+# {{name}}: the voice model's name.
+install_requested = "{{name}} is not installed: the user confirms the download on screen; once installed the app goes on by itself. Tell them in one short sentence to confirm on screen."
+already = "{{name}} is already in use. Say so in a few words."
+voice_gone = "That voice is gone."
+assistant_voice_kept = "This is the assistant's own voice: it is never deleted. Choose another voice for the assistant first."
+# {{name}}: the model; {{voice}}: the voice's name.
+switched = "Now speaking with {{name}}, voice {{voice}}. The app says it with the new voice: say nothing."
+# {{name}}: the model; {{voice}}: the voice's name.
+switching = "Switching to {{name}}, voice {{voice}}: it goes on by itself. The app says it with the new voice once done, or why it failed: say nothing and do not call again."
+switch_failed = "The switch of voice failed."
+no_stage = "The stage is not running."
+choosing = "{{name}} was never used: the stage asks which voice; the app says the question itself. Say nothing and pick nothing."
+no_data_dir = "no data directory"
+no_ready_voices = "No ready-made voices for this model."
+sample_gone = "The sample is gone."

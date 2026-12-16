@@ -1,0 +1,18 @@
+# L'offerta, all'avvio, di riprendere ciò che era in corso quando
+# Clone Studio si è chiuso (`resume_work.rs`).
+
+[texts]
+title = "Riprendere?"
+say = "Clone Studio si è chiuso durante {{task}}. Vuole riprendere da dove si era fermato?"
+resume = "Riprendi"
+discard = "No, lascia stare"
+choose = "Riprendere o lasciar stare?"
+some_task = "un’attività"
+
+[texts.task]
+isolate_voices = "l’isolamento delle voci di un video"
+clone_voice = "la clonazione di una voce"
+
+[lexicon]
+resume = ["sì", "riprendi", "riprendere", "continua", "va bene"]
+discard = ["no", "lascia stare", "lascia perdere", "no grazie"]

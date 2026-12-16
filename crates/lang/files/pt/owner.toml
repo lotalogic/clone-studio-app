@@ -1,0 +1,5 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+clone_of_owner = "O filtro de voz está desligado: o assistente fala com a sua própria voz. Escolha outra voz para o assistente para voltar a ligá-lo."
+filter_off_done = "Filtro de voz desativado. Volte a ativá-lo nas definições."

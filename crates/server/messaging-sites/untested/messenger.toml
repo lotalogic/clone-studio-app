@@ -1,0 +1,9 @@
+id = "messenger"
+name = "Messenger"
+hosts = ["www.messenger.com", "messenger.com"]
+open = "https://www.messenger.com/"
+said = ["messenger", "facebook messenger"]
+
+[send]
+audio = ["voice_message", "document"]
+other = ["document"]

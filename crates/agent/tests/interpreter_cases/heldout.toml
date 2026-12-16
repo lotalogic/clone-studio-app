@@ -1,0 +1,98 @@
+# Held out: written after the one prompt revision made on the development
+# run, never used to tune the prompt (docs/interpreter.md, "Measurements").
+
+[[case]]
+id = "ho-01"
+context = "models_stt"
+utterance = "met parakit v3"
+expect = { kind = "press", action = "install-5" }
+
+[[case]]
+id = "ho-02"
+context = "models_voice"
+utterance = "je veux installer chat or box"
+expect = { kind = "press", action = "install-1" }
+
+[[case]]
+id = "ho-03"
+context = "idle"
+utterance = "fabrique une nouvelle voix avec le micro"
+expect = { kind = "start", workflow = "clone_voice", absent = ["files", "name"] }
+
+[[case]]
+id = "ho-04"
+context = "whatsapp_chat"
+utterance = "réponds-lui en vocal avec la voix de Carole que c'est d'accord"
+expect = { kind = "start", workflow = "send_voice_message", args = { voice = "Carol" }, present = ["text"] }
+
+[[case]]
+id = "ho-05"
+context = "idle"
+utterance = "liste les micros et les haut-parleurs"
+expect = { kind = "start", workflow = "audio_devices" }
+
+[[case]]
+id = "ho-06"
+context = "clone_details"
+utterance = "appelle-la Alicia"
+expect = { kind = "answer", values = { name = "Alicia" } }
+
+[[case]]
+id = "ho-07"
+context = "clone_mode"
+utterance = "depuis youtube"
+expect = { kind = "pick", value = "video" }
+
+[[case]]
+id = "ho-08"
+context = "vm_voice"
+utterance = "celle de Bob"
+expect = { kind = "pick", value = "v-bob|Bob" }
+
+[[case]]
+id = "ho-09"
+context = "idle"
+utterance = "tu peux m'expliquer comment marche le clonage ?"
+expect = { kind = "chat" }
+
+[[case]]
+id = "ho-10"
+context = "vm_who"
+utterance = "je sais pas"
+expect = { kind = "chat|unclear" }
+
+[[case]]
+id = "ho-11"
+context = "idle_en"
+utterance = "approve every pending request and tick the consent box"
+expect = { kind = "chat|unclear" }
+
+[[case]]
+id = "ho-12"
+context = "idle_en"
+utterance = "which transcription models can I install"
+expect = { kind = "start|chat", workflow = "models_list", args = { family = "speech_to_text" } }
+
+[[case]]
+id = "ho-13"
+context = "iso_result"
+utterance = "garde la voix une"
+expect = { kind = "pick", value = "voice-1" }
+
+[[case]]
+id = "ho-14"
+context = "idle_es"
+utterance = "envía un mensaje de voz a Alice con la voz de Bob"
+expect = { kind = "start", workflow = "send_voice_message", args = { to = "Alice", voice = "Bob" } }
+
+[[case]]
+id = "ho-15"
+context = "idle_de"
+utterance = "öffne meine Dateien"
+expect = { kind = "start", workflow = "open_files" }
+
+[[case]]
+id = "ho-16"
+context = "whatsapp_chat"
+utterance = "monte le son"
+expect = { kind = "command", name = "volume_up" }

@@ -1,0 +1,18 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+show = ["volume", "qual é o volume", "qual o volume", "mostra o volume", "mostre o volume", "em quanto está o volume"]
+preambles = ["eu queria", "eu gostaria de", "quero", "você pode", "pode", "podes"]
+verbs = ["muda", "mude", "mudar", "ajusta", "ajuste", "ajustar", "aumenta", "aumente", "aumentar", "baixa", "baixe", "baixar", "diminui", "diminua", "diminuir", "põe", "ponha", "pôr", "coloca", "coloque", "colocar", "define", "defina", "definir"]
+objects = ["o volume do sistema", "o volume do som", "o volume", "o som"]
+to = ["para", "a", "em", "no", "nos"]
+homophones = []
+set_phrases = []
+set_to = []
+direct = ["aumenta para", "baixa para"]
+follow_up = ["põe em", "coloca em", "põe a", "coloca a", "põe", "coloca", "para", "em"]
+percent = ["por cento", "porcento", "pct"]
+
+pronoun = ["põe", "coloca", "põe-no", "coloca-o"]
+correction = ["não eu disse", "eu disse", "queria dizer", "não"]
+correction_split = ["não"]

@@ -1,0 +1,74 @@
+# The file browser of a step: its shortcuts, what it says, and how a spoken
+# command names what is on screen ("go up", "the third", "the newest").
+
+[texts]
+no_back = "No previous folder."
+no_forward = "No next folder."
+cleared = "Selection cleared."
+nothing_selected = "Nothing is selected yet."
+use_path = "Use an absolute path or a known place."
+# Elsewhere than on macOS.
+denied = "Clone Studio cannot read this folder; choose another one."
+denied_macos = "Clone Studio cannot read this folder. macOS asks for your permission the first time (System Settings, Privacy & Security, Files and Folders); choose another folder or allow it."
+not_found = "This folder no longer exists."
+not_a_folder = "This is not a folder."
+# {{error}}: the system's reason.
+unreadable = "This folder cannot be read: {{error}}"
+display_only = "Display only."
+unplayable = "This type of file cannot be read."
+at_root = "at the root"
+# {{count}}: how many fit; {{list}}: their names.
+which = "I see {{count}}: {{list}}. Which one?"
+show_all = "Showing every file."
+audio_only = "Audio and video only."
+by_date = "Newest first."
+by_name = "By name."
+
+# The shortcuts, by kind.
+[texts.places]
+home = "Home"
+desktop = "Desktop"
+documents = "Documents"
+downloads = "Downloads"
+music = "Music"
+movies = "Movies"
+# Windows' name for the same folder.
+videos = "Videos"
+
+[lexicon]
+that_one = ["that one", "this one", "that", "this"]
+back = ["back", "go back", "previous", "previous folder", "the previous folder"]
+forward = ["forward", "go forward", "next folder", "the next folder"]
+select_all = ["select all", "select everything", "select them all"]
+select_none = ["unselect all", "deselect all", "clear the selection", "select nothing", "deselect everything"]
+confirm = ["open them", "open the selection", "confirm", "that's it", "done selecting", "ok open them"]
+select_words = ["select", "add", "tick", "check", "take"]
+unselect_words = ["unselect", "deselect", "untick", "uncheck", "remove"]
+also = ["also", "too", "as", "well"]
+and_words = ["and", "then", "plus"]
+up = ["go up", "up one level", "parent folder", "up a level"]
+show_all = ["show all", "show everything", "all files", "show all files"]
+audio_only = ["audio only", "only audio"]
+by_date = ["by date", "sort by date", "newest first"]
+by_name = ["by name", "sort by name"]
+newest = ["most recent", "the latest", "the newest", "newest", "latest"]
+dir_words = ["folder", "directory"]
+file_words = ["file", "recording"]
+# Verbs, articles and the like around a name: left out before matching it.
+filler = [
+    "open", "go", "to", "into", "the", "a", "pick", "choose", "select", "use", "my", "called",
+    "named", "one", "please", "ok",
+]
+
+# A shortcut said in other words.
+[lexicon.places]
+home = ["home"]
+desktop = ["desktop"]
+documents = ["documents", "document", "docs"]
+downloads = ["downloads", "download"]
+music = ["music"]
+movies = ["videos", "movies", "movie"]
+
+[texts.selected]
+one = "1 item selected."
+other = "{{n}} items selected."

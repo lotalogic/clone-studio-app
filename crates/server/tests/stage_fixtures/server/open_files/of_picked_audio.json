@@ -1,0 +1,95 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "of-name-0",
+            "props": {
+              "icon": "audio",
+              "text": "note.ogg · Audio"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-play-0",
+            "props": {
+              "clip": "file-2",
+              "durationSecs": 42.0,
+              "label": "Écouter",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          }
+        ],
+        "id": "of-item-0",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "play",
+              "id": "listen",
+              "label": "Écouter"
+            },
+            {
+              "icon": "voice",
+              "id": "send",
+              "label": "Envoyer comme message vocal…"
+            },
+            {
+              "icon": "file",
+              "id": "send_document",
+              "label": "Envoyer comme document…"
+            },
+            {
+              "icon": "voice",
+              "id": "clone",
+              "label": "Cloner cette voix"
+            },
+            {
+              "icon": "scissors",
+              "id": "edit",
+              "label": "Modifier"
+            },
+            {
+              "icon": "pencil",
+              "id": "transcribe",
+              "label": "Transcrire"
+            },
+            {
+              "icon": "file",
+              "id": "change",
+              "label": "Changer la sélection"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Élément sélectionné"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

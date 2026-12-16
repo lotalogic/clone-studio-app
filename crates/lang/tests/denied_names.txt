@@ -1,0 +1,13 @@
+# Personal names that must never come back into the repository (AGENTS.md,
+# "No private data"): each is the FNV-1a 64-bit hash of the lower-case whole
+# word, so this list does not hold the names it forbids. Checked by
+# crates/lang/tests/private_data.rs over every tracked text file.
+# Add one: the hash of the word in lower case (see that test's `fnv1a`).
+62d95bf70142d188
+96bcce83b55aab87
+ed2a0c50248e4883
+d42eb3989b7bb335
+18cec6e62842dcaf
+18baa6e62831fd45
+f0d40b0ec59d35fb
+66a97ef99fbbb2a0

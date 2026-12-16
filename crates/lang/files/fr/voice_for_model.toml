@@ -1,0 +1,48 @@
+# « Utilise le modèle X » pour un modèle jamais utilisé : avec quelle voix parler.
+
+[texts]
+mine = "Une de vos voix"
+ready_made = "Voix toute prête"
+female = " · féminine"
+male = " · masculine"
+clone = "Cloner une nouvelle voix avec ce modèle"
+title = "Une voix pour {{model}}"
+question = "Avec quelle voix voulez-vous que je parle avec {{model}} ? Dites « écoute la première » pour l’entendre."
+no_voice = "Ce modèle n’a pas encore de voix : clonez-en une."
+listen = "Écouter {{voice}}"
+cloning = "D’accord, clonons une nouvelle voix."
+choose = "Choisissez une voix."
+later = "Plus tard"
+add = "Ajouter {{voice}} à mes voix"
+added = "{{voice}} est ajoutée à vos voix."
+other_languages = "Voix des autres langues ({{n}})"
+installed_title = "{{model}} est installé"
+installed_question = "Voici ses voix pour votre langue. Avec laquelle dois-je parler ? Dites « écoute la première » pour l’entendre, ou « plus tard »."
+licence = " · licence {{licence}}"
+licence_unknown = " · licence non précisée"
+default_voice = " · sa voix par défaut"
+section.one = "{{language}} · 1 voix"
+section.other = "{{language}} · {{n}} voix"
+use = "Utiliser {{voice}}"
+stop = "Arrêter {{voice}}"
+no_licence = "licence non précisée"
+female_tag = "F"
+male_tag = "H"
+default_tag = "par défaut"
+loading = "Chargement de {{model}}… la première écoute prend quelques secondes"
+choose_short = "Choisir"
+not_in_use_yet = "{{model}} est installé mais pas encore utilisé : l’assistant garde sa voix actuelle tant que vous n’en choisissez pas une ci-dessous."
+
+[lexicon]
+clone = ["cloner", "cloner une voix", "cloner une nouvelle voix", "une nouvelle voix"]
+articles = ["la", "une"]
+female = ["voix féminine", "voix de femme", "femme"]
+male = ["voix masculine", "voix d'homme", "homme"]
+voice_prefix = ["la voix"]
+listen = ["écoute", "fais-moi écouter"]
+this_one = ["celle-là", "celle-ci", "cette voix"]
+pick = ["choisis", "prends", "je prends"]
+later = ["plus tard", "pas maintenant", "on verra plus tard"]
+others = ["autres langues", "les autres langues", "montre les autres langues"]
+add = ["ajoute", "ajouter", "ajoute à mes voix"]
+use = ["utilise", "utiliser", "utilise la voix"]

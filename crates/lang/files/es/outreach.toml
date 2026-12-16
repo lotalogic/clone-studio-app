@@ -1,0 +1,108 @@
+# Campaña de contacto desde un archivo CSV (`outreach.rs`, `workflows/outreach.rs`).
+
+[texts]
+title = "Campaña de contacto"
+pick_file = "Elija el archivo CSV de contactos que desea usar."
+file_unreadable = "No se pudo leer este archivo. Elija un archivo CSV de contactos legible."
+file_too_large = "Este archivo es demasiado grande. Elija un archivo CSV más pequeño."
+file_empty = "No se encontraron contactos en este archivo CSV."
+contacts_loaded = "{{count}} contactos cargados."
+site = "¿Qué servicio de mensajería debo usar para esta campaña?"
+form = "¿Cómo debo enviar los mensajes: como mensajes de voz o de texto?"
+form_voice = "Mensajes de voz"
+form_text = "Mensajes de texto"
+voice = "¿Qué voz debo usar para los mensajes de voz?"
+voice_missing = "No hay ninguna voz llamada «{{name}}». Elija una abajo."
+voice_which_model = "Tiene varias voces llamadas {{name}}. ¿Cuál?"
+goal_ask = "¿Cuál es el objetivo de esta campaña? Dígalo o escríbalo."
+goal_label = "Objetivo de la campaña"
+drafting = "Redactando la plantilla del mensaje…"
+draft_failed = "No se pudo redactar una plantilla automáticamente. Escriba o dicte su plantilla abajo."
+template_title = "Plantilla de mensaje"
+template_say = "Aquí está la plantilla redactada. Edítela si hace falta y luego revise contacto por contacto o elija el modo por lotes."
+template_label = "Plantilla de mensaje"
+template_empty = "Diga o escriba primero una plantilla de mensaje."
+template_too_long = "La plantilla es demasiado larga (como máximo {{max}} caracteres)."
+placeholder_hint = "Variables rellenadas en código para cada contacto: {first_name}, {name}, {company}."
+preview_title = "Vista previa para {{name}}"
+start_review = "Revisar contacto por contacto"
+redraft = "Redactar de nuevo"
+batch_open = "Enviar por lotes…"
+opening_contact = "Abriendo contacto {{current}} de {{total}}…"
+contact_title = "Contacto {{current}} de {{total}}: {{name}}"
+contact_say = "Mensaje listo para {{name}}. Enviar, omitir o detener."
+contact_message_label = "Mensaje para enviar"
+send_voice = "Enviar como mensaje de voz"
+send_text = "Enviar mensaje de texto"
+next = "Siguiente"
+skip = "Omitir"
+stop = "Detener"
+open_page = "Abrir la página yo mismo"
+retry_open = "Intentar abrir de nuevo"
+contact_not_found = "No se encontró una conversación para {{name}}. Elija una fila, ábrala usted mismo u omita."
+contact_several = "Coinciden varias conversaciones. Elija la correcta abajo u omita."
+text_confirm_title = "Enviar mensaje de texto"
+text_confirm_say = "Revise el destinatario y el mensaje, marque la casilla y confirme para enviar."
+text_confirm_check = "Quiero enviar este mensaje de texto a este contacto ahora"
+text_confirm_send = "Enviar mensaje de texto"
+text_confirm_tick = "Marque la casilla para enviar este mensaje de texto."
+fact_recipient = "Destinatario: {{name}} ({{site}})"
+contact_sent = "Mensaje enviado a {{name}}."
+text_send_failed = "No se pudo enviar el mensaje de texto en esta página."
+finished = "Campaña terminada: {{sent}} enviados, {{skipped}} omitidos."
+stopped = "Campaña detenida: {{sent}} enviados, {{skipped}} omitidos."
+summary_line = "{{count}} contactos · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Iniciar envío por lotes"
+confirm_say = "Revise el número de contactos, la plantilla, la forma y los límites, y marque la casilla para iniciar."
+confirm_check = "Entiendo que Clone Studio enviará este mensaje a los contactos del archivo dentro de estos límites y ritmo"
+confirm_start = "Iniciar modo por lotes"
+tick = "Marque la casilla para iniciar el modo por lotes."
+fact_contacts = "Contactos en el archivo: {{count}}"
+fact_template = "Plantilla: {{template}}"
+fact_form_voice = "Forma: mensaje de voz con {{voice}} ({{site}})"
+fact_form_text = "Forma: mensaje de texto ({{site}})"
+fact_limits = "Como máximo {{max}} contactos (máx. 100) · Ritmo: 1 contacto cada {{mins}} min (mín. 2 min)"
+contacts_label = "Contactos máx.: {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+pace_label = "Ritmo: {{mins}} min / contacto"
+pace_less = "−1 min"
+pace_more = "+1 min"
+strip = "Campaña: {{done}} / {{limit}} ({{site}})"
+stop_button = "Detener"
+started = "Envío por lotes iniciado. Puede detenerlo en cualquier momento."
+stopped = "Envío por lotes detenido."
+finished = "Envío por lotes terminado: {{sent}} enviados, {{failed}} omitidos."
+stopped_limit = "Límite del envío por lotes alcanzado: {{sent}} enviados, {{failed}} omitidos."
+stopped_page = "Envío por lotes detenido: la página de mensajería ya no está disponible."
+
+[lexicon]
+campaign = [
+    "campaña de contacto",
+    "campaña",
+    "contactar a las personas",
+    "contactar personas",
+    "archivo de contactos",
+    "lista de contactos",
+]
+form_voice = ["voz", "mensaje de voz", "mensajes de voz", "por voz", "audio"]
+form_text = ["texto", "mensaje de texto", "mensajes de texto", "por texto", "escrito"]
+stop = [
+    "detener la campaña",
+    "parar la campaña",
+    "detener los lotes",
+    "detener el envío",
+]
+action_next = ["siguiente", "siguiente contacto"]
+action_skip = ["omitir", "saltar", "pasar"]
+action_stop = ["detener", "parar", "terminar"]
+goal_conj = ["y", "para"]
+col_first_name = ["nombre", "primer nombre"]
+col_last_name = ["apellido", "apellidos"]
+col_name = ["nombre completo", "contacto", "destinatario", "persona"]
+col_phone = ["telefono", "teléfono", "movil", "móvil", "celular", "numero", "número"]
+col_handle = ["usuario", "handle", "cuenta", "alias"]
+col_site = ["sitio", "plataforma", "servicio", "canal", "red"]
+col_company = ["empresa", "compania", "compañía", "organizacion", "organización"]

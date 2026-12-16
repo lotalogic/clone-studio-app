@@ -1,0 +1,31 @@
+id = "whatsapp"
+name = "WhatsApp"
+hosts = ["web.whatsapp.com"]
+open = "https://web.whatsapp.com/"
+said = ["whatsapp", "what's app", "whats app", "whatsap", "watsapp"]
+# Official system rows in the chat list that are not user discussions.
+ignore_rows = ["WhatsApp", "WhatsApp Business"]
+
+[send]
+audio = ["voice_message", "document"]
+other = ["document"]
+
+# Deleting the user's own message for everyone: hovering the message shows
+# its menu control; the menu's delete item opens a confirmation offering
+# "for everyone" and "for me". Labels as the web client showed them in its
+# French and English interfaces; another interface language needs its
+# labels here (a user's descriptor may add them).
+[delete]
+menu = ["Menu contextuel", "Context menu"]
+item = ["Supprimer", "Delete"]
+everyone = ["Supprimer pour tous", "Delete for everyone"]
+cancel = ["Annuler", "Cancel"]
+
+# Whose a message is, from the icons it carries (checked on WhatsApp Web
+# in December 2026): the user's own messages carry a delivery status in
+# their footer, and the first message of each run carries its bubble's
+# tail ("tail-out" the user's, "tail-in" the other person's).
+[sides]
+mine = ["wds-ic-read"]
+run_mine = ["tail-out"]
+run_other = ["tail-in"]

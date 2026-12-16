@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["clona", "clonar", "clonagem"]
+send = ["envia", "enviar", "manda", "mandar", "partilha", "compartilha"]
+play = ["toca", "reproduz", "ouve", "ouvir"]
+edit = ["corta", "edita", "encurta"]
+transcribe = ["transcreve", "transcrever"]
+install = ["instala", "instalar"]

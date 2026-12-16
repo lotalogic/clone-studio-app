@@ -1,0 +1,6 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+none = "In questa sessione non è ancora stata generata nessuna voce."
+generated = "L’ultima generazione con {{model}} ha richiesto {{ms}} millisecondi. La sua riproduzione non è stata misurata. "
+played = "Per l’ultimo suono riprodotto con {{model}}, sono passati {{ms}} millisecondi dall’invio della richiesta all’uscita audio, di cui {{wait}} millisecondi di attesa per richiedere la riproduzione."

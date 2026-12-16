@@ -1,0 +1,18 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts.error]
+network = "ベンダーのサーバーに接続できません：インストーラーをダウンロードできませんでした（{{error}}）。"
+not_pinned = "拒否しました：インストーラーは {{host}} から配信されましたが、これはベンダーのものではありません。"
+permission = "インストーラーにはプログラムのインストール先（多くは ~/.local/bin）への書き込み権限がありません。最後の行：{{tail}}"
+timeout = "インストールが15分を超えたため停止しました。"
+cancelled = "インストールをキャンセルしました。"
+failed = "インストーラーが失敗しました（終了コード {{code}}）。最後の行：{{tail}}"
+by_signal = "シグナルによる停止"
+missing = "インストーラーは終了しましたが、{{program}} が本来の場所に見つかりません。"
+
+[texts]
+bad_path = "設定のパス（{{path}}）は使えません：アシスタントの設定で修正するか消去してください。"
+installed = "{{name}}{{version}} をインストールしました（{{path}}）。"
+installed_off_path = "{{name}}{{version}} を {{path}} にインストールしました。このフォルダはまだターミナルの PATH にありません：Clone Studio はフルパスを使います。"
+old_copy_remove = "注意：ターミナルではまだ古いコピー（{{old}}）が実行されます。削除するには：{{command}}"
+old_copy = "注意：ターミナルではまだ古いコピー（{{old}}）が実行されます。Clone Studio は新しい方を使います。"

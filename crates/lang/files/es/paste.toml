@@ -1,0 +1,62 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts.kind]
+url = "Enlace"
+youtube = "Enlace de YouTube"
+urls = "{{n}} enlaces"
+audio_path = "Ruta de un archivo de audio o vídeo"
+json = "JSON"
+code = "Código ({{language}})"
+email = "Correo electrónico"
+prose = "Texto"
+plain = "Texto corto"
+
+[texts.actions]
+open_video = "Abrir el vídeo"
+clone_video = "Clonar una voz de este vídeo"
+open_page = "Abrir la página"
+summarise_page = "Resumir la página"
+open_first = "Abrir el primer enlace"
+summarise_pages = "Resumir las páginas"
+clone_file = "Clonar una voz de este archivo"
+explain = "Explicar"
+summarise = "Resumir"
+reply = "Redactar una respuesta"
+translate = "Traducir"
+read_aloud = "Leerlo en voz alta"
+generate_audio = "Generar audio con una voz"
+describe_image = "Describir la imagen"
+extract_text = "Extraer el texto"
+send = "Enviar"
+dont_send = "No enviar"
+switch_brain = "Elegir otro modelo"
+close = "Cerrar"
+
+[texts]
+characters = "{{n}} caracteres"
+lines = "{{n}} líneas"
+cut = "recortado (de {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Imagen pegada"
+pasted_text = "Texto pegado"
+rest_not_shown = "\n… (el resto no se muestra; el asistente tiene el texto completo)"
+image_alt = "La imagen pegada"
+sent_to = "Enviado a {{to}}"
+secret = "Parece un secreto: ¿enviarlo al asistente?"
+not_sent = "No enviado: se queda aquí, solo en esta pantalla."
+cannot_see = "El modelo actual no puede ver imágenes. Elija un modelo que pueda (Claude, ChatGPT…) para analizarla."
+analysing = "Analizando…"
+what_to_do = "¿Qué hago con esto?"
+title = "Pegado"
+shown = "(Pegado)"
+step_on_screen = "Hay un paso en pantalla: termínelo o cancélelo antes de pegar otra cosa."
+say_secret = "Parece un secreto: ¿quiere enviármelo?"
+say_cannot_see = "No puedo ver imágenes con el modelo actual. ¿Quiere elegir otro?"
+busy = "El asistente está ocupado: vuelva a intentarlo en un momento."
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "¿Qué hago con esto?"
+
+[lexicon]
+email_headers = ["de:", "para:", "asunto:"]
+email_words = ["estimado ", "estimada ", "saludos", "un saludo", "hola "]

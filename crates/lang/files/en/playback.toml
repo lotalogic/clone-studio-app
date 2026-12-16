@@ -1,0 +1,9 @@
+# Transport commands said while a clip the user asked to hear plays (or is
+# paused): they act on that playback only, never on a turn. Compared with
+# the whole short utterance (the assistant's name and the fillers off its
+# ends). Kept to words that mean nothing else while a sound plays.
+
+[lexicon]
+stop = ["stop", "stop it", "stop the sound", "stop playing", "stop playback", "enough", "be quiet", "quiet", "shut up"]
+pause = ["pause", "pause it", "pause the sound", "pause playback", "hold on", "wait"]
+resume = ["resume", "continue", "go on", "play", "keep playing", "carry on", "resume playback", "unpause"]

@@ -1,0 +1,140 @@
+# OmniVoice (k2-fsa), run by its own sidecar (engine kind
+# omnivoice-sidecar: crates/engine/sidecar/, sidecar.rs). Data only: the
+# kind is code; this entry describes the model. Facts moved here from
+# registry.rs, models.rs, facts.rs and model_params.rs on 2026-11-27,
+# unchanged.
+id = "omnivoice"
+engine = "omnivoice-sidecar"
+name = "OmniVoice"
+description = "k2-fsa's zero-shot voice cloning model (600+ languages): it clones a voice from 3 to 10 seconds of audio and its transcript, and designs ready-made voices from a short description; weights for non-commercial use only."
+upstream = [
+    "https://github.com/k2-fsa/OmniVoice",
+    "https://huggingface.co/k2-fsa/OmniVoice",
+]
+engine_tag = "omnivoice-0.2.1"
+profile_file = "voice.pt"
+sample_rate = 24000
+# 2 to 4 GB on MPS: never next to the local language model.
+residency = "like-omnivoice"
+# CUDA, then MPS, then CPU (AGENTS.md, "Device order for inference").
+devices = ["cuda", "mps", "cpu"]
+# The sidecar's project (crates/engine/sidecar/pyproject.toml, pyenv.rs).
+python = { range = ">=3.10, <3.14", managed = "3.12" }
+designs_voices = true
+spoken_names = ["omni voice", "omni"]
+notes = [
+    "Each second of reference costs about 0.32 s of generation time, every time (measured on 2026-11-20): the app keeps at most 10 s of reference speech.",
+    "OmniVoice 0.2.1 ships no preset voices; its voice design (instruct) makes the ready-made voices of design.rs.",
+]
+
+# Voice design: a voice made from a written description (gender, age,
+# pitch...; upstream's `instruct`), offered by the app (designs_voices,
+# design.rs) and measured in its trial of 2026-11 (French and English).
+[voice_design]
+source = "upstream's README and model card (OmniVoice 0.2.1, `instruct`: one item per category among gender, age, pitch, whisper, English accents, Chinese dialects); run by the app's own trial (design.rs gallery, French and English, nothing heard)"
+verified = true
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/k2-fsa/OmniVoice/blob/master/LICENSE"
+weights = "CC-BY-NC-4.0"
+weights_url = "https://huggingface.co/k2-fsa/OmniVoice"
+commercial_use = false
+notice = "The weights are licensed CC BY-NC 4.0 (non-commercial) because of their training data. Upstream forbids cloning a voice without authorisation."
+
+[capabilities]
+clones = true
+needs_transcript = true
+# Upstream recommends 3 to 10 s.
+reference_secs = [3.0, 10.0]
+# Covers 600+ languages and guesses when unsure: the app does not refuse one.
+all_languages = true
+languages = ["fr", "en", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "ar", "he"]
+streaming = false
+# OmniVoice.generate(speed=...) in 0.2.1 (voice tuning).
+speed = true
+style_controls = []
+watermark = false
+
+# The whole repository at the pinned revision, listed at install by the
+# Hugging Face tree API (README and LICENSE kept, git metadata left out).
+[snapshot]
+repo = "k2-fsa/OmniVoice"
+revision = "c5fdb5ccb189668d56333f77ba2629f4cd7535f4"
+size = 3267467171
+note = "the sum of the 11 files the tree API lists at that revision (model.safetensors 2,450,344,112 B, audio_tokenizer/model.safetensors 805,665,628 B, tokenizer.json 11,423,986 B, and small configs)"
+
+[memory]
+source = "measured"
+min_bytes = 2000000000
+max_bytes = 4000000000
+note = "the Python sidecar's resident memory in the performance runs of 2026-11-20 on the M2 Pro (MPS): 1.85 GB after loading, 2.3 to 3.4 GB at the peak of a generation (one stress run of repeated generations reached 6.3 GB); AGENTS.md rounds it to 2 to 4 GB"
+
+[environment]
+estimate_bytes = 1300000000
+note = "the sidecar's Python environment with torch 2.8.0, about 1.3 GB on macOS arm64 (it varies per platform)"
+
+# The two decoding profiles in use, not the raw steps and guidance (only
+# these two pairs were tried: 10 steps with guidance 2.5, measured faster on
+# 2026-11-20, and the normal 16 steps). The sidecar kind maps the value to
+# its request (model_params::omnivoice_request). The user's choice of
+# 2026-11-26: fast by default.
+[[parameters]]
+key = "profile"
+help = "fast: 10 decoding steps, guidance 2.5, quicker answers and slightly lower quality; normal: 16 steps. One value for everything OmniVoice says (assistant, Generate, exports, previews)."
+type = "choice"
+default = "fast"
+affectsOutput = true
+verified = true
+[parameters.labels]
+en = "Generation quality"
+fr = "Qualité de génération"
+de = "Erzeugungsqualität"
+es = "Calidad de generación"
+it = "Qualità di generazione"
+pt = "Qualidade da geração"
+nl = "Generatiekwaliteit"
+zh = "生成质量"
+ja = "生成の品質"
+ko = "생성 품질"
+ar = "جودة التوليد"
+he = "איכות היצירה"
+[[parameters.options]]
+value = "fast"
+help = "10 decoding steps, guidance 2.5"
+[parameters.options.labels]
+en = "Fast (10 steps)"
+fr = "Rapide (10 passes)"
+de = "Schnell (10 Schritte)"
+es = "Rápida (10 pasos)"
+it = "Veloce (10 passaggi)"
+pt = "Rápida (10 passos)"
+nl = "Snel (10 stappen)"
+zh = "快速（10 步）"
+ja = "高速（10 ステップ）"
+ko = "빠름(10단계)"
+ar = "سريعة (10 خطوات)"
+he = "מהירה (10 צעדים)"
+[[parameters.options]]
+value = "normal"
+help = "16 decoding steps"
+[parameters.options.labels]
+en = "Normal (16 steps)"
+fr = "Normale (16 passes)"
+de = "Normal (16 Schritte)"
+es = "Normal (16 pasos)"
+it = "Normale (16 passaggi)"
+pt = "Normal (16 passos)"
+nl = "Normaal (16 stappen)"
+zh = "标准（16 步）"
+ja = "標準（16 ステップ）"
+ko = "보통(16단계)"
+ar = "عادية (16 خطوة)"
+he = "רגילה (16 צעדים)"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["metal"]
+cpu = false
+note = "Run on Metal only so far: the performance runs of 2026-11-20 on the M2 Pro (torch MPS). CUDA is first in its device order but was never run by this project; the processor alone was not measured."

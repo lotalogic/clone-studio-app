@@ -1,0 +1,63 @@
+# Ce qui est collé dans la vue de l'assistant : sa carte, ses faits, ce
+# qu'on peut en faire.
+
+[texts.kind]
+url = "Lien"
+youtube = "Lien vidéo"
+urls = "{{n}} liens"
+audio_path = "Chemin d'un fichier audio ou vidéo"
+json = "JSON"
+code = "Code ({{language}})"
+email = "Courriel"
+prose = "Texte"
+plain = "Texte court"
+
+[texts.actions]
+open_video = "Ouvrir la vidéo"
+clone_video = "Cloner une voix depuis ce lien"
+open_page = "Ouvrir la page"
+summarise_page = "Résumer la page"
+open_first = "Ouvrir le premier lien"
+summarise_pages = "Résumer les pages"
+clone_file = "Cloner une voix depuis ce fichier"
+explain = "Expliquer"
+summarise = "Résumer"
+reply = "Rédiger une réponse"
+translate = "Traduire"
+read_aloud = "Lire à voix haute"
+generate_audio = "Générer l'audio avec une voix"
+describe_image = "Décrire l'image"
+extract_text = "Extraire le texte"
+send = "Envoyer"
+dont_send = "Ne pas envoyer"
+switch_brain = "Choisir un autre modèle"
+close = "Fermer"
+
+[texts]
+characters = "{{n}} caractères"
+lines = "{{n}} lignes"
+cut = "coupé (sur {{n}})"
+megabytes = "{{n}} Mo"
+kilobytes = "{{n}} ko"
+pasted_image = "Image collée"
+pasted_text = "Texte collé"
+rest_not_shown = "\n… (la suite n'est pas affichée ; l'assistant a tout le texte)"
+image_alt = "L'image collée"
+sent_to = "Envoyé à {{to}}"
+secret = "Ceci ressemble à un secret : l'envoyer à l'assistant ?"
+not_sent = "Non envoyé : il reste ici, sur cet écran seulement."
+cannot_see = "Le modèle actuel ne voit pas les images. Choisissez un modèle qui les voit (Claude, ChatGPT…) pour l'analyser."
+analysing = "Analyse en cours…"
+what_to_do = "Que voulez-vous en faire ?"
+title = "Collé"
+shown = "(Collé)"
+step_on_screen = "Une étape est à l'écran : terminez-la ou annulez-la avant de coller autre chose."
+say_secret = "Ceci ressemble à un secret : voulez-vous me l'envoyer ?"
+say_cannot_see = "Je ne vois pas les images avec le modèle actuel. Voulez-vous en choisir un autre ?"
+busy = "L'assistant est occupé : réessayez dans un instant."
+chose = "(Sur le contenu collé, l'utilisateur a choisi : « {{label}} ».)"
+question_example = "Que voulez-vous que j'en fasse ?"
+
+[lexicon]
+email_headers = ["de :", "de:", "à :", "objet :", "objet:"]
+email_words = ["bonjour", "cordialement", "bien à vous"]

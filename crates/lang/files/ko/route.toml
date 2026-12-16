@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["복제", "클론"]
+send = ["보내", "보내줘", "전송"]
+play = ["재생", "들려줘"]
+edit = ["편집", "잘라"]
+transcribe = ["받아써", "전사"]
+install = ["설치"]

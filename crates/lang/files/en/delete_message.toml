@@ -1,0 +1,48 @@
+# Deleting the user's own last message in the discussion open on a
+# messaging site (delete_sent_message): its steps and what they say.
+
+[texts]
+title = "Delete a sent message"
+reading = "Reading the discussion…"
+no_discussion = "No discussion is open on a messaging site. Open the discussion first, then ask again."
+unsupported = "Deleting a message on {{site}} is not supported: it has not been tried there."
+no_sides = "I cannot tell your messages from the others' in this discussion, so I delete nothing."
+none_voice = "There is no voice message of yours among the last messages of this discussion."
+none_any = "There is no message of yours among the last messages of this discussion."
+confirm_say = "Is this the message to delete for everyone? Tick the box and confirm; it cannot be undone."
+confirm_title = "Delete this message for everyone?"
+check = "I want this message deleted for everyone in the discussion. This cannot be undone."
+confirm = "Delete for everyone"
+keep = "Keep it"
+tick = "Tick the box to confirm the deletion."
+discussion = "Discussion: {{name}} ({{site}})"
+kind_voice = "Your voice message"
+kind_voice_secs = "Your voice message, {{secs}} s"
+kind_text = "Your message: {{text}}"
+shown_at = "Shown at {{time}}"
+deleting = "Deleting the message…"
+deleted = "The message is deleted for everyone."
+unverified = "I pressed delete, but I did not see the message go. Check the discussion."
+changed = "The discussion changed: check the message again before confirming."
+changed_none = "The discussion changed and no message of yours is left to delete. Nothing was deleted."
+no_menu = "I could not open the message's menu on the page. Nothing was deleted."
+no_item = "The message's menu has no delete item I know. Nothing was deleted."
+no_everyone = "The site does not offer to delete this message for everyone, perhaps because it is too old. Nothing was deleted."
+failed = "The page did not respond. Nothing was deleted."
+# {{id}}: the act's id, as #42.
+no_act = "There is no act {{id}} in this session's history."
+# {{id}}: the act's id, as #42.
+not_sent = "Act {{id}} is not a message the app sent."
+other_discussion = "That message was sent in another discussion. Open it first, then ask again."
+not_last = "That message is no longer your last one here, so I delete nothing."
+
+[lexicon]
+# A request to delete the user's own message sent in a web discussion:
+# a verb of deleting, a message, and the last or the one sent. The
+# app's generated audio (`generated`) is never this request.
+delete = ["delete", "remove", "erase", "unsend"]
+last = ["last", "latest", "most recent", "just sent"]
+sent = ["sent", "i sent"]
+voice = ["voice message", "voice note", "voice memo", "audio message"]
+message = ["message", "text", "msg"]
+generated = ["generated", "generate tab"]

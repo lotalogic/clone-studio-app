@@ -1,0 +1,22 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+open = "열기"
+again = "다시 다운로드"
+again_title = "다시 다운로드하는 중"
+downloading = "다운로드 중…"
+known_title = "이미 다운로드함"
+known_question = "{{when}} {{folder}}에 이미 다운로드했습니다. 열까요, 아니면 다시 다운로드할까요?"
+wrong_answer = "여기에 맞지 않는 답변입니다."
+file_from_page = "웹 페이지의 파일"
+video_audio = "영상의 오디오"
+voices_isolated = " · 분리된 목소리 {{n}}개"
+excerpts = " · 발췌 {{n}}개"
+nothing_kept = "아직 보관한 것이 없습니다."
+kept = "보관한 항목입니다."
+close = "닫기"
+close_the_list = "목록을 닫습니다."
+
+[lexicon]
+open = ["열어", "열어 줘", "열어 주세요", "보여 줘"]
+close = ["닫아", "닫아 줘", "됐어", "완료"]

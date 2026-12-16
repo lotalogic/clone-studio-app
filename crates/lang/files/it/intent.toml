@@ -1,0 +1,8 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[lexicon]
+clone_prefixes = ["clon"]
+name_before = ["voce di", "chiamala", "chiamalo", "dalle il nome", "dagli il nome"]
+name_after = []
+not_names = ["qualcuno", "questa", "questo", "quella", "quello", "mia", "mio", "sua", "suo", "la", "il", "una", "un", "me", "mi"]
+in_language = ["in"]

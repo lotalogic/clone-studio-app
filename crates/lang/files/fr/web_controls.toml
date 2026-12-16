@@ -1,0 +1,15 @@
+# Les mots des boutons d'un site, en radicaux (envoyer, supprimer un vocal).
+
+[lexicon]
+pause = ["pause", "reprendre", "mettre en pause"]
+send = ["envoy"]
+discard = ["supprim", "annul", "effac"]
+download = ["télécharger", "enregistrer"]
+options = ["plus", "autres"]
+sign_in = ["se connecter", "vous connecter", "connexion", "connectez-vous", "identifiez-vous", "s'identifier"]
+qr = ["scanner", "scannez", "associer un appareil", "appareils connectés"]
+close = ["fermer", "pas maintenant", "plus tard", "ignorer", "passer"]
+ack = ["continuer", "j'ai compris", "compris", "terminé"]
+choice = ["consentement", "traceurs", "confidentialité", "données personnelles", "politique", "accepter", "j'accepte", "localisation", "abonner", "abonnez", "s'inscrire", "paiement", "payer", "télécharger l'application", "ouvrir l'application", "se déconnecter", "déconnecter", "supprimer", "mot de passe"]
+consent = ["consentement", "traceurs", "rgpd"]
+refuse = ["refuser", "tout refuser", "refuser tout", "continuer sans accepter"]

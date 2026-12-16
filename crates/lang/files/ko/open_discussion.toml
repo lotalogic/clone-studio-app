@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "대화 열기"
+who = "어떤 대화를 열까요?"
+opened = "{{name}}님과의 대화를 열었습니다."
+site_open = "{{site}}를 열었습니다."
+no_site = "어떤 사이트를 열까요?"
+
+[patterns]
+open = ["{site} 에서 {person} 채널 열어","{site} 에서 {person} 대화 열어"]
+site = ["{site} 열어"]

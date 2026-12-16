@@ -1,0 +1,33 @@
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "Spraaksynthese"
+section_speech_to_text = "Spraakherkenning"
+section_language = "Intelligentie"
+section_cleaner = "Audio opschonen"
+section_voice_detector = "Stemdetectie"
+count_installed.one = "1 geïnstalleerd"
+count_installed.other = "{{n}} geïnstalleerd"
+count_available.one = "1 te installeren"
+count_available.other = "{{n}} te installeren"
+count_ready.one = "1 intelligentie"
+count_ready.other = "{{n}} intelligenties"
+brains_title = "De intelligentiemodellen van de assistent"
+local_installed = "Geïnstalleerde lokale modellen"
+nothing_installed_local = "Geen lokaal model geïnstalleerd."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "Variant: {{family}}"
+variant_installed = "geïnstalleerd"
+
+[lexicon]
+show = ["toon", "toon me", "toon alleen", "toon me alleen", "laat alleen", "toon enkel", "toon slechts"]
+language = ["de llms", "llms", "llm", "de taalmodellen", "taalmodellen"]
+brain = ["brein", "breinen", "het brein", "de breinen", "intelligentie", "de intelligentie", "intelligenties", "de intelligenties", "intelligentiemodel", "intelligentiemodellen", "het intelligentiemodel", "de intelligentiemodellen"]

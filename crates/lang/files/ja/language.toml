@@ -1,0 +1,167 @@
+# Glossary (machine-written, as in src/i18n/ja.ts): voice ボイス (a person's
+# own voice 声) · clone クローン · take テイク / 録音 · excerpt 抜粋 · selection
+# 選択範囲 · transcript 文字起こし · speech recognition 音声認識 · text to
+# speech 音声合成 · assistant アシスタント · brain 頭脳 · stage ステージ ·
+# install インストール · download ダウンロード · remove / delete 削除 ·
+# consent 同意 · voice print 声紋 · ready-made voice プリセットボイス ·
+# licence ライセンス · effort 推論の強さ · listen 試聴. Polite form (です・ます).
+# Assistant language: Japanese. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+code = "ja"
+name = "日本語"
+english_name = "Japanese"
+machine_written = true
+date_format = "%m月%d日"
+
+[prompt]
+answer = "The user speaks Japanese: answer in Japanese (polite form), unless they address you in another language, and write numbers, dates and times as they are said in Japanese."
+
+[examples]
+voice_change = "「声を変えて」、「Xの声で話して」、「声Xにして」"
+this_video_voice = "「この動画の声」"
+authorisation_question = "「この方の声をクローンする許可をお持ちですか？」"
+isolate = "「この動画の声を分けて」、「音楽を消して声だけ残して」、「パイロットの声をクローンして」"
+delete_all = "「声を全部削除して」"
+speed = "「私の声Xが遅すぎる」、「少し速く」、「普通の速さに戻して」"
+speed_a_bit = "「少し」"
+speed_much = "「かなり」"
+speed_normal = "「普通」"
+is_that_better = "「これでどうですか？」"
+models_which = "「どんな音声モデルがあって、どれをインストールできる？」"
+models_in_use = "「どれを使っているの？」"
+install_kokoro = "「Kokoroをインストールして」"
+where_installed = "「…はどこにインストールされている？」、「ライセンスは？」、「サイズは？」"
+load_chatterbox = "「Chatterboxを読み込んで」"
+remove_qwen = "「Qwenを削除して」"
+switch_model = "「声XでKokoroに切り替えて」または「私の声JohnでQwenを使って」"
+show_something = "「私の声を見せて」、「出てきて」"
+window = "「出てきて」、「隠れて」"
+scene_question = "どの声ですか？"
+scene_item = "私の声"
+clone_with_values = "「私の声を、Johnという名前で、日本語でクローンして」"
+captions_on = "「テキストを表示して」、「会話のテキストを表示して」、「話していることを見せて」、「字幕をオンにして」"
+captions_off = "「テキストを隠して」、「字幕をオフにして」"
+history = "「履歴を見せて」、「さっき話したことを見せて」"
+display_ack = "「モデルの一覧です。」"
+read_them = "「読み上げて」"
+open_page = "「nhk.or.jpを開いて」、「東京のウィキペディアのページを見せて」、「…を検索してページを見せて」"
+cookie_options = "「すべて許可」、「すべて拒否」"
+close_page = "「ページを閉じて」、「戻って」"
+
+[phrases]
+greeting = "こんにちは。何かお手伝いできることはありますか？"
+sleep = "わかりました。一時停止します。"
+wake = "はい、ここにいます。"
+or = "か"
+
+[phrases.error]
+blocked = "お答えできません。{{cause}}設定で直す必要があります。"
+blocked_cli = "お答えできません。{{cause}}"
+still_blocked = "まだお答えできません。{{cause}}"
+busy = "サービスが混み合っています。少ししてからもう一度お試しください。"
+unreachable = "サービスに接続できません。少ししてからもう一度お試しください。"
+other = "エラーのため、お答えできませんでした。"
+
+[phrases.cause]
+quota_exceeded = "サービスのアカウントにクレジットが残っていません。"
+auth = "サービスがアクセスキーを拒否しました。"
+permission_denied = "このアカウントはこのモデルを使えません。"
+model_not_found = "選んだモデルは利用できません。"
+unsupported_effort = "モデルが選んだ思考レベルを受け付けません。"
+insufficient_memory = "ローカルモデルに必要な空きメモリが足りません。"
+local_model = "ローカルモデルの準備ができていません。"
+cli_not_found = "コマンドラインのプログラムが見つかりません。"
+cli_not_logged_in = "コマンドラインのプログラムにログインしていません。"
+cli_too_old = "コマンドラインのプログラムが古すぎます。"
+cli_untested = "このバージョンのコマンドラインプログラムはテストされていません。"
+no_model = "使える言語モデルがありません。"
+
+[phrases.cli]
+not_logged_in = "{{program}} コマンドにログインしていません。ターミナルで一度実行してログインしてください。"
+not_found = "このコンピューターに {{program}} コマンドがありません。インストールするか、設定でパスを指定してください。"
+too_old = "{{program}} コマンドが古すぎます。ターミナルで更新してください。"
+untested = "このバージョンの {{program}} コマンドは Clone Studio でテストされていません。ターミナルでテスト済みのバージョンをインストールしてください。"
+quota_exceeded = "{{program}} のサブスクリプションの利用上限に達しました。リセット後にもう一度お試しください。"
+
+[phrases.turn]
+step_limit = "妥当な手順の数でこのリクエストを終えられませんでした。"
+malformed = "このリクエストでツールを正しく使えませんでした。"
+refused = "このリクエストにはお応えできません。"
+
+[phrases.quota]
+until = "{{date}} {{time}} まで上限に達しています。別のインテリジェンスに切り替えるか、もう一度お試しください。"
+reached = "上限に達しました。別のインテリジェンスに切り替えるか、もう一度お試しください。"
+
+[phrases.device]
+no_previous = "前のデバイスがありません。起動してから何も切り替えていません。"
+already = "すでに {{device}} を使っています。"
+open_failed = "{{device}} を開けませんでした（{{error}}）。{{previous}} のままにします。"
+hear_me = "{{device}} で聞こえますか？"
+record_with = "{{device}} で録音します。"
+listening_on = "今は {{device}} で聞いています。確認のため何か話してください。"
+now_using = "今は {{device}} を使っています。"
+heard_nothing = "{{device}} では何も聞こえませんでした。{{previous}} に戻します。"
+listening_with = "{{device}} で聞いています。"
+speaking_on = "{{device}} で話しています。"
+which = "どちらですか：{{choices}}？"
+default = "既定のデバイス"
+previous = "前のデバイス"
+
+[phrases.volume]
+unavailable = "システムの音量を取得できません。{{error}}"
+level = "音量は{{percent}}パーセントです。"
+ask = "何パーセントにしますか？ゼロから百の間でどうぞ。"
+
+[phrases.voice]
+several = "この名前の声が複数あります。設定で声を選んでください。"
+using = "声 {{voice}} を使います。"
+
+[phrases.brains]
+enable_stage = "モデルを表示するには、ステージをオンにしてください。"
+
+[phrases.developer]
+active = "はい。開発者モードがオンです。あなたのリポジトリで Clone Studio のコードを直接変更できます。何を変更しますか？"
+choose_repository = "はい、開発者モードでできます。Codex はすでに有効です。アシスタントの設定で開発者モードを開き、Clone Studio のリポジトリを選んでください。それから変更内容を教えてください。"
+choose_codex = "はい、Codex でできます。リポジトリはもう選ばれています。変更を頼むには、アシスタントの設定で Codex を選んでください。"
+set_up = "はい、開発者モードの Codex でできます。アシスタントの設定で Codex を選び、開発者モードで Clone Studio のリポジトリを選んでください。"
+preview = "テスト版のビルドを始めます。"
+
+[phrases.owner]
+unsure = "あなたの声か確かではありません。もう少し長い文で話してください。"
+
+# Kana and kanji are matched one by one: no spaces are needed in forms.
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = "."
+ten = ["十"]
+half = ["半"]
+last = ["最後", "最後の", "最後のもの", "一番最後"]
+
+[numbers.words]
+0 = ["零", "ゼロ"]
+1 = ["一"]
+2 = ["二"]
+3 = ["三"]
+4 = ["四"]
+5 = ["五"]
+6 = ["六"]
+7 = ["七"]
+8 = ["八"]
+9 = ["九"]
+10 = ["十"]
+100 = ["百"]
+
+[numbers.ordinals]
+1 = ["一番目", "1番目", "一つ目", "1つ目", "最初", "最初の", "最初のもの"]
+2 = ["二番目", "2番目", "二つ目", "2つ目"]
+3 = ["三番目", "3番目", "三つ目", "3つ目"]
+4 = ["四番目", "4番目", "四つ目", "4つ目"]
+5 = ["五番目", "5番目", "五つ目", "5つ目"]
+6 = ["六番目", "6番目"]
+7 = ["七番目", "7番目"]
+8 = ["八番目", "8番目"]
+9 = ["九番目", "9番目"]
+10 = ["十番目", "10番目"]

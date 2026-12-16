@@ -1,0 +1,38 @@
+# Les mots communs à tous les parcours : listes, oui et non, annuler, retour.
+
+[texts]
+or_list = "{{items}} ou {{last}}"
+list_separator = ", "
+
+# Le nom d'une langue, par son code.
+[texts.language_names]
+fr = "Français"
+en = "Anglais"
+de = "Allemand"
+es = "Espagnol"
+it = "Italien"
+pt = "Portugais"
+nl = "Néerlandais"
+zh = "Chinois"
+ja = "Japonais"
+ko = "Coréen"
+ar = "Arabe"
+he = "Hébreu"
+
+# Les mêmes noms au milieu d'une phrase (« en français »).
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "français"
+en = "anglais"
+de = "allemand"
+es = "espagnol"
+it = "italien"
+pt = "portugais"
+nl = "néerlandais"
+zh = "chinois"
+ja = "japonais"
+ko = "coréen"
+ar = "arabe"
+he = "hébreu"
+hi = "hindi"

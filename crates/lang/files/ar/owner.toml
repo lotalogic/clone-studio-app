@@ -1,0 +1,5 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+clone_of_owner = "مرشّح الصوت متوقف: المساعد يتكلم بصوتك أنت. اختر صوتًا آخر للمساعد لإعادة تشغيله."
+filter_off_done = "تم إيقاف مرشّح الصوت. أعد تشغيله من الإعدادات."

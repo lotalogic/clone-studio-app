@@ -1,0 +1,23 @@
+# Why the owner's voice gate decided as it did (crates/agent/src/owner_gate.rs,
+# `Judgement`'s text: logs and the stage's optional detail line).
+# English for every language, not translated.
+
+[texts.recent]
+# {{s}}: seconds since the owner was verified; {{window}}: the window, seconds.
+inside = "verified {{s}} s ago (window {{window}} s)"
+outside = "last verified {{s}} s ago, outside the {{window}} s window"
+never = "not verified yet (window {{window}} s)"
+
+[texts.rule]
+no_score = "no score: the window decides"
+# {{bar}}: the threshold applied.
+band = "length band, bar {{bar}}"
+recent_tier = "short and recent, bar {{bar}}"
+# {{short_bar}}: without the window; {{bar}}: within it.
+short_needs_recent = "short: owner at {{short_bar}} without the window, at {{bar}} within it, unsure between"
+expected_answer = "an answer the step expects: bar {{bar}} without the window"
+gate_not_applied = "no score: gate not applied"
+over_playback = "over the app's playback: owner at {{bar}}, no window"
+
+[texts]
+expected = "; an expected answer"

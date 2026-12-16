@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "pt_f"
+language = "pt"
+gender = "female"
+# What is said in the recording.
+text = "Um offerecia ao mundo façanhas, matanças, sacrifícios de sangue, e o outro, simples lavrador, fructos da terra"
+
+[audio]
+file = "voice.wav"
+sha256 = "a5c030b292d3b4456eeb68f0c7d9a12471dac74bc963846f3143805cafd56e36"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS portuguese reader 11247"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 384; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 11247. Changes: cut to a short clip."
+sha256 = "b5a86ec5b503daa70426b30d83faf7e08aeb7f3dfe43a56d3d322540d2aa9b0a"
+changes = "0.00 s to 8.75 s of the recording kept (8.75 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

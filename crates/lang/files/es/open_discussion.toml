@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "Abrir una conversación"
+who = "¿Qué conversación debo abrir?"
+opened = "La conversación con {{name}} está abierta."
+site_open = "{{site}} está abierto."
+no_site = "¿Qué sitio debo abrir?"
+
+[patterns]
+open = ["{_} abre el canal {person} en {site}","{_} abre la conversación con {person} en {site}"]
+site = ["{_} abre {site}"]

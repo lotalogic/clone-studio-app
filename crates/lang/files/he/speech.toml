@@ -1,0 +1,8 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+# What Whisper is known to write on silence in Hebrew.
+
+[lexicon]
+credits = ["תודה שצפיתם", "תודה על הצפייה"]
+credit_marks = []
+weak = ["תודה", "תודה רבה"]
+fillers = ["אה", "אממ", "אמ", "אהה", "הממ"]

@@ -1,0 +1,2 @@
+# A sentence with times and numbers (zonos_runtime_smoke).
+Bonjour ! Le train pour Lyon partira du quai numéro 3 à 14 h 25. Merci de vérifier vos bagages avant de monter.

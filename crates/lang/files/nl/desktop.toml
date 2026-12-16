@@ -1,0 +1,10 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+previous = "Vorige"
+next = "Volgende"
+done = "Klaar"
+windows = "Vensters"
+applications = "Programma's"
+empty = "De lijst is leeg."
+which = "Welk programma moet naar voren komen?"

@@ -1,0 +1,22 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+open = "開く"
+again = "もう一度ダウンロード"
+again_title = "再ダウンロード中"
+downloading = "ダウンロード中…"
+known_title = "ダウンロード済み"
+known_question = "{{when}}に {{folder}} へダウンロード済みです：開きますか、それとももう一度ダウンロードしますか？"
+wrong_answer = "その答えはここでは使えません。"
+file_from_page = "ウェブページのファイル"
+video_audio = "動画の音声"
+voices_isolated = " · {{n}} 個のボイスを分離"
+excerpts = " · 抜粋 {{n}} 件"
+nothing_kept = "まだ何も保存していません。"
+kept = "保存した内容です。"
+close = "閉じる"
+close_the_list = "リストを閉じます。"
+
+[lexicon]
+open = ["開いて", "開く", "見せて"]
+close = ["閉じて", "閉じる", "終わり"]

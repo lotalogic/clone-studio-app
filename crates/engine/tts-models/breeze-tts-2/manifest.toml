@@ -1,0 +1,125 @@
+# Breeze TTS 2 (BreezeBlue), run by audiocpp_server (engine kind
+# audiocpp-server: crates/engine/src/audiocpp/). Data only. The file is
+# audio.cpp's GGUF conversion, Q4_0 (the smallest: it leaves room on an 8 GB
+# adapter); revision, size and LFS hash read from the Hugging Face API on
+# 2026-12-04.
+id = "breeze-tts-2"
+engine = "audiocpp-server"
+name = "Breeze TTS 2"
+description = "BreezeBlue's 3B speech model for English and Chinese: it clones a voice from a recording and its text. Research and non-commercial use only."
+upstream = [
+    "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
+    "https://github.com/0xShug0/audio.cpp",
+    "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+]
+engine_tag = "breeze-tts-2-q4_0-audiocpp-0.9.7"
+# The reference itself, a mono 16-bit WAV, sent by path with each request;
+# its transcript is kept beside it (voice.txt).
+profile_file = "voice.wav"
+sample_rate = 24000
+# 3.8 GB of weights on the graphics adapter: never next to the local
+# language model.
+residency = "like-omnivoice"
+# Offered by the first-run wizard among its other models, with voices
+# cloned from the free recordings shipped with the app.
+first_run_others = true
+spoken_names = ["breeze", "breeze tts", "breeze two"]
+notes = [
+    "The runtime is audio.cpp's own release archive for the platform (audiocpp::ASSETS), downloaded at install or copied from a local build; its size is added to the file below.",
+    "Measured on 2026-12-04 on Windows (i7-10700K, Radeon RX 5700 XT, Vulkan) through audiocpp_server, an English reference of 8 s with its text: 5.1 s of speech in 3.9 to 4.0 s once warm, 6.7 s for the first request; server ready in about 6 s.",
+    "English and Chinese only (model card).",
+    "audiocpp_server has no access token: it listens on 127.0.0.1 on a port chosen at each start.",
+    "Not heard by anyone, nor read back by a speech-to-text model.",
+]
+
+# Voice design: stated, not offered by the app nor tried.
+[voice_design]
+source = "audio.cpp 0.9.7's model description of the family (model_specs/breeze_tts.json) lists a design task (voice_design, with a generation instruction); not tried, and the app runs the tts task only"
+verified = false
+
+[engine_options]
+family = "breeze_tts"
+task = "tts"
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+weights = "LicenseRef-BreezeBlue-Research-NC-1.1"
+weights_url = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+commercial_use = false
+notice = "Breeze TTS 2 is licensed under the BreezeBlue Research and Non-Commercial License Agreement. Copyright (c) 2026 RESONIA, INC. Research and non-commercial use only."
+
+[capabilities]
+clones = true
+needs_transcript = true
+# The supplied reference and its text are the prompt the speech continues.
+continues_from_reference = true
+# The app's usual range: upstream states none.
+reference_secs = [3.0, 10.0]
+languages = ["en", "zh"]
+streaming = false
+speed = false
+style_controls = []
+watermark = false
+
+# Ready-made voices: each is cloned, when adopted, from a free recording
+# shipped with the app (crates/engine/reference-voices/<reference>/, where
+# its provenance is recorded in full); the licence, credit and source of the
+# recording are repeated here.
+[[presets]]
+id = "en_female"
+name = "Female voice (English)"
+language = "en"
+gender = "female"
+reference = "en_f"
+licence = "CC0-1.0"
+credit = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav"
+[[presets]]
+id = "en_male"
+name = "Male voice (English)"
+language = "en"
+gender = "male"
+reference = "en_m"
+licence = "CC0-1.0"
+credit = "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav"
+[[presets]]
+id = "zh_female"
+name = "女声（中文）"
+language = "zh"
+gender = "female"
+reference = "zh_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10118314636464153280.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10118314636464153280.wav; metadata in data/cmn_hans_cn/train.tsv)"
+[[presets]]
+id = "zh_male"
+name = "男声（中文）"
+language = "zh"
+gender = "male"
+reference = "zh_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10009480476880474721.wav; metadata in data/cmn_hans_cn/train.tsv)"
+
+[[files]]
+path = "breeze-tts-2-q4_0.gguf"
+repo = "audio-cpp/audio.cpp-gguf"
+revision = "af8e30c95ed885d889cee2d4963c10204d6730bb"
+repo_path = "Breeze-TTS-2-GGUF/breeze-tts-2-q4_0.gguf"
+size = 3794800192
+sha256 = "56b3cc598b1f9220b6fb23dc9eaa098a9a1d0cc6604298a76faac79eef4824b8"
+
+[memory]
+source = "measured"
+min_bytes = 4000000000
+max_bytes = 4000000000
+note = "working set of audio.cpp 0.9.7 on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT, Vulkan), the Q4_0 file, after three cloned sentences: 4.0 GB (the weights also sit in video memory, not measured); the CPU not measured"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan"]
+cpu = false
+note = "Measured on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT) on Vulkan only; the weights also sit in video memory, not measured (the file is 3.8 GB). The processor alone, Metal and CUDA were not run."

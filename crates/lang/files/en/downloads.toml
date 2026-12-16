@@ -1,0 +1,24 @@
+# The download memory on the stage: a file saved before (web_download) and
+# the list of what was kept (downloads_list).
+
+[texts]
+open = "Open it"
+again = "Download it again"
+again_title = "Downloading again"
+downloading = "Downloading…"
+known_title = "Already downloaded"
+# {{when}}: "on Nov 26, 2026"; {{folder}}: the folder's name.
+known_question = "Already downloaded {{when}} in {{folder}}: open it or download it again?"
+wrong_answer = "That answer does not fit here."
+file_from_page = "File from a web page"
+video_audio = "Audio of a video"
+voices_isolated = " · {{n}} voice(s) isolated"
+excerpts = " · {{n}} excerpt(s)"
+nothing_kept = "Nothing is kept yet."
+kept = "Here is what I kept."
+close = "Close"
+close_the_list = "Close the list."
+
+[lexicon]
+open = ["open", "open it", "show it"]
+close = ["close", "done"]

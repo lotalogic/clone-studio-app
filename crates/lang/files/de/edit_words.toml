@@ -1,0 +1,46 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "Es bliebe nichts übrig: Der Clip dauert {{clip}}."
+past_end = "{{at}} liegt nach dem Ende: Der Clip dauert {{clip}}."
+bad_range = "Das Ende muss nach dem Anfang liegen."
+no_amount = "Sagen Sie, wie viele Sekunden geschnitten werden sollen, zum Beispiel „entferne die letzten 2 Sekunden“."
+nothing_to_undo = "Es gibt nichts rückgängig zu machen."
+silent = "Der Clip ist still."
+same_as_source = "Ich ersetze die Originaldatei nie: Wählen Sie einen anderen Namen."
+gone = "Dieser Clip ist nicht mehr da."
+too_short_to_clone = "Dieser Ausschnitt dauert {{clip}}: Zum Klonen einer Stimme braucht es mindestens {{min}}. Sagen Sie „rückgängig“ oder wählen Sie einen längeren Teil."
+too_short_mark = "Zu kurz zum Klonen ({{clip}}: mindestens {{min}} nötig)."
+
+[texts.secs_words]
+one = "{{n}} Sekunde"
+other = "{{n}} Sekunden"
+
+[lexicon]
+cut = ["entferne", "entfernen", "schneide", "schneid", "lösche", "lösch", "kürze", "streiche", "weg"]
+keep = ["behalte", "behalt", "behalten"]
+negations = ["nicht", "kein", "keine", "nie", "niemals"]
+end = ["letzten", "letzte", "ende", "schluss"]
+start = ["ersten", "erste", "anfang", "beginn"]
+last_one = ["letzte"]
+first_one = ["erste"]
+second_word = ["sekunde"]
+undo = ["rückgängig", "mach das rückgängig", "mach es rückgängig", "rückgängig machen", "letzte änderung rückgängig", "mach die letzte änderung rückgängig"]
+undo_anywhere = ["rückgängig"]
+restore = [
+    "stell das original wieder her", "original wiederherstellen", "zurück zum original",
+    "geh zurück zum original", "das original wiederherstellen",
+]
+focus = ["bearbeite", "bearbeiten", "ändere", "ändern"]
+voice = ["stimme"]
+number = ["nummer", "nr"]
+range_from = ["von", "zwischen"]
+range_to = ["bis", "und"]
+cut_from = ["nach", "ab"]
+article = ["eine", "einer", "ein"]
+
+[lexicon.units]
+seconds = ["s", "sek", "sekunde", "sekunden"]
+milliseconds = ["ms", "millisekunde", "millisekunden"]
+minutes = ["min", "minute", "minuten"]

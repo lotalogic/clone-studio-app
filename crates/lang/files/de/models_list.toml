@@ -1,0 +1,33 @@
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "Sprachsynthese"
+section_speech_to_text = "Spracherkennung"
+section_language = "KI"
+section_cleaner = "Audiobereinigung"
+section_voice_detector = "Stimmerkennung"
+count_installed.one = "1 installiert"
+count_installed.other = "{{n}} installiert"
+count_available.one = "1 zu installieren"
+count_available.other = "{{n}} zu installieren"
+count_ready.one = "1 KI"
+count_ready.other = "{{n}} KIs"
+brains_title = "Die KI-Modelle des Assistenten"
+local_installed = "Installierte lokale Modelle"
+nothing_installed_local = "Kein lokales Modell installiert."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "Variante: {{family}}"
+variant_installed = "installiert"
+
+[lexicon]
+show = ["zeig", "zeige", "zeig mir", "zeige mir", "zeig nur", "zeige nur", "zeig mir nur", "zeige mir nur", "liste nur"]
+language = ["die llms", "llms", "llm", "die sprachmodelle", "sprachmodelle"]
+brain = ["gehirn", "gehirne", "das gehirn", "die gehirne", "ki", "die ki", "kis", "die kis", "ki-modelle", "die ki-modelle", "ki modelle", "die ki modelle", "intelligenz", "die intelligenz"]

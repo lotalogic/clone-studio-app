@@ -1,0 +1,25 @@
+# Machine-written (he): awaits review by a native speaker.
+
+[texts]
+title = "לשאול בינה מלאכותית אחרת"
+title_provider = "לשאול את {{provider}}"
+asking = "אני שואל את {{provider}}."
+here_is = "הנה התשובה של {{provider}}."
+follow_up = "לשאול שאלת המשך"
+close = "סגירה"
+follow_up_label = "השאלה הבאה שלך"
+not_one_off = "לא זמין לשאלה בודדת: התוכנה הזו פועלת רק כעוזר."
+failed = "{{provider}} לא הצליח לענות: {{cause}}"
+not_ready = "{{provider}} עדיין לא הוגדר: {{why}}"
+cancelled = "נעצר. השאלה לא נענתה."
+too_long = "השאלה ארוכה מדי. קצר אותה ושלח שוב."
+earlier_dropped = "ההודעות הראשונות הושמטו כדי לשמור על שיחה קצרה."
+cut = "(התשובה נקטעה כאן: היא ארוכה מכדי להציג אותה במלואה.)"
+
+[lexicon]
+ask = ["תשאל את", "שאל את", "תשאלי את", "תבקש מ", "בקש מ"]
+connector = ["אם", "על"]
+addressed = []
+ask_end = []
+follow_up = ["שאלת המשך", "שאלה נוספת", "שאלה אחרת"]
+close = ["סגור", "סגירה", "סיימתי", "זה הכל"]

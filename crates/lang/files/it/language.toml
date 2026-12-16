@@ -1,0 +1,255 @@
+# Glossary (machine-written, for review): assistant = assistente; voice = voce;
+# clone = clonare; take = registrazione; excerpt = estratto; voice print =
+# impronta vocale; Settings = Impostazioni; Models = Modelli. The assistant
+# says "Lei" (as the stage page does).
+# Assistant language: Italian. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+code = "it"
+name = "Italiano"
+english_name = "Italian"
+machine_written = true
+date_format = "%d/%m"
+
+[prompt]
+answer = "The user speaks Italian: answer in Italian, unless they address you in another language, and say numbers, dates and times as they are said in Italian."
+
+[examples]
+voice_change = "«cambia voce», «parla con la voce di X», «prendi la voce X»"
+this_video_voice = "«la voce di questo video»"
+authorisation_question = "«Ha l'autorizzazione di questa persona per clonare la sua voce?»"
+isolate = "«separa le voci di questo video», «togli la musica e tieni le voci», «clona la voce del pilota»"
+delete_all = "«elimina tutte le voci»"
+speed = "«la mia voce X è troppo lenta», «un po' più veloce», «rimetti la velocità normale»"
+speed_a_bit = "«un po'»"
+speed_much = "«molto»"
+speed_normal = "«normale»"
+is_that_better = "«Va meglio così?»"
+models_which = "«quali modelli vocali esistono, quali posso installare?»"
+models_in_use = "«Quale si sta usando?»"
+install_kokoro = "«Installa Kokoro»"
+where_installed = "«Dov'è installato …?», «la sua licenza?», «la sua dimensione?»"
+load_chatterbox = "«Carica Chatterbox»"
+remove_qwen = "«Rimuovi Qwen»"
+switch_model = "«Passa a Kokoro con la voce X» o «usa Qwen con la mia voce John»"
+show_something = "«mostra le mie voci», «mostrati»"
+window = "«mostrati», «nasconditi»"
+scene_question = "Quale voce?"
+scene_item = "La mia voce"
+clone_with_values = "«clona la mia voce, John, in italiano»"
+captions_on = "«mostra il testo», «mostra il testo della conversazione», «mostra quello che dici», «attiva i sottotitoli»"
+captions_off = "«nascondi il testo», «togli i sottotitoli»"
+history = "«mostra la cronologia», «rileggi quello che ci siamo detti»"
+display_ack = "«Ecco i modelli.»"
+read_them = "«leggimeli»"
+open_page = "«apri repubblica.it», «mostrami la pagina di Wikipedia su Roma», «cerca … e mostrami la pagina»"
+cookie_options = "«Accetta tutto», «Rifiuta tutto»"
+close_page = "«chiudi la pagina», «torna indietro»"
+
+[phrases]
+greeting = "Buongiorno! Come posso aiutarla?"
+sleep = "D'accordo, mi metto in pausa."
+wake = "Sono qui."
+or = "o"
+
+[phrases.error]
+blocked = "Non posso rispondere: {{cause}} Bisogna correggerlo nelle impostazioni."
+blocked_cli = "Non posso rispondere: {{cause}}"
+still_blocked = "Non posso ancora rispondere: {{cause}}"
+busy = "Il servizio è sovraccarico in questo momento. Riprova tra poco."
+unreachable = "Non riesco a raggiungere il servizio. Riprova tra poco."
+other = "Non ho potuto rispondere a causa di un errore."
+
+[phrases.cause]
+quota_exceeded = "l'account del servizio non ha più credito."
+auth = "il servizio rifiuta la chiave di accesso."
+permission_denied = "l'account non ha accesso a questo modello."
+model_not_found = "il modello scelto non è disponibile."
+unsupported_effort = "il modello rifiuta il livello di ragionamento scelto."
+insufficient_memory = "non c'è abbastanza memoria libera per il modello locale."
+local_model = "il modello locale non è pronto."
+cli_not_found = "il programma da riga di comando non è stato trovato."
+cli_not_logged_in = "il programma da riga di comando non ha effettuato l'accesso."
+cli_too_old = "il programma da riga di comando è troppo vecchio."
+cli_untested = "questa versione del programma da riga di comando non è stata testata."
+no_model = "nessun modello linguistico è pronto."
+
+[phrases.cli]
+not_logged_in = "il comando {{program}} non ha effettuato l'accesso. Lo avvii una volta in un terminale per accedere."
+not_found = "il comando {{program}} non è su questo computer. Lo installi, o indichi il suo percorso nelle impostazioni."
+too_old = "il comando {{program}} è troppo vecchio. Lo aggiorni in un terminale."
+untested = "questa versione del comando {{program}} non è stata testata con Clone Studio. Installi la versione testata in un terminale."
+quota_exceeded = "il limite di utilizzo del suo abbonamento per {{program}} è stato raggiunto. Riprovi quando sarà ripristinato."
+
+[phrases.turn]
+step_limit = "Non sono riuscito a completare questa richiesta in un numero ragionevole di passaggi."
+malformed = "Non sono riuscito a usare correttamente gli strumenti per questa richiesta."
+refused = "Non posso aiutare con questa richiesta."
+
+[phrases.quota]
+until = "Limite raggiunto fino al {{date}} alle {{time}}. Può cambiare intelligenza o riprovare."
+reached = "Limite raggiunto. Può cambiare intelligenza o riprovare."
+
+[phrases.device]
+no_previous = "Nessun dispositivo precedente: non è cambiato nulla dall'avvio."
+already = "Sto già usando {{device}}."
+open_failed = "{{device}} non si è aperto ({{error}}); resto su {{previous}}."
+hear_me = "Mi sente su {{device}}?"
+record_with = "Registro con {{device}}."
+listening_on = "Ora ascolto su {{device}}. Dica qualcosa per verificare."
+now_using = "Ora uso {{device}}."
+heard_nothing = "Non ho sentito nulla su {{device}}; torno a {{previous}}."
+listening_with = "Ascolto con {{device}}."
+speaking_on = "Parlo su {{device}}."
+which = "Quale: {{choices}}?"
+default = "il dispositivo predefinito"
+previous = "il dispositivo precedente"
+
+[phrases.volume]
+unavailable = "Il volume di sistema non è disponibile. {{error}}"
+level = "Il volume è al {{percent}} per cento."
+ask = "Che percentuale vuoi, tra zero e cento?"
+
+[phrases.voice]
+several = "Più voci hanno questo nome. Scegli la tua voce nelle impostazioni."
+using = "Uso la voce {{voice}}."
+
+[phrases.brains]
+enable_stage = "Attivi la scena per mostrare i modelli."
+
+[phrases.developer]
+active = "Sì. La modalità sviluppatore è attiva. Posso modificare il codice di Clone Studio direttamente nel tuo repository. Cosa vuoi cambiare?"
+choose_repository = "Sì, in modalità sviluppatore. Codex è già attivo. Nelle impostazioni dell'assistente apri Modalità sviluppatore e scegli il repository di Clone Studio. Poi dimmi cosa cambiare."
+choose_codex = "Sì, con Codex. Il repository è già scelto. Seleziona Codex nelle impostazioni dell'assistente per chiedermi una modifica."
+set_up = "Sì, con Codex in modalità sviluppatore. Nelle impostazioni dell'assistente seleziona Codex, poi scegli il repository di Clone Studio in Modalità sviluppatore."
+preview = "Avvio la compilazione della versione di prova."
+
+[phrases.owner]
+unsure = "Non sono sicuro che sia lei: dica una frase un po' più lunga."
+
+# How words are compared (see en/language.toml).
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = ","
+group = "."
+# Italian glues tens and units ("ventitré"): every compound is listed below.
+and = []
+half = ["mezzo", "mezza"]
+last = ["ultimo", "ultima", "l'ultimo", "l'ultima"]
+
+[numbers.words]
+0 = ["zero"]
+1 = ["uno", "una", "un"]
+2 = ["due"]
+3 = ["tre"]
+4 = ["quattro"]
+5 = ["cinque"]
+6 = ["sei"]
+7 = ["sette"]
+8 = ["otto"]
+9 = ["nove"]
+10 = ["dieci"]
+11 = ["undici"]
+12 = ["dodici"]
+13 = ["tredici"]
+14 = ["quattordici"]
+15 = ["quindici"]
+16 = ["sedici"]
+17 = ["diciassette"]
+18 = ["diciotto"]
+19 = ["diciannove"]
+20 = ["venti"]
+21 = ["ventuno"]
+22 = ["ventidue"]
+23 = ["ventitré", "ventitre"]
+24 = ["ventiquattro"]
+25 = ["venticinque"]
+26 = ["ventisei"]
+27 = ["ventisette"]
+28 = ["ventotto"]
+29 = ["ventinove"]
+30 = ["trenta"]
+31 = ["trentuno"]
+32 = ["trentadue"]
+33 = ["trentatré", "trentatre"]
+34 = ["trentaquattro"]
+35 = ["trentacinque"]
+36 = ["trentasei"]
+37 = ["trentasette"]
+38 = ["trentotto"]
+39 = ["trentanove"]
+40 = ["quaranta"]
+41 = ["quarantuno"]
+42 = ["quarantadue"]
+43 = ["quarantatré", "quarantatre"]
+44 = ["quarantaquattro"]
+45 = ["quarantacinque"]
+46 = ["quarantasei"]
+47 = ["quarantasette"]
+48 = ["quarantotto"]
+49 = ["quarantanove"]
+50 = ["cinquanta"]
+51 = ["cinquantuno"]
+52 = ["cinquantadue"]
+53 = ["cinquantatré", "cinquantatre"]
+54 = ["cinquantaquattro"]
+55 = ["cinquantacinque"]
+56 = ["cinquantasei"]
+57 = ["cinquantasette"]
+58 = ["cinquantotto"]
+59 = ["cinquantanove"]
+60 = ["sessanta"]
+61 = ["sessantuno"]
+62 = ["sessantadue"]
+63 = ["sessantatré", "sessantatre"]
+64 = ["sessantaquattro"]
+65 = ["sessantacinque"]
+66 = ["sessantasei"]
+67 = ["sessantasette"]
+68 = ["sessantotto"]
+69 = ["sessantanove"]
+70 = ["settanta"]
+71 = ["settantuno"]
+72 = ["settantadue"]
+73 = ["settantatré", "settantatre"]
+74 = ["settantaquattro"]
+75 = ["settantacinque"]
+76 = ["settantasei"]
+77 = ["settantasette"]
+78 = ["settantotto"]
+79 = ["settantanove"]
+80 = ["ottanta"]
+81 = ["ottantuno"]
+82 = ["ottantadue"]
+83 = ["ottantatré", "ottantatre"]
+84 = ["ottantaquattro"]
+85 = ["ottantacinque"]
+86 = ["ottantasei"]
+87 = ["ottantasette"]
+88 = ["ottantotto"]
+89 = ["ottantanove"]
+90 = ["novanta"]
+91 = ["novantuno"]
+92 = ["novantadue"]
+93 = ["novantatré", "novantatre"]
+94 = ["novantaquattro"]
+95 = ["novantacinque"]
+96 = ["novantasei"]
+97 = ["novantasette"]
+98 = ["novantotto"]
+99 = ["novantanove"]
+100 = ["cento"]
+
+[numbers.ordinals]
+1 = ["primo", "prima", "1º", "1ª", "1°"]
+2 = ["secondo", "seconda", "2º", "2ª", "2°"]
+3 = ["terzo", "terza", "3º", "3ª", "3°"]
+4 = ["quarto", "quarta", "4º", "4ª", "4°"]
+5 = ["quinto", "quinta", "5º", "5ª", "5°"]
+6 = ["sesto", "sesta", "6º", "6ª", "6°"]
+7 = ["settimo", "settima", "7º", "7ª", "7°"]
+8 = ["ottavo", "ottava", "8º", "8ª", "8°"]
+9 = ["nono", "nona", "9º", "9ª", "9°"]
+10 = ["decimo", "decima", "10º", "10ª", "10°"]

@@ -1,0 +1,33 @@
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "Sintesi vocale"
+section_speech_to_text = "Riconoscimento vocale"
+section_language = "Intelligenza"
+section_cleaner = "Pulizia audio"
+section_voice_detector = "Rilevamento della voce"
+count_installed.one = "1 installato"
+count_installed.other = "{{n}} installati"
+count_available.one = "1 da installare"
+count_available.other = "{{n}} da installare"
+count_ready.one = "1 intelligenza"
+count_ready.other = "{{n}} intelligenze"
+brains_title = "I modelli di intelligenza dell’assistente"
+local_installed = "Modelli locali installati"
+nothing_installed_local = "Nessun modello locale installato."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "Variante: {{family}}"
+variant_installed = "installato"
+
+[lexicon]
+show = ["mostra", "mostrami", "mostra solo", "mostrami solo", "mostra soltanto", "mostrami soltanto", "mostra solamente", "fammi vedere solo"]
+language = ["gli llm", "llm", "i modelli di linguaggio", "modelli di linguaggio"]
+brain = ["cervello", "cervelli", "il cervello", "i cervelli", "intelligenza", "intelligenze", "l'intelligenza", "le intelligenze", "modello di intelligenza", "modelli di intelligenza", "il modello di intelligenza", "i modelli di intelligenza"]

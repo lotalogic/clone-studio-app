@@ -1,0 +1,36 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+background = "Continuar em segundo plano"
+back = "Voltar"
+cancel = "Cancelar"
+ok = "OK"
+
+[lexicon]
+background = ["em segundo plano", "continua em segundo plano", "faz em segundo plano"]
+cancel = ["cancela", "cancelar", "cancele", "cancela tudo", "cancela isso", "deixa pra lá", "deixa para lá", "esquece", "esqueça", "desiste"]
+back = ["voltar", "volta", "volte", "voltar atrás", "volta atrás", "anterior", "etapa anterior", "passo anterior"]
+record = ["grava", "grave", "gravar", "começa", "comece", "começar", "vai", "pode começar", "vamos lá", "inicia"]
+polite = ["por favor", "obrigado", "obrigada"]
+choice_negations = ["não", "nem", "exceto", "menos", "cancela", "em vez", "ao invés"]
+action_negations = ["não", "nunca", "jamais"]
+ordinal_articles = ["o", "a"]
+
+[lexicon.verbs]
+cancel = ["cancelar", "cancela", "cancele", "cancelem", "cancelado", "cancela tudo"]
+back = ["voltar", "volta", "volte", "voltar atrás", "volta atrás"]
+skip = ["pular", "pula", "pule", "passar", "passa", "passe", "saltar", "salta"]
+listen = ["ouvir", "ouve", "ouça", "escutar", "escuta", "escute", "quero ouvir", "deixa ouvir"]
+continue = ["continuar", "continua", "continue", "seguir", "segue", "siga", "avançar", "avança"]
+stop = ["parar", "para", "pare"]
+retry = ["tentar de novo", "tenta de novo", "tente de novo", "tentar novamente", "tente novamente"]
+finish = ["terminar", "termina", "termine", "concluir", "conclui", "pronto", "acabei", "concluído"]
+redo = ["refazer", "refaz", "refaça"]
+choose = ["escolher", "escolhe", "escolha"]
+start = ["começar", "começa", "comece", "iniciar", "inicia", "inicie"]
+keep = ["manter", "mantém", "mantenha", "guardar", "guarda", "guarde", "ficar com", "fico com"]
+test = ["testar", "testa", "teste"]
+download = ["baixar", "baixa", "baixe", "transferir"]
+install = ["instalar", "instala", "instale"]
+record = ["gravar", "grava", "grave"]
+use = ["usar", "usa", "use", "utilizar", "utiliza", "utilize"]

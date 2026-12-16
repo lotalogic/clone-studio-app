@@ -1,0 +1,4 @@
+{"type":"step_start","timestamp":1797012186207,"sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","part":{"id":"prt_1","sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","messageID":"msg_1","type":"step-start"}}
+{"type":"tool_use","timestamp":1797012186287,"sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","part":{"partID":"prt_2","sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","messageID":"msg_1","type":"tool","id":"toolu_1","tool":"bash","state":{"status":"error","input":{"command":"echo hi"},"error":"denied"}}}
+{"fake": "sleep", "secs": 30}
+{"type":"text","timestamp":1797012186800,"sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","part":{"id":"prt_5","sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","messageID":"msg_2","type":"text","text":"never seen"}}

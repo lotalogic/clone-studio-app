@@ -1,0 +1,5 @@
+# What is shown on the stage is not read aloud, unless the request asks.
+
+[lexicon]
+# The request asks to have the items read ("read them to me"): anywhere in it.
+read_it = ["read them", "read it", "read me", "read out", "read aloud", "out loud", "tell me which", "say them"]

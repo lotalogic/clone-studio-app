@@ -1,0 +1,2 @@
+# A news line read by adopted designed voices (voice_design_trial).
+Bonjour, je vous lis les nouvelles du jour. Il fera beau ce matin, avec quelques nuages l'après-midi.

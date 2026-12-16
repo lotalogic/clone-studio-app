@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-en-f"
+name = "Female voice (English)"
+language = "en"
+gender = "female"
+candidate = "en_f_don_blake"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "df0bbf51573179166d062e05f3756df5b5138daf9ed2dc72c6db4b22c7800b42"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 13.8
+fmaxHz = 9779.0
+loudnessLufs = -25.68
+
+[source]
+dataset = "Unmute Voice Donation Project (Kyutai), kyutai/tts-voices voice-donations"
+speaker = "voice-donations/Blake.wav"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav"
+licence = "CC0 1.0"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+referenceSha256 = "e36629db536078cd75cfd619d095515de6659961738b2e34e8b70234b13a2dfb"

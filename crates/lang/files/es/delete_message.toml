@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "Eliminar un mensaje enviado"
+reading = "Leyendo el chat…"
+no_discussion = "No hay ningún chat abierto en una mensajería. Abre primero el chat y vuelve a pedirlo."
+unsupported = "Eliminar un mensaje en {{site}} no es compatible: no se ha probado allí."
+no_sides = "No distingo tus mensajes de los de los demás en este chat, así que no elimino nada."
+none_voice = "No hay ningún mensaje de voz tuyo entre los últimos mensajes de este chat."
+none_any = "No hay ningún mensaje tuyo entre los últimos mensajes de este chat."
+confirm_say = "¿Es este el mensaje que hay que eliminar para todos? Marca la casilla y confirma; no se puede deshacer."
+confirm_title = "¿Eliminar este mensaje para todos?"
+check = "Quiero eliminar este mensaje para todos los participantes del chat. No se puede deshacer."
+confirm = "Eliminar para todos"
+keep = "Conservarlo"
+tick = "Marca la casilla para confirmar la eliminación."
+discussion = "Chat: {{name}} ({{site}})"
+kind_voice = "Tu mensaje de voz"
+kind_voice_secs = "Tu mensaje de voz, {{secs}} s"
+kind_text = "Tu mensaje: {{text}}"
+shown_at = "Mostrado a las {{time}}"
+deleting = "Eliminando el mensaje…"
+deleted = "El mensaje se ha eliminado para todos."
+unverified = "He pulsado eliminar, pero no he visto desaparecer el mensaje. Revisa el chat."
+changed = "El chat ha cambiado: revisa de nuevo el mensaje antes de confirmar."
+changed_none = "El chat ha cambiado y no queda ningún mensaje tuyo que eliminar. No se ha eliminado nada."
+no_menu = "No he podido abrir el menú del mensaje en la página. No se ha eliminado nada."
+no_item = "El menú del mensaje no tiene ninguna opción de eliminar que yo conozca. No se ha eliminado nada."
+no_everyone = "El sitio no ofrece eliminar este mensaje para todos, quizá porque es demasiado antiguo. No se ha eliminado nada."
+failed = "La página no ha respondido. No se ha eliminado nada."
+# {{id}}: the act's id, as #42.
+no_act = "No hay ninguna acción {{id}} en el historial de esta sesión."
+# {{id}}: the act's id, as #42.
+not_sent = "La acción {{id}} no es un mensaje enviado por la aplicación."
+other_discussion = "Ese mensaje se envió en otro chat. Ábrelo primero y vuelve a pedirlo."
+not_last = "Ese mensaje ya no es tu último aquí, así que no elimino nada."
+
+[lexicon]
+delete = ["elimina", "eliminar", "borra", "borrar", "quita", "quitar"]
+last = ["último", "última", "más reciente", "acabo de enviar"]
+sent = ["enviado", "enviada", "envié", "que envié"]
+voice = ["mensaje de voz", "nota de voz", "audio de voz", "vocal"]
+message = ["mensaje", "texto"]
+generated = ["generado", "generada", "generados", "generadas"]

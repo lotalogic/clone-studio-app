@@ -1,0 +1,134 @@
+# Several values in one utterance, in any order (a name and a language, a
+# model), on the clone's details step and at start time; and a messaging
+# site named alone (docs/interpreter.md, "Steps that gather several
+# values", "A site alone"). Written after the run of 2026-11-29 where a
+# name took the language said with it.
+
+# --- the details step: the name and the language split
+[[case]]
+id = "split-01"
+context = "clone_details"
+utterance = "Test en français"
+expect = { kind = "answer", values = { name = "Test", language = "fr" } }
+
+[[case]]
+id = "split-02"
+context = "clone_details"
+utterance = "Test, en français."
+expect = { kind = "answer", values = { name = "Test", language = "fr" } }
+
+[[case]]
+id = "split-03"
+context = "clone_details"
+utterance = "en français, elle s'appelle Test"
+expect = { kind = "answer", values = { name = "Test", language = "fr" } }
+
+[[case]]
+id = "split-04"
+context = "clone_details"
+utterance = "appelle-la Alice, en espagnol"
+expect = { kind = "answer", values = { name = "Alice", language = "es" } }
+
+[[case]]
+id = "split-05"
+context = "clone_details"
+utterance = "Bob en allemand"
+expect = { kind = "answer", values = { name = "Bob", language = "de" } }
+
+[[case]]
+id = "split-06"
+context = "clone_details"
+utterance = "le nom c'est John et la langue anglais"
+expect = { kind = "answer", values = { name = "John", language = "en" } }
+
+[[case]]
+id = "split-07"
+context = "clone_details"
+utterance = "Alice Taylor en italien"
+expect = { kind = "answer", values = { name = "Alice Taylor", language = "it" } }
+
+[[case]]
+id = "split-08"
+context = "clone_details_en"
+utterance = "Alice in English"
+expect = { kind = "answer", values = { name = "Alice", language = "en" } }
+
+[[case]]
+id = "split-09"
+context = "clone_details_en"
+utterance = "call it Alice, French"
+expect = { kind = "answer", values = { name = "Alice", language = "fr" } }
+
+[[case]]
+id = "split-10"
+context = "clone_details_en"
+utterance = "French, and the name is Carol"
+expect = { kind = "answer", values = { name = "Carol", language = "fr" } }
+
+[[case]]
+id = "split-11"
+context = "clone_details_de"
+utterance = "Bob auf Deutsch"
+expect = { kind = "answer", values = { name = "Bob", language = "de" } }
+
+[[case]]
+id = "split-12"
+context = "clone_details_es"
+utterance = "Alice en español"
+expect = { kind = "answer", values = { name = "Alice", language = "es" } }
+
+# --- at start time, in any order
+[[case]]
+id = "split-13"
+context = "idle"
+utterance = "je veux une voix en français qui s'appelle Test"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Test", language = "fr" } }
+
+[[case]]
+id = "split-14"
+context = "idle"
+utterance = "clone une voix nommée Alice en anglais avec pocket tts"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Alice", language = "en", model = "pocket-tts" } }
+
+[[case]]
+id = "split-15"
+context = "idle_en"
+utterance = "clone a voice called Bob in German with zonos"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Bob", language = "de", model = "zonos3-mini" } }
+
+[[case]]
+id = "split-16"
+context = "idle_de"
+utterance = "klone eine Stimme namens Alice auf Englisch"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Alice", language = "en" } }
+
+[[case]]
+id = "split-17"
+context = "idle_es"
+utterance = "clona una voz llamada Bob en francés"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Bob", language = "fr" } }
+
+# --- a messaging site named alone: opened, nothing asked
+[[case]]
+id = "site-01"
+context = "idle"
+utterance = "ouvre WhatsApp"
+expect = { kind = "start", workflow = "open_discussion", args = { site = "whatsapp" }, absent = ["person"] }
+
+[[case]]
+id = "site-02"
+context = "idle_en"
+utterance = "open WhatsApp"
+expect = { kind = "start", workflow = "open_discussion", args = { site = "whatsapp" }, absent = ["person"] }
+
+[[case]]
+id = "site-03"
+context = "idle"
+utterance = "va sur ouatsape"
+expect = { kind = "start", workflow = "open_discussion", args = { site = "whatsapp" }, absent = ["person"] }
+
+[[case]]
+id = "site-04"
+context = "idle"
+utterance = "lance WhatsApp"
+expect = { kind = "start", workflow = "open_discussion", args = { site = "whatsapp" }, absent = ["person"] }

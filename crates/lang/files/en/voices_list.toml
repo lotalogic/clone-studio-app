@@ -1,0 +1,29 @@
+# Available voices shown on the stage (voices_list): grouped by name (one
+# section per name, sub-section per model) or by model (voices sorted
+# alphanumerically).
+
+[texts]
+title = "Available voices"
+say = "Here are your available voices."
+empty = "No voices available."
+group_by_model = "Group by model"
+group_by_name = "Group by name"
+close = "Close"
+active = "Active"
+not_installed = "model not installed"
+choose = "Choose an action or close the list."
+
+[lexicon]
+show = ["show", "show me", "list", "list me", "display", "what are", "which are", "see"]
+voices = [
+    "the available voices", "available voices", "the voices", "voices", "my voices",
+    "all voices", "all the voices", "the voice list", "voice list", "list of voices",
+    "the voices available", "my available voices",
+]
+group_by_model = [
+    "group by model", "by model", "sort by model", "per model", "grouped by model",
+]
+group_by_name = [
+    "group by name", "by name", "sort by name", "per name", "grouped by name",
+]
+close = ["close", "close the list", "done", "that is all", "that s all"]

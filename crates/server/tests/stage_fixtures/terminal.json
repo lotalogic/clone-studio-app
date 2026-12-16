@@ -1,0 +1,31 @@
+{
+  "type": "scene",
+  "rev": 1,
+  "root": {
+    "id": "signin-terminal",
+    "type": "terminal",
+    "props": {
+      "label": "Example CLI",
+      "lines": [
+        "Welcome to Example CLI. You are not signed in.",
+        "",
+        "  1. Sign in with a browser",
+        "  2. Enter a sign-in code",
+        "",
+        "> "
+      ],
+      "styles": [
+        [{"len": 10, "bold": true}, {"len": 1}, {"len": 11, "fg": 14, "bold": true}],
+        [],
+        [{"len": 2}, {"len": 25, "fg": "#0ac85a"}],
+        [{"len": 2}, {"len": 2, "fg": 8, "dim": true}],
+        [],
+        [{"len": 1, "inverse": true}]
+      ],
+      "cursor": {"row": 5, "col": 2},
+      "interactive": true,
+      "link": [{"row": 2, "col": 5, "len": 22}],
+      "linkLabel": "Open the sign-in page"
+    }
+  }
+}

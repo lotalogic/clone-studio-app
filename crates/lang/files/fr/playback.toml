@@ -1,0 +1,17 @@
+# Les commandes de lecture dites pendant qu'un son demandé joue (ou est en
+# pause) : elles n'agissent que sur cette lecture, jamais sur un tour.
+# Comparées à toute la courte phrase (le nom et les mots de politesse ôtés).
+
+[lexicon]
+stop = [
+    "stop", "arrête", "arrêtez", "arrête-toi", "arrête ça", "arrête le son", "arrête la lecture",
+    "stoppe", "coupe", "coupe le son", "tais-toi", "chut", "silence", "ça suffit",
+]
+pause = [
+    "pause", "mets en pause", "met en pause", "mettez en pause", "fais pause", "en pause",
+    "mets pause", "attends", "attendez",
+]
+resume = [
+    "reprends", "reprenez", "reprise", "continue", "continuez", "lecture", "relance",
+    "remets", "reprends la lecture", "continue la lecture", "enlève la pause",
+]

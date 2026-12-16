@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "Verzonden bericht verwijderen"
+reading = "Gesprek wordt gelezen…"
+no_discussion = "Er is geen gesprek geopend in een berichtenapp. Open eerst het gesprek en vraag het dan opnieuw."
+unsupported = "Een bericht verwijderen op {{site}} wordt niet ondersteund: het is daar niet geprobeerd."
+no_sides = "Ik kan jouw berichten in dit gesprek niet onderscheiden van die van anderen, dus ik verwijder niets."
+none_voice = "Er is geen spraakbericht van jou bij de laatste berichten van dit gesprek."
+none_any = "Er is geen bericht van jou bij de laatste berichten van dit gesprek."
+confirm_say = "Is dit het bericht dat voor iedereen verwijderd moet worden? Vink het vakje aan en bevestig; dit kan niet ongedaan worden gemaakt."
+confirm_title = "Dit bericht voor iedereen verwijderen?"
+check = "Ik wil dit bericht voor iedereen in het gesprek verwijderen. Dit kan niet ongedaan worden gemaakt."
+confirm = "Voor iedereen verwijderen"
+keep = "Behouden"
+tick = "Vink het vakje aan om het verwijderen te bevestigen."
+discussion = "Gesprek: {{name}} ({{site}})"
+kind_voice = "Je spraakbericht"
+kind_voice_secs = "Je spraakbericht, {{secs}} s"
+kind_text = "Je bericht: {{text}}"
+shown_at = "Getoond om {{time}}"
+deleting = "Bericht wordt verwijderd…"
+deleted = "Het bericht is voor iedereen verwijderd."
+unverified = "Ik heb op verwijderen gedrukt, maar ik zag het bericht niet verdwijnen. Controleer het gesprek."
+changed = "Het gesprek is veranderd: controleer het bericht opnieuw voordat je bevestigt."
+changed_none = "Het gesprek is veranderd en er is geen bericht van jou meer om te verwijderen. Er is niets verwijderd."
+no_menu = "Ik kon het menu van het bericht op de pagina niet openen. Er is niets verwijderd."
+no_item = "Het menu van het bericht heeft geen verwijderoptie die ik ken. Er is niets verwijderd."
+no_everyone = "De site biedt niet aan dit bericht voor iedereen te verwijderen, misschien omdat het te oud is. Er is niets verwijderd."
+failed = "De pagina reageerde niet. Er is niets verwijderd."
+# {{id}}: the act's id, as #42.
+no_act = "Er is geen actie {{id}} in de geschiedenis van deze sessie."
+# {{id}}: the act's id, as #42.
+not_sent = "Actie {{id}} is geen bericht dat de app heeft verzonden."
+other_discussion = "Dat bericht is in een ander gesprek verzonden. Open dat eerst en vraag het dan opnieuw."
+not_last = "Dat bericht is hier niet meer je laatste, dus ik verwijder niets."
+
+[lexicon]
+delete = ["verwijder", "verwijderen", "wis", "wissen"]
+last = ["laatste", "nieuwste", "net verstuurd", "net verzonden"]
+sent = ["verstuurd", "verzonden", "gestuurd"]
+voice = ["spraakbericht", "spraakmemo", "audiobericht", "voicebericht"]
+message = ["bericht", "berichtje", "sms"]
+generated = ["gegenereerd", "gegenereerde", "gemaakt"]

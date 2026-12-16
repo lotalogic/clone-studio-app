@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "zh_m"
+language = "zh"
+gender = "male"
+# What is said in the recording.
+text = "尽管受到这些指责，马英九在一次演讲中主张与中国大陆建立更加紧密的联系，并轻松获胜。"
+
+[audio]
+file = "voice.wav"
+sha256 = "e6793c92104fb6e8e48bd3f6cdeb3b913d45e5c760b528de3432d970b75a826e"
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS cmn_hans_cn train clip 10009480476880474721.wav (row id 23, male; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10009480476880474721.wav; metadata in data/cmn_hans_cn/train.tsv)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: cut to a short clip and converted to 16-bit."
+sha256 = "445c1afef03f26dd4076cdb5ceaeb39aa1831c3a4afc64c882ab7cced56ea200"
+changes = "converted from 32-bit float to 16-bit PCM (16 kHz kept); 0.69 s to 7.45 s of the recording kept (6.76 s), the whole sentence kept, the silence before and after it trimmed"
+textSource = "the dataset's own transcription of this clip (raw transcription column of train.tsv), unchanged; speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06) heard the same sentence; not checked by ear"

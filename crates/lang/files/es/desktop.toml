@@ -1,0 +1,10 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+previous = "Anterior"
+next = "Siguiente"
+done = "Hecho"
+windows = "Ventanas"
+applications = "Aplicaciones"
+empty = "La lista está vacía."
+which = "¿Qué aplicación quiere traer al frente?"

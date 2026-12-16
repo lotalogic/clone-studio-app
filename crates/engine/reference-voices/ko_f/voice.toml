@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "ko_f"
+language = "ko"
+gender = "female"
+# What is said in the recording.
+text = "오늘날 여러 사미인들은 근대 무역업에 종사합니다. 관광업은 사미족의 영역인"
+
+[audio]
+file = "voice.wav"
+sha256 = "0f2adbdd7696a7a3517addc046ecafacf99fc0fba05968f82b1d9af8cb4fb5f8"
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS ko_kr train clip 10030969438461356594.wav (row id 1433, female; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10030969438461356594.wav; metadata in data/ko_kr/train.tsv)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10030969438461356594.wav. Changes: cut to a short clip and converted to 16-bit."
+sha256 = "8b4fd3b5f1b8d1e32bafda7fccc27f08a7245ade2bbbb2af783323914c20c211"
+changes = "converted from 32-bit float to 16-bit PCM (16 kHz kept); 2.72 s to 10.39 s of the recording kept (7.67 s), cut in a pause"
+textSource = "the dataset's own transcription of this clip (raw transcription column of train.tsv), cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

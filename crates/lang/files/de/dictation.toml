@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["lösch", "lösche alles", "von vorn"]
+
+[patterns]
+replace = ["ersetze durch {text}"]

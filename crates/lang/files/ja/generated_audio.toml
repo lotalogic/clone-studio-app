@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "生成した音声"
+say = "生成した音声です。どれにしますか？"
+empty = "生成した音声はまだありません。"
+listen = "聴く"
+send = "送信…"
+export = "書き出す"
+delete = "削除"
+done = "完了"
+play_label = "聴く：{{voice}}、{{secs}} 秒"
+to_title = "この音声を送る"
+to_say = "誰に、どのメッセージアプリで送りますか？"
+to_label = "宛先"
+site_label = "メッセージアプリ"
+to_submit = "続ける"
+delete_title = "この音声を削除しますか？"
+delete_yes = "削除"
+delete_no = "残す"
+deleted = "音声を削除しました。"
+exported = "音声を書き出しました。"
+choose_first = "まず音声を選んでください。"
+meta = "{{secs}} 秒 · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "{{secs}} 秒で生成"
+unknown = "この音声はもうありません。"
+
+[lexicon]
+show = ["生成した音声を表示して", "生成した音声の一覧"]
+
+[patterns]
+send = ["{_} を {name} に送って"]

@@ -1,0 +1,68 @@
+# ファイル選択（open_files ワークフロー）。
+
+[texts]
+listen_all = "続けて聞く"
+forgotten = "選択を消去しました。"
+pick_title = "ファイルを選択"
+pick_say = "ファイルまたはフォルダを1つ以上選んで「開く」を押してください。"
+pick_one_say = "ファイルを1つ選んでください。"
+pick_folders_title = "フォルダを選択"
+pick_folders_say = "フォルダを1つ以上選んでください。"
+what_file = "このファイルをどうしますか？"
+what_folder = "このフォルダをどうしますか？"
+listen = "聞く"
+send = "ボイスメッセージとして送信…"
+send_too_many = "1回に送れるのは {{max}} ファイルまでです。"
+clone = "この声をクローン"
+edit = "編集"
+transcribe = "文字起こし"
+open_folder = "中身を見る"
+change = "選択を変更"
+close = "閉じる"
+kind_audio = "音声"
+kind_video = "動画"
+kind_image = "画像"
+kind_text = "テキスト"
+kind_folder = "フォルダ"
+kind_other = "ファイル"
+to_title = "ボイスメッセージとして送信"
+to_say = "誰に送りますか？"
+to_label = "宛先"
+not_here = "表示された操作から選んでください。"
+transcribed_by = "{{model}} による文字起こし（{{language}}）"
+here_transcript = "文字起こしです。"
+
+[texts.what_several]
+other = "この {{n}} 件をどうしますか？"
+
+[texts.picked_title]
+other = "{{n}} 件を選択"
+
+[texts.folder_count]
+other = "{{n}} 件"
+
+[texts.more_items]
+other = "…ほか {{n}} 件"
+
+[lexicon]
+listen_all = ["全部聞く", "続けて聞く"]
+show_selection = ["このファイル", "選択したファイル", "選択を表示", "ファイルに戻る"]
+open = ["ファイルを開いて", "ファイルを選んで", "ファイルを見せて"]
+open_verbs = ["開いて", "見せて", "選んで"]
+file_words = ["ファイル"]
+folder_words = ["フォルダ"]
+open_not = ["ないで"]
+open_folders = ["フォルダを開いて"]
+forget = ["選択を忘れて", "選択を解除"]
+this_words = ["この", "これ"]
+listen = ["聞く", "再生"]
+send = ["送信"]
+clone = ["クローン"]
+edit = ["編集"]
+transcribe = ["文字起こし"]
+open_folder = ["中身を見る"]
+change = ["選択を変更"]
+close = ["閉じる"]
+
+[patterns]
+recipient = ["{name} に {site} で"]

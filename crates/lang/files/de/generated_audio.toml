@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "Erzeugte Audios"
+say = "Hier sind Ihre erzeugten Audios. Welches?"
+empty = "Noch keine erzeugten Audios."
+listen = "Anhören"
+send = "Senden…"
+export = "Exportieren"
+delete = "Löschen"
+done = "Fertig"
+play_label = "Anhören: {{voice}}, {{secs}} s"
+to_title = "Dieses Audio senden"
+to_say = "An wen soll ich es senden, und über welchen Messenger?"
+to_label = "Empfänger"
+site_label = "Messenger"
+to_submit = "Weiter"
+delete_title = "Dieses Audio löschen?"
+delete_yes = "Löschen"
+delete_no = "Behalten"
+deleted = "Audio gelöscht."
+exported = "Audio exportiert."
+choose_first = "Wählen Sie zuerst ein Audio."
+meta = "{{secs}} s · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "erzeugt in {{secs}} s"
+unknown = "Dieses Audio gibt es nicht mehr."
+
+[lexicon]
+show = ["zeig die erzeugten audios", "zeig mir die erzeugten audios", "liste die erzeugten audios auf"]
+
+[patterns]
+send = ["schick {_} an {name} über {site}", "schick {_} an {name}"]

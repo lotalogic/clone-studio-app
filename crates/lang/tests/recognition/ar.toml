@@ -1,0 +1,129 @@
+# What Arabic recognises (see crates/agent/tests/recognition.rs).
+# Machine-written: awaits review by a native speaker.
+
+name_spellings = ["نوفا", "نوڤا"]
+
+gaps = [
+    "Numbers in Arabic-Indic digits (٢١) are not read as numbers: Lexicon::number_at only reads ASCII digits.",
+    "Hamza and alef variants (أ إ آ ا), ta marbuta (ة/ه) and alef maqsura (ى/ي) are not unified by cs_lang::fold: the lexicon lists both spellings where speech to text varies.",
+    "A dual without a number (\"احذف آخر ثانيتين\", the last two seconds) gives no amount: edit_words needs a number word or digits.",
+    "A preposition glued to a name (\"أرسل لآنا رسالة\") is not split from it: the recipient must follow إلى.",
+    "clone_voice.other_note_alone is empty in English too, so the table checks clone_voice.other_note instead.",
+]
+
+[cancel]
+yes = ["ألغِ!", "إلغاء", "ألغِ ذلك من فضلك", "انسَ الأمر", "لا داعي"]
+no = ["ألغِ الفيديو", "لا تلغِ", "إعلان"]
+
+[back]
+yes = ["رجوع", "ارجع", "الخطوة السابقة"]
+no = ["ارجع إلى البيت"]
+
+[sleep]
+yes = ["نوفا، توقف مؤقتًا", "نوفا نم", "يا نوفا، خذ استراحة", "توقف عن الاستماع"]
+no = ["نوفا، ما هي أفضل استراحة غداء؟"]
+
+[wake]
+yes = ["نوفا", "نوفا، استيقظ", "يا نوفا هل أنت هنا"]
+no = ["استيقظ", "صباح الخير للجميع"]
+
+[stop]
+yes = ["توقف.", "اسكت", "كفى", "توقف، توقف"]
+no = ["توقف عن الحديث عن هذا وقل لي كم الساعة"]
+
+[ordinals]
+"الأول" = 1
+"الثانية" = 2
+"الثالث" = 3
+"الأخير" = 10
+"2" = 2
+
+[numbers]
+"واحد وعشرون" = 21
+"سبعة وتسعون" = 97
+"سبعة عشر" = 17
+"خمسين" = 50
+"ثلاثة" = 3
+
+[device_kind]
+input = ["الميكروفون الخاص بالماك بوك", "المدخل USB"]
+output = ["مخرج HDMI", "مكبرات الصوت"]
+
+
+[cancel_all]
+yes = ["ألغ كل شيء"]
+no = ["ألغ"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["نعم", "صحيح", "هذا صحيح"]
+no = ["لا", "ليس تماما"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["لا", "خطأ", "هذا خطأ"]
+no = ["نعم", "صحيح"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["استمع", "شغّله", "أسمعني"]
+no = ["لا تشغل", "أوقف"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["تابع", "أكمل", "متابعة"]
+no = ["توقف"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["من فيديو يوتيوب من فضلك", "خذه من الفيديو"]
+no = ["من ملف"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["من ملف صوتي"]
+no = ["من فيديو يوتيوب"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["اقرأ النص المقترح"]
+no = ["تكلم بحرية"]
+
+[[concept]]
+key = "clone_voice.other_note"
+mode = "has"
+yes = ["أريد رسالة صوتية أخرى", "رسالة أخرى من فضلك"]
+no = ["هذه الرسالة"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["احذف آخر 2 ثانية", "اقطع البداية"]
+no = ["أبق كل شيء"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["تراجع عن آخر تعديل", "تراجع"]
+no = ["احتفظ بكل شيء"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["أبق من 3 إلى 9 ثوانٍ", "احتفظ بالبداية"]
+no = ["احذف الكل"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "اسمي ليلى"
+slot = "name"
+value = "ليلى"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "أنا عمر."
+slot = "name"
+value = "عمر"

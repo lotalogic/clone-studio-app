@@ -1,0 +1,20 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+list = [
+    "welche audioeingänge und ausgänge gibt es", "welche audiogeräte gibt es",
+    "zeig die audiogeräte an", "liste die audiogeräte auf", "liste die audiogeräte",
+    "welche ein und ausgänge gibt es",
+]
+which_input = [
+    "welches mikrofon benutzt du", "welches mikro benutzt du", "welches mikrofon verwendest du",
+    "welchen eingang benutzt du", "welches mikrofon benutzen sie",
+]
+which_output = [
+    "welchen ausgang benutzt du", "über welchen ausgang sprichst du", "welchen lautsprecher benutzt du",
+    "welche ausgabe benutzt du", "welchen ausgang benutzen sie",
+]
+show = ["zeig die audiogeräte", "zeig mir die audiogeräte", "zeige die audiogeräte"]
+switch = ["wechsle zu", "wechsel zu", "wechsle auf", "nimm", "benutze", "verwende", "geh zurück zu", "zurück zu", "stell auf"]
+input_words = ["mikro", "mikrofon", "eingang"]
+output_words = ["ausgang", "ausgabe", "lautsprecher"]

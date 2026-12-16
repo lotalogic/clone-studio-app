@@ -1,0 +1,110 @@
+# Kontaktkampagne aus einer CSV-Datei (`outreach.rs`, `workflows/outreach.rs`).
+
+[texts]
+title = "Kontaktkampagne"
+pick_file = "Wählen Sie die CSV-Kontaktdatei aus."
+file_unreadable = "Diese Datei konnte nicht gelesen werden. Wählen Sie eine lesbare CSV-Kontaktdatei."
+file_too_large = "Diese Datei ist zu groß. Wählen Sie eine kleinere CSV-Kontaktdatei."
+file_empty = "In dieser CSV-Datei wurden keine Kontakte gefunden."
+contacts_loaded = "{{count}} Kontakte geladen."
+site = "Welchen Nachrichtendienst soll ich für diese Kampagne verwenden?"
+form = "Wie soll ich die Nachrichten senden: als Sprachnachrichten oder als Textnachrichten?"
+form_voice = "Sprachnachrichten"
+form_text = "Textnachrichten"
+voice = "Welche Stimme soll ich für die Sprachnachrichten verwenden?"
+voice_missing = "Es gibt keine Stimme namens „{{name}}“. Wählen Sie unten eine aus."
+voice_which_model = "Sie haben mehrere Stimmen namens {{name}}. Welche?"
+goal_ask = "Was ist das Ziel dieser Kampagne? Sagen oder tippen Sie es."
+goal_label = "Kampagnenziel"
+drafting = "Nachrichtenvorlage wird entworfen…"
+draft_failed = "Vorlage konnte nicht automatisch erstellt werden. Tippen oder diktieren Sie Ihre Vorlage unten."
+template_title = "Nachrichtenvorlage"
+template_say = "Hier ist die entworfene Vorlage. Bearbeiten Sie sie bei Bedarf, prüfen Sie dann Kontakt für Kontakt oder wählen Sie den Stapelmodus."
+template_label = "Nachrichtenvorlage"
+template_empty = "Sagen oder tippen Sie zuerst eine Nachrichtenvorlage."
+template_too_long = "Die Nachrichtenvorlage ist zu lang (höchstens {{max}} Zeichen)."
+placeholder_hint = "Platzhalter werden im Code pro Kontakt ausgefüllt: {first_name}, {name}, {company}."
+preview_title = "Vorschau für {{name}}"
+start_review = "Kontakt für Kontakt prüfen"
+redraft = "Neu entwerfen"
+batch_open = "Im Stapel senden…"
+opening_contact = "Kontakt {{current}} von {{total}} wird geöffnet…"
+contact_title = "Kontakt {{current}} von {{total}}: {{name}}"
+contact_say = "Nachricht für {{name}} bereit. Senden, überspringen oder stoppen."
+contact_message_label = "Zu sendende Nachricht"
+send_voice = "Als Sprachnachricht senden"
+send_text = "Textnachricht senden"
+next = "Weiter"
+skip = "Überspringen"
+stop = "Stopp"
+open_page = "Seite selbst öffnen"
+retry_open = "Erneut versuchen"
+contact_not_found = "Kein Chat für {{name}} gefunden. Zeile wählen, selbst öffnen oder überspringen."
+contact_several = "Mehrere Chats passen. Wählen Sie den richtigen unten oder überspringen Sie."
+text_confirm_title = "Textnachricht senden"
+text_confirm_say = "Prüfen Sie Empfänger und Nachricht, setzen Sie das Häkchen und bestätigen Sie."
+text_confirm_check = "Ich möchte diese Textnachricht jetzt an diesen Kontakt senden"
+text_confirm_send = "Textnachricht senden"
+text_confirm_tick = "Setzen Sie das Häkchen, um diese Textnachricht zu senden."
+fact_recipient = "Empfänger: {{name}} ({{site}})"
+contact_sent = "Nachricht an {{name}} gesendet."
+text_send_failed = "Die Textnachricht konnte auf dieser Seite nicht gesendet werden."
+finished = "Kampagne beendet: {{sent}} gesendet, {{skipped}} übersprungen."
+stopped = "Kampagne gestoppt: {{sent}} gesendet, {{skipped}} übersprungen."
+summary_line = "{{count}} Kontakte · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Stapelversand starten"
+confirm_say = "Prüfen Sie Kontaktzahl, Vorlage, Form und Grenzen, setzen Sie dann das Häkchen."
+confirm_check = "Ich verstehe, dass Clone Studio diese Nachricht innerhalb dieser Grenzen und dieses Takts an Kontakte der Datei sendet"
+confirm_start = "Stapelmodus starten"
+tick = "Setzen Sie das Häkchen, um den Stapelmodus zu starten."
+fact_contacts = "Kontakte in der Datei: {{count}}"
+fact_template = "Vorlage: {{template}}"
+fact_form_voice = "Form: Sprachnachricht mit {{voice}} ({{site}})"
+fact_form_text = "Form: Textnachricht ({{site}})"
+fact_limits = "Höchstens {{max}} Kontakte (max. 100) · Takt: 1 Kontakt alle {{mins}} Min. (min. 2 Min.)"
+contacts_label = "Max. Kontakte: {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+pace_label = "Takt: {{mins}} Min. / Kontakt"
+pace_less = "−1 Min."
+pace_more = "+1 Min."
+strip = "Kampagne: {{done}} / {{limit}} ({{site}})"
+stop_button = "Stopp"
+started = "Stapelversand gestartet. Sie können ihn jederzeit stoppen."
+stopped = "Stapelversand gestoppt."
+finished = "Stapelversand beendet: {{sent}} gesendet, {{failed}} übersprungen."
+stopped_limit = "Limit des Stapelversands erreicht: {{sent}} gesendet, {{failed}} übersprungen."
+stopped_page = "Stapelversand gestoppt: Die Nachrichtenseite ist nicht mehr verfügbar."
+
+[lexicon]
+campaign = [
+    "kontaktkampagne",
+    "kampagne",
+    "kontakte anschreiben",
+    "personen kontaktieren",
+    "leute kontaktieren",
+    "kontaktliste",
+    "kontaktdatei",
+]
+form_voice = ["sprache", "sprachnachricht", "sprachnachrichten", "per sprache", "audio"]
+form_text = ["text", "textnachricht", "textnachrichten", "schriftlich"]
+stop = [
+    "kampagne stoppen",
+    "stapelversand stoppen",
+    "stapelmodus stoppen",
+    "versand stoppen",
+    "kontaktieren stoppen",
+]
+action_next = ["weiter", "nächster kontakt"]
+action_skip = ["überspringen", "auslassen"]
+action_stop = ["stopp", "anhalten", "beenden"]
+goal_conj = ["und", "um"]
+col_first_name = ["vorname", "first name"]
+col_last_name = ["nachname", "familienname", "last name"]
+col_name = ["name", "vollständiger name", "kontakt", "empfänger"]
+col_phone = ["telefon", "telefonnummer", "handy", "mobil", "nummer", "tel"]
+col_handle = ["benutzername", "handle", "konto", "kennung"]
+col_site = ["seite", "plattform", "dienst", "kanal", "messenger"]
+col_company = ["firma", "unternehmen", "organisation"]

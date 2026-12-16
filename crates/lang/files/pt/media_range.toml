@@ -1,0 +1,12 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+# Problemas com um trecho escolhido de um ficheiro ou vídeo.
+
+[texts]
+not_positive = "O início e o fim da seleção devem ser tempos positivos."
+length = "A seleção dura {{secs}} s; escolha de {{min}} a {{max}} segundos."
+ends_after_file = "A seleção termina em {{end}}, mas o arquivo dura {{length}}."
+ends_after_video = "A seleção termina em {{end}}, mas o vídeo dura {{length}}."
+too_little_file = "Apenas {{secs}} s de áudio entre {{start}} e {{end}}; escolha um trecho dentro do arquivo."
+too_little_video = "Apenas {{secs}} s de áudio entre {{start}} e {{end}}; escolha um trecho dentro do vídeo."
+no_audio = "Nenhum áudio entre {{start}} e {{end}}."
+listen_too_long = "Escolha no máximo {{max}} segundos para ouvir."

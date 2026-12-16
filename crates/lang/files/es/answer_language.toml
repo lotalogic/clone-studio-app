@@ -1,0 +1,9 @@
+# Machine-written (Spanish); awaits a native speaker.
+# Frequent small words of this language (see en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "el", "la", "los", "las", "es", "y", "que", "de", "en", "un", "una", "no", "por", "con",
+    "para", "su", "lo", "se", "del", "al", "está", "yo", "usted", "sí", "aquí", "pero", "como",
+    "muy", "hola", "puedo",
+]

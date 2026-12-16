@@ -1,0 +1,8 @@
+# Frequent small words of this language (see en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "o", "a", "os", "as", "é", "e", "que", "de", "em", "um", "uma", "não", "para", "com", "do",
+    "da", "no", "na", "se", "eu", "você", "sim", "aqui", "mas", "como", "obrigado", "posso",
+    "isso", "está",
+]

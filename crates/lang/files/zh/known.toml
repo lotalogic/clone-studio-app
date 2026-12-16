@@ -1,0 +1,24 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+date_format = "%Y年%-m月%-d日"
+on_date = "于{{date}}"
+earlier = "之前"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "重新使用"
+again = "重新下载"
+question = "{{when}}已经下载过。重新使用还是重新下载？"
+audio_downloaded = " · 音频下载于{{when}}"
+voices_isolated_at = " · {{n}} 个声音分离于{{when}}"
+excerpt_taken = " · 片段截取于{{when}}"
+gone = "{{when}}下载的内容已不在了：我正在重新下载。"
+older = "存在一个{{when}}用旧版本做的分离：我正在用当前版本重做。"
+reused = "音频已于{{when}}下载：直接使用。"
+
+[texts.question_voices]
+other = "{{when}}已经下载过，并分离了 {{n}} 个声音。重新使用这个结果还是重新下载？"
+
+[lexicon]
+reuse = ["重新使用", "继续用", "用之前的", "就用那个", "保留", "同一个", "用原来的"]
+again = ["重新下载", "再下载一次", "重来", "重新开始", "重做"]

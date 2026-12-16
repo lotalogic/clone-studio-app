@@ -1,0 +1,92 @@
+{
+  "rev": 7,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Lire le texte proposé · « Ma voix » · Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "lead",
+        "props": {
+          "text": "Installez-vous dans une pièce calme et lisez à votre rythme habituel, comme vous parlez d’ordinaire. Dites les nombres à votre façon. Lisez le texte en entier : les 10 premières secondes environ servent à la voix."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "script",
+        "props": {
+          "size": "lg",
+          "text": "Samedi, nous serons 71 à table pour fêter les 97 ans de mon voisin, au 80 de la rue des Lilas."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "autoStop": "script",
+          "maxSecs": 30.0,
+          "state": "idle"
+        },
+        "trusted": true,
+        "type": "recorder"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Enregistrez la voix"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Enregistrez la voix",
+  "type": "scene"
+}

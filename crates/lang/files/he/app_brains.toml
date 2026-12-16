@@ -1,0 +1,22 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "יש להוסיף את מפתח ה-API בהגדרות."
+model = "יש לבחור מודל בהגדרות."
+base_url = "יש להזין את כתובת נקודת הקצה בהגדרות."
+cli_not_logged_in = "יש להתחבר לתוכנה ולבדוק את החיבור שלה בהגדרות."
+cli_too_old = "יש לעדכן את תוכנת שורת הפקודה."
+cli_untested = "יש להתקין את הגרסה שנבדקה של התוכנה."
+cli_not_found = "יש להתקין את התוכנה או לבחור את הנתיב שלה בהגדרות."
+cli_unchecked = "יש לבדוק את חיבור התוכנה בהגדרות."
+runtime_unsupported = "סביבת ההרצה המקומית אינה זמינה במחשב הזה."
+runtime_missing = "יש להתקין את סביבת ההרצה המקומית בהגדרות."
+local_model = "יש להתקין את המודל המקומי בהגדרות."
+
+[texts]
+insufficient_memory = "אין מספיק זיכרון. נדרשים {{needed}}, זמינים {{free}}."
+program_not_at_path = "קובץ ההפעלה שהוגדר לא נמצא: {{path}}"
+not_installed = "{{name}} אינו מותקן."
+cli_not_a_brain_yet = "{{name}} מותקן ({{version}}), אבל Clone Studio עדיין אינו יכול להשתמש בו כבינה של העוזר. בחרו אחר."
+cli_signed_in_not_a_brain_yet = "{{name}} מחובר, אבל Clone Studio עדיין אינו יכול להשתמש בו כבינה של העוזר. בחרו אחר."
+cli_signed_out_not_a_brain_yet = "{{name}} מותקן אך אינו מחובר, ו־Clone Studio עדיין אינו יכול להשתמש בו כבינה של העוזר. בחרו אחר."

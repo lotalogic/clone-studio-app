@@ -1,0 +1,7 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+credits = ["ondertiteling", "ondertiteld door", "bedankt voor het kijken", "dank je wel voor het kijken"]
+credit_marks = []
+weak = ["dank je", "dank je wel", "bedankt", "dankjewel", "doei"]
+fillers = ["eh", "uh", "uhm", "ehm", "hm", "hmm"]

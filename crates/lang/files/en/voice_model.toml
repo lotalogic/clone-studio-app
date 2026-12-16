@@ -1,0 +1,9 @@
+# "Use model X": what the assistant says about it.
+
+[texts]
+# A voice's first words, in the voice's own language.
+preview = "Hello, this is my voice."
+# Said with the new voice.
+now_using = "I now use {{model}}, with the voice {{voice}}."
+install_first = "{{model}} must be installed first: confirm the download on screen."
+already = "I already use {{model}}."

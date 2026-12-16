@@ -1,0 +1,47 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+input = "输入"
+output = "输出"
+in_use = "{{kind}}：{{device}}。"
+none = "{{kind}}：无。"
+unplugged = "选择的设备已拔出：正在使用系统的设备。"
+[texts.other_inputs]
+other = "还有 {{count}} 个输入可用。"
+[texts.other_outputs]
+other = "还有 {{count}} 个输出可用。"
+
+[lexicon]
+filler = ["的", "那个", "这个", "我的", "你的", "用", "在", "到"]
+generic = ["麦克风", "话筒", "输入", "输出", "扬声器", "音箱", "喇叭", "音频", "设备", "声音", "内置"]
+default = ["默认", "系统", "系统默认"]
+previous = ["之前", "原来", "以前", "上一个", "旧"]
+back = ["回到", "换回", "切回", "返回"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["麦克风", "话筒", "输入"]
+output_words = ["输出", "扬声器", "音箱", "喇叭"]
+
+[lexicon.headphones]
+said = ["耳机", "头戴式耳机", "耳麦"]
+names = []
+[lexicon.screen]
+said = ["显示器", "屏幕", "电视"]
+names = []
+[lexicon.speakers]
+said = []
+names = []
+
+[texts.workflow]
+title = "音频设备"
+say = "这是音频设备。"
+microphone = "麦克风"
+output = "输出"
+in_use = " · 正在使用"
+system_default = " · 系统默认"
+test = "测试输出"
+done = "完成"
+unknown = "未知设备。"
+choose = "请选择一个设备。"
+
+[lexicon.workflow]
+done = ["完成", "关闭", "好了"]

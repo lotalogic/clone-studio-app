@@ -1,0 +1,49 @@
+# Opening a discussion on a messaging site in one request ("go to WhatsApp
+# and open the discussion with Alice"): the open_discussion workflow.
+
+[texts]
+title = "Open a discussion"
+who = "Which discussion should I open?"
+# {{name}}: the person or discussion, as the user said it.
+opened = "The discussion with {{name}} is open."
+# {{site}}: the site's name (WhatsApp).
+site_open = "{{site}} is open."
+no_site = "Which site? Say for example: go to WhatsApp and open the discussion with Alice."
+
+[patterns]
+# {site}: a messaging site's word (WhatsApp, Telegram, Messenger) or an
+# address; {person}: the name as said. Any words may come first ({_}).
+# The more specific first.
+open = [
+    "{_} open the channel {person} on {site}",
+    "{_} go to {site} and open the channel {person}",
+    "{_} go to {site} and open the discussion with {person}",
+    "{_} go to {site} and open the conversation with {person}",
+    "{_} go to {site} and open the chat with {person}",
+    "{_} go to {site} and open my discussion with {person}",
+    "{_} go to {site} and open my chat with {person}",
+    "{_} go on {site} and open the discussion with {person}",
+    "{_} go on {site} and open the chat with {person}",
+    "{_} open {site} and open the discussion with {person}",
+    "{_} open {site} and open the conversation with {person}",
+    "{_} open {site} and open the chat with {person}",
+    "{_} open {site} and the discussion with {person}",
+    "{_} open {site} and the chat with {person}",
+    "{_} open the discussion with {person} on {site}",
+    "{_} open the conversation with {person} on {site}",
+    "{_} open the chat with {person} on {site}",
+    "{_} open my chat with {person} on {site}",
+    "{_} open the discussion with {person}",
+    "{_} open the conversation with {person}",
+    "{_} open the chat with {person}",
+    "{_} open my chat with {person}",
+    "{_} open my discussion with {person}",
+]
+# A messaging site alone: opened, made usable, nothing asked. {site}: one
+# of the messaging sites (its descriptor), never any address.
+site = [
+    "{_} go to {site}",
+    "{_} go on {site}",
+    "{_} open {site}",
+    "{_} take me to {site}",
+]

@@ -1,0 +1,87 @@
+# The approval cards on the stage (clone, delete voices, install or remove
+# a model): what is asked, the facts, the consent, the buttons.
+
+[texts]
+# A name in quotes.
+quoted = "“{{name}}”"
+your_answer = "Your answer"
+listen = "Listen"
+read_card = "Read the model card and licence"
+
+[texts.clone]
+by_assistant = "The assistant asks"
+by_agent = "An agent asks"
+title = "{{who}} to clone a voice: “{{name}}”"
+# {{secs}}: the recording's length ("12.3").
+facts = "Language: {{language}} · Model: {{model}} · Recording: {{secs}} s. Listen to it before you answer."
+consent = "This is my own voice, or the person speaking in this recording has given me permission to clone their voice."
+confirm = "Approve and clone"
+cancel = "Reject"
+
+[texts.deletion]
+title.one = "Delete 1 voice?"
+title.other = "Delete {{n}} voices?"
+facts = "The assistant asked to delete these voices. Its own voice is never deleted. Audio already generated is kept. This cannot be undone."
+confirm.one = "Delete the voice"
+confirm.other = "Delete {{n}} voices"
+cancel = "Keep them"
+
+[texts.install]
+kind_voice = "voice model (text to speech)"
+kind_speech_to_text = "speech-to-text model"
+installed_speech_to_text = "This model will transcribe your next dictations."
+installed_voice = "This will be the default model for new voices."
+facts = "A {{kind}}, licence {{licence}}, downloaded to this computer."
+after = "After installation, you can choose whether to use it."
+title = "Install {{name}}?"
+title_use = "Use {{name}}?"
+confirm = "Accept {{licence}} and download ({{size}})"
+licence_check = "I accept the {{licence}} licence"
+licence_click = "To download it, tick the box to accept its licence, then click."
+confirm_use = "Use it"
+cancel = "Not now"
+gate = "Its author's terms (in English): {{terms}}"
+gate_page = "The cloning files are protected: accept these terms with your Hugging Face account on {{url}}."
+presets_only = "Without a Hugging Face token, only its ready-made voices are installed; add a token in Settings, then install it again to clone."
+with_cloning = "Your Hugging Face token is used for the protected cloning files."
+languages = "Languages: {{list}}."
+confirm_presets_only = "Install the ready-made voices only ({{size}})"
+also_cloning = "Install cloning too (token needed)"
+runtime = "It needs the {{runtime}} engine ({{size}}), installed just before it."
+
+[texts.removal]
+facts = "The assistant asked to remove this voice model: its files and its Python environment ({{size}}) are deleted from this computer."
+voices_stay = "These voices stay but cannot speak until it is installed again: {{list}}."
+title = "Remove {{name}}?"
+confirm = "Remove the model"
+cancel = "Keep it"
+
+# A catalogue entry the assistant proposed (propose_model_entry).
+[texts.entry]
+title = "Add {{name}} to the model catalogue?"
+unverified = "Created by the assistant, not verified by Clone Studio."
+# {{sources}}: "owner/name" of each repository; {{size}}: "219 MB".
+facts = "A voice model run by the {{adapter}} adapter of Clone Studio. Source: {{sources}}. Weights licence (read from the model card): {{licence}}; code: {{code}}. Download: {{size}}. Languages: {{languages}}."
+claimed = "The assistant said the licence was {{claimed}}; the model card says otherwise."
+non_commercial = "This licence does not allow commercial use."
+after = "Nothing is downloaded now: once it is added, its installation is offered."
+confirm = "Add to the catalogue"
+cancel = "Refuse"
+
+# The question asked once per site when it asks to sign in: keep its session?
+[texts.stay]
+title = "Stay signed in to {{host}} on this computer?"
+later = "You won't have to sign in again next time."
+reload = "The page reloads: then sign in once more."
+kept = "Kept on this computer only: the site's cookies and data, in a store of its own. Forget it in the settings or with the page's bar."
+confirm = "Yes, stay signed in"
+cancel = "Not this time"
+never = "Never for this site"
+
+# The waiting list on the stage: questions set aside unanswered and
+# messages a watch could not show; {{n}}: how many.
+[texts.pending]
+badge = "Waiting ({{n}})"
+heading = "Waiting for your answer"
+show = "Show"
+dismiss = "Dismiss"

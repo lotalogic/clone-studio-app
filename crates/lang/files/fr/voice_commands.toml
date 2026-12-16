@@ -1,0 +1,163 @@
+# Les commandes décidées dans le code, jamais par le modèle : veille et
+# réveil par le nom de l'assistant, la fenêtre, les sous-titres, la page,
+# les questions de l'hôte, « utilise le modèle X » et les vocaux.
+
+[texts]
+nothing_to_close = "Il n’y a rien à fermer."
+all_cancelled = "Tout annulé."
+active_voice_using = "Utilisation de la voix {{name}}."
+active_voice_not_found = "Il n’y a aucune voix clonée nommée {{name}}."
+active_voice_cleared = "Je n’utilise plus cette voix."
+
+[lexicon]
+fillers = [
+    "s'il te plaît", "s'il vous plaît", "stp", "svp", "merci", "d'accord", "allez", "bon", "eh",
+    "hé", "dis", "dis donc", "maintenant", "tout de suite",
+]
+
+[lexicon.sleep]
+alone = [
+    "mets-toi en pause", "met-toi en pause", "mettez-vous en pause", "mets-toi en veille",
+    "met-toi en veille", "mettez-vous en veille", "arrête d'écouter", "arrête de m'écouter",
+    "arrêtez d'écouter", "ne m'écoute plus", "n'écoute plus", "va dormir", "vas dormir",
+]
+named = [
+    "pause", "en pause", "fais une pause", "fait une pause", "en veille", "veille",
+    "mode veille", "mode pause", "dors", "dodo", "au dodo",
+]
+
+[lexicon.wake]
+phrases = [
+    "réveille-toi", "réveillez-vous", "réveil", "réveille", "reviens", "revenez", "tu es là",
+    "t'es là", "es-tu là", "tu m'entends", "debout", "on reprend", "reprends",
+]
+
+[lexicon.window]
+show = ["affiche-toi", "montre-toi", "ouvre ta fenêtre", "ouvre la fenêtre", "affiche ta fenêtre"]
+hide = ["cache-toi", "masque-toi", "ferme ta fenêtre", "ferme la fenêtre"]
+
+[lexicon.captions]
+show = [
+    "affiche le texte", "montre le texte",
+    # Le libellé du réglage : dit ainsi, il allait au modèle, qui montrait
+    # les messages passés (vu le 2026-11-24).
+    "affiche le texte de la conversation", "montre le texte de la conversation",
+    "affiche le texte de notre conversation", "affiche les sous-titres",
+    "active les sous-titres",
+    # « Montre ce que tu dis » : « dis » en bout de phrase est un mot de
+    # remplissage (« dis, Nova »), retiré avant la comparaison.
+    "montre ce que tu", "affiche ce que tu", "écris ce que tu",
+]
+hide = [
+    "cache le texte", "masque le texte", "enlève le texte", "cache le texte de la conversation",
+    "masque le texte de la conversation", "enlève le texte de la conversation",
+    "cache les sous-titres", "désactive les sous-titres", "enlève les sous-titres",
+]
+
+[lexicon.page]
+close = [
+    "ferme la page", "ferme cette page", "ferme la page web", "ferme le site", "ferme ce site",
+    "quitte la page", "quitte cette page", "reviens", "reviens vers moi",
+    "reviens à l'assistant", "retour à l'assistant",
+]
+cancel_all = ["annule tout", "annulez tout", "annuler tout", "on annule tout", "arrête tout", "arrêtez tout", "ferme tout", "fermez tout", "laisse tomber tout"]
+
+[lexicon.compound]
+join = ["et", "puis", "et puis", "ensuite", "aussi"]
+
+[lexicon.host]
+source_edit = ["peux-tu modifier", "tu peux modifier", "est-ce que tu peux modifier", "sais-tu modifier"]
+source_objects = [
+    "ton code", "ton propre code", "ton code source", "ton propre code source",
+    "le code source de clone studio", "le code de clone studio",
+]
+use_voice = ["utilise la voix", "reprends la voix"]
+launch_preview = ["lance la version de test", "compile et lance la version de test"]
+speech_latency = [
+    "quelle est ta latence vocale", "quelle est la latence vocale",
+    "quelle est ta latence de synthèse", "combien de temps avant le premier son",
+]
+configure = [
+    "configure mon assistant", "configurer mon assistant", "configure l'assistant",
+    "je veux configurer mon assistant", "aide-moi à configurer mon assistant",
+]
+list_brains = [
+    "quels modèles peux-tu utiliser", "montre les modèles", "affiche les modèles",
+    "liste les cerveaux", "montre les cerveaux", "affiche les cerveaux disponibles",
+    "liste les intelligences", "montre les intelligences", "liste les modèles d'intelligence",
+    "montre les modèles d'intelligence", "affiche les modèles d'intelligence",
+]
+list_brains_of = ["montre-moi les modèles d'intelligence d'", "montre-moi les modèles d'intelligence de", "montre-moi les modèles d'intelligence du", "montre-moi les modèles d'", "montre-moi les modèles de", "montre-moi les modèles du", "montre les modèles d'intelligence d'", "montre les modèles d'intelligence de", "montre les modèles d'intelligence du", "montre les modèles d'", "montre les modèles de", "montre les modèles du", "affiche les modèles d'intelligence d'", "affiche les modèles d'intelligence de", "affiche les modèles d'", "affiche les modèles de", "affiche les modèles du", "quels modèles propose"]
+current_brain = ["quel modèle utilises-tu", "quel cerveau utilises-tu", "quelle intelligence utilises-tu", "quel modèle d'intelligence utilises-tu"]
+switch = ["passe sur", "bascule sur", "utilise"]
+
+[lexicon.use_model]
+verbs = [
+    "utilise le modèle", "utilise", "utiliser le modèle", "passe sur le modèle", "passe sur",
+    "passe au modèle", "passe à", "bascule sur le modèle", "bascule sur",
+    "switche sur le modèle", "switche sur", "switch sur", "prends le modèle",
+    "reviens sur le modèle", "reviens sur", "reviens à",
+]
+articles = ["le modèle", "le"]
+after = ["s'il te plaît"]
+
+[lexicon.voice_models]
+omnivoice = []
+zonos3_mini = []
+kokoro = []
+chatterbox = []
+qwen3_tts = []
+
+[lexicon.voice_message]
+record = ["enregistre", "enregistrer", "enregistrez"]
+send = ["envoie", "envoies", "envoyez", "envoyer", "envoi", "envois", "envoyé", "envoyée", "envoyons", "renvoie", "renvoyer"]
+note = ["vocal", "vocale", "message vocal", "message vocale", "note vocale", "mémo vocal", "message audio"]
+# Un message sans plus, dit avec une voix nommée : « envoie un message à
+# Alice avec la voix de Bob » est aussi un message vocal.
+message = ["message", "petit message", "mot", "petit mot"]
+to = ["à"]
+stops = ["avec", "et", "pour", "qui", "en", "dans", "dis", "dites", "sur", "par", "via"]
+# Suivi du nom de la voix (« la voix d'Alice » : « d » après le pli).
+voice_of = ["la voix de", "la voix d'", "la voix clonée de", "la voix clonée d'", "voix de", "voix d'"]
+# « La voix d'Alice » dite à l'anglaise : le nom avant ces mots (aucun en français).
+voice_possessive = []
+# La voix du destinataire : « avec sa voix ».
+their_voice = ["sa voix", "sa propre voix", "sa voix clonée", "leur voix"]
+# Les articles entre le destinataire et le mot « vocal ».
+article = ["un", "une", "le", "la", "les", "des", "ce", "cet", "cette"]
+say = ["et dis-lui", "et dis lui", "dis-lui", "pour lui dire", "pour dire", "qui dit", "en disant"]
+say_open = ["et tu lui dis"]
+
+# « Je veux utiliser la voix de John » : sélectionne une voix clonée comme voix active.
+[lexicon.active_voice]
+use_prefix = [
+    "je veux utiliser la voix de", "je veux utiliser la voix d'",
+    "je veux utiliser la voix clonée de", "je veux utiliser la voix clonée d'",
+    "je veux utiliser la voix",
+    "je voudrais utiliser la voix de", "je voudrais utiliser la voix d'",
+    "je voudrais utiliser la voix clonée de", "je voudrais utiliser la voix",
+    "je souhaite utiliser la voix de", "je souhaite utiliser la voix d'",
+    "j'aimerais utiliser la voix de", "j'aimerais utiliser la voix d'",
+    "utilise la voix de", "utilise la voix d'",
+    "utilise la voix clonée de", "utilise la voix clonée d'",
+    "utilise la voix",
+    "utiliser la voix de", "utiliser la voix d'",
+    "utiliser la voix clonée de", "utiliser la voix",
+    "prends la voix de", "prends la voix d'",
+    "reprends la voix de", "reprends la voix d'",
+    "passe sur la voix de", "passe sur la voix d'",
+    "active la voix de", "active la voix d'",
+]
+use_possessive_prefix = []
+use_possessive_suffix = []
+clear = [
+    "arrête d'utiliser cette voix", "arrête d'utiliser la voix active",
+    "n'utilise plus cette voix", "n'utilise plus la voix active",
+    "désactive la voix active", "quitte la voix active", "enlève la voix active",
+    "reviens à la voix normale", "utilise la voix normale",
+]
+clear_prefix = [
+    "arrête d'utiliser la voix de", "arrête d'utiliser la voix d'", "arrête d'utiliser la voix",
+    "n'utilise plus la voix de", "n'utilise plus la voix d'", "n'utilise plus la voix",
+    "quitte la voix de", "quitte la voix d'",
+]

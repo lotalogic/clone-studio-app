@@ -1,0 +1,31 @@
+# Machine-written (ja): awaits review by a native speaker.
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "音声合成"
+section_speech_to_text = "音声認識"
+section_language = "インテリジェンス"
+section_cleaner = "音声クリーニング"
+section_voice_detector = "音声検出"
+count_installed.other = "{{n}} 件インストール済み"
+count_available.other = "{{n}} 件インストール可能"
+count_ready.other = "インテリジェンス {{n}} 件"
+brains_title = "アシスタントのインテリジェンスモデル"
+local_installed = "インストール済みのローカルモデル"
+nothing_installed_local = "ローカルモデルはインストールされていません。"
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "バリアント：{{family}}"
+variant_installed = "インストール済み"
+
+[lexicon]
+show = ["見せて", "表示して", "だけ見せて", "だけ表示して"]
+language = ["llm", "llms", "大規模言語モデル", "言語モデル"]
+brain = ["頭脳", "インテリジェンス", "インテリジェンスモデル"]

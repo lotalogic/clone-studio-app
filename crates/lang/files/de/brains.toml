@@ -1,0 +1,34 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+local_model = "das lokale Modell"
+locally = "{{model}} lokal"
+through = "{{model}} über {{provider}}"
+switching_local = "Ich wechsle zu {{who}}; Ihre nächsten Anfragen bleiben auf diesem Computer."
+switching_hosted = "Ich wechsle zu {{who}}; Ihre nächsten Anfragen gehen dorthin."
+using = "Ich benutze {{who}}."
+using_effort = "Ich benutze {{who}}, Denkstufe {{effort}}."
+none = "Keine KI ist gewählt."
+
+[lexicon]
+articles = ["der", "die", "das", "den"]
+through = ["über", "via", "mit"]
+
+[lexicon.providers]
+local = ["lokal", "lokales modell", "das lokale modell", "dieser computer"]
+anthropic = []
+openai = []
+google = []
+custom = ["eigener endpunkt", "benutzerdefiniert"]
+claude_cli = []
+codex_cli = []
+agy_cli = []
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["minimaler aufwand", "minimalem aufwand"]
+low = ["niedriger aufwand", "niedrigem aufwand", "geringer aufwand"]
+medium = ["mittlerer aufwand", "mittlerem aufwand"]
+high = ["hoher aufwand", "hohem aufwand"]
+xhigh = ["sehr hoher aufwand", "sehr hohem aufwand"]
+max = ["maximaler aufwand", "maximalem aufwand"]

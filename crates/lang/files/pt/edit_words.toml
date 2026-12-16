@@ -1,0 +1,43 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "Não sobraria nada: o clipe dura {{clip}}."
+past_end = "{{at}} passa do fim: o clipe dura {{clip}}."
+bad_range = "O fim tem de vir depois do início."
+no_amount = "Diga quantos segundos cortar, por exemplo “tira os últimos 2 segundos”."
+nothing_to_undo = "Não há nada para desfazer."
+silent = "O clipe está em silêncio."
+same_as_source = "Nunca substituo o arquivo original: escolha outro nome."
+gone = "Este clipe já não existe."
+too_short_to_clone = "Este trecho dura {{clip}}: clonar uma voz precisa de pelo menos {{min}}. Diga “desfazer” ou escolha uma parte mais longa."
+too_short_mark = "Curto demais para clonar ({{clip}}: são precisos pelo menos {{min}})."
+
+[texts.secs_words]
+one = "{{n}} segundo"
+other = "{{n}} segundos"
+
+[lexicon]
+cut = ["tira", "tire", "tirar", "corta", "corte", "cortar", "apaga", "apague", "apagar", "remove", "remova", "remover", "elimina", "elimine"]
+keep = ["mantém", "mantenha", "manter", "guarda", "guarde", "guardar", "fica com"]
+negations = ["não", "nunca", "jamais"]
+end = ["último", "última", "últimos", "últimas", "fim", "final"]
+start = ["primeiro", "primeira", "primeiros", "primeiras", "início", "começo"]
+last_one = ["último", "última"]
+first_one = ["primeiro", "primeira"]
+second_word = ["segundo"]
+undo = ["desfaz", "desfaça", "desfazer", "desfaz isso", "desfaz a última alteração", "cancela a última alteração", "anula a última alteração", "desfaz o último corte"]
+undo_anywhere = ["desfaz", "desfaça", "desfazer"]
+restore = ["restaura o original", "restaure o original", "restaurar o original", "volta ao original", "volte ao original", "voltar ao original", "repõe o original"]
+focus = ["edita", "edite", "editar", "modifica", "modifique", "modificar", "muda", "mude"]
+voice = ["voz"]
+number = ["número", "nº", "n"]
+range_from = ["de", "do", "entre"]
+range_to = ["a", "até", "e", "ao"]
+cut_from = ["a partir de", "depois de", "após"]
+article = ["um", "uma"]
+
+[lexicon.units]
+seconds = ["segundo", "segundos", "seg"]
+milliseconds = ["milissegundo", "milissegundos"]
+minutes = ["minuto", "minutos"]

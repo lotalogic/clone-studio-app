@@ -1,0 +1,77 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+quoted = "“{{name}}”"
+your_answer = "답변"
+listen = "들어 보기"
+read_card = "모델 카드와 라이선스 읽기"
+
+[texts.clone]
+by_assistant = "어시스턴트가"
+by_agent = "에이전트가"
+title = "{{who}} 목소리 복제를 요청합니다: “{{name}}”"
+facts = "언어: {{language}} · 모델: {{model}} · 녹음: {{secs}}초. 답하기 전에 들어 보세요."
+consent = "이것은 제 목소리이거나, 이 녹음 속 화자가 목소리 복제를 허락했습니다."
+confirm = "승인하고 복제"
+cancel = "거부"
+
+[texts.deletion]
+title.other = "목소리 {{n}}개를 삭제할까요?"
+facts = "어시스턴트가 이 목소리들의 삭제를 요청했습니다. 어시스턴트 자신의 목소리는 삭제되지 않습니다. 이미 생성된 오디오는 유지됩니다. 되돌릴 수 없습니다."
+confirm.other = "목소리 {{n}}개 삭제"
+cancel = "유지하기"
+
+[texts.install]
+kind_voice = "음성 모델(텍스트 음성 변환)"
+kind_speech_to_text = "음성 인식 모델"
+installed_speech_to_text = "이 모델이 다음 받아쓰기를 처리합니다."
+installed_voice = "새 목소리의 기본 모델이 됩니다."
+facts = "{{kind}}, 라이선스 {{licence}}, 이 컴퓨터에 다운로드됩니다."
+after = "설치한 뒤 사용할지 선택할 수 있습니다."
+title = "{{name}}을(를) 설치할까요?"
+title_use = "{{name}}을(를) 사용할까요?"
+confirm = "{{licence}}에 동의하고 다운로드({{size}})"
+licence_check = "{{licence}} 라이선스에 동의합니다"
+licence_click = "다운로드하려면 상자를 선택해 라이선스에 동의한 다음 클릭하세요."
+confirm_use = "사용하기"
+cancel = "지금은 안 함"
+gate = "제작자 약관(영어): {{terms}}"
+gate_page = "복제 파일은 보호되어 있습니다: {{url}}에서 Hugging Face 계정으로 이 약관에 동의하세요."
+presets_only = "Hugging Face 토큰이 없으면 기본 음성만 설치됩니다. 복제하려면 설정에서 토큰을 추가하고 다시 설치하세요."
+with_cloning = "보호된 복제 파일에는 사용자의 Hugging Face 토큰이 사용됩니다."
+languages = "언어: {{list}}."
+confirm_presets_only = "기본 음성만 설치({{size}})"
+also_cloning = "복제 기능도 설치(토큰 필요)"
+runtime = "{{runtime}} 엔진({{size}})이 필요하며, 바로 앞서 설치됩니다."
+
+[texts.removal]
+facts = "어시스턴트가 이 음성 모델의 제거를 요청했습니다. 파일과 Python 환경({{size}})이 이 컴퓨터에서 삭제됩니다."
+voices_stay = "다음 목소리는 남아 있지만 다시 설치할 때까지 말할 수 없습니다: {{list}}."
+title = "{{name}}을(를) 제거할까요?"
+confirm = "모델 제거"
+cancel = "유지하기"
+
+[texts.entry]
+title = "{{name}}을(를) 모델 카탈로그에 추가할까요?"
+unverified = "어시스턴트가 만들었으며 Clone Studio가 검증하지 않았습니다."
+facts = "Clone Studio의 {{adapter}} 어댑터로 실행되는 음성 모델입니다. 출처: {{sources}}. 가중치 라이선스(모델 카드에서 읽음): {{licence}}, 코드: {{code}}. 다운로드: {{size}}. 언어: {{languages}}."
+claimed = "어시스턴트는 라이선스를 {{claimed}}(이)라고 했지만 모델 카드의 내용은 다릅니다."
+non_commercial = "이 라이선스는 상업적 사용을 허용하지 않습니다."
+after = "지금은 아무것도 다운로드하지 않습니다. 추가되면 설치를 제안합니다."
+confirm = "카탈로그에 추가"
+cancel = "거절"
+
+[texts.stay]
+title = "이 컴퓨터에서 {{host}} 로그인 상태를 유지할까요?"
+later = "다음에는 다시 로그인하지 않아도 됩니다."
+reload = "페이지가 다시 로드됩니다. 그런 다음 한 번 더 로그인하세요."
+kept = "이 컴퓨터에만 저장됩니다: 사이트의 쿠키와 데이터를 별도 공간에. 설정이나 페이지 막대에서 지울 수 있습니다."
+confirm = "예, 로그인 유지"
+cancel = "이번에는 아니요"
+never = "이 사이트는 다시 묻지 않기"
+
+[texts.pending]
+badge = "대기 중 ({{n}})"
+heading = "답변을 기다리는 중"
+show = "보기"
+dismiss = "닫기"

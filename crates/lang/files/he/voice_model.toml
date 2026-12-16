@@ -1,0 +1,7 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+preview = "שלום, זה הקול שלי."
+now_using = "עכשיו אני משתמש ב-{{model}}, עם הקול {{voice}}."
+install_first = "צריך להתקין קודם את {{model}}: יש לאשר את ההורדה על המסך."
+already = "אני כבר משתמש ב-{{model}}."

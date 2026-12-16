@@ -1,0 +1,34 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+local_model = "本地模型"
+locally = "本地运行的 {{model}}"
+through = "通过 {{provider}} 运行的 {{model}}"
+switching_local = "正在切换到{{who}}；你接下来的请求会留在这台电脑上。"
+switching_hosted = "正在切换到{{who}}；你接下来的请求会发送给它。"
+using = "我正在使用{{who}}。"
+using_effort = "我正在使用{{who}}，推理强度 {{effort}}。"
+none = "还没有选择智能。"
+
+[lexicon]
+articles = []
+through = ["通过", "经由", "用"]
+
+[lexicon.providers]
+local = ["本地", "本地模型", "这台电脑"]
+anthropic = []
+openai = []
+google = ["谷歌"]
+custom = ["自定义", "自定义端点"]
+claude_cli = []
+codex_cli = []
+agy_cli = []
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["最低强度"]
+low = ["低强度"]
+medium = ["中等强度"]
+high = ["高强度"]
+xhigh = ["超高强度"]
+max = ["最高强度"]

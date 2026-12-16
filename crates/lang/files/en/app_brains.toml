@@ -1,0 +1,25 @@
+# The brains' states as the app explains them (what to do to use one).
+
+[texts.remedy]
+api_key = "Add the API key in Settings."
+model = "Choose a model in Settings."
+base_url = "Enter the endpoint URL in Settings."
+cli_not_logged_in = "Sign in to the program and check its connection in Settings."
+cli_too_old = "Update the command-line program."
+cli_untested = "Install the tested version of the program."
+cli_not_found = "Install the program or choose its path in Settings."
+cli_unchecked = "Check the program’s connection in Settings."
+runtime_unsupported = "The local runtime is unavailable on this computer."
+runtime_missing = "Install the local runtime in Settings."
+local_model = "Install the local model in Settings."
+
+[texts]
+# {{needed}}, {{free}}: sizes ("8.5 GB").
+insufficient_memory = "Insufficient memory. Needs {{needed}}, {{free}} available."
+# {{model}}: a local language model's name. Said and shown once, at launch.
+hardware_changed = "This computer's hardware has changed. {{model}} now suits it better as the local model: you can choose it in the assistant's settings."
+program_not_at_path = "Configured executable not found: {{path}}"
+not_installed = "{{name}} is not installed."
+cli_not_a_brain_yet = "{{name}} is installed ({{version}}), but Clone Studio cannot use it as the assistant’s intelligence yet. Choose another one."
+cli_signed_in_not_a_brain_yet = "{{name}} is signed in, but Clone Studio cannot use it as the assistant’s intelligence yet. Choose another one."
+cli_signed_out_not_a_brain_yet = "{{name}} is installed but not signed in, and Clone Studio cannot use it as the assistant’s intelligence yet. Choose another one."

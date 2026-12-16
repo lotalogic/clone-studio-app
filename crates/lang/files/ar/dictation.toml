@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["امسح", "امسح الكل", "ابدأ من جديد"]
+
+[patterns]
+replace = ["استبدل بـ {text}"]

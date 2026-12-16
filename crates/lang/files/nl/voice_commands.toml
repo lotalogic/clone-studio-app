@@ -1,0 +1,79 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+all_cancelled = "Alles geannuleerd."
+
+[lexicon]
+fillers = ["alsjeblieft", "alstublieft", "graag", "bedankt", "dank je", "ok", "oké", "hé", "hey", "hoi", "nu", "meteen", "eens"]
+
+[lexicon.sleep]
+alone = [
+    "stop met luisteren", "luister niet meer", "ga slapen", "ga in de slaapstand",
+    "neem een pauze", "pauzeer het luisteren",
+]
+named = ["pauze", "slaap", "slapen", "slaapstand", "even pauze", "wees even stil", "pauzeer"]
+
+[lexicon.wake]
+phrases = ["word wakker", "wakker worden", "ben je daar", "ben je er nog", "hoor je me", "kom terug", "ga verder"]
+
+[lexicon.window]
+show = ["laat je zien", "toon je", "open je venster", "open het venster", "toon je venster"]
+hide = ["verberg je", "verstop je", "sluit je venster", "sluit het venster"]
+
+[lexicon.captions]
+show = [
+    "toon de tekst", "laat de tekst zien", "toon de tekst van het gesprek", "toon de gesprekstekst",
+    "toon de ondertitels", "ondertitels aan", "zet de ondertitels aan", "toon wat je zegt",
+]
+hide = [
+    "verberg de tekst", "verstop de tekst", "verberg de ondertitels", "ondertitels uit",
+    "zet de ondertitels uit",
+]
+
+[lexicon.page]
+close = [
+    "sluit de pagina", "sluit deze pagina", "sluit de webpagina", "sluit de site",
+    "verlaat de pagina", "kom terug", "terug naar de assistent", "ga terug naar de assistent",
+]
+cancel_all = ["alles annuleren", "annuleer alles", "stop alles", "sluit alles"]
+
+[lexicon.host]
+source_edit = ["kun je aanpassen", "kun je wijzigen", "kun je veranderen", "kan je aanpassen"]
+source_objects = [
+    "je code", "je broncode", "je eigen code", "je eigen broncode", "de broncode van clone studio",
+]
+use_voice = ["gebruik de stem", "neem de stem"]
+launch_preview = ["start de testversie", "bouw en start de preview", "start de preview"]
+speech_latency = ["wat is je spraaklatentie", "wat was de spraaklatentie"]
+configure = ["stel mijn assistent in", "configureer mijn assistent"]
+list_brains = [
+    "welke modellen kun je gebruiken", "toon de modellen", "toon modellen", "toon de breinen", "toon de intelligentiemodellen",
+    "toon beschikbare modellen",
+]
+list_brains_of = ["toon de modellen van", "toon me de modellen van", "laat de modellen van zien", "toon de intelligentiemodellen van"]
+current_brain = ["welk model gebruik je", "welk model gebruikt u"]
+switch = ["schakel over naar", "ga naar", "gebruik", "wissel naar"]
+
+[lexicon.use_model]
+verbs = [
+    "gebruik het model", "gebruik model", "gebruik", "neem", "schakel over naar het model",
+    "schakel over naar", "wissel naar", "ga terug naar",
+]
+articles = ["het model", "het", "de"]
+after = ["model"]
+
+[lexicon.voice_models]
+omnivoice = []
+zonos3_mini = []
+kokoro = []
+chatterbox = []
+qwen3_tts = []
+
+[lexicon.voice_message]
+send = ["stuur", "verstuur", "zend"]
+note = ["spraakbericht", "audio", "spraakmemo", "voicebericht", "audiobericht"]
+to = ["naar", "aan"]
+stops = ["met", "en", "voor", "dat", "die", "in"]
+voice_of = ["met de stem van"]
+say = ["en zeg haar", "en zeg hem", "en zeg", "met de tekst", "dat zegt", "die zegt"]
+say_open = []

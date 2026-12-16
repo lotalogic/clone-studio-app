@@ -1,0 +1,42 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+secs_short = "{{n}} 秒"
+empty = "何も残りません：このクリップの長さは {{clip}} です。"
+past_end = "{{at}} は終わりより後です：このクリップの長さは {{clip}} です。"
+bad_range = "終わりは始まりより後でなければなりません。"
+no_amount = "何秒カットするか言ってください。例：「最後の2秒を削除して」。"
+nothing_to_undo = "元に戻す操作はありません。"
+silent = "このクリップは無音です。"
+same_as_source = "元のファイルは決して置き換えません：別の名前を選んでください。"
+gone = "このクリップはもうありません。"
+too_short_to_clone = "この抜粋の長さは {{clip}} です：ボイスのクローンには最低 {{min}} 必要です。「元に戻して」と言うか、もっと長い部分を選んでください。"
+too_short_mark = "クローンには短すぎます（{{clip}}：最低 {{min}} 必要）。"
+
+[texts.secs_words]
+other = "{{n}} 秒"
+
+[lexicon]
+cut = ["削除", "カット", "切って", "消して", "取り除いて", "削って"]
+keep = ["残して", "残す"]
+negations = ["ない", "しないで", "ないで"]
+end = ["最後", "終わり", "末尾"]
+start = ["最初", "始め", "冒頭"]
+last_one = ["最後"]
+first_one = ["最初"]
+second_word = []
+undo = ["元に戻して", "元に戻す", "取り消して", "直前の編集を取り消して", "アンドゥ"]
+undo_anywhere = []
+restore = ["元のファイルに戻して", "オリジナルに戻して", "元に戻して全部"]
+focus = ["編集", "変更"]
+voice = ["ボイス", "声"]
+number = ["番"]
+range_from = ["から"]
+range_to = ["まで"]
+cut_from = ["以降"]
+article = []
+
+[lexicon.units]
+seconds = ["秒", "s"]
+milliseconds = ["ミリ秒", "ms"]
+minutes = ["分"]

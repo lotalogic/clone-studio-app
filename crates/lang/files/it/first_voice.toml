@@ -1,0 +1,6 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+kokoro_note = "Sono voci pronte (Kokoro). C’è una sola voce francese; se ne ottengono altre clonando una voce (ZONOS3-Mini o OmniVoice) o dalla galleria di voci pronte di OmniVoice."
+zonos_note = "Sono le voci predefinite di ZONOS3-Mini: una voce femminile e una maschile per lingua. Se ne ottengono altre clonando una voce."
+presets_note = "Ecco le voci pronte di {{model}} per la tua lingua. Puoi anche clonare una voce con esso."

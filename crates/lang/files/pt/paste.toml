@@ -1,0 +1,62 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts.kind]
+url = "Link"
+youtube = "Link do YouTube"
+urls = "{{n}} links"
+audio_path = "Caminho de um arquivo de áudio ou vídeo"
+json = "JSON"
+code = "Código ({{language}})"
+email = "E-mail"
+prose = "Texto"
+plain = "Texto curto"
+
+[texts.actions]
+open_video = "Abrir o vídeo"
+clone_video = "Clonar uma voz deste vídeo"
+open_page = "Abrir a página"
+summarise_page = "Resumir a página"
+open_first = "Abrir o primeiro link"
+summarise_pages = "Resumir as páginas"
+clone_file = "Clonar uma voz deste arquivo"
+explain = "Explicar"
+summarise = "Resumir"
+reply = "Redigir uma resposta"
+translate = "Traduzir"
+read_aloud = "Ler em voz alta"
+generate_audio = "Gerar áudio com uma voz"
+describe_image = "Descrever a imagem"
+extract_text = "Extrair o texto"
+send = "Enviar"
+dont_send = "Não enviar"
+switch_brain = "Escolher outro modelo"
+close = "Fechar"
+
+[texts]
+characters = "{{n}} caracteres"
+lines = "{{n}} linhas"
+cut = "cortado (de {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Imagem colada"
+pasted_text = "Texto colado"
+rest_not_shown = "\n… (o resto não é exibido; o assistente tem o texto completo)"
+image_alt = "A imagem colada"
+sent_to = "Enviado para {{to}}"
+secret = "Isto parece um segredo: enviá-lo ao assistente?"
+not_sent = "Não enviado: fica aqui, apenas nesta tela."
+cannot_see = "O modelo atual não consegue ver imagens. Escolha um modelo que consiga (Claude, ChatGPT…) para analisá-la."
+analysing = "Analisando…"
+what_to_do = "O que devo fazer com isto?"
+title = "Colado"
+shown = "(Colado)"
+step_on_screen = "Há uma etapa na tela: termine-a ou cancele-a antes de colar outra coisa."
+say_secret = "Isto parece um segredo: quer enviá-lo para mim?"
+say_cannot_see = "Não consigo ver imagens com o modelo atual. Quer escolher outro?"
+busy = "O assistente está ocupado: tente de novo daqui a pouco."
+chose = "(Sobre o conteúdo colado, o usuário escolheu: \"{{label}}\".)"
+question_example = "O que devo fazer com isto?"
+
+[lexicon]
+email_headers = ["de:", "para:", "assunto:"]
+email_words = ["caro ", "cara ", "prezado", "prezada", "cumprimentos", "atenciosamente", "olá", "oi "]

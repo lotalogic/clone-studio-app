@@ -1,0 +1,7 @@
+# request_voice_deletion's refusals (src-tauri/src/voice_deletion.rs).
+# English for every language (rules for the model, never shown to the user).
+
+[texts]
+no_voice = "No voice to delete."
+busy = "A deletion request is already waiting for the user's answer."
+not_waiting = "this deletion request is no longer waiting"

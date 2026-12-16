@@ -1,0 +1,6 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+none = "In deze sessie is nog geen spraak gemaakt."
+generated = "De laatste generatie met {{model}} duurde {{ms}} milliseconden. Het afspelen is niet gemeten. "
+played = "Voor het laatste geluid met {{model}} duurde het {{ms}} milliseconden van het versturen van het verzoek tot de audio-uitvoer, waarvan {{wait}} milliseconden wachten op het afspelen."

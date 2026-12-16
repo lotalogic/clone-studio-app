@@ -1,0 +1,7 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+preview = "Hallo, das ist meine Stimme."
+now_using = "Ich benutze jetzt {{model}}, mit der Stimme {{voice}}."
+install_first = "{{model}} muss zuerst installiert werden: Bestätigen Sie den Download auf dem Bildschirm."
+already = "Ich benutze bereits {{model}}."

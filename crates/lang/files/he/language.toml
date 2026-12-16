@@ -1,0 +1,188 @@
+# Assistant language: Hebrew. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+# Qwen3-ASR (the default speech-to-text model) does not list Hebrew: with it
+# the language is detected, not forced (cs-engine stt registry).
+# Glossary (machine-written, to review): קול (קולות) voice · שיבוט / לשבט clone ·
+# הקלטה take · קטע excerpt · בחירה selection · מודל model · העוזר the assistant ·
+# מוח brain · הבמה stage · הורדה download · התקנה install · הסכמה consent ·
+# טביעת קול voice print · קול מוכן ready-made voice. Buttons are infinitives,
+# the user is addressed in the plural (gender-neutral), as in src/i18n/he.ts.
+code = "he"
+name = "עברית"
+english_name = "Hebrew"
+machine_written = true
+date_format = "%d/%m"
+
+[prompt]
+answer = "The user speaks Hebrew: answer in Hebrew, unless they address you in another language, and write numbers, dates and times in words as they are said in Hebrew."
+
+[examples]
+voice_change = "\"תחליף קול\", \"תדבר בקול של X\", \"קח את הקול X\""
+this_video_voice = "\"הקול בסרטון הזה\""
+authorisation_question = "\"יש לך אישור מהאדם הזה לשכפל את הקול שלו?\""
+isolate = "\"תפריד את הקולות בסרטון הזה\", \"תוריד את המוזיקה ותשאיר את הקולות\", \"תשכפל את הקול של הטייס\""
+delete_all = "\"תמחק את כל הקולות\""
+speed = "\"הקול שלי X איטי מדי\", \"קצת יותר מהר\", \"תחזיר למהירות רגילה\""
+speed_a_bit = "\"קצת\""
+speed_much = "\"הרבה\""
+speed_normal = "\"רגילה\""
+is_that_better = "\"ככה יותר טוב?\""
+models_which = "\"אילו מודלי קול יש, ואילו אפשר להתקין?\""
+models_in_use = "\"באיזה משתמשים עכשיו?\""
+install_kokoro = "\"תתקין את Kokoro\""
+where_installed = "\"איפה מותקן …?\", \"מה הרישיון שלו?\", \"מה הגודל שלו?\""
+load_chatterbox = "\"תטען את Chatterbox\""
+remove_qwen = "\"תסיר את Qwen\""
+switch_model = "\"תעבור ל-Kokoro עם הקול X\" או \"תשתמש ב-Qwen עם הקול שלי John\""
+show_something = "\"תראה לי את הקולות שלי\", \"תופיע\""
+window = "\"תופיע\", \"תתחבא\""
+scene_question = "איזה קול?"
+scene_item = "הקול שלי"
+clone_with_values = "\"תשכפל את הקול שלי, בשם John, בעברית\""
+captions_on = "\"תציג את הטקסט\", \"תציג את הטקסט של השיחה\", \"תראה מה אתה אומר\", \"תפעיל כתוביות\""
+captions_off = "\"תסתיר את הטקסט\", \"תכבה כתוביות\""
+history = "\"תראה את ההיסטוריה\", \"תקרא שוב מה אמרנו\""
+display_ack = "\"הנה המודלים.\""
+read_them = "\"תקרא לי אותם\""
+open_page = "\"תפתח ynet.co.il\", \"תראה לי את הדף בוויקיפדיה על ירושלים\", \"תחפש … ותראה לי את הדף\""
+cookie_options = "\"קבל הכול\", \"דחה הכול\""
+close_page = "\"תסגור את הדף\", \"תחזור\""
+
+[phrases]
+greeting = "שלום! איך אפשר לעזור?"
+sleep = "בסדר, אני עובר להשהיה."
+wake = "אני כאן."
+or = "או"
+
+[phrases.error]
+blocked = "אני לא יכול לענות: {{cause}} צריך לתקן את זה בהגדרות."
+blocked_cli = "אני לא יכול לענות: {{cause}}"
+still_blocked = "אני עדיין לא יכול לענות: {{cause}}"
+busy = "השירות עמוס כרגע. נסה שוב בעוד רגע."
+unreachable = "אני לא מצליח להגיע לשירות. נסה שוב בעוד רגע."
+other = "לא הצלחתי לענות בגלל שגיאה."
+
+[phrases.cause]
+quota_exceeded = "בחשבון השירות לא נשאר קרדיט."
+auth = "השירות דחה את מפתח הגישה."
+permission_denied = "לחשבון אין גישה למודל הזה."
+model_not_found = "המודל שנבחר לא זמין."
+unsupported_effort = "המודל דוחה את רמת החשיבה שנבחרה."
+insufficient_memory = "אין מספיק זיכרון פנוי למודל המקומי."
+local_model = "המודל המקומי לא מוכן."
+cli_not_found = "תוכנת שורת הפקודה לא נמצאה."
+cli_not_logged_in = "תוכנת שורת הפקודה לא מחוברת."
+cli_too_old = "תוכנת שורת הפקודה ישנה מדי."
+cli_untested = "הגרסה הזו של תוכנת שורת הפקודה לא נבדקה."
+no_model = "אין מודל שפה מוכן."
+
+[phrases.cli]
+not_logged_in = "הפקודה {{program}} לא מחוברת. הפעל אותה פעם אחת בטרמינל כדי להתחבר."
+not_found = "הפקודה {{program}} לא נמצאת במחשב הזה. התקן אותה, או הזן את הנתיב שלה בהגדרות."
+too_old = "הפקודה {{program}} ישנה מדי. עדכן אותה בטרמינל."
+untested = "הגרסה הזו של הפקודה {{program}} לא נבדקה עם Clone Studio. יש להתקין את הגרסה שנבדקה במסוף."
+quota_exceeded = "הגעת למגבלת השימוש של המנוי שלך ב-{{program}}. נסה שוב אחרי שהיא תתאפס."
+
+[phrases.turn]
+step_limit = "לא הצלחתי לסיים את הבקשה הזו במספר סביר של צעדים."
+malformed = "לא הצלחתי להשתמש בכלים כמו שצריך בבקשה הזו."
+refused = "אני לא יכול לעזור בבקשה הזו."
+
+[phrases.quota]
+until = "הגעת למגבלה עד {{date}} בשעה {{time}}. אפשר להחליף בינה או לנסות שוב."
+reached = "הגעת למגבלה. אפשר להחליף בינה או לנסות שוב."
+
+[phrases.device]
+no_previous = "אין מכשיר קודם: שום דבר לא הוחלף מאז ההפעלה."
+already = "אני כבר משתמש ב-{{device}}."
+open_failed = "לא הצלחתי לפתוח את {{device}} ({{error}}); אני נשאר עם {{previous}}."
+hear_me = "אתה שומע אותי דרך {{device}}?"
+record_with = "אני אקליט עם {{device}}."
+listening_on = "אני מקשיב עכשיו דרך {{device}}. תגיד משהו כדי שאבדוק."
+now_using = "אני משתמש עכשיו ב-{{device}}."
+heard_nothing = "לא שמעתי כלום דרך {{device}}; אני חוזר ל-{{previous}}."
+listening_with = "אני מקשיב עם {{device}}."
+speaking_on = "אני מדבר דרך {{device}}."
+which = "איזה מהם: {{choices}}?"
+default = "מכשיר ברירת המחדל"
+previous = "המכשיר הקודם"
+
+[phrases.volume]
+unavailable = "עוצמת השמע של המערכת לא זמינה. {{error}}"
+level = "עוצמת השמע היא {{percent}} אחוז."
+ask = "איזה אחוז אתה רוצה, בין אפס למאה?"
+
+[phrases.voice]
+several = "יש כמה קולות עם השם הזה. בחר את הקול שלך בהגדרות."
+using = "אני משתמש בקול {{voice}}."
+
+[phrases.brains]
+enable_stage = "הפעל את הבמה כדי להציג את המודלים."
+
+[phrases.developer]
+active = "כן. מצב מפתח פעיל. אני יכול לשנות את הקוד של Clone Studio ישירות במאגר שלך. מה תרצה לשנות?"
+choose_repository = "כן, במצב מפתח. Codex כבר פעיל. בהגדרות העוזר, פתח את מצב מפתח ובחר את המאגר של Clone Studio. אחר כך תגיד לי מה לשנות."
+choose_codex = "כן, עם Codex. המאגר כבר נבחר. בחר ב-Codex בהגדרות העוזר כדי לבקש ממני שינוי."
+set_up = "כן, עם Codex במצב מפתח. בהגדרות העוזר, בחר ב-Codex, ואז בחר את המאגר של Clone Studio תחת מצב מפתח."
+preview = "אני מתחיל לבנות את גרסת הבדיקה."
+
+[phrases.owner]
+unsure = "אני לא בטוח שזה אתה: אמור משפט קצת יותר ארוך."
+
+# How words are compared: niqqud never counts (see cs_lang::fold); these
+# letters may stick to a word ("הכן", "והקול", "לקובץ").
+[matching]
+prefixes = ["ה", "ו", "ב", "ל", "מ", "ש", "כ", "וה", "וב", "ול", "ומ", "וש", "שה", "שב", "של", "מה", "בה", "לה", "כש", "וכש", "מש"]
+suffixes = []
+
+# Numbers: digits always work. "עשרים ואחת": the "ו" sticks to the unit and
+# is stripped like any prefix. Feminine forms first (the counting forms).
+[numbers]
+decimal = "."
+group = ","
+and = []
+half = ["חצי"]
+last = ["אחרון", "אחרונה", "האחרון", "האחרונה"]
+
+[numbers.words]
+0 = ["אפס"]
+1 = ["אחת", "אחד"]
+2 = ["שתיים", "שניים", "שתי", "שני"]
+3 = ["שלוש", "שלושה"]
+4 = ["ארבע", "ארבעה"]
+5 = ["חמש", "חמישה"]
+6 = ["שש", "שישה"]
+7 = ["שבע", "שבעה"]
+8 = ["שמונה"]
+9 = ["תשע", "תשעה"]
+10 = ["עשר", "עשרה"]
+11 = ["אחת עשרה", "אחד עשר"]
+12 = ["שתים עשרה", "שנים עשר"]
+13 = ["שלוש עשרה", "שלושה עשר"]
+14 = ["ארבע עשרה", "ארבעה עשר"]
+15 = ["חמש עשרה", "חמישה עשר"]
+16 = ["שש עשרה", "שישה עשר"]
+17 = ["שבע עשרה", "שבעה עשר"]
+18 = ["שמונה עשרה", "שמונה עשר"]
+19 = ["תשע עשרה", "תשעה עשר"]
+20 = ["עשרים"]
+30 = ["שלושים"]
+40 = ["ארבעים"]
+50 = ["חמישים"]
+60 = ["שישים"]
+70 = ["שבעים"]
+80 = ["שמונים"]
+90 = ["תשעים"]
+100 = ["מאה"]
+
+[numbers.ordinals]
+1 = ["ראשון", "ראשונה", "הראשון", "הראשונה"]
+2 = ["שני", "שנייה", "שניה", "השני", "השנייה"]
+3 = ["שלישי", "שלישית", "השלישי", "השלישית"]
+4 = ["רביעי", "רביעית"]
+5 = ["חמישי", "חמישית"]
+6 = ["שישי", "שישית"]
+7 = ["שביעי", "שביעית"]
+8 = ["שמיני", "שמינית"]
+9 = ["תשיעי", "תשיעית"]
+10 = ["עשירי", "עשירית"]

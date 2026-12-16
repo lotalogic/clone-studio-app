@@ -1,0 +1,6 @@
+# Model-id branches left in code, per file (`no_model_ids.rs`): each is to
+# be replaced by a capability or catalogue data ("Model catalogue" in
+# AGENTS.md). Lower a line when its branches go; never raise one.
+# None left since 2026-11-27 (stage 2: the built-in models are entries,
+# dispatch by engine kind).
+# count path

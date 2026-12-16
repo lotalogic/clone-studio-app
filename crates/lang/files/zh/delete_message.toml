@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "删除已发送的消息"
+reading = "正在读取对话…"
+no_discussion = "消息网站上没有打开的对话。请先打开对话，再说一次。"
+unsupported = "不支持在 {{site}} 上删除消息：尚未在那里试过。"
+no_sides = "我无法在这个对话中区分你的消息和别人的消息，所以不会删除任何内容。"
+none_voice = "这个对话最近的消息中没有你的语音消息。"
+none_any = "这个对话最近的消息中没有你的消息。"
+confirm_say = "这是要为所有人删除的消息吗？勾选方框并确认；此操作无法撤销。"
+confirm_title = "为所有人删除这条消息？"
+check = "我要为对话中的所有人删除这条消息。此操作无法撤销。"
+confirm = "为所有人删除"
+keep = "保留"
+tick = "请勾选方框以确认删除。"
+discussion = "对话：{{name}}（{{site}}）"
+kind_voice = "你的语音消息"
+kind_voice_secs = "你的语音消息，{{secs}} 秒"
+kind_text = "你的消息：{{text}}"
+shown_at = "显示时间 {{time}}"
+deleting = "正在删除消息…"
+deleted = "这条消息已为所有人删除。"
+unverified = "我按了删除，但没有看到消息消失。请检查对话。"
+changed = "对话已变化：确认前请再次检查这条消息。"
+changed_none = "对话已变化，已经没有你的消息可删除。没有删除任何内容。"
+no_menu = "我无法在页面上打开这条消息的菜单。没有删除任何内容。"
+no_item = "消息的菜单中没有我认识的删除选项。没有删除任何内容。"
+no_everyone = "网站没有提供为所有人删除这条消息的选项，可能因为它太旧了。没有删除任何内容。"
+failed = "页面没有响应。没有删除任何内容。"
+# {{id}}: the act's id, as #42.
+no_act = "本次会话的记录中没有操作 {{id}}。"
+# {{id}}: the act's id, as #42.
+not_sent = "操作 {{id}} 不是应用发送的消息。"
+other_discussion = "那条消息是在另一个对话中发送的。请先打开那个对话，再说一次。"
+not_last = "那条消息已不再是你在这里的最后一条，所以我不删除任何内容。"
+
+[lexicon]
+delete = ["删除", "删掉", "撤回"]
+last = ["最后", "最后一条", "最近", "刚发"]
+sent = ["发送的", "发的", "已发送"]
+voice = ["语音消息", "语音", "语音留言"]
+message = ["消息", "信息"]
+generated = ["生成的", "生成"]

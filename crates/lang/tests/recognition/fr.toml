@@ -1,0 +1,170 @@
+# Ce que le français reconnaît (voir crates/agent/tests/recognition.rs).
+
+[cancel]
+yes = ["Annule !", "annulez", "on annule", "laisse tomber", "Annule, s'il te plaît", "anule"]
+no = ["annule la vidéo", "ne l'annule pas", "annonce"]
+
+[back]
+yes = ["retour", "reviens en arrière", "étape précédente"]
+no = ["retour à la maison"]
+
+[sleep]
+yes = ["Nova, pause", "Nova, dors", "mets-toi en pause"]
+no = ["Nova, quelle est la pause déjeuner idéale ?"]
+
+[wake]
+yes = ["Nova", "Nova, réveille-toi"]
+no = ["réveille-toi", "bonjour à tous"]
+
+[stop]
+yes = ["Stop.", "arrête", "tais-toi"]
+no = ["arrête de parler de ça et dis-moi l'heure"]
+
+[ordinals]
+"le premier" = 1
+"la deuxième" = 2
+"le troisième" = 3
+"la dernière" = 10
+"2" = 2
+
+[numbers]
+"vingt et un" = 21
+"quatre-vingt-dix-sept" = 97
+"soixante et onze" = 71
+"dix-sept" = 17
+
+[device_kind]
+input = ["le micro du MacBook", "l'entrée USB"]
+output = ["la sortie HDMI", "les haut-parleurs", "les enceintes"]
+
+
+[models]
+yes = ["Montre-moi les modèles de reconnaissance vocale", "Nova, liste les modèles de voix", "affiche les modèles", "quels sont les modèles de transcription ?", "les modèles STT", "les modèles speech to text", "les modèles de reconnaissance vocale", "les modèles de transcription", "les modèles de transcription disponibles"]
+no = ["montre-moi la voix", "installe les modèles de reconnaissance vocale", "montre les modèles que j'ai utilisés hier pour la vidéo", "modèles", "installe les modèles STT"]
+
+[cancel_all]
+yes = ["Annule tout", "Nova, arrête tout", "ferme tout"]
+no = ["annule", "annule tout le dossier", "ferme la page"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["écoute", "écoutez", "fais-moi écouter"]
+no = ["écoute pas"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["annule la dernière modification"]
+no = ["garde tout"]
+
+[[concept]]
+key = "isolate_voices.clone_this"
+yes = ["clone cette voix", "Clone-la.", "clone celle-là"]
+no = ["clone la voix d'Alice", "ne clone pas cette voix"]
+
+[[concept]]
+key = "clone_voice.link_use.isolate"
+mode = "has"
+yes = ["clone la voix de ce lien en isolant les voix", "sépare les voix"]
+no = ["clone la voix d'Alice"]
+
+[[concept]]
+key = "clone_voice.link_use.range"
+mode = "has"
+yes = ["je choisis un extrait", "je donne le début et la fin"]
+no = ["isole les voix"]
+
+[[concept]]
+key = "clone_voice.keep_both"
+mode = "has"
+yes = ["garde les deux", "on garde les deux", "un autre nom"]
+no = ["garde la voix", "écrase-la"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Je m'appelle Céline"
+slot = "name"
+value = "Céline"
+
+# Un message vocal lu en code : ce que chaque champ a pris (absent : rien).
+[[voice_message]]
+text = "envoie un vocal à Alice avec la voix d'Alice"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoie un message vocal à Alice avec la voix de Alice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "envoyer un vocal à Alice avec la voix d’Alice"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoyé un vocal à Alice avec la voix d'Alice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "envoie un vocal à Alice avec sa voix"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "je veux envoyer un vocal à Alice avec la voix de Bob"
+to = "Alice"
+voice = "Bob"
+
+[[voice_message]]
+text = "envoie-lui un vocal avec la voix d'Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "S'il te plaît, envoie un message vocal à Alyce avec la voix d'Alice."
+to = "Alyce"
+voice = "Alice"
+
+[[voice_message]]
+text = "Nova, envoie un vocal à Alice avec la voix d'Alyce."
+to = "Alice"
+voice = "Alyce"
+
+[[voice_message]]
+text = "Peux-tu envoyer un message vocal à Alice, avec la voix d'Alice ?"
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoie à Alice Taylor un message vocal avec la voix d'Alice."
+to = "Alice Taylor"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoie un message à Alice avec la voix d'Alice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoie un message vocal à Alice en utilisant la voix clonée d'Alice."
+to = "Alice"
+voice = "Alice"
+
+[[voice_message]]
+text = "Envoie un vocal à Alice avec la voix de Bob et dis-lui j'arrive"
+to = "Alice"
+voice = "Bob"
+said = "j'arrive"
+
+[[voice_message]]
+text = "envoie un vocal à Alice"
+to = "Alice"
+
+[[voice_message]]
+text = "envoie un message vocal à Alice avec ma voix"
+to = "Alice"
+own = true
+
+[voice_message_none]
+no = ["envoie un message à Alice", "clone la voix d'Alice", "fais écouter le vocal d'Alice", "est-ce que la voix d'Alice est prête ?"]

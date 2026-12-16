@@ -1,0 +1,26 @@
+# Machine-written (it): awaits review by a native speaker.
+
+[texts]
+title = "Cronologia"
+prompt = "Ecco cosa ha fatto. Tornare a una di queste azioni?"
+close = "Chiudi"
+empty = "Ancora niente."
+just_now = "adesso"
+minutes_ago.one = "{{n}} minuto fa"
+minutes_ago.other = "{{n}} minuti fa"
+done = "fatto"
+cancelled = "annullato"
+failed = "non riuscito"
+open = "in corso"
+not_restorable = "Non può essere riaperto"
+busy = "Un passaggio è in corso: lo annulli prima di tornare indietro."
+nothing_before = "Niente prima."
+nothing_after = "Niente dopo."
+
+[lexicon]
+back = ["indietro", "torna indietro", "schermata precedente", "pagina precedente"]
+forward = ["avanti", "schermata successiva", "pagina successiva"]
+list = ["mostra la cronologia", "cronologia", "cosa ho fatto"]
+to_files = ["torna al file", "torna ai file", "torna alla selezione"]
+to_list = ["torna alla lista"]
+to_editor = ["torna all'editor"]

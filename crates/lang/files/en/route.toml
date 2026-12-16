@@ -1,0 +1,10 @@
+# What a request asks for, read in code before a workflow starts: the verbs
+# of each intent, as whole words (folded: no accents, lower case).
+
+[lexicon]
+clone = ["clone", "clone it", "cloning"]
+send = ["send", "send it", "share", "forward", "text"]
+play = ["play", "listen", "listen to"]
+edit = ["edit", "cut", "trim"]
+transcribe = ["transcribe", "transcript", "write down"]
+install = ["install", "download the model"]

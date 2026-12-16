@@ -1,0 +1,22 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "Fügen Sie den API-Schlüssel in den Einstellungen hinzu."
+model = "Wählen Sie ein Modell in den Einstellungen."
+base_url = "Geben Sie die Endpunkt-URL in den Einstellungen ein."
+cli_not_logged_in = "Melden Sie sich im Programm an und prüfen Sie seine Verbindung in den Einstellungen."
+cli_too_old = "Aktualisieren Sie das Kommandozeilenprogramm."
+cli_untested = "Installieren Sie die getestete Version des Programms."
+cli_not_found = "Installieren Sie das Programm oder wählen Sie seinen Pfad in den Einstellungen."
+cli_unchecked = "Prüfen Sie die Verbindung des Programms in den Einstellungen."
+runtime_unsupported = "Die lokale Laufzeitumgebung ist auf diesem Computer nicht verfügbar."
+runtime_missing = "Installieren Sie die lokale Laufzeitumgebung in den Einstellungen."
+local_model = "Installieren Sie das lokale Modell in den Einstellungen."
+
+[texts]
+insufficient_memory = "Nicht genug Arbeitsspeicher. Benötigt {{needed}}, verfügbar {{free}}."
+program_not_at_path = "Konfiguriertes Programm nicht gefunden: {{path}}"
+not_installed = "{{name}} ist nicht installiert."
+cli_not_a_brain_yet = "{{name}} ist installiert ({{version}}), aber Clone Studio kann es noch nicht als KI des Assistenten verwenden. Wählen Sie ein anderes."
+cli_signed_in_not_a_brain_yet = "{{name}} ist angemeldet, aber Clone Studio kann es noch nicht als KI des Assistenten verwenden. Wählen Sie ein anderes."
+cli_signed_out_not_a_brain_yet = "{{name}} ist installiert, aber nicht angemeldet, und Clone Studio kann es noch nicht als KI des Assistenten verwenden. Wählen Sie ein anderes."

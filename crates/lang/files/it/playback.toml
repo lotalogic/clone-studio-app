@@ -1,0 +1,6 @@
+# Machine-written (it): awaits review by a native speaker. Comandi di riproduzione mentre suona un audio richiesto.
+
+[lexicon]
+stop = ["ferma", "fermati", "basta", "silenzio", "zitto", "stop"]
+pause = ["pausa", "metti in pausa", "aspetta"]
+resume = ["continua", "riprendi", "vai avanti", "riproduci", "togli la pausa"]

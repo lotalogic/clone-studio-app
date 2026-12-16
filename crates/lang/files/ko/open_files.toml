@@ -1,0 +1,68 @@
+# 파일 선택기 (open_files 워크플로).
+
+[texts]
+listen_all = "이어서 듣기"
+forgotten = "선택을 지웠습니다."
+pick_title = "파일 선택"
+pick_say = "파일이나 폴더를 하나 이상 고른 뒤 열기를 누르세요."
+pick_one_say = "파일을 하나 고르세요."
+pick_folders_title = "폴더 선택"
+pick_folders_say = "폴더를 하나 이상 고르세요."
+what_file = "이 파일로 무엇을 할까요?"
+what_folder = "이 폴더로 무엇을 할까요?"
+listen = "듣기"
+send = "음성 메시지로 보내기…"
+send_too_many = "한 번에 최대 {{max}}개 파일까지 보낼 수 있습니다."
+clone = "이 목소리 복제"
+edit = "편집"
+transcribe = "받아쓰기"
+open_folder = "내용 보기"
+change = "선택 변경"
+close = "닫기"
+kind_audio = "오디오"
+kind_video = "동영상"
+kind_image = "이미지"
+kind_text = "텍스트"
+kind_folder = "폴더"
+kind_other = "파일"
+to_title = "음성 메시지로 보내기"
+to_say = "누구에게 보낼까요?"
+to_label = "받는 사람"
+not_here = "표시된 작업 중 하나를 고르세요."
+transcribed_by = "{{model}}이(가) 받아씀({{language}})"
+here_transcript = "받아쓴 내용입니다."
+
+[texts.what_several]
+other = "이 {{n}}개 항목으로 무엇을 할까요?"
+
+[texts.picked_title]
+other = "{{n}}개 선택됨"
+
+[texts.folder_count]
+other = "{{n}}개 항목"
+
+[texts.more_items]
+other = "…외 {{n}}개"
+
+[lexicon]
+listen_all = ["모두 듣기", "이어서 듣기"]
+show_selection = ["이 파일", "선택한 파일", "선택 보여줘", "파일로 돌아가"]
+open = ["파일 열어줘", "파일 선택해줘", "내 파일 보여줘"]
+open_verbs = ["열어줘", "보여줘", "선택해줘"]
+file_words = ["파일"]
+folder_words = ["폴더"]
+open_not = ["마"]
+open_folders = ["폴더 열어줘"]
+forget = ["선택 잊어줘", "선택 지워줘"]
+this_words = ["이"]
+listen = ["듣기", "재생"]
+send = ["보내기"]
+clone = ["복제"]
+edit = ["편집"]
+transcribe = ["받아쓰기"]
+open_folder = ["내용 보기"]
+change = ["선택 변경"]
+close = ["닫기"]
+
+[patterns]
+recipient = ["{name}에게 {site}로"]

@@ -1,0 +1,20 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+list = [
+    "quais são as entradas e saídas de áudio", "que entradas e saídas de áudio existem",
+    "quais dispositivos de áudio existem", "lista os dispositivos de áudio",
+    "liste os dispositivos de áudio", "lista as entradas e saídas de áudio",
+]
+which_input = [
+    "qual microfone você está usando", "que microfone você está usando", "qual micro você está usando",
+    "qual entrada você está usando", "qual microfone estás a usar",
+]
+which_output = [
+    "qual saída você está usando", "que saída você está usando", "em que saída você está falando",
+    "qual alto-falante você está usando",
+]
+show = ["mostra os dispositivos de áudio", "mostre os dispositivos de áudio", "mostra-me os dispositivos de áudio"]
+switch = ["muda para", "mude para", "passa para", "passe para", "usa", "use", "volta para", "volte para", "troca para", "troque para"]
+input_words = ["microfone", "micro", "entrada"]
+output_words = ["saída", "falante", "falantes", "colunas"]

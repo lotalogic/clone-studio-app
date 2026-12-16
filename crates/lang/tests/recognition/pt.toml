@@ -1,0 +1,124 @@
+# O que o português reconhece (ver crates/agent/tests/recognition.rs).
+# Escrito por um programa: a rever por um falante nativo.
+
+[cancel]
+yes = ["Cancela!", "cancele", "deixa pra lá", "esquece", "Cancela, por favor", "cancelar"]
+no = ["cancela o vídeo", "não cancela", "não cancele"]
+
+[back]
+yes = ["voltar", "volta atrás", "etapa anterior"]
+no = ["volta para casa"]
+
+[sleep]
+yes = ["Nova, pausa", "Nova, dorme", "vai dormir", "para de ouvir"]
+no = ["Nova, qual é a melhor pausa para o almoço?"]
+
+[wake]
+yes = ["Nova", "Nova, acorda", "Nova, você está aí?"]
+no = ["acorda", "bom dia a todos"]
+
+[stop]
+yes = ["Para.", "pare", "chega", "cala a boca"]
+no = ["para de falar disso e diz-me as horas"]
+
+[ordinals]
+"o primeiro" = 1
+"a segunda" = 2
+"o terceiro" = 3
+"a última" = 10
+"2" = 2
+
+[numbers]
+"vinte e um" = 21
+"noventa e sete" = 97
+"setenta e dois" = 72
+"dezessete" = 17
+"duas" = 2
+
+[device_kind]
+input = ["o microfone do MacBook", "a entrada USB"]
+output = ["a saída HDMI", "os alto-falantes", "as caixas"]
+
+
+[cancel_all]
+yes = ["cancela tudo"]
+no = ["cancela"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["sim", "isso mesmo", "está certo", "exatamente"]
+no = ["não", "sim mas não"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["não", "está errado", "não é isso"]
+no = ["sim"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["ouvir", "ouve", "escuta", "quero ouvir"]
+no = ["não ouvir"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["continuar", "continua", "segue", "avança"]
+no = ["não continua"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["de um vídeo do YouTube", "quero usar um vídeo"]
+no = ["de um arquivo de áudio"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["de um arquivo de áudio", "um arquivo"]
+no = ["falar livremente"]
+
+[[concept]]
+key = "slots.modes.free"
+mode = "has"
+yes = ["falar livremente"]
+no = ["ler o texto"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["ler o texto sugerido", "prefiro ler"]
+no = ["falar livremente"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["outro", "outra", "mais um"]
+no = ["outro dia"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["tira os últimos 2 segundos", "corta o início"]
+no = ["mantém tudo"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["desfaz", "desfaz a última alteração"]
+no = ["mantém tudo"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["mantém de 3 a 9 segundos", "guarda o início"]
+no = ["corta o fim"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "O meu nome é João"
+slot = "name"
+value = "João"
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Me chamo Ana Clara."
+slot = "name"
+value = "Ana Clara"

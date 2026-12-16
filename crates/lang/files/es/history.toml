@@ -1,0 +1,26 @@
+# Machine-written (es): awaits review by a native speaker.
+
+[texts]
+title = "Historial"
+prompt = "Esto es lo que hizo. ¿Volver a una de estas acciones?"
+close = "Cerrar"
+empty = "Nada todavía."
+just_now = "ahora mismo"
+minutes_ago.one = "hace {{n}} minuto"
+minutes_ago.other = "hace {{n}} minutos"
+done = "hecho"
+cancelled = "cancelado"
+failed = "fallido"
+open = "en curso"
+not_restorable = "No se puede volver a mostrar"
+busy = "Hay un paso en curso: cancélelo antes de volver atrás."
+nothing_before = "Nada antes."
+nothing_after = "Nada después."
+
+[lexicon]
+back = ["atrás", "vuelve atrás", "volver atrás", "pantalla anterior", "página anterior"]
+forward = ["adelante", "pantalla siguiente", "página siguiente"]
+list = ["muestra el historial", "historial", "qué he hecho"]
+to_files = ["vuelve al archivo", "vuelve a los archivos", "vuelve a la selección"]
+to_list = ["vuelve a la lista"]
+to_editor = ["vuelve al editor"]

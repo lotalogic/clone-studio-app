@@ -1,0 +1,17 @@
+# Python project run by cs-engine as the OmniVoice sidecar.
+# Embedded into the Rust binary and written to <root>/sidecar/ at setup.
+# Any change here needs `uv lock` (run from this directory) so uv.lock stays in sync.
+[project]
+name = "clone-studio-sidecar"
+version = "0.1.0"
+requires-python = ">=3.10, <3.14"
+dependencies = [
+    "omnivoice==0.2.1",
+    "torch==2.8.0",
+    "torchaudio==2.8.0",
+    "numpy",
+]
+
+[tool.uv]
+# Not a package: uv only installs the dependencies.
+package = false

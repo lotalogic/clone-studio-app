@@ -1,0 +1,35 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+or_list = "{{items}} או {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "צרפתית"
+en = "אנגלית"
+de = "גרמנית"
+es = "ספרדית"
+it = "איטלקית"
+pt = "פורטוגזית"
+nl = "הולנדית"
+zh = "סינית"
+ja = "יפנית"
+ko = "קוריאנית"
+ar = "ערבית"
+he = "עברית"
+hi = "הינדי"
+
+[texts.language_names_mid]
+fr = "צרפתית"
+en = "אנגלית"
+de = "גרמנית"
+es = "ספרדית"
+it = "איטלקית"
+pt = "פורטוגזית"
+nl = "הולנדית"
+zh = "סינית"
+ja = "יפנית"
+ko = "קוריאנית"
+ar = "ערבית"
+he = "עברית"
+hi = "הינדי"

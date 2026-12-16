@@ -1,0 +1,22 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+open = "فتحه"
+again = "تنزيله من جديد"
+again_title = "تنزيل من جديد"
+downloading = "جارٍ التنزيل…"
+known_title = "سبق تنزيله"
+known_question = "سبق تنزيله {{when}} في {{folder}}: هل تفتحه أم تنزّله من جديد؟"
+wrong_answer = "هذه الإجابة لا تناسب هنا."
+file_from_page = "ملف من صفحة ويب"
+video_audio = "صوت فيديو"
+voices_isolated = " · {{n}} صوت معزول"
+excerpts = " · {{n}} مقطع"
+nothing_kept = "لم يُحفظ شيء بعد."
+kept = "هذا ما احتفظت به."
+close = "إغلاق"
+close_the_list = "أغلق القائمة."
+
+[lexicon]
+open = ["افتح", "افتحه", "افتحها", "اعرضه", "أظهره"]
+close = ["أغلق", "اغلق", "تم", "انتهيت"]

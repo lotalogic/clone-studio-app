@@ -1,0 +1,10 @@
+{
+  "id": "answer",
+  "name": "range",
+  "rev": 6,
+  "type": "event",
+  "value": {
+    "end": 12.5,
+    "start": 2.0
+  }
+}

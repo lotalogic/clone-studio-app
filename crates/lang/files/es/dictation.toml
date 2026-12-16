@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["borra", "borra todo", "empieza de nuevo"]
+
+[patterns]
+replace = ["reemplaza por {text}"]

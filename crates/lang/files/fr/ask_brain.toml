@@ -1,0 +1,26 @@
+# Poser une question à une IA nommée (ask_brain) : le cerveau ne change pas,
+# sa réponse s'affiche sur la scène comme une page de discussion.
+
+[texts]
+title = "Demander à une autre IA"
+title_provider = "Demander à {{provider}}"
+asking = "Je pose la question à {{provider}}."
+here_is = "Voici la réponse de {{provider}}."
+follow_up = "Poser une autre question"
+close = "Fermer"
+follow_up_label = "Votre question suivante"
+not_one_off = "Indisponible pour une question ponctuelle : ce programme ne fonctionne que comme assistant."
+failed = "{{provider}} n’a pas pu répondre : {{cause}}"
+not_ready = "{{provider}} n’est pas encore configuré : {{why}}"
+cancelled = "Arrêté. La question n’a pas eu de réponse."
+too_long = "La question est trop longue. Raccourcissez-la, puis renvoyez-la."
+earlier_dropped = "Les premiers échanges ont été retirés pour garder cette conversation courte."
+cut = "(La réponse a été coupée ici : elle est trop longue pour être affichée en entier.)"
+
+[lexicon]
+ask = ["demande a", "demande au", "demande aux", "demandez a", "demandez au", "va demander a", "pose la question a", "pose la question au", "pose une question a", "pose une question au", "interroge"]
+connector = ["de", "d", "pour"]
+addressed = []
+ask_end = []
+follow_up = ["une autre question", "autre question", "question suivante", "redemande", "relance"]
+close = ["ferme", "fermer", "c est tout", "termine", "fini"]

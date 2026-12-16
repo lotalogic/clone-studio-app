@@ -1,0 +1,21 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+show = [
+    "volume", "hoe hard staat het", "wat is het volume", "toon het volume", "laat het volume zien",
+    "toon de volumeregelaar", "hoe hoog is het volume",
+]
+preambles = ["ik wil graag", "ik wil", "kun je", "kan je", "zou je"]
+verbs = ["zet", "stel", "draai", "verander", "verhoog", "verlaag", "maak"]
+objects = ["het volume", "het systeemvolume", "het geluid", "volume", "het geluidsvolume"]
+to = ["op", "naar"]
+homophones = []
+set_phrases = ["harder", "zachter", "zet harder", "zet zachter", "draai harder", "draai zachter"]
+set_to = ["op", "naar"]
+direct = ["verhoog naar", "verlaag naar", "zet op"]
+follow_up = ["zet het op", "zet hem op", "op"]
+percent = ["procent"]
+
+pronoun = ["zet het", "zet hem"]
+correction = ["nee ik zei", "ik zei", "ik bedoelde", "nee"]
+correction_split = ["nee"]

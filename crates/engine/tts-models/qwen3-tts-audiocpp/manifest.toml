@@ -1,0 +1,305 @@
+# Qwen3-TTS 12Hz 0.6B Base (Alibaba Qwen) run by audiocpp_server (engine
+# kind audiocpp-server: crates/engine/src/audiocpp/). It replaced the
+# PyTorch entry of the same model, which ran on the processor only on
+# Windows. Data only. The file is audio.cpp's GGUF conversion, Q8_0 (talker and
+# projections quantised, speaker-side tensors kept in 16-bit per audio.cpp's
+# docs/gguf.md); revision, size and LFS hash read from the Hugging Face API
+# and the file downloaded and hashed on 2026-12-06. The upstream revision it
+# was converted from is not stated.
+id = "qwen3-tts-audiocpp"
+engine = "audiocpp-server"
+name = "Qwen3-TTS 0.6B (audio.cpp)"
+description = "Alibaba Qwen's speech model (0.6B parameters, 10 languages including French) run by audio.cpp on the graphics card: it clones a voice from a few seconds of audio and its transcript."
+upstream = [
+    "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "https://github.com/QwenLM/Qwen3-TTS",
+    "https://github.com/0xShug0/audio.cpp",
+    "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+]
+engine_tag = "qwen3-tts-0.6b-base-q8_0-audiocpp-0.9.7"
+# The reference itself, a mono 16-bit WAV, sent by path with each request;
+# its transcript is kept beside it (audiocpp::server::transcript_path).
+profile_file = "voice.wav"
+sample_rate = 24000
+# About 3.4 GB of video memory measured: as heavy as OmniVoice, so never
+# next to the local language model.
+residency = "like-omnivoice"
+# Offered by the first-run wizard on a line of its own; where it is the
+# wizard's default is said by tts-models/first-voice.json (the user's
+# request of 2026-12-06). Its ready-made voices are the shipped recordings
+# (presets below).
+first_run = true
+notes = [
+    "The runtime is audio.cpp's own release archive for the platform (audiocpp::ASSETS), downloaded at install or copied from a local build; its size is added to the file below.",
+    "Trial of 2026-12-06 on Windows (i7-10700K, Radeon RX 5700 XT, Vulkan) through audiocpp_server 0.9.7, outside the app, cloning from a 4.6 s synthetic French reference with its intended text: server ready in 2.4 to 2.9 s; first request 0.41 to 0.48 times real time, then 0.32 to 0.36 (9 s of English in about 3 s, 12 s of French in about 4 s); on the processor alone (8 threads) 1.7 to 2.6 times real time.",
+    "With a random seed and no length cap (the runtime's defaults), 4 of 9 French requests in that trial never ended: one ran to the runtime's 2048 tokens (508 s, 5.9 GB of video memory), three to a 400-token cap; none of 13 English ones did. After such a request the same server stayed about twice as slow until restarted. Hence the declared seed and length cap below; a server restart after a runaway is not built.",
+    "In that trial a speech-to-text model (Qwen3-ASR 0.6B on the same runtime) heard defects in every French output (inserted syllables, a repeated phrase, wrong words) and none in English. The reference was synthetic and may not say its text; a real recording was not tried.",
+    "Without a transcript the runtime can clone from the speaker embedding alone (options.x_vector_only_mode); the app always passes the checked transcript.",
+    "audiocpp_server has no access token: it listens on 127.0.0.1 on a port chosen at each start.",
+    "No voice design is declared: audio.cpp 0.9.7's model description lists a design task for the Qwen3-TTS family, but upstream offers it only in the 1.7B VoiceDesign checkpoint (listed under family), not in this 0.6B Base.",
+    "Not heard by anyone.",
+]
+
+[engine_options]
+family = "qwen3_tts"
+task = "tts"
+# Prepared voices kept in memory (audio.cpp's default: 1, which encodes the
+# reference again at every change of voice; measured in
+# docs/decisions/voice-models.md).
+"session.qwen3_tts.voice_prompt_cache_slots" = "4"
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+weights = "Apache-2.0"
+weights_url = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+commercial_use = true
+
+[capabilities]
+clones = true
+needs_transcript = true
+reference_secs = [3.0, 10.0]
+languages = ["zh", "en", "ja", "ko", "de", "fr", "ru", "pt", "es", "it"]
+streaming = false
+speed = false
+style_controls = []
+watermark = false
+
+# The rest of the family, described, not shipped (facts read from the
+# Hugging Face API on 2026-11-21 for the PyTorch entry this one replaced).
+[[family]]
+name = "Qwen3-TTS 0.6B CustomVoice"
+offers = "9 built-in speakers (Vivian, Serena, Uncle_Fu, Dylan, Eric: Chinese; Ryan, Aiden: English; Ono_Anna: Japanese; Sohee: Korean), none French but each speaks every language; no cloning; not shipped"
+download_bytes = 2493919668
+url = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+[[family]]
+name = "Qwen3-TTS 1.7B Base"
+offers = "voice cloning, larger; not shipped"
+download_bytes = 4539706836
+url = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+[[family]]
+name = "Qwen3-TTS 1.7B CustomVoice"
+offers = "the 9 built-in speakers with instruction control (tone, emotion); not shipped"
+download_bytes = 4515695644
+url = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+[[family]]
+name = "Qwen3-TTS 1.7B VoiceDesign"
+offers = "a voice designed from a written description, no reference; only in 1.7B; not shipped"
+download_bytes = 4515695644
+url = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+
+# Ready-made voices: each is cloned, when adopted, from a free recording
+# shipped with the app (crates/engine/reference-voices/<reference>/, where
+# its provenance is recorded in full); the licence, credit and source of the
+# recording are repeated here.
+[[presets]]
+id = "fr_female"
+name = "Voix féminine (français)"
+language = "fr"
+gender = "female"
+reference = "fr_f"
+licence = "CC-BY-4.0"
+credit = "Voice from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12080. Clip selected by Kyutai (kyutai/tts-voices). Changes: none, the recording is used as it is."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/cml-tts/fr/12080_11650_000047-0001.wav"
+[[presets]]
+id = "fr_male"
+name = "Voix masculine (français)"
+language = "fr"
+gender = "male"
+reference = "fr_m"
+licence = "CC0-1.0"
+credit = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/2181.wav"
+[[presets]]
+id = "en_female"
+name = "Female voice (English)"
+language = "en"
+gender = "female"
+reference = "en_f"
+licence = "CC0-1.0"
+credit = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav"
+[[presets]]
+id = "en_male"
+name = "Male voice (English)"
+language = "en"
+gender = "male"
+reference = "en_m"
+licence = "CC0-1.0"
+credit = "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav"
+[[presets]]
+id = "de_female"
+name = "Weibliche Stimme (Deutsch)"
+language = "de"
+gender = "female"
+reference = "de_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8223. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 33; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "de_male"
+name = "Männliche Stimme (Deutsch)"
+language = "de"
+gender = "male"
+reference = "de_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 1054. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 398; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "es_female"
+name = "Voz femenina (español)"
+language = "es"
+gender = "female"
+reference = "es_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 4747. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 13; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "es_male"
+name = "Voz masculina (español)"
+language = "es"
+gender = "male"
+reference = "es_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 3468. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 151; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "it_female"
+name = "Voce femminile (italiano)"
+language = "it"
+gender = "female"
+reference = "it_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 7458. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 181; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "it_male"
+name = "Voce maschile (italiano)"
+language = "it"
+gender = "male"
+reference = "it_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8582. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 62; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "ja_female"
+name = "女性の声（日本語）"
+language = "ja"
+gender = "female"
+reference = "ja_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10137455817059523569.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10137455817059523569.wav; metadata in data/ja_jp/train.tsv)"
+[[presets]]
+id = "ja_male"
+name = "男性の声（日本語）"
+language = "ja"
+gender = "male"
+reference = "ja_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10061082085012994791.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10061082085012994791.wav; metadata in data/ja_jp/train.tsv)"
+[[presets]]
+id = "ko_female"
+name = "여성 음성 (한국어)"
+language = "ko"
+gender = "female"
+reference = "ko_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10030969438461356594.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10030969438461356594.wav; metadata in data/ko_kr/train.tsv)"
+[[presets]]
+id = "ko_male"
+name = "남성 음성 (한국어)"
+language = "ko"
+gender = "male"
+reference = "ko_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10169671885861298393.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10169671885861298393.wav; metadata in data/ko_kr/train.tsv)"
+[[presets]]
+id = "pt_female"
+name = "Voz feminina (português)"
+language = "pt"
+gender = "female"
+reference = "pt_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 11247. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 384; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "pt_male"
+name = "Voz masculina (português)"
+language = "pt"
+gender = "male"
+reference = "pt_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12670. Changes: cut to a short clip."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 301; fetched through datasets-server.huggingface.co rows API)"
+[[presets]]
+id = "zh_female"
+name = "女声（中文）"
+language = "zh"
+gender = "female"
+reference = "zh_f"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10118314636464153280.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10118314636464153280.wav; metadata in data/cmn_hans_cn/train.tsv)"
+[[presets]]
+id = "zh_male"
+name = "男声（中文）"
+language = "zh"
+gender = "male"
+reference = "zh_m"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: cut to a short clip and converted to 16-bit."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz (member 10009480476880474721.wav; metadata in data/cmn_hans_cn/train.tsv)"
+
+[[files]]
+path = "qwen3-tts-12hz-0.6b-base-q8_0.gguf"
+repo = "audio-cpp/audio.cpp-gguf"
+revision = "680397a54fcb7164b8bbcbb6c124b15f225f0806"
+repo_path = "Qwen3-TTS-12Hz-0.6B-Base-GGUF/qwen3-tts-12hz-0.6b-base-q8_0.gguf"
+size = 1991217728
+sha256 = "c7d0e6c9485a25ae1f6a4c0796f0023230a0051c44cbd2bd05d73770f2cce637"
+
+[memory]
+source = "measured"
+min_bytes = 3470000000
+max_bytes = 6090000000
+note = "audio.cpp 0.9.7 on 2026-12-06 on Windows x64 (i7-10700K, Radeon RX 5700 XT), the Q8_0 file: on Vulkan a peak working set of 3.47 GB with short requests (6.04 GB during a 2048-token runaway), besides about 3.44 GB of dedicated video memory; on the CPU 6.09 GB"
+
+# What the user may set (`model_params`): two fields of the server's speech
+# request. Both exist to bound the runaways measured in the trial (see the
+# notes); the server accepts them as numbers with a fractional part.
+[[parameters]]
+key = "seed"
+labels = { en = "Seed", fr = "Graine", de = "Startwert", es = "Semilla", it = "Seme", pt = "Semente", nl = "Startwaarde", zh = "随机种子", ja = "シード", ko = "시드", ar = "البذرة", he = "זרע אקראי" }
+help = "The sampling seed: the same seed, text and voice give the same audio. Seeds 1 to 6 ended normally in the trial; a random seed sometimes never ended in French."
+type = "number"
+min = 0
+max = 9999
+step = 1
+default = 1
+affectsOutput = true
+verified = false
+
+[[parameters]]
+key = "max_tokens"
+labels = { en = "Maximum length", fr = "Longueur maximale", de = "Maximale Länge", es = "Longitud máxima", it = "Lunghezza massima", pt = "Comprimento máximo", nl = "Maximale lengte", zh = "最大长度", ja = "最大の長さ", ko = "최대 길이", ar = "الطول الأقصى", he = "אורך מרבי" }
+help = "The most speech tokens one request may produce (12 per second of audio: 400 is about 33 s). Bounds a generation that does not end; too low cuts long sentences."
+type = "number"
+min = 120
+max = 1200
+step = 20
+default = 400
+affectsOutput = false
+verified = false
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan", "cuda", "metal"]
+cpu = true
+gpu_bytes = 3440000000
+note = "Measured on 2026-12-06 on Windows x64 (i7-10700K, Radeon RX 5700 XT 8 GB): on Vulkan, about 3.44 GB of dedicated video memory with short requests; on the processor alone (8 threads) it runs, 1.7 to 2.6 times slower than real time. CUDA is listed from audio.cpp's page for the model (docs/models/qwen3_tts.md: its examples run with --backend cuda, an option 'validated on CUDA'); Metal is listed because audio.cpp's macOS arm64 build is a Metal build, which that page does not mention for this model. Neither was run by this project; the video memory figure is the Vulkan one."

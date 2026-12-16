@@ -1,0 +1,5 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+stop = ["stop", "stoppen", "hou op", "houd op", "stil", "wees stil", "kop dicht", "genoeg", "annuleer", "ophouden"]
+barge_in = ["wacht", "wacht even", "momentje", "een moment", "een seconde", "pauze", "sorry"]

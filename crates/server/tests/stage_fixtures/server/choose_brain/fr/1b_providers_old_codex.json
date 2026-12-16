@@ -1,0 +1,67 @@
+{
+  "rev": 10,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "layout": "list",
+          "options": [
+            {
+              "description": "Claude Code (outil en ligne de commande) · Installé sur cet ordinateur",
+              "icon": "claude",
+              "id": "claude-cli",
+              "label": "Claude"
+            },
+            {
+              "description": "Codex (outil en ligne de commande) · Une ancienne version de Codex a été trouvée (0.115.0, dans /Users/user/.nvm/versions/node/v20.19.5/bin) : elle ne fonctionne pas et ne peut pas être utilisée. Clone Studio peut installer la version actuelle.",
+              "icon": "chatgpt",
+              "id": "codex-cli",
+              "label": "ChatGPT"
+            },
+            {
+              "description": "Antigravity CLI (outil en ligne de commande) · Pas installé : Clone Studio peut l’installer",
+              "icon": "antigravity",
+              "id": "agy-cli",
+              "label": "Antigravity"
+            },
+            {
+              "description": "opencode (outil en ligne de commande) · Pas installé : Clone Studio peut l’installer",
+              "icon": "opencode",
+              "id": "opencode-cli",
+              "label": "opencode"
+            },
+            {
+              "description": "Grok CLI (outil en ligne de commande) · Pas installé : Clone Studio peut l’installer",
+              "icon": "grok",
+              "id": "grok-cli",
+              "label": "Grok"
+            },
+            {
+              "description": "GitHub Copilot CLI (outil en ligne de commande) · Pas installé : Clone Studio peut l’installer",
+              "icon": "copilot",
+              "id": "copilot-cli",
+              "label": "GitHub Copilot"
+            },
+            {
+              "description": "Clé d’API d’un fournisseur, ou modèle local sur cet ordinateur",
+              "icon": "plus",
+              "id": "others",
+              "label": "Autres options"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Quel fournisseur voulez-vous utiliser ?"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Quel fournisseur voulez-vous utiliser ?",
+  "type": "scene"
+}

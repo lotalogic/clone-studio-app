@@ -1,0 +1,77 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+all_cancelled = "Todo cancelado."
+
+[lexicon]
+fillers = ["por favor", "gracias", "vale", "oye", "hola", "eh", "ahora", "ahora mismo", "bueno"]
+
+[lexicon.sleep]
+alone = ["deja de escuchar", "ponte en pausa", "vete a dormir", "modo reposo", "pausa la escucha"]
+named = ["pausa", "duerme", "a dormir", "descansa", "en pausa", "silencio un rato"]
+
+[lexicon.wake]
+phrases = ["despierta", "despiértate", "estás ahí", "sigues ahí", "vuelve", "reanuda"]
+
+[lexicon.window]
+show = ["muéstrate", "abre tu ventana", "abre la ventana", "muestra tu ventana", "aparece"]
+hide = ["escóndete", "ocúltate", "cierra tu ventana", "cierra la ventana"]
+
+[lexicon.captions]
+show = [
+    "muestra el texto", "muestra el texto de la conversación", "muestra los subtítulos",
+    "activa los subtítulos", "pon los subtítulos", "muestra lo que dices",
+]
+hide = [
+    "oculta el texto", "esconde el texto", "oculta los subtítulos", "quita los subtítulos",
+    "desactiva los subtítulos",
+]
+
+[lexicon.page]
+close = [
+    "cierra la página", "cierra esta página", "cierra la web", "cierra el sitio",
+    "sal de la página", "vuelve", "vuelve al asistente",
+]
+cancel_all = ["cancela todo", "cancelar todo", "para todo", "detén todo", "cierra todo"]
+
+[lexicon.host]
+source_edit = ["puedes editar", "puedes modificar", "puedes cambiar"]
+source_objects = [
+    "tu código", "tu código fuente", "tu propio código", "tu propio código fuente",
+    "el código fuente de clone studio",
+]
+use_voice = ["usa la voz", "utiliza la voz", "habla con la voz"]
+launch_preview = ["lanza la versión de prueba", "compila y lanza la versión de prueba"]
+speech_latency = ["cuál es tu latencia de voz", "cuál fue la latencia de voz"]
+configure = ["configura mi asistente"]
+list_brains = [
+    "qué modelos puedes usar", "muestra los modelos", "enséñame los modelos",
+    "lista los cerebros", "lista los modelos de inteligencia", "muestra los modelos de inteligencia", "muestra los modelos disponibles",
+]
+list_brains_of = ["muéstrame los modelos de", "muestra los modelos de", "enséñame los modelos de", "muéstrame los modelos de inteligencia de", "muestra los modelos de inteligencia de"]
+current_brain = ["qué modelo usas", "qué modelo estás usando"]
+switch = ["cambia a", "pasa a", "usa"]
+
+[lexicon.use_model]
+verbs = [
+    "usa el modelo", "utiliza el modelo", "usa", "utiliza", "cambia al modelo", "cambia a",
+    "pasa al modelo", "pasa a", "vuelve a",
+]
+articles = ["el modelo", "el"]
+after = ["modelo"]
+
+[lexicon.voice_models]
+omnivoice = ["omni voz"]
+zonos3_mini = ["zonos tres"]
+kokoro = []
+chatterbox = []
+qwen3_tts = []
+
+[lexicon.voice_message]
+send = ["envía", "envíale", "manda", "mándale", "envíe"]
+note = ["audio", "mensaje de voz", "nota de voz", "un audio", "un vocal"]
+to = ["a"]
+stops = ["con", "y", "para", "que", "diciendo", "en"]
+voice_of = ["con la voz de"]
+say = ["y dile", "y le dices", "diciendo", "que diga", "que dice"]
+say_open = []

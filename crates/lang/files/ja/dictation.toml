@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["消して", "全部消して", "やり直し"]
+
+[patterns]
+replace = ["{text} に置き換えて"]

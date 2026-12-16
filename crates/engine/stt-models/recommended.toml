@@ -1,0 +1,201 @@
+# The speech-to-text models recommended for each interface language, in
+# order: what the first-run wizard offers first and what the Models list
+# puts first for that language. Format and rules: README.md beside this file.
+# Facts from the upstream cards only (which models list the language, which
+# were fine-tuned for it, file size): no accuracy or speed claim.
+
+# English
+[[en]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists English (en-US, en-GB) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[en]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists English among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[en]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists English among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[en]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); English is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# French
+[[fr]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists French (fr-FR, fr-CA) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[fr]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists French among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[fr]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists French among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[fr]]
+id = "whisper-large-v3-french-q5_0"
+why = "Whisper large-v3 fine-tuned for French per its model card (all 32 decoder layers, not distilled); 1.08 GB file"
+source = "https://huggingface.co/bofenghuang/whisper-large-v3-french"
+
+# German
+[[de]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists German (de-DE) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[de]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists German among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[de]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists German among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[de]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); German is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Spanish
+[[es]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Spanish (es-US, es-ES) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[es]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Spanish among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[es]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists Spanish among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[es]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Spanish is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Italian
+[[it]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Italian (it-IT) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[it]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Italian among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[it]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists Italian among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[it]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Italian is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Portuguese
+[[pt]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Portuguese (pt-BR, pt-PT) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[pt]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Portuguese among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[pt]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists Portuguese among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[pt]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Portuguese is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Dutch
+[[nl]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Dutch (nl-NL) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[nl]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Dutch among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[nl]]
+id = "parakeet-tdt-0.6b-v3-q8_0"
+why = "a general model of another family (Parakeet); its card lists Dutch among its 25 European languages; 0.74 GB file; cannot be forced to a language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+[[nl]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Dutch is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Chinese
+[[zh]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Mandarin Chinese (zh-CN) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[zh]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Chinese among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[zh]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Chinese is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Japanese
+[[ja]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Japanese (ja-JP) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[ja]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Japanese among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[ja]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Japanese is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Korean
+[[ko]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Korean (ko-KR) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[ko]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Korean among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[ko]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Korean is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Arabic
+[[ar]]
+id = "nemotron-3.5-asr-streaming-0.6b-q8_0"
+why = "the default model; its card lists Arabic (ar-AR) among its 32 supported locales; 0.75 GB file"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+[[ar]]
+id = "qwen3-asr-0.6b-q8_0"
+why = "a general multilingual model of another family (Qwen3-ASR); its card lists Arabic among its 30 languages; 0.85 GB file"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+[[ar]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model of another family (Whisper); Arabic is among Whisper's languages; 0.57 GB file"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+
+# Hebrew
+[[he]]
+id = "whisper-large-v3-turbo-q5_0"
+why = "a general multilingual model (Whisper); Hebrew is among Whisper's languages; 0.57 GB file; Nemotron 3.5 ASR lists Hebrew as adaptation-ready only and Qwen3-ASR does not list it"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+[[he]]
+id = "whisper-large-v3-q5_0"
+why = "Whisper large-v3 with its full 32-layer decoder (turbo keeps 4); Hebrew is among Whisper's languages; 1.08 GB file; Nemotron 3.5 ASR lists Hebrew as adaptation-ready only and Qwen3-ASR does not list it"
+source = "https://github.com/openai/whisper#available-models-and-languages"
+[[he]]
+id = "whisper-medium-q5_0"
+why = "Whisper medium; Hebrew is among Whisper's languages; 0.54 GB file; Nemotron 3.5 ASR lists Hebrew as adaptation-ready only and Qwen3-ASR does not list it"
+source = "https://github.com/openai/whisper#available-models-and-languages"

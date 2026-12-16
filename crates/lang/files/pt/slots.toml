@@ -1,0 +1,53 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+in_language = ["em"]
+name_markers = ["o nome dela é", "o nome dele é", "o nome é", "chama-se", "chame-a de", "chame-o de", "chamada", "chamado", "nome"]
+fillers = [
+    "eu queria", "eu gostaria", "quero", "a minha própria voz", "minha própria voz", "a minha voz",
+    "minha voz", "a voz", "ela fala", "ele fala", "por favor", "obrigado", "obrigada", "então",
+    "bem", "e", "sim", "não", "voz", "idioma", "língua", "modelo", "com", "usa", "use", "em", "o",
+    "a", "um", "uma", "ok", "tá", "tudo bem",
+]
+accept = ["sim", "ok", "tá bom", "está bem", "seguinte", "continua", "continuar", "pode ser", "tudo bem"]
+negations = ["não", "exceto", "sem"]
+common = [
+    "o", "a", "os", "as", "um", "uma", "é", "são", "que", "como", "porque", "quem", "eu", "você",
+    "isto", "isso", "este", "esta", "meu", "minha", "seu", "sua", "de", "para", "em", "no", "na",
+    "com", "pode", "parar", "para", "ajuda", "espera", "assistente",
+]
+listen = ["ouvir", "ouve", "ouça", "escutar", "escuta", "deixa ouvir", "toca", "uma"]
+
+[lexicon.languages]
+fr = ["francês"]
+en = ["inglês"]
+de = ["alemão"]
+es = ["espanhol", "castelhano"]
+it = ["italiano"]
+pt = ["português"]
+nl = ["neerlandês", "holandês"]
+ja = ["japonês"]
+zh = ["chinês", "mandarim"]
+ko = ["coreano"]
+ar = ["árabe"]
+he = ["hebraico"]
+
+[lexicon.modes]
+script = ["ler o texto sugerido", "ler o texto", "ler um texto", "lendo o texto", "lendo", "ler", "leitura", "roteiro"]
+free = ["falar livremente", "falando livremente", "livremente", "livre", "falar à vontade"]
+video = ["de um vídeo do youtube", "de um vídeo", "um vídeo do youtube", "um vídeo", "youtube", "vídeo"]
+designed = [
+    "escolher uma voz pronta", "uma voz pronta", "voz pronta", "vozes prontas", "pronta",
+    "uma voz predefinida", "voz predefinida", "uma voz padrão", "voz padrão", "uma voz sintética",
+    "voz sintética", "sintética", "galeria",
+]
+file = ["de um arquivo de áudio", "de um arquivo", "um arquivo de áudio", "arquivo de áudio", "um arquivo", "arquivo", "ficheiro"]
+
+[lexicon.look]
+female = ["mulher", "mulheres", "feminina", "feminino", "menina", "moça", "senhora"]
+male = ["homem", "homens", "masculina", "masculino", "rapaz", "cara"]
+young_adult = ["jovem", "mais jovem", "nova"]
+middle_aged = ["meia-idade", "de meia-idade"]
+elderly = ["idosa", "idoso", "velha", "velho", "mais velha", "mais velho"]
+low = ["com voz grave", "voz grave", "grave", "mais grave", "baixa", "mais baixa"]
+high = ["com voz aguda", "voz aguda", "aguda", "mais aguda", "alta", "mais alta"]

@@ -1,0 +1,18 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts.error]
+network = "无法连接到厂商的服务器：安装程序下载失败（{{error}}）。"
+not_pinned = "已拒绝：安装程序来自 {{host}}，这不是厂商的服务器。"
+permission = "安装程序没有权限写入程序的安装位置（通常是 ~/.local/bin）。最后几行：{{tail}}"
+timeout = "安装超过 15 分钟，已停止。"
+cancelled = "安装已取消。"
+failed = "安装程序失败（退出码 {{code}}）。最后几行：{{tail}}"
+by_signal = "被信号终止"
+missing = "安装程序已完成，但在应有的位置找不到 {{program}}。"
+
+[texts]
+bad_path = "设置中的路径（{{path}}）无法使用：请在助手设置中更正或清除它。"
+installed = "{{name}}{{version}} 已安装（{{path}}）。"
+installed_off_path = "{{name}}{{version}} 已安装在 {{path}}。这个文件夹还不在终端的 PATH 中：Clone Studio 使用完整路径。"
+old_copy_remove = "注意：终端仍会运行旧版本（{{old}}）。要删除它：{{command}}"
+old_copy = "注意：终端仍会运行旧版本（{{old}}）；Clone Studio 使用新版本。"

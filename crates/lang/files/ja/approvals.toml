@@ -1,0 +1,77 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+quoted = "「{{name}}」"
+your_answer = "あなたの回答"
+listen = "試聴"
+read_card = "モデルカードとライセンスを読む"
+
+[texts.clone]
+by_assistant = "アシスタントが"
+by_agent = "エージェントが"
+title = "{{who}}ボイスのクローンを求めています：「{{name}}」"
+facts = "言語：{{language}} · モデル：{{model}} · 録音：{{secs}} 秒。答える前に試聴してください。"
+consent = "これは私自身の声です。または、この録音で話している人から声のクローン作成の許可を得ています。"
+confirm = "承認してクローン"
+cancel = "拒否"
+
+[texts.deletion]
+title.other = "{{n}} 個のボイスを削除しますか？"
+facts = "アシスタントがこれらのボイスの削除を求めました。アシスタント自身のボイスは削除されません。生成済みの音声は残ります。元に戻せません。"
+confirm.other = "{{n}} 個のボイスを削除"
+cancel = "残す"
+
+[texts.install]
+kind_voice = "音声モデル（音声合成）"
+kind_speech_to_text = "音声認識モデル"
+installed_speech_to_text = "このモデルが次回からの音声入力を文字起こしします。"
+installed_voice = "新しいボイスのデフォルトモデルになります。"
+facts = "{{kind}}、ライセンス {{licence}}、このコンピュータにダウンロードします。"
+after = "インストール後、使うかどうかを選べます。"
+title = "{{name}} をインストールしますか？"
+title_use = "{{name}} を使いますか？"
+confirm = "{{licence}} に同意してダウンロード（{{size}}）"
+licence_check = "{{licence}} ライセンスに同意します"
+licence_click = "ダウンロードするには、チェックボックスをオンにしてライセンスに同意し、クリックしてください。"
+confirm_use = "使う"
+cancel = "今はしない"
+gate = "作者の利用条件（英語）：{{terms}}"
+gate_page = "クローン用ファイルは保護されています：{{url}} で Hugging Face アカウントからこの条件に同意してください。"
+presets_only = "Hugging Face トークンがない場合は既成の声のみをインストールします。クローンするには設定でトークンを追加し、再インストールしてください。"
+with_cloning = "保護されたクローン用ファイルにはあなたの Hugging Face トークンを使います。"
+languages = "言語：{{list}}。"
+confirm_presets_only = "既成の声のみインストール（{{size}}）"
+also_cloning = "クローン機能もインストール（トークンが必要）"
+runtime = "{{runtime}} エンジン（{{size}}）が必要です。直前にインストールされます。"
+
+[texts.removal]
+facts = "アシスタントがこの音声モデルの削除を求めました：ファイルと Python 環境（{{size}}）がこのコンピュータから削除されます。"
+voices_stay = "これらのボイスは残りますが、再インストールするまで話せません：{{list}}。"
+title = "{{name}} を削除しますか？"
+confirm = "モデルを削除"
+cancel = "残す"
+
+[texts.entry]
+title = "{{name}} をモデルカタログに追加しますか？"
+unverified = "アシスタントが作成したもので、Clone Studio は検証していません。"
+facts = "Clone Studio の {{adapter}} アダプターで動作する音声モデルです。ソース：{{sources}}。重みのライセンス（モデルカードから読み取り）：{{licence}}、コード：{{code}}。ダウンロード：{{size}}。言語：{{languages}}。"
+claimed = "アシスタントはライセンスを {{claimed}} としましたが、モデルカードの記載は異なります。"
+non_commercial = "このライセンスは商用利用を認めていません。"
+after = "今は何もダウンロードされません。追加されると、インストールが提案されます。"
+confirm = "カタログに追加"
+cancel = "拒否"
+
+[texts.stay]
+title = "このコンピューターで {{host}} にログインしたままにしますか？"
+later = "次回から再ログインは不要になります。"
+reload = "ページが再読み込みされます。その後もう一度だけログインしてください。"
+kept = "このコンピューターにのみ保存：サイトの Cookie とデータを専用の領域に。設定またはページのバーから削除できます。"
+confirm = "はい、ログインしたままにする"
+cancel = "今回はしない"
+never = "このサイトでは今後しない"
+
+[texts.pending]
+badge = "保留中（{{n}}）"
+heading = "あなたの回答を待っています"
+show = "表示"
+dismiss = "閉じる"

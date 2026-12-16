@@ -1,0 +1,18 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts.error]
+network = "Geen netwerkverbinding met de server van de aanbieder: het installatieprogramma kon niet worden gedownload ({{error}})."
+not_pinned = "Geweigerd: het installatieprogramma kwam van {{host}}, niet van de aanbieder."
+permission = "Het installatieprogramma mag niet schrijven waar het het programma installeert (vaak ~/.local/bin). Laatste regels: {{tail}}"
+timeout = "De installatie duurde langer dan 15 minuten en is gestopt."
+cancelled = "Installatie geannuleerd."
+failed = "Het installatieprogramma is mislukt (code {{code}}). Laatste regels: {{tail}}"
+by_signal = "door een signaal"
+missing = "Het installatieprogramma is klaar, maar {{program}} is niet gevonden waar het zou moeten staan."
+
+[texts]
+bad_path = "Het pad in Instellingen ({{path}}) kan niet worden gebruikt: verbeter of wis het in de instellingen van de assistent."
+installed = "{{name}}{{version}} is geïnstalleerd ({{path}})."
+installed_off_path = "{{name}}{{version}} is geïnstalleerd in {{path}}. Die map staat nog niet in het PATH van je terminal: Clone Studio gebruikt het volledige pad."
+old_copy_remove = "Let op: je terminal start nog steeds de oude kopie ({{old}}). Om die te verwijderen: {{command}}"
+old_copy = "Let op: je terminal start nog steeds de oude kopie ({{old}}); Clone Studio gebruikt de nieuwe."

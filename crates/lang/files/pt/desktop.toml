@@ -1,0 +1,10 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+previous = "Anterior"
+next = "Seguinte"
+done = "Concluído"
+windows = "Janelas"
+applications = "Aplicativos"
+empty = "A lista está vazia."
+which = "Qual aplicativo deve vir para a frente?"

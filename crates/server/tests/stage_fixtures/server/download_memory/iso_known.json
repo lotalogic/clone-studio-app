@@ -1,0 +1,95 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "known-title",
+        "props": {
+          "clamp": 2,
+          "text": "Iron Man"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "known-facts",
+        "props": {
+          "size": "sm",
+          "text": "0:47 → 2:47 · audio téléchargé le 24/11/2025 · 3 voix isolée(s) le 24/11/2025 · 350 Mo",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "check",
+              "id": "reuse",
+              "label": "Reprendre"
+            },
+            {
+              "icon": "download",
+              "id": "again",
+              "label": "Télécharger de nouveau"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Déjà fait"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

@@ -1,0 +1,37 @@
+id = "discord"
+name = "Discord"
+hosts = ["discord.com"]
+open = "https://discord.com/channels/@me"
+said = ["discord", "dis cord"]
+
+[said_in]
+ja = ["ディスコード"]
+ko = ["디스코드"]
+zh = ["迪斯科德"]
+ar = ["ديسكورد"]
+he = ["דיסקורד"]
+
+[send]
+audio = ["voice_message", "document"]
+other = ["document"]
+
+# Discord draws every message on the same side: the user's own are told by
+# hovering one, which reveals an edit control on the user's own messages
+# only. A voice note cannot be edited, so it never shows it: only a text
+# tells by its absence; a voice note is the user's when it sits under the
+# user's author name, learnt from a text so recognised. Labels from
+# Discord's French and English interfaces, not yet read off the running
+# app (docs/decisions/messaging.md).
+[own]
+revealed = ["Modifier", "Edit"]
+kinds = ["text"]
+
+# Deleting the user's own message: hovering it reveals the "More" control,
+# whose menu holds the delete item; the confirmation's button deletes for
+# everyone (Discord has no "for me"). Labels not yet read off the running
+# app either.
+[delete]
+menu = ["Plus", "More"]
+item = ["Supprimer le message", "Delete Message"]
+everyone = ["Supprimer", "Delete"]
+cancel = ["Annuler", "Cancel"]

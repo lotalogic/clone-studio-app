@@ -1,0 +1,6 @@
+# Machine-written (he): awaits review by a native speaker. פקודות השמעה בזמן שצליל מבוקש מתנגן.
+
+[lexicon]
+stop = ["עצור", "תעצור", "די", "שקט", "מספיק"]
+pause = ["השהה", "השהיה", "חכה"]
+resume = ["המשך", "תמשיך", "נגן", "הפעל"]

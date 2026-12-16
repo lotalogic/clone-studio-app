@@ -1,0 +1,17 @@
+# 시작할 때, Clone Studio가 닫힐 때 진행 중이던 작업을 다시 하자고 제안합니다 (`resume_work.rs`).
+
+[texts]
+title = "다시 시작할까요?"
+say = "{{task}} 중에 Clone Studio가 닫혔습니다. 멈춘 곳에서 다시 시작할까요?"
+resume = "다시 시작"
+discard = "아니요, 그만두기"
+choose = "다시 시작할까요, 그만둘까요?"
+some_task = "작업"
+
+[texts.task]
+isolate_voices = "동영상 음성 분리"
+clone_voice = "목소리 복제"
+
+[lexicon]
+resume = ["네", "다시 시작", "계속", "응"]
+discard = ["아니요", "그만", "괜찮아요"]

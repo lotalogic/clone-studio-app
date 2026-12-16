@@ -1,0 +1,21 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[lexicon]
+list = [
+    "quali sono gli ingressi e le uscite audio", "quali ingressi e uscite audio ci sono",
+    "quali dispositivi audio ci sono", "elenca i dispositivi audio",
+    "elenca gli ingressi e le uscite audio",
+]
+which_input = [
+    "quale microfono usi", "che microfono usi", "quale microfono stai usando", "quale ingresso usi",
+    "con quale microfono mi ascolti",
+]
+which_output = [
+    "quale uscita usi", "su quale uscita parli", "quale uscita stai usando", "quale altoparlante usi",
+]
+show = [
+    "mostra i dispositivi audio", "fammi vedere i dispositivi audio", "mostrami i dispositivi audio",
+]
+switch = ["passa a", "passa al", "cambia a", "usa", "torna a", "torna al", "metti", "passa alle", "passa agli"]
+input_words = ["micro", "microfono", "ingresso"]
+output_words = ["uscita", "altoparlanti", "altoparlante", "casse"]

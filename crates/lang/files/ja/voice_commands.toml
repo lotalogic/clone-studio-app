@@ -1,0 +1,59 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+all_cancelled = "すべて取り消しました。"
+
+[lexicon]
+fillers = ["お願いします", "ありがとう", "ok", "ねえ", "あの", "今", "今すぐ", "ちょっと"]
+
+[lexicon.sleep]
+alone = ["スリープして", "聞くのをやめて", "聞き取りを一時停止", "スリープモードにして"]
+named = ["一時停止", "スリープ", "寝て", "休んで", "しばらく静かにして"]
+
+[lexicon.wake]
+phrases = ["起きて", "いる", "いますか", "戻って", "再開"]
+
+[lexicon.window]
+show = ["出てきて", "ウインドウを開いて", "ウインドウを表示して", "姿を見せて"]
+hide = ["隠れて", "隠して", "ウインドウを閉じて"]
+
+[lexicon.captions]
+show = ["テキストを表示して", "会話のテキストを表示して", "字幕を表示して", "字幕をオンにして", "話している内容を表示して"]
+hide = ["テキストを隠して", "字幕を隠して", "字幕をオフにして"]
+
+[lexicon.page]
+close = ["ページを閉じて", "このページを閉じて", "サイトを閉じて", "ページから離れて", "戻って", "アシスタントに戻って"]
+cancel_all = ["全部キャンセル", "すべてキャンセル", "全部やめて", "全部閉じて"]
+
+[lexicon.host]
+source_edit = ["編集できる", "変更できる", "修正できる"]
+source_objects = ["自分のコード", "あなたのコード", "ソースコード", "clone studio のソースコード"]
+use_voice = ["ボイスを使って"]
+launch_preview = ["テスト版を起動して", "プレビューをビルドして起動して"]
+speech_latency = ["音声の遅延はどれくらい", "音声のレイテンシは"]
+configure = ["アシスタントを設定して"]
+list_brains = ["どのモデルが使える", "モデルを表示して", "モデルの一覧", "使えるモデルを表示して"]
+list_brains_of = ["のモデルを表示して", "のモデルを見せて", "のモデルの一覧"]
+current_brain = ["どのモデルを使っている", "何のモデルを使っている"]
+switch = ["に切り替えて", "を使って"]
+
+[lexicon.use_model]
+verbs = ["モデルを使って", "使って", "に切り替えて", "に戻して"]
+articles = ["モデル"]
+after = ["モデル"]
+
+[lexicon.voice_models]
+omnivoice = ["オムニボイス"]
+zonos3_mini = ["ゾノス"]
+kokoro = ["ココロ"]
+chatterbox = ["チャッターボックス"]
+qwen3_tts = []
+
+[lexicon.voice_message]
+send = ["送って", "送信して"]
+note = ["ボイスメッセージ", "音声メッセージ", "ボイスメモ", "音声"]
+to = ["に"]
+stops = ["で", "と", "って"]
+voice_of = ["の声で"]
+say = ["と伝えて", "と言って", "って言って"]
+say_open = []

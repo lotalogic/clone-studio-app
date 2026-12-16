@@ -1,0 +1,81 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+all_cancelled = "Alles abgebrochen."
+
+[lexicon]
+fillers = ["bitte", "danke", "ok", "okay", "hey", "hallo", "he", "na", "jetzt", "sofort", "mal"]
+
+[lexicon.sleep]
+alone = [
+    "hör auf zuzuhören", "hör nicht mehr zu", "geh schlafen", "geh in den ruhemodus",
+    "mach eine pause", "pausiere das zuhören", "schlaf jetzt",
+]
+named = ["pause", "schlaf", "schlafen", "ruhemodus", "mach pause", "sei eine weile still", "pausieren"]
+
+[lexicon.wake]
+phrases = ["wach auf", "aufwachen", "bist du da", "bist du noch da", "hörst du mich", "komm zurück", "weiter", "mach weiter"]
+
+[lexicon.window]
+show = ["zeig dich", "zeige dich", "öffne dein fenster", "öffne das fenster", "zeig dein fenster"]
+hide = ["versteck dich", "verstecke dich", "schließ dein fenster", "schließ das fenster", "schließe das fenster"]
+
+[lexicon.captions]
+show = [
+    "zeig den text", "zeige den text", "zeig den text des gesprächs", "zeig den gesprächstext",
+    "zeig die untertitel", "untertitel an", "untertitel einschalten", "schalte die untertitel ein",
+    "zeig was du sagst",
+]
+hide = [
+    "versteck den text", "verstecke den text", "blende den text aus", "versteck die untertitel",
+    "untertitel aus", "untertitel ausschalten", "schalte die untertitel aus",
+]
+
+[lexicon.page]
+close = [
+    "schließ die seite", "schließe die seite", "schließ diese seite", "schließ die webseite",
+    "verlass die seite", "komm zurück", "zurück zum assistenten", "geh zurück zum assistenten",
+]
+cancel_all = ["alles abbrechen", "brich alles ab", "alles stoppen", "stopp alles", "alles schließen", "schließ alles"]
+
+[lexicon.host]
+source_edit = ["kannst du ändern", "kannst du bearbeiten", "kannst du verändern"]
+source_objects = [
+    "deinen code", "deinen quellcode", "deinen eigenen code", "deinen eigenen quellcode",
+    "den quellcode von clone studio",
+]
+use_voice = ["nimm die stimme", "benutze die stimme", "verwende die stimme"]
+launch_preview = ["starte die testversion", "baue und starte die vorschau", "starte die vorschau"]
+speech_latency = ["wie hoch ist deine sprachlatenz", "wie war die sprachlatenz"]
+configure = ["richte meinen assistenten ein", "konfiguriere meinen assistenten"]
+list_brains = [
+    "welche modelle kannst du benutzen", "zeig die modelle", "zeig modelle", "liste die gehirne", "liste die ki-modelle", "zeig die ki-modelle",
+    "zeig die verfügbaren modelle",
+]
+list_brains_of = ["zeig mir die modelle von", "zeig die modelle von", "zeig mir die ki-modelle von", "zeig die ki-modelle von"]
+current_brain = ["welches modell benutzt du", "welches modell verwendest du"]
+switch = ["wechsle zu", "wechsel zu", "nimm", "benutze"]
+
+[lexicon.use_model]
+verbs = [
+    "benutze das modell", "nimm das modell", "verwende das modell", "benutze", "nimm", "verwende",
+    "wechsle zum modell", "wechsle zu", "wechsel zu", "geh zurück zu",
+]
+articles = ["das modell", "das", "den", "dem"]
+after = ["modell"]
+
+[lexicon.voice_models]
+omnivoice = []
+zonos3_mini = []
+kokoro = []
+chatterbox = []
+qwen3_tts = []
+
+[lexicon.voice_message]
+send = ["schick", "schicke", "sende", "send"]
+note = ["sprachnachricht", "audio", "sprachmemo", "audionachricht"]
+to = ["an"]
+stops = ["mit", "und", "für", "die", "dass", "in"]
+voice_of = ["mit der stimme von"]
+say = ["und sag ihr", "und sag ihm", "und sag ihnen", "und sag", "mit dem text", "die sagt"]
+say_open = []

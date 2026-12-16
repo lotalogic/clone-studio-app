@@ -1,0 +1,6 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+kokoro_note = "기본 제공 목소리(Kokoro)입니다. 프랑스어 목소리는 하나뿐이며, 목소리를 복제하거나(ZONOS3-Mini 또는 OmniVoice) OmniVoice의 기본 목소리 갤러리에서 더 추가할 수 있습니다."
+zonos_note = "ZONOS3-Mini의 기본 목소리입니다. 언어마다 여성과 남성 목소리가 하나씩 있으며, 목소리를 복제하면 더 늘릴 수 있습니다."
+presets_note = "{{model}}의 사용자 언어용 기본 음성입니다. 이 모델로 음성을 복제할 수도 있습니다."

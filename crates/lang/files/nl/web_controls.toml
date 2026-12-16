@@ -1,0 +1,16 @@
+# Machine-written (Dutch): awaits review by a native speaker. A site's
+# controls, as stems.
+
+[lexicon]
+pause = ["pauze", "pauzeren", "hervatten"]
+send = ["verstu", "verzend", "stuur"]
+discard = ["verwijder", "annuleer", "weggooien"]
+download = ["downloaden", "opslaan"]
+options = ["opties", "menu", "meer", "acties"]
+sign_in = ["inloggen", "aanmelden", "log in"]
+qr = ["koppelen", "scan", "apparaat koppelen", "gekoppelde apparaten", "qr"]
+close = ["sluiten", "niet nu", "later", "misschien later", "overslaan"]
+ack = ["doorgaan", "begrepen", "ok", "oké", "klaar"]
+choice = ["cookies", "toestemming", "privacy", "persoonsgegevens", "voorwaarden", "beleid", "accepteren", "akkoord", "meldingen", "locatie", "camera", "microfoon", "abonneren", "aanmelden", "upgrade", "betaling", "download de app", "open de app", "uitloggen", "verwijderen", "wachtwoord"]
+consent = ["cookies", "toestemming", "privacy", "avg"]
+refuse = ["weigeren", "alles weigeren", "alleen noodzakelijke", "alleen noodzakelijk", "alleen functionele", "doorgaan zonder accepteren"]

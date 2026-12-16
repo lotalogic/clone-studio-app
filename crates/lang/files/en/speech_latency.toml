@@ -1,0 +1,6 @@
+# "How long does your voice take?": the last measurements, said aloud.
+
+[texts]
+none = "No speech has been generated in this session yet."
+generated = "The last generation with {{model}} took {{ms}} milliseconds. Its playback has not been measured. "
+played = "For the last sound played with {{model}}, it took {{ms}} milliseconds from sending the request to audio output, including {{wait}} milliseconds waiting to request playback."

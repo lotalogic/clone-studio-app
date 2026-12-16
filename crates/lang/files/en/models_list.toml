@@ -1,0 +1,128 @@
+# The models of a family on the stage (models_list): what is installed,
+# then what can be installed, each with Install.
+
+[texts]
+title_all = "Models"
+title_voice = "Voice models"
+title_speech_to_text = "Speech recognition models"
+title_language = "Language models"
+title_cleaner = "Audio cleaning models"
+title_voice_detector = "Voice detection models"
+say = "Here are the models: the installed ones, then the ones you can install."
+installed = "Installed"
+# {{n}}: how many.
+available.one = "Available to install · 1 model"
+available.other = "Available to install · {{n}} models"
+# {{words}}: what the user named.
+available_matching = "Available to install, matching “{{words}}”"
+nothing_installed = "None installed."
+nothing_available = "Everything is installed."
+# {{model}}: the model's name.
+install = "Install {{model}}"
+close = "Close"
+show_all = "Show all"
+choose = "Choose a model to install, or close the list."
+# {{n}}: how many fit.
+several = "Several models fit: say its full name, or press Install on one."
+none_fits = "No model of the list has that name."
+# An installed model's action. {{model}}: the model's name.
+use = "Use {{model}}"
+# Shown and said once the user made an installed speech-to-text model the one in use.
+now_used = "{{model}} is now the speech recognition model in use."
+# {{voice}}: the voice the assistant now speaks with; {{model}}: its model.
+already_in_use = "{{model}} is already in use."
+already_installed = "{{model}} is already installed: press Use, or say “use {{model}}”."
+already_installed_only = "{{model}} is already installed."
+not_installed = "{{model}} is not installed yet: press Install, or say “install {{model}}”."
+not_installed_several = "No installed model has that name: the ones that can be installed are shown."
+several_installed = "Several installed models fit: say its full name, or press Use on one."
+in_use = "in use"
+loaded = "loaded"
+clones = "clones voices"
+presets = "ready-made voices"
+family_voice = "voice"
+family_speech_to_text = "speech recognition"
+family_language = "language"
+family_cleaner = "audio cleaning"
+family_voice_detector = "voice detection"
+# The family whose models cannot be installed from this list.
+installed_elsewhere = "Installed from the assistant's settings or on first use."
+
+too_large_tag = "too large for this computer"
+# {{need}}, {{available}}, {{total}}: "3.3 GB".
+too_large = "Too large for this computer: needs about {{need}}, {{available}} available ({{total}} in all)."
+too_large_total = "Too large for this computer: needs about {{need}}, {{total}} in all."
+too_large_available = "Too large for this computer: needs about {{need}}, {{available}} available."
+install_too_large = "Install anyway (too large for this computer)"
+# A behaviour measured on the model (`SttCaution`), shown under it.
+caution_may_answer = "Can reply to what was said instead of transcribing it (a short question or command): not suited to spoken commands."
+# {{language}}: the assistant's language, "French".
+made_for.one = "Made for {{language}} · 1 model"
+made_for.other = "Made for {{language}} · {{n}} models"
+general.one = "General and multilingual · 1 model"
+general.other = "General and multilingual · {{n}} models"
+other_languages.one = "Not for {{language}} · 1 model"
+other_languages.other = "Not for {{language}} · {{n}} models"
+
+# Sections of the list when every family is shown (one panel each), and the
+# options that show one of them.
+section_voice = "Speech synthesis"
+section_speech_to_text = "Speech recognition"
+# The assistant's brains and the local language models.
+section_language = "Intelligence"
+section_cleaner = "Audio cleaning"
+section_voice_detector = "Voice detection"
+# A section header's short count, joined by " · ". {{n}}: how many.
+count_installed.one = "1 installed"
+count_installed.other = "{{n}} installed"
+count_available.one = "1 to install"
+count_available.other = "{{n}} to install"
+# Brains set up (key or sign-in) or programs found.
+count_ready.one = "1 intelligence"
+count_ready.other = "{{n}} intelligences"
+# Over the assistant's brains in the brain section.
+brains_title = "The assistant's intelligence models"
+# Over the local language models in the brain section.
+local_installed = "Local models installed"
+nothing_installed_local = "No local model installed."
+# Speech-to-text model family display names (one row per family).
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+# Accessible label of a family row's variant dropdown. {{family}}: the family name.
+variant_of = "Variant: {{family}}"
+# Short tag on a variant option in the dropdown when it is installed.
+variant_installed = "installed"
+
+[lexicon]
+# Before the models' kind: "show me the voice models".
+show = ["show", "show me", "list", "list me", "display", "what are", "which are", "give me", "let me see", "i want to see", "what are all", "which", "show only", "show me only", "only show", "only show me", "just show", "just show me", "show just", "show me just", "display only", "only display", "list only", "only list"]
+every = ["the models", "models", "all the models", "the available models", "the installed models", "every model", "the models available", "the list of models", "the list of the models", "the model list"]
+voice = ["the voice models", "voice models", "the available voice models", "available voice models", "the voice models available", "all the voice models", "the list of voice models", "the installable voice models", "the voice models i can install", "the text to speech models", "text to speech models", "the available text to speech models", "available text to speech models", "the text to speech models available", "all the text to speech models", "the list of text to speech models", "the installable text to speech models", "the text to speech models i can install", "the tts models", "tts models", "the available tts models", "available tts models", "the tts models available", "all the tts models", "the list of tts models", "the installable tts models", "the tts models i can install", "the speech synthesis models", "speech synthesis models", "the available speech synthesis models", "available speech synthesis models", "the speech synthesis models available", "all the speech synthesis models", "the list of speech synthesis models", "the installable speech synthesis models", "the speech synthesis models i can install", "voice models can i install", "voice models are available", "text to speech models can i install", "text to speech models are available", "tts models can i install", "tts models are available", "speech synthesis models can i install", "speech synthesis models are available"]
+speech_to_text = ["the speech recognition models", "speech recognition models", "the available speech recognition models", "available speech recognition models", "the speech recognition models available", "all the speech recognition models", "the list of speech recognition models", "the installable speech recognition models", "the speech recognition models i can install", "the speech to text models", "speech to text models", "the available speech to text models", "available speech to text models", "the speech to text models available", "all the speech to text models", "the list of speech to text models", "the installable speech to text models", "the speech to text models i can install", "the stt models", "stt models", "the available stt models", "available stt models", "the stt models available", "all the stt models", "the list of stt models", "the installable stt models", "the stt models i can install", "the transcription models", "transcription models", "the available transcription models", "available transcription models", "the transcription models available", "all the transcription models", "the list of transcription models", "the installable transcription models", "the transcription models i can install", "the voice recognition models", "voice recognition models", "the available voice recognition models", "available voice recognition models", "the voice recognition models available", "all the voice recognition models", "the list of voice recognition models", "the installable voice recognition models", "the voice recognition models i can install", "the whisper models", "whisper models", "the available whisper models", "available whisper models", "the whisper models available", "all the whisper models", "the list of whisper models", "the installable whisper models", "the whisper models i can install", "speech recognition models can i install", "speech recognition models are available", "speech to text models can i install", "speech to text models are available", "stt models can i install", "stt models are available", "transcription models can i install", "transcription models are available", "voice recognition models can i install", "voice recognition models are available", "whisper models can i install", "whisper models are available"]
+language = ["the llms", "llms", "the llm models", "the language models", "language models", "the available language models", "available language models", "the language models available", "all the language models", "the list of language models", "the installable language models", "the language models i can install", "the local models", "local models", "the available local models", "available local models", "the local models available", "all the local models", "the list of local models", "the installable local models", "the local models i can install", "the llm models", "llm models", "the available llm models", "available llm models", "the llm models available", "all the llm models", "the list of llm models", "the installable llm models", "the llm models i can install"]
+cleaner = ["the audio cleaning models", "audio cleaning models", "the available audio cleaning models", "available audio cleaning models", "the audio cleaning models available", "all the audio cleaning models", "the list of audio cleaning models", "the installable audio cleaning models", "the audio cleaning models i can install", "the cleaning models", "cleaning models", "the available cleaning models", "available cleaning models", "the cleaning models available", "all the cleaning models", "the list of cleaning models", "the installable cleaning models", "the cleaning models i can install", "the denoising models", "denoising models", "the available denoising models", "available denoising models", "the denoising models available", "all the denoising models", "the list of denoising models", "the installable denoising models", "the denoising models i can install", "the noise reduction models", "noise reduction models", "the available noise reduction models", "available noise reduction models", "the noise reduction models available", "all the noise reduction models", "the list of noise reduction models", "the installable noise reduction models", "the noise reduction models i can install"]
+voice_detector = ["the voice detection models", "voice detection models", "the available voice detection models", "available voice detection models", "the voice detection models available", "all the voice detection models", "the list of voice detection models", "the installable voice detection models", "the voice detection models i can install", "the voice activity models", "voice activity models", "the available voice activity models", "available voice activity models", "the voice activity models available", "all the voice activity models", "the list of voice activity models", "the installable voice activity models", "the voice activity models i can install", "the vad models", "vad models", "the available vad models", "available vad models", "the vad models available", "all the vad models", "the list of vad models", "the installable vad models", "the vad models i can install"]
+# While the list is open only: the brain section ("show only the brains").
+# Not a request to open the list, nor to change the brain.
+brain = ["brain", "brains", "the brain", "the brains", "the assistant's brains", "intelligence", "the intelligence", "intelligences", "the intelligences", "intelligence model", "intelligence models", "the intelligence model", "the intelligence models", "the assistant's intelligence models"]
+install = ["install", "please install", "download", "get"]
+# The verbs of `install` that can only mean installing: said with a name no
+# model has, the list answers it itself ("no model has that name").
+install_verb = ["install", "please install", "download"]
+# Said between the verb and the name: "install the model Parakeet".
+model_word = ["the model", "model", "the", "a", "the one called", "the model called"]
+# Said after the name: "use the Whisper base model".
+model_after = ["model", "please", "model please", "one", "one please"]
+close = ["close", "close the list", "done", "that's all"]
+show_all = ["show all", "show them all", "all of them", "the whole list"]
+# Before an installed model's name: "use Whisper base", "switch to the second one".
+use = ["use", "use the model", "use model", "switch to", "switch to the model", "go back to", "activate", "activate the model", "select", "select the model", "choose", "choose the model", "pick", "take"]
+# The forms of `use` that can only mean using a model: said with a name no
+# model has, the list answers it itself.
+use_verb = ["use the model", "use model", "switch to the model", "activate", "activate the model", "select the model", "choose the model"]

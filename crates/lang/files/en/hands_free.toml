@@ -1,0 +1,9 @@
+# Hands-free listening: the words that only stop the assistant. Said alone
+# (repeated, or with "please"), they never start a turn. Kept tiny: anything
+# longer is a request for the model.
+
+[lexicon]
+stop = ["stop", "stop it", "cancel", "be quiet", "quiet", "shut up", "enough"]
+# Words that cut an answer being spoken, even over a weak echo canceller,
+# without being an order when nothing plays.
+barge_in = ["wait", "wait a second", "wait a minute", "hold on", "hang on", "one second", "one moment", "pause", "excuse me"]

@@ -1,0 +1,72 @@
+# Die Dateiauswahl (Workflow open_files).
+
+[texts]
+listen_all = "Nacheinander anhören"
+forgotten = "Auswahl vergessen."
+pick_title = "Dateien auswählen"
+pick_say = "Wählen Sie eine oder mehrere Dateien oder Ordner und drücken Sie Öffnen."
+pick_one_say = "Wählen Sie eine Datei."
+pick_folders_title = "Ordner auswählen"
+pick_folders_say = "Wählen Sie einen oder mehrere Ordner."
+what_file = "Was möchten Sie mit dieser Datei tun?"
+what_folder = "Was möchten Sie mit diesem Ordner tun?"
+listen = "Anhören"
+send = "Als Sprachnachricht senden…"
+send_too_many = "Höchstens {{max}} Dateien pro Sendung."
+clone = "Diese Stimme klonen"
+edit = "Bearbeiten"
+transcribe = "Transkribieren"
+open_folder = "Inhalt anzeigen"
+change = "Auswahl ändern"
+close = "Schließen"
+kind_audio = "Audio"
+kind_video = "Video"
+kind_image = "Bild"
+kind_text = "Text"
+kind_folder = "Ordner"
+kind_other = "Datei"
+to_title = "Als Sprachnachricht senden"
+to_say = "An wen soll ich sie senden?"
+to_label = "Empfänger"
+not_here = "Wählen Sie eine der angezeigten Aktionen."
+transcribed_by = "Transkribiert von {{model}} ({{language}})"
+here_transcript = "Hier ist die Transkription."
+
+[texts.what_several]
+one = "Was möchten Sie mit diesem Element tun?"
+other = "Was möchten Sie mit diesen {{n}} Elementen tun?"
+
+[texts.picked_title]
+one = "Ausgewähltes Element"
+other = "{{n}} ausgewählte Elemente"
+
+[texts.folder_count]
+one = "1 Element"
+other = "{{n}} Elemente"
+
+[texts.more_items]
+one = "… und 1 weiteres"
+other = "… und {{n}} weitere"
+
+[lexicon]
+listen_all = ["alle anhören", "nacheinander anhören"]
+show_selection = ["diese datei", "die ausgewählte datei", "zeig die auswahl", "zurück zur datei", "zurück zur auswahl"]
+open = ["öffne eine datei", "datei öffnen", "wähle eine datei", "zeig meine dateien"]
+open_verbs = ["öffne", "öffnen", "zeig", "zeige", "wähle", "auswählen"]
+file_words = ["datei", "dateien"]
+folder_words = ["ordner", "verzeichnis"]
+open_not = ["nicht", "finder", "schließe"]
+open_folders = ["öffne einen ordner", "ordner öffnen"]
+forget = ["vergiss die auswahl", "auswahl löschen"]
+this_words = ["diese", "dieses", "diesen", "sie", "es"]
+listen = ["anhören", "abspielen", "spiel es ab"]
+send = ["senden", "schick es"]
+clone = ["klonen", "diese stimme klonen"]
+edit = ["bearbeiten", "bearbeite es"]
+transcribe = ["transkribieren", "transkribiere es"]
+open_folder = ["öffne ihn", "inhalt anzeigen"]
+change = ["auswahl ändern", "andere datei"]
+close = ["schließen", "fertig"]
+
+[patterns]
+recipient = ["{name} über {site}", "{name} per {site}"]

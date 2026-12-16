@@ -1,0 +1,36 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+background = "Continuar en segundo plano"
+back = "Atrás"
+cancel = "Cancelar"
+ok = "Aceptar"
+
+[lexicon]
+background = ["en segundo plano", "continúa en segundo plano", "hazlo en segundo plano"]
+cancel = ["cancela", "cancelar", "cancélalo", "cancela todo", "déjalo", "olvídalo", "olvídalo ya", "anula", "cancele"]
+back = ["atrás", "vuelve atrás", "volver atrás", "anterior", "paso anterior", "vuelve", "regresa"]
+record = ["graba", "grabar", "empieza", "empezar", "adelante", "vamos", "comienza", "dale"]
+polite = ["por favor", "gracias", "muchas gracias"]
+choice_negations = ["no", "sin", "excepto", "salvo", "menos", "mejor", "cancela"]
+action_negations = ["no", "nunca"]
+ordinal_articles = ["el", "la"]
+
+[lexicon.verbs]
+cancel = ["cancelar", "cancela", "cancele", "cancelad", "cancélalo", "cancelado", "cancela todo", "anula"]
+back = ["atrás", "vuelve", "volver", "vuelve atrás", "regresa", "volvamos"]
+skip = ["saltar", "salta", "omitir", "omite", "pasa", "sáltala", "salte"]
+listen = ["escuchar", "escucha", "escuche", "ponlo", "reprodúcelo", "déjame oír", "quiero escuchar"]
+continue = ["continuar", "continúa", "continúe", "sigue", "siga", "seguimos", "adelante"]
+stop = ["detener", "detén", "para", "pare", "parar"]
+retry = ["reintentar", "reintenta", "inténtalo de nuevo", "vuelve a intentarlo", "otra vez"]
+finish = ["terminar", "termina", "termine", "listo", "he terminado", "ya está", "finalizar"]
+redo = ["rehacer", "rehaz", "rehazlo", "repite"]
+choose = ["elegir", "elige", "elija", "elijo"]
+start = ["empezar", "empieza", "empiece", "comenzar", "comienza", "empezamos"]
+keep = ["conservar", "conserva", "mantener", "mantén", "quédate con", "guarda"]
+test = ["probar", "prueba", "pruebe"]
+download = ["descargar", "descarga", "descargue"]
+install = ["instalar", "instala", "instale"]
+record = ["grabar", "graba", "grabe"]
+use = ["usar", "usa", "use", "utilizar", "utiliza"]

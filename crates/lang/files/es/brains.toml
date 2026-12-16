@@ -1,0 +1,34 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+local_model = "el modelo local"
+locally = "{{model}} en local"
+through = "{{model}} a través de {{provider}}"
+switching_local = "Cambio a {{who}}; sus próximas solicitudes se quedan en este equipo."
+switching_hosted = "Cambio a {{who}}; sus próximas solicitudes irán ahí."
+using = "Uso {{who}}."
+using_effort = "Uso {{who}}, esfuerzo {{effort}}."
+none = "No hay ninguna inteligencia elegida."
+
+[lexicon]
+articles = ["el", "la", "al"]
+through = ["vía", "a través de", "con", "por"]
+
+[lexicon.providers]
+local = ["local", "modelo local", "este equipo", "el modelo local"]
+anthropic = []
+openai = []
+google = []
+custom = ["personalizado", "endpoint personalizado"]
+claude_cli = []
+codex_cli = []
+agy_cli = []
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["esfuerzo mínimo"]
+low = ["esfuerzo bajo"]
+medium = ["esfuerzo medio"]
+high = ["esfuerzo alto"]
+xhigh = ["esfuerzo muy alto"]
+max = ["esfuerzo máximo"]

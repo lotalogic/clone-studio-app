@@ -1,0 +1,6 @@
+# Machine-written (ko): awaits review by a native speaker. 요청한 소리가 재생되는 동안 말하는 재생 명령.
+
+[lexicon]
+stop = ["멈춰", "정지", "그만", "조용히 해", "스톱"]
+pause = ["일시정지", "일시 정지", "잠깐만"]
+resume = ["계속", "계속해", "재생", "다시 재생"]

@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-ko-f"
+name = "여성 음성 (한국어)"
+language = "ko"
+gender = "female"
+candidate = "ko_f_fl_10030969"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "aa26288fddf4db70589cd67609ea69cf877592615e57cebaf73eef62c16ddab9"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 11.815
+fmaxHz = 7883.0
+loudnessLufs = -31.66
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS ko_kr train clip 10030969438461356594.wav (row id 1433, female; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz (member 10030969438461356594.wav; metadata in data/ko_kr/train.tsv)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10030969438461356594.wav. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "8b4fd3b5f1b8d1e32bafda7fccc27f08a7245ade2bbbb2af783323914c20c211"

@@ -1,0 +1,214 @@
+# NVIDIA MagpieTTS Multilingual 357M, run by audiocpp_server (engine kind
+# audiocpp-server: crates/engine/src/audiocpp/). Data only. The file is
+# audio.cpp's GGUF conversion, Q8_0 (the smallest published); revision, size
+# and LFS hash read from the Hugging Face API on 2026-12-04, and the file
+# downloaded and hashed that day.
+id = "magpie-tts-357m"
+engine = "audiocpp-server"
+name = "Magpie TTS Multilingual 357M"
+description = "NVIDIA's multilingual speech model (about 0.36B parameters) with five ready-made voices that speak nine languages here, French among them; it does not clone voices."
+upstream = [
+    "https://huggingface.co/nvidia/magpie_tts_multilingual_357m",
+    "https://github.com/0xShug0/audio.cpp",
+    "https://huggingface.co/audio-cpp/audio.cpp-gguf",
+]
+engine_tag = "magpie-tts-multilingual-357m-q8_0-audiocpp-0.9.7"
+profile_file = "voice.preset"
+sample_rate = 22050
+# 1.6 GB of weights, about 1.4 GB of working set: beside the local language
+# model, like ZONOS3-Mini.
+residency = "light"
+# Offered by the first-run wizard among its other models: it speaks at once
+# with its own voices.
+first_run_others = true
+spoken_names = ["magpie", "magpie tts", "mag pie"]
+notes = [
+    "The runtime is audio.cpp's own release archive for the platform (audiocpp::ASSETS), downloaded at install; its size is added to the file below.",
+    "Tried on 2026-12-04 on Windows (i7-10700K, Radeon RX 5700 XT) with audiocpp_cli and audiocpp_server 0.9.7: a French and an English sentence on Vulkan and a French one on the processor (8 threads), each read back word for word by a speech-to-text model (Qwen3-ASR 0.6B). One-shot runs, model load included: 3.4 s of French in 8.7 s on Vulkan, 3.7 s in 24.6 s on the processor; the warm speed through the server was not measured.",
+    "The server takes the voice by its name in the OpenAI-style voice field (the five names answered with five different recordings; an unknown name is refused): checked that day.",
+    "The card lists twelve languages. Japanese is not offered: audio.cpp has not ported its tokenizer. Arabic and Portuguese are not offered: the runtime takes them under regional codes (ar-MSA, pt-BR) that the app does not send. Only French and English were run; the seven other languages are listed from the card and the runtime's own list.",
+    "The card names five English voices that speak every language and does not give their gender. Listed here from the median pitch measured on a French sentence generated with each (Aria 240 Hz, Sofia 218 Hz, Jason 146 Hz, John 135 Hz); Leo (192 Hz) is left without one.",
+    "Upstream removed cloning from this release (model card). It generates up to 20 seconds at a time; audio.cpp splits longer text.",
+    "Not heard by anyone.",
+]
+
+[engine_options]
+family = "magpie_tts"
+task = "tts"
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+weights = "NVIDIA Open Model License"
+weights_url = "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license"
+commercial_use = true
+notice = "MagpieTTS is released by NVIDIA under the NVIDIA Open Model License; its card says it is ready for commercial use. The licence text itself was not read for attribution duties."
+
+[capabilities]
+clones = false
+needs_transcript = false
+languages = ["de", "en", "es", "fr", "hi", "it", "ko", "vi", "zh"]
+streaming = false
+speed = false
+style_controls = []
+watermark = false
+
+# Two of the five voices for each language (the same voices: `voice` is the
+# name the model takes), then the three others in English.
+[[presets]]
+id = "aria-de"
+voice = "Aria"
+name = "Aria (DE)"
+language = "de"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-de"
+voice = "Jason"
+name = "Jason (DE)"
+language = "de"
+gender = "male"
+[[presets]]
+id = "aria-en"
+voice = "Aria"
+name = "Aria (EN)"
+language = "en"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-en"
+voice = "Jason"
+name = "Jason (EN)"
+language = "en"
+gender = "male"
+[[presets]]
+id = "aria-es"
+voice = "Aria"
+name = "Aria (ES)"
+language = "es"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-es"
+voice = "Jason"
+name = "Jason (ES)"
+language = "es"
+gender = "male"
+[[presets]]
+id = "aria-fr"
+voice = "Aria"
+name = "Aria (FR)"
+language = "fr"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-fr"
+voice = "Jason"
+name = "Jason (FR)"
+language = "fr"
+gender = "male"
+[[presets]]
+id = "aria-hi"
+voice = "Aria"
+name = "Aria (HI)"
+language = "hi"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-hi"
+voice = "Jason"
+name = "Jason (HI)"
+language = "hi"
+gender = "male"
+[[presets]]
+id = "aria-it"
+voice = "Aria"
+name = "Aria (IT)"
+language = "it"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-it"
+voice = "Jason"
+name = "Jason (IT)"
+language = "it"
+gender = "male"
+[[presets]]
+id = "aria-ko"
+voice = "Aria"
+name = "Aria (KO)"
+language = "ko"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-ko"
+voice = "Jason"
+name = "Jason (KO)"
+language = "ko"
+gender = "male"
+[[presets]]
+id = "aria-vi"
+voice = "Aria"
+name = "Aria (VI)"
+language = "vi"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-vi"
+voice = "Jason"
+name = "Jason (VI)"
+language = "vi"
+gender = "male"
+[[presets]]
+id = "aria-zh"
+voice = "Aria"
+name = "Aria (ZH)"
+language = "zh"
+gender = "female"
+language_default = true
+[[presets]]
+id = "jason-zh"
+voice = "Jason"
+name = "Jason (ZH)"
+language = "zh"
+gender = "male"
+[[presets]]
+id = "sofia-en"
+voice = "Sofia"
+name = "Sofia (EN)"
+language = "en"
+gender = "female"
+[[presets]]
+id = "john-en"
+voice = "John"
+name = "John (EN)"
+language = "en"
+gender = "male"
+note = "the card's one public voice, credited there to a LibriVox reader; the four others are NVIDIA's own"
+[[presets]]
+id = "leo-en"
+voice = "Leo"
+name = "Leo (EN)"
+language = "en"
+note = "no gender listed: its measured pitch (192 Hz) does not settle it"
+
+[[files]]
+path = "magpie-tts-multilingual-357m-q8_0.gguf"
+repo = "audio-cpp/audio.cpp-gguf"
+revision = "b675fd209dec9444ad9fa3cdc9e70d66c0090cd3"
+repo_path = "MagpieTTS-Multilingual-357M-GGUF/magpie-tts-multilingual-357m-q8_0.gguf"
+size = 1562142912
+sha256 = "c762503a80f9af75db33379763b923c5c8a00ca79374e1e0d4051e6d68151377"
+
+[memory]
+source = "measured"
+min_bytes = 1290000000
+max_bytes = 1430000000
+note = "peak committed memory reported by audiocpp_cli 0.9.7 (metrics.memory.peak_footprint_mb) on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT), the Q8_0 file, one sentence: 1.29 GB on the processor, 1.41 to 1.43 GB on Vulkan (video memory not measured)"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan"]
+cpu = true
+note = "Run on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT) on Vulkan and on the processor alone (about seven times slower than real time there, load included). Video memory not measured; Metal and CUDA were not run by this project (upstream's examples use CUDA)."

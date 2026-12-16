@@ -1,0 +1,31 @@
+# Les appareils audio demandés ou changés à la voix.
+
+[lexicon]
+list = [
+    "quelles sont les entrées et sorties audio", "quelles sont les entrées et les sorties audio",
+    "quelles sont les entrées et sorties", "quels sont les périphériques audio",
+    "quels périphériques audio as-tu", "liste les périphériques audio",
+    "liste les entrées et sorties audio", "liste les entrées et les sorties audio",
+    "liste les micros et les sorties",
+]
+which_input = [
+    "quel micro utilises-tu", "quel micro tu utilises", "quel micro est utilisé",
+    "quel est le micro", "quel est le micro utilisé", "quelle est l'entrée audio",
+    "quelle entrée audio utilises-tu", "sur quel micro tu m'écoutes",
+    "avec quel micro tu m'écoutes",
+]
+which_output = [
+    "sur quelle sortie tu parles", "sur quelle sortie parles-tu", "quelle sortie utilises-tu",
+    "quelle sortie tu utilises", "quelle est la sortie audio", "quelle est la sortie",
+]
+show = [
+    "montre les périphériques audio", "affiche les périphériques audio",
+    "montre les entrées et sorties audio", "montre les entrées et les sorties audio",
+    "affiche les entrées et sorties audio", "montre-moi les périphériques audio",
+]
+switch = [
+    "passe sur", "passe à", "bascule sur", "bascule vers", "change pour", "utilise", "prends",
+    "remets", "mets", "reviens à", "reviens sur", "retourne à", "retourne sur",
+]
+input_words = ["micro", "microphone", "entrée"]
+output_words = ["sortie", "haut", "parleurs"]

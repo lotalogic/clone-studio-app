@@ -1,0 +1,81 @@
+{
+  "children": [
+    {
+      "id": "not-yet",
+      "props": {
+        "text": "Pocket TTS est installé mais pas encore utilisé : l’assistant garde sa voix actuelle tant que vous n’en choisissez pas une ci-dessous."
+      },
+      "trusted": true,
+      "type": "text"
+    },
+    {
+      "id": "voices-title",
+      "props": {
+        "text": "Français · 2 voix"
+      },
+      "trusted": true,
+      "type": "text"
+    },
+    {
+      "id": "act-voices",
+      "props": {
+        "density": "compact",
+        "items": [
+          {
+            "actions": [
+              {
+                "icon": "play",
+                "id": "listen",
+                "label": "Écouter Estelle"
+              },
+              {
+                "icon": "plus",
+                "id": "add",
+                "label": "Ajouter Estelle à mes voix"
+              },
+              {
+                "id": "use",
+                "label": "Choisir",
+                "tone": "primary"
+              }
+            ],
+            "badge": "par défaut",
+            "id": "0",
+            "meta": "CC0",
+            "title": "Estelle"
+          },
+          {
+            "actions": [
+              {
+                "icon": "play",
+                "id": "listen",
+                "label": "Écouter Alba"
+              },
+              {
+                "icon": "plus",
+                "id": "add",
+                "label": "Ajouter Alba à mes voix"
+              },
+              {
+                "id": "use",
+                "label": "Choisir",
+                "tone": "primary"
+              }
+            ],
+            "id": "1",
+            "meta": "CC0",
+            "title": "Alba"
+          }
+        ]
+      },
+      "trusted": true,
+      "type": "list"
+    }
+  ],
+  "id": "voices",
+  "props": {
+    "gap": "sm"
+  },
+  "trusted": true,
+  "type": "stack"
+}

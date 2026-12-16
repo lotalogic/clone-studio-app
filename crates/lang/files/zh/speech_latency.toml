@@ -1,0 +1,6 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+none = "本次会话还没有生成过语音。"
+generated = "上一次用 {{model}} 生成用了 {{ms}} 毫秒。它的播放还没有测量。"
+played = "上一次用 {{model}} 播放的声音，从发送请求到音频输出用了 {{ms}} 毫秒，其中等待请求播放用了 {{wait}} 毫秒。"

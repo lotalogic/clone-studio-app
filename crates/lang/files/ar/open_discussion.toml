@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "فتح محادثة"
+who = "أي محادثة تريد فتحها؟"
+opened = "تم فتح المحادثة مع {{name}}."
+site_open = "تم فتح {{site}}."
+no_site = "أي موقع تريد فتحه؟"
+
+[patterns]
+open = ["{_} افتح قناة {person} على {site}","{_} افتح المحادثة مع {person} على {site}"]
+site = ["{_} افتح {site}"]

@@ -1,0 +1,43 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+mine = "你的一个声音"
+ready_made = "预设声音"
+female = " · 女声"
+male = " · 男声"
+clone = "用这个模型克隆一个新声音"
+title = "{{model}} 的声音"
+question = "在 {{model}} 上我该用哪个声音说话？说“听第一个”即可试听。"
+no_voice = "这个模型还没有声音：克隆一个吧。"
+listen = "试听 {{voice}}"
+cloning = "好的，我们来克隆一个新声音。"
+choose = "请选择一个声音。"
+later = "以后再说"
+add = "将 {{voice}} 添加到我的声音"
+added = "{{voice}} 已添加到您的声音。"
+other_languages = "其他语言的声音（{{n}}）"
+installed_title = "{{model}} 已安装"
+installed_question = "这是它为您的语言提供的声音。我该用哪一个说话？说“听第一个”试听，或说“以后再说”。"
+licence = " · 许可 {{licence}}"
+licence_unknown = " · 未注明许可"
+default_voice = " · 默认声音"
+section.other = "{{language}} · {{n}} 个声音"
+use = "使用 {{voice}}"
+stop = "停止 {{voice}}"
+no_licence = "未注明许可"
+female_tag = "女"
+male_tag = "男"
+default_tag = "默认"
+loading = "正在加载 {{model}}… 第一次试听需要几秒钟"
+choose_short = "选择"
+not_in_use_yet = "{{model}} 已安装但尚未使用：在您从下方选择一个声音之前，助手保留当前声音。"
+
+[lexicon]
+clone = ["克隆", "克隆一个声音", "克隆一个新声音", "一个新声音"]
+articles = ["那个", "这个"]
+female = ["女声", "女的", "女性"]
+male = ["男声", "男的", "男性"]
+voice_prefix = ["声音"]
+listen = ["听", "听一下", "试听", "播放"]
+this_one = ["那个", "这个", "就这个", "就那个"]
+pick = ["选", "选择", "要"]

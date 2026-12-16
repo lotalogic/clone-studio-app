@@ -1,0 +1,19 @@
+# The agent loop's errors and tool results the model reads
+# (crates/agent/src/agent.rs). English for every language (rules for the
+# model, never shown to the user).
+
+[texts]
+# {{secs}}: the request's time limit.
+no_answer_within = "no complete answer within {{secs}} s"
+declined = "The model declined."
+max_tokens = "The answer was cut by the output limit."
+# {{why}}: what was wrong with the call.
+invalid_call = "Error (invalid_call): {{why}} Call one of the listed tools with a JSON object of arguments."
+# {{secs}}: the tool's time limit.
+tool_timeout = "Error (timeout): the tool did not finish within {{secs}} s."
+cancelled = "Error (cancelled): the user cancelled the request."
+# {{name}}: the name called, quoted.
+no_such_tool = "There is no tool named {{name}}."
+not_an_object = "The arguments are not a JSON object."
+# {{error}}: the parser's error.
+not_json = "The arguments are not valid JSON ({{error}})."

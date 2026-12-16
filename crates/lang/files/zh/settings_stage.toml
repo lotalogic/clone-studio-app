@@ -1,0 +1,50 @@
+[texts]
+saved = "已保存。"
+title = "设置"
+say = "请选择一项设置。"
+user_only = "此设置需要您亲自点击。"
+review = "请检查该值，然后确认。"
+confirm = "确认"
+advanced = "高级选项"
+
+[texts.groups]
+assistant = "助手"
+voice = "语音与音频"
+models = "模型"
+privacy = "隐私与网络"
+connections = "连接"
+advanced = "高级"
+
+[lexicon]
+open = ["显示设置", "显示选项"]
+
+[lexicon.groups]
+assistant = ["助手"]
+voice = ["语音与音频"]
+models = ["模型"]
+privacy = ["隐私与网络"]
+connections = ["连接"]
+advanced = ["高级"]
+
+[texts.discord]
+portal = "正在打开 Discord 开发者门户以创建 Clone Studio 应用。如有需要，请登录。"
+terms = "请检查名称和 Discord 条款。如果同意，请在 Discord 勾选复选框，我会提交表单。"
+owner = "我确认这是我的 Discord 账号，并允许机器人读取它有权访问的消息。只有此账号可以回复。"
+invite = "权限已预选。请在 Discord 中选择服务器并授权，然后点击或说“继续”。"
+room = "请选择私密频道。所有成员都能阅读报告。"
+retry = "请检查授权并重试，或选择手动输入。"
+authorize = "如果 Discord 要求，请确认生成令牌。我会填入隐藏字段。"
+manual = "手动输入"
+filled = "令牌已填入掩码字段，尚未保存。请点击或说“继续”。"
+save = "为 Clone Studio 的 Discord 机器人保存此令牌吗？"
+kept = "令牌已保存。请点击或说“继续”。"
+title = "设置 Discord 机器人"
+next = "继续"
+token = "在 Discord 开发者门户中创建或打开应用。在 Bot 下启用 Message Content Intent 并保存。只在掩码输入框中粘贴令牌并确认，切勿读出令牌。如果已保存，请继续。"
+install = "在 Installation 中选择 Guild Install 和 bot 范围。允许查看频道、发送消息、嵌入链接、创建公开子区和在子区发送消息。通过安装链接将机器人添加到服务器。"
+user = "在 Discord 用户设置的高级选项中启用开发者模式。右键点击个人资料，复制你的用户 ID，粘贴到这里并确认。只有这个账号可以回复。"
+channel = "选择机器人可访问的私密文字频道。频道成员都能阅读报告。右键点击频道，复制频道 ID，粘贴到这里并确认。"
+enable = "启用机器人以接收开发任务通知。如果已启用，请继续。"
+test = "点击发送测试消息，然后确认发送到所选频道。"
+sent = "Discord 已接受测试消息。请检查频道。报告会出现在该频道或其子区中。"
+failed = "发送失败。请返回检查令牌、频道 ID 和机器人权限，然后重试。"

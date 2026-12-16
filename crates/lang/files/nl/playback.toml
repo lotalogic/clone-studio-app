@@ -1,0 +1,6 @@
+# Machine-written (nl): awaits review by a native speaker. Afspeelopdrachten terwijl een gevraagd geluid speelt.
+
+[lexicon]
+stop = ["stop", "stoppen", "hou op", "genoeg", "stil"]
+pause = ["pauze", "pauzeer", "wacht"]
+resume = ["verder", "ga verder", "doorgaan", "hervat", "afspelen", "speel af"]

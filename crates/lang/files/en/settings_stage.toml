@@ -1,0 +1,56 @@
+[texts]
+saved = "Saved."
+title = "Settings"
+say = "Choose a setting."
+user_only = "This setting needs your click."
+review = "Review the value, then confirm."
+confirm = "Confirm"
+advanced = "Advanced options"
+
+[texts.groups]
+assistant = "Assistant"
+voice = "Voice & audio"
+models = "Models"
+privacy = "Privacy & web"
+connections = "Connections"
+advanced = "Advanced"
+
+[lexicon]
+open = ["show me the settings", "show me the options"]
+
+[lexicon.groups]
+assistant = ["Assistant"]
+voice = ["Voice & audio"]
+models = ["Models"]
+privacy = ["Privacy & web"]
+connections = ["Connections"]
+advanced = ["Advanced"]
+
+[texts.discord]
+portal = "Opening the Discord portal to create the Clone Studio application. Sign in if needed."
+terms = "Review the name and Discord terms. If you agree, check the box on Discord and I’ll submit the form."
+owner = "I confirm this is my Discord account and allow the bot to read messages it can access. Only this account may reply."
+invite = "Permissions are preselected. Choose your server and authorize the bot in Discord, then click or say Continue."
+room = "Choose a private channel for reports. Everyone there can read them."
+retry = "Check the bot’s authorization and retry or choose manual entry."
+authorize = "Confirm token generation if Discord asks. I’ll fill the masked field."
+manual = "Enter manually"
+filled = "The token is in the masked field and has not been saved. Click or say Continue."
+save = "Save this token for the Clone Studio Discord bot?"
+kept = "The token is already saved. Click or say Continue."
+title = "Set up the Discord bot"
+next = "Continue"
+token = "Task reports go to a Discord channel. Create or open an application in the Discord Developer Portal. Under Bot, enable Message Content Intent and save. Paste the token only in the masked field and confirm. Never say it aloud. If already saved, choose Continue."
+install = "Under Installation, choose Guild Install with the bot scope. Allow View Channel, Send Messages, Embed Links, Create Public Threads and Send Messages in Threads. Use the install link to add the bot to your server, then continue."
+user = "In Discord, open User Settings, Advanced and enable Developer Mode. Right-click your profile, copy your user ID, paste it here and confirm. Only this account can reply to the bot."
+channel = "Choose a private text channel the bot can access. Everyone in it can read the reports. Right-click the channel, copy its ID, paste it here and confirm."
+enable = "Enable the bot to receive development task notifications. If already enabled, continue."
+test = "Click Send a test message, then confirm sending it to the selected channel."
+sent = "Discord accepted the test message. Check the channel for it. Development task reports will appear in this channel or its threads."
+failed = "Sending failed. Go back to check the token, channel ID and bot permissions, then try again."
+
+[lexicon.discord]
+new_app = ["New Application"]
+create = ["Create"]
+copy = ["Copy", "Copy Token"]
+reset = ["Reset Token"]

@@ -1,0 +1,25 @@
+# Machine-written (ko): awaits review by a native speaker.
+
+[texts]
+title = "다른 AI에게 묻기"
+title_provider = "{{provider}}에게 묻기"
+asking = "{{provider}}에게 묻고 있습니다."
+here_is = "{{provider}}의 답변입니다."
+follow_up = "이어서 질문하기"
+close = "닫기"
+follow_up_label = "다음 질문"
+not_one_off = "단발성 질문에는 사용할 수 없습니다: 이 프로그램은 어시스턴트로만 동작합니다."
+failed = "{{provider}}이(가) 답하지 못했습니다: {{cause}}"
+not_ready = "{{provider}}은(는) 아직 설정되지 않았습니다: {{why}}"
+cancelled = "중지했습니다. 질문에 대한 답이 없습니다."
+too_long = "질문이 너무 깁니다. 줄여서 다시 보내 주세요."
+earlier_dropped = "대화를 짧게 유지하려고 처음 몇 개의 대화를 뺐습니다."
+cut = "(답변이 여기서 잘렸습니다: 너무 길어서 모두 표시할 수 없습니다.)"
+
+[lexicon]
+ask = []
+connector = []
+addressed = ["에게", "한테"]
+ask_end = ["물어봐", "물어봐 줘", "물어봐줘", "물어봐 주세요", "질문해 줘", "질문해줘"]
+follow_up = ["이어서 질문", "다른 질문", "다음 질문"]
+close = ["닫기", "닫아", "닫아 줘", "끝"]

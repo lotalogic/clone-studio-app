@@ -1,0 +1,9 @@
+# Les petits mots fréquents de la langue (voir en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "le", "la", "les", "de", "des", "un", "une", "est", "et", "je", "vous", "tu", "pas", "que",
+    "qui", "pour", "dans", "avec", "sur", "ce", "c", "ne", "du", "au", "il", "elle", "nous",
+    "mais", "ou", "voici", "voilà", "bien", "oui", "votre", "mon", "sont", "j", "d", "l", "qu",
+    "n", "s", "y", "a",
+]

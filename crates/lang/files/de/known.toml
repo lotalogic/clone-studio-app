@@ -1,0 +1,25 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+date_format = "%d.%m.%Y"
+on_date = "am {{date}}"
+earlier = "früher"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "Wiederverwenden"
+again = "Erneut herunterladen"
+question = "Bereits {{when}} heruntergeladen. Wiederverwenden oder erneut herunterladen?"
+audio_downloaded = " · Audio {{when}} heruntergeladen"
+voices_isolated_at = " · {{n}} Stimme(n) {{when}} getrennt"
+excerpt_taken = " · Ausschnitt {{when}} genommen"
+gone = "Was {{when}} heruntergeladen wurde, ist nicht mehr da: Ich lade es erneut herunter."
+older = "Eine Trennung von {{when}} mit einer früheren Version existiert: Ich mache sie mit der aktuellen neu."
+reused = "Audio bereits {{when}} heruntergeladen: wiederverwendet."
+
+[texts.question_voices]
+one = "Bereits {{when}} heruntergeladen, mit {{n}} getrennten Stimme. Dieses Ergebnis wiederverwenden oder erneut herunterladen?"
+other = "Bereits {{when}} heruntergeladen, mit {{n}} getrennten Stimmen. Dieses Ergebnis wiederverwenden oder erneut herunterladen?"
+
+[lexicon]
+reuse = ["wiederverwenden", "weitermachen", "dasselbe", "nimm das", "behalte es", "das gleiche"]
+again = ["erneut", "nochmal", "erneut herunterladen", "neu herunterladen", "von vorn", "neu"]

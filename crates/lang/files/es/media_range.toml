@@ -1,0 +1,12 @@
+# Machine-written (Spanish); awaits a native speaker.
+# Problemas con un fragmento elegido de un archivo o un vídeo.
+
+[texts]
+not_positive = "El inicio y el final de la selección deben ser tiempos positivos."
+length = "La selección dura {{secs}} s; elija entre {{min}} y {{max}} segundos."
+ends_after_file = "La selección termina en {{end}}, pero el archivo dura {{length}}."
+ends_after_video = "La selección termina en {{end}}, pero el vídeo dura {{length}}."
+too_little_file = "Solo se encontraron {{secs}} s de audio entre {{start}} y {{end}}; elija un fragmento dentro del archivo."
+too_little_video = "Solo se encontraron {{secs}} s de audio entre {{start}} y {{end}}; elija un fragmento dentro del vídeo."
+no_audio = "No se encontró audio entre {{start}} y {{end}}."
+listen_too_long = "Elija como máximo {{max}} segundos para escuchar."

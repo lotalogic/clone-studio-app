@@ -1,0 +1,10 @@
+# Ce que la reconnaissance vocale écrit sur du silence ou du bruit.
+
+[lexicon]
+credits = [
+    "sous-titrage", "sous-titres réalisés par", "sous-titres par", "merci d'avoir regardé",
+    "merci de nous avoir regardé",
+]
+credit_marks = []
+weak = ["merci", "merci beaucoup"]
+fillers = ["euh", "heu", "hum", "hmm", "hm", "mm", "mmh", "ah", "oh", "bah"]

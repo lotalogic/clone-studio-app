@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "Finder에서 열기"
+open_explorer = "파일 탐색기에서 열기"
+open_file_manager = "파일 관리자에서 열기"
+browse_finder = "Finder로 찾아보기"
+browse_files = "파일 찾아보기"

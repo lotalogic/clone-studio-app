@@ -1,0 +1,108 @@
+# Contactcampagne vanuit een CSV-bestand (`outreach.rs`, `workflows/outreach.rs`).
+
+[texts]
+title = "Contactcampagne"
+pick_file = "Kies het CSV-contactenbestand om te gebruiken."
+file_unreadable = "Dit bestand kon niet worden gelezen. Kies een leesbaar CSV-contactenbestand."
+file_too_large = "Dit bestand is te groot. Kies een kleiner CSV-contactenbestand."
+file_empty = "Er zijn geen contacten gevonden in dit CSV-bestand."
+contacts_loaded = "{{count}} contacten geladen."
+site = "Welke berichtendienst moet ik voor deze campagne gebruiken?"
+form = "Hoe moet ik de berichten sturen: als spraakberichten of als tekstberichten?"
+form_voice = "Spraakberichten"
+form_text = "Tekstberichten"
+voice = "Welke stem moet ik gebruiken voor de spraakberichten?"
+voice_missing = "Er is geen stem met de naam ‘{{name}}’. Kies er hieronder een."
+voice_which_model = "Je hebt meerdere stemmen met de naam {{name}}. Welke?"
+goal_ask = "Wat is het doel van deze campagne? Zeg of typ het."
+goal_label = "Campagnedoel"
+drafting = "Berichtsjabloon wordt opgesteld…"
+draft_failed = "Kon geen sjabloon automatisch opstellen. Typ of dicteer je sjabloon hieronder."
+template_title = "Berichtsjabloon"
+template_say = "Hier is het opgestelde sjabloon. Pas het zo nodig aan, controleer daarna contact per contact of kies de batchmodus."
+template_label = "Berichtsjabloon"
+template_empty = "Zeg of typ eerst een berichtsjabloon."
+template_too_long = "Het berichtsjabloon is te lang (maximaal {{max}} tekens)."
+placeholder_hint = "Variabelen worden in code per contact ingevuld: {first_name}, {name}, {company}."
+preview_title = "Voorbeeld voor {{name}}"
+start_review = "Contact per contact bekijken"
+redraft = "Opnieuw opstellen"
+batch_open = "In batch verzenden…"
+opening_contact = "Contact {{current}} van {{total}} wordt geopend…"
+contact_title = "Contact {{current}} van {{total}}: {{name}}"
+contact_say = "Bericht klaar voor {{name}}. Verzenden, overslaan of stoppen."
+contact_message_label = "Te verzenden bericht"
+send_voice = "Verzenden als spraakbericht"
+send_text = "Tekstbericht verzenden"
+next = "Volgende"
+skip = "Overslaan"
+stop = "Stoppen"
+open_page = "Pagina zelf openen"
+retry_open = "Opnieuw proberen"
+contact_not_found = "Geen gesprek gevonden voor {{name}}. Kies een rij, open het zelf of sla over."
+contact_several = "Meerdere gesprekken komen overeen. Kies hieronder het juiste of sla over."
+text_confirm_title = "Tekstbericht verzenden"
+text_confirm_say = "Controleer ontvanger en bericht, vink het vakje aan en bevestig."
+text_confirm_check = "Ik wil dit tekstbericht nu naar dit contact verzenden"
+text_confirm_send = "Tekstbericht verzenden"
+text_confirm_tick = "Vink het vakje aan om dit tekstbericht te verzenden."
+fact_recipient = "Ontvanger: {{name}} ({{site}})"
+contact_sent = "Bericht verzonden naar {{name}}."
+text_send_failed = "Kon het tekstbericht niet verzenden op deze pagina."
+finished = "Campagne voltooid: {{sent}} verzonden, {{skipped}} overgeslagen."
+stopped = "Campagne gestopt: {{sent}} verzonden, {{skipped}} overgeslagen."
+summary_line = "{{count}} contacten · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Batchverzending starten"
+confirm_say = "Controleer het aantal contacten, het sjabloon, de vorm en de limieten en vink het vakje aan."
+confirm_check = "Ik begrijp dat Clone Studio dit bericht binnen deze limieten en dit tempo naar contacten uit het bestand verzendt"
+confirm_start = "Batchmodus starten"
+tick = "Vink het vakje aan om de batchmodus te starten."
+fact_contacts = "Contacten in bestand: {{count}}"
+fact_template = "Sjabloon: {{template}}"
+fact_form_voice = "Vorm: spraakbericht met {{voice}} ({{site}})"
+fact_form_text = "Vorm: tekstbericht ({{site}})"
+fact_limits = "Maximaal {{max}} contacten (max. 100) · Tempo: 1 contact per {{mins}} min (min. 2 min)"
+contacts_label = "Max. contacten: {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+pace_label = "Tempo: {{mins}} min / contact"
+pace_less = "−1 min"
+pace_more = "+1 min"
+strip = "Campagne: {{done}} / {{limit}} ({{site}})"
+stop_button = "Stoppen"
+started = "Batchverzending gestart. Je kunt deze op elk moment stoppen."
+stopped = "Batchverzending gestopt."
+finished = "Batchverzending voltooid: {{sent}} verzonden, {{failed}} overgeslagen."
+stopped_limit = "Limiet van batchverzending bereikt: {{sent}} verzonden, {{failed}} overgeslagen."
+stopped_page = "Batchverzending gestopt: de berichtenpagina is niet meer beschikbaar."
+
+[lexicon]
+campaign = [
+    "contactcampagne",
+    "campagne",
+    "mensen contacteren",
+    "contacten benaderen",
+    "contactenbestand",
+    "contactenlijst",
+]
+form_voice = ["spraak", "spraakbericht", "spraakberichten", "met stem", "audio"]
+form_text = ["tekst", "tekstbericht", "tekstberichten", "geschreven"]
+stop = [
+    "stop de campagne",
+    "stop batch",
+    "stop batchmodus",
+    "stop het verzenden",
+]
+action_next = ["volgende", "volgende contact"]
+action_skip = ["overslaan", "sla over"]
+action_stop = ["stop", "stoppen", "beëindigen"]
+goal_conj = ["en", "om"]
+col_first_name = ["voornaam", "first name"]
+col_last_name = ["achternaam", "familienaam"]
+col_name = ["naam", "volledige naam", "contact", "ontvanger"]
+col_phone = ["telefoon", "telefoonnummer", "mobiel", "nummer", "tel"]
+col_handle = ["gebruikersnaam", "handle", "account"]
+col_site = ["site", "platform", "dienst", "kanaal"]
+col_company = ["bedrijf", "organisatie", "firma"]

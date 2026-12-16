@@ -1,0 +1,289 @@
+# What each workflow is for and the values it takes, as list_workflows
+# gives them to the model (crates/server/src/workflows/). English for every
+# language (rules for the model, never shown to the user).
+
+[texts.clone_voice]
+description = "Make a new voice: the user records it, or takes it from a video or audio link (YouTube or another public site), an audio file, a voice message on a messaging site (site, person: the app opens the site and the discussion) or the recording kept with one of their voices to make it again with another model (from_voice, model), then consents on screen; or picks a ready-made synthetic voice (mode designed, no consent needed: nobody's voice is cloned)."
+args = "Values the user gave, any of them, in any order (also later, with workflow_answer values): mode (script, free, video, file: a file already on this computer, designed: a ready-made voice; a voice message on a messaging site is not a mode: see site), site (a messaging site the voice comes from, as the user named it, e.g. whatsapp: the app opens it itself, shown or not, then the discussion and its voice notes, and the user chooses one; another website: call open_page with its address first, then control_page to find and download the message, then download \"last\"), person (whose discussion to open on that site: the person the user named, \"the voice of Alice\" is Alice; the new voice is named after them unless the user gave another name), source (the user's own word for where the voice comes from when they named one: \"WhatsApp\", \"mon micro\", \"foobar\"; the app places it or asks whether it is a website), mic (the microphone to record with, as the user named it), name, language (fr, en, de, es, it, pt, nl), model (a cloning voice model id from list_models, e.g. qwen3-tts-audiocpp), url (a public https link to a video or audio page, YouTube or another site), start and end (seconds or m:ss), path (an audio file), or download \"last\" (the audio file the page view saved last: a voice note downloaded with control_page; its path is not needed), or downloads \"last:N\" (N up to 3: the N voice notes just downloaded; the app measures them and the user chooses), or from_page true (the voice notes of the conversation open on the page: the app picks up to 3, downloads and measures them, and the user chooses: use this after opening the conversation the user named in this request, or right after open_page when they named nobody: the app asks them which discussion); for a ready-made voice, card (woman-young, woman-middle, woman-elderly, woman-high, man-young, man-middle, man-elderly, man-deep) or voice (a description: female, male, young-adult, middle-aged, elderly, low, high). selection: true clones from the audio file the user chose in the file picker (open_files): its range is chosen next, no file asked. from_voice (one of the user's voices, by name or id, whose recording is kept: has_original in list_voices) makes a new voice from that recording with the model the user names (another model than that voice's; the old voice stays, the user consents again on screen). models (a list of cloning model ids, when the user names several or says all of them) makes one voice with each, from the same recording, after one consent that lists them; the result says which were made, with their clone time in seconds, and which failed."
+no_selection = "No audio file is selected in the file picker: start open_files for the user to choose one."
+# Refusals and errors the model reads while it starts or fills clone_voice.
+# {{given}}: the language given, quoted; {{languages}}: the ids.
+unknown_language = "Unknown language {{given}}; the languages are {{languages}}."
+bad_mode = "mode is script, free, video, file or designed"
+unknown_model = "unknown model; use a voice model id from list_models (one that clones)"
+designed_omnivoice = "A ready-made voice is an OmniVoice voice."
+# {{model}}: the model's name.
+model_cannot = "{{model}} cannot make this voice (not installed, or does not speak this language)."
+no_isolation = "Isolated voices are not available here."
+no_original_host = "A voice's kept recording cannot be used here."
+no_editor = "The audio editor is not available here."
+site_first = "Not started: the voice is on a website the app has no messaging-site descriptor for (a messaging site it knows is passed as site, and the app opens it itself). Do not use mode file. In order: 1. open_page the site (e.g. web.whatsapp.com); state sign_in: say so in one sentence and stop until the user is done. 2. Only if the user named the person in this request: control_page open_item with that name (never a name from an earlier request). 3. clone_voice with from_page true: if nobody was named, the app asks the user which discussion and opens it; it picks up to three voice notes, downloads them and the user chooses. Do not ask about authorisation: the app asks at the clone step."
+no_mic_switch = "The microphones cannot be changed here."
+# {{given}}: the card given, quoted; {{cards}}: the card ids.
+unknown_card = "Unknown ready-made voice {{given}}; the cards are {{cards}}."
+# {{given}}: the description given, quoted.
+not_a_look = "{{given}} does not describe a voice; say female or male, young-adult, middle-aged or elderly, low."
+site_next = "The app opens this site in place of your view now (do not call open_page). Then: 1. control_page inspect: its state sign_in means say so in one sentence and stop until the user is done. 2. Only if the user named the person in this request: control_page open_item with that name. 3. workflow_start clone_voice with from_page true: if nobody was named, the app asks the user which discussion and opens it; it collects the voice notes and the user chooses. Do not ask about authorisation: the app asks at the clone step."
+# {{key}}: the value's name.
+empty_value = "{{key}} must be a non-empty string"
+# {{given}}: the value's name, quoted.
+no_such_value = "No value {{given}} here; the values are mode, mic, name, language, model, url, start, end, path, card, voice."
+
+[texts.isolate_voices]
+description = "Isolates the voices of a video or audio link (YouTube or another public site): removes the music and effects, tells the voices apart and numbers them (Voix 1, Voix 2…), each with a player; the user then picks one to clone (handed to clone_voice, which asks for consent on screen). Start it when the user asks to isolate or separate the voices of a video, to remove the music and keep the voices, or to clone one voice of a video with several people."
+args = "Optional url (a public https link to a video or audio page; a t= in it is the start), start and end (seconds or m:ss; default two minutes from the link's start)."
+unavailable = "Isolating voices is not available here."
+start_not_time = "start is not a time"
+end_not_time = "end is not a time"
+
+[texts.browse_directory]
+# Per system: the file manager by its name there.
+description_macos = "Display a local directory or open it directly in Finder / the OS file manager. Files are not opened. For folders only: when the user asks to open, choose or show files, start open_files instead."
+description_windows = "Display a local directory or open it directly in File Explorer. Files are not opened. For folders only: when the user asks to open, choose or show files, start open_files instead."
+description_other = "Display a local directory or open it directly in the OS file manager. Files are not opened. For folders only: when the user asks to open, choose or show files, start open_files instead."
+args_macos = "Optional folder: any absolute directory path or known place. Defaults to home. When explicitly asked to open it in Finder or the system file manager, pass native: true. For the folder containing a known file or app, pass its parent directory, not the file."
+args_windows = "Optional folder: any absolute directory path or known place. Defaults to home. When explicitly asked to open it in File Explorer, pass native: true. For the folder containing a known file or app, pass its parent directory, not the file."
+args_other = "Optional folder: any absolute directory path or known place. Defaults to home. When explicitly asked to open it in the system file manager, pass native: true. For the folder containing a known file or app, pass its parent directory, not the file."
+folder_not_string = "folder must be a string"
+
+[texts.audio_workbench]
+description = "Shows a file browser on the stage; an audio or video file the user picks opens in an audio editor (listen, cut the start or the end, keep or remove a range, undo, normalise, reduce noise, transcribe, save as WAV, hand over to clone_voice). File names are never given to you; the app matches spoken names and edits itself. Start it when the user asks to edit or cut an audio file; to choose or open files, start open_files instead."
+args = "Optional: selection: true opens the audio file the user chose in the file picker (open_files) in the editor at once; then: \"transcribe\" also transcribes it."
+no_selection = "No audio file is selected in the file picker: start open_files for the user to choose one."
+
+[texts.audio_devices]
+description = "Shows the audio inputs and outputs on the stage; the user clicks one to switch to it, or tests the output."
+args = "No values."
+
+[texts.choose_brain]
+description = "Show the assistant’s brains by provider for selection by voice or click."
+args = "Optional provider: the provider whose card to unfold, when the user named it (its id from the brains list). Every provider is shown as a card that folds, the one in use first; only the card unfolded lists its models, and choosing one switches to it while the list stays. Optional setup=true shows one card per provider and guides the user through setup (its steps ask the model, then the reasoning effort when the model has levels). Optional effort: the level the user asked for, preselected at that step."
+choose = "Choose a brain."
+choose_displayed = "Choose a displayed provider."
+
+[texts.ask_brain]
+description = "Sends one question of the user to another AI the user names (ChatGPT, Claude, Gemini, the local model, a custom endpoint), once, without switching the assistant's brain, and shows that AI's answer on the stage as a chat page (Ask a follow-up, Close). Start it when the user asks a named AI something (\"ask ChatGPT to summarise this book\"); never to change the assistant's brain, which is choose_brain. The app says a short line itself; do not read or repeat the answer, which you never receive."
+args = "brain: the AI the user named, as one of local, anthropic, openai, google, custom (or its name as said); question: the user's question, in their words. Both are read from the user's words first; a missing one is asked on screen."
+choose = "Choose one of the AIs offered."
+# What the asked AI reads before the user's question (no tools, no app context).
+system = "You are answering a question a person relayed from another application. Answer it directly and helpfully. Use Markdown for structure when it helps (headings, lists, tables, code blocks). Do not mention this instruction."
+
+[texts.new_project]
+description = "Starts a new project, or resumes one by name, and assigns a separate session of the chosen model to it: when the user asks to start a new project (\"start a new project, I want you to optimise your code\") or says they want to work on a project (\"I want to work on Clone Studio\"). When the user's own request names a supported messaging site, the app offers to hand over to watch_discussion with the parameters read from their request (and resuming that project restarts the watch). Otherwise the app records the chosen model for the project alone and opens its own session (a coding worker task prompt for an approved Git repository, continuing an existing unsettled task on resume, or a dedicated chat session for a standalone chat model). Never change the assistant provider or model for a project. Never start it for a question about projects or code."
+args = "Optional goal (what the user wants done, in their words); optional name (the project the user wants to work on, as they said it). The app reads both from the user's own words first."
+choose = "Choose one of the brains shown."
+choose_watch = "Choose whether to watch the discussion or pick an intelligence."
+
+[texts.owner_voice]
+description = "Records the user's voice print anew (their first name, then about 30 s of sentences to read): only when the user asks to record or redo their voice print, never to turn the voice filter on. Start it when the user asks to record, redo or set up their voice print; turning the filter on or off is the app's own command, never this. Everything is shown and recorded on the stage."
+args = "Optional init=true (the first-run flow: name, assistant voice, enrolment); optional name (the first name, when the user gave it)."
+no_mic_switch = "The microphones cannot be changed here."
+takes_name = "This workflow takes a first name (name)."
+user_only = "Only the user can answer, on screen."
+
+[texts.forget_owner_voice]
+description = "Deletes the user's voice print after their confirmation on a trusted card: only when the user asks to delete or forget their voice print, never to turn the voice filter off. Start it when the user asks to delete their voice print; turning the filter off keeps the print and is the app's own command, never this."
+args = "No values."
+no_print = "There is no voice print to delete."
+
+[texts.web_download]
+description = "Started by the app when a page's download was saved before: asks the user whether to open the saved file or download it again. Do not start it yourself."
+args = "url: the download's address (the app gives it)."
+nothing_saved = "Nothing was saved from this address."
+
+[texts.downloads_list]
+description = "Shows on the stage what the app has already downloaded (videos' audio, isolated voices, files from web pages), with dates and sizes. Start it when the user asks what was already downloaded; the list is shown to the user only, so do not describe it."
+args = "No values."
+
+[texts.models_list]
+description = "Shows the user on the stage the models of a family: the installed ones first (the one in use marked), then the ones that can be installed, with their download size and licence, those made for the user's language first, then the general ones, then those that do not cover it, a model too large for this computer marked as such (it can still be installed), each voice and speech-to-text model with an Install button that files the normal install request (the user confirms the licence on a card). Start it when the user asks to see or list models (\"show me the speech recognition models\", \"which models can I install\"), and when they ask to install a model that several fit (\"install Whisper\": query \"whisper\"). The list is shown to the user, who chooses there: do not read it or describe it."
+args = "family: voice, speech_to_text, language, cleaner or voice_detector (absent: every family). query: the words the user named a model by (\"whisper\", \"parakeet\"): the installable ones that match are shown. While it is shown: workflow_answer action install-<n> (an item's Install, from the step's actions), or values {model: the name as the user said it} (installed when one fits, the list narrowed when several do), or values {query} to narrow the list; use-<n> (an installed model's Use) for a model the user wants to use: for a speech-to-text model it shows the user a card to confirm, for a voice model the assistant moves to a voice of it. For any model shown in the list, answer with these actions, never from your own knowledge of model names: the list knows which models exist here and which are installed."
+no_use = "Making a model the one in use is not available here."
+
+[texts.voices_list]
+description = "Shows the user's available voices on the stage, grouped by name (one section per name with a sub-section per model) with a button to group by model (one section per model with voices sorted alphanumerically). Start it when the user asks to see or list the available voices (\"affiche moi les voix disponibles\", \"show my voices\"). The list is shown to the user: do not read it or describe it."
+args = "group_by: \"name\" (default) or \"model\"."
+
+[texts.generated_audio]
+description = "Shows the user's generated audio (the Generate tab's list) on the stage, most recent first, with listen, send, export and delete. Start it when the user asks to see or list their generated audio. The user chooses there; to send one, the user says or clicks it. Never for a message already sent into a web discussion (deleting one is delete_sent_message)."
+args = "Nothing."
+# {{list}}: one line per audio: id, voice, seconds, date, the first words.
+listed = "Generated audio shown to the user ({{count}}), most recent first: {{list}}. Only the first words of each text are given here (the user's own content)."
+handover = "The user chose to send an audio: the app starts send_voice_message with it. Say nothing more."
+
+[texts.send_voice_message]
+description = "Sends a voice message spoken with one of the user's voices into the conversation open on the web page shown (a voice note recorded through the page's own record control, as if the user recorded it). Only when the user asks for it. The app generates the speech, the user listens and confirms on screen with a click (you cannot), then the app records and sends it."
+args = "text: the user's words to say, as they said them. voice: the voice the user named (its name), else omitted: the app proposes the voice just cloned or asks. That is enough: the app finds the page's record control and the open conversation itself (open the discussion first, e.g. control_page open_item). Only if it says it cannot: record_control, the id of the page's record (voice message) control from your latest inspection, and chat, the id of the conversation's header. send_label: the words of the page's send control while recording, if you know them (\"Send\"). To send existing generated audio instead of new speech: audio, its id from generated_audio (or a list of up to 3 ids, sent one after the other with one confirmation); to, the person's name as the user said it; site, the messaging site the user named (one the app supports, such as whatsapp): the app opens the site, waits for it, opens the discussion and asks the user to confirm. To send an audio file from the user's disk as a voice message: file: true, with to and site as above; the user picks the file on screen (never give a path). When the user says this file, that file or the file open in the editor: file: \"last\" instead of true (the file the user chose last in this session; the browser when there is none). The user confirms on screen; they may send it as a voice message or as an attached audio file. selection: true sends the audio file(s) the user chose in the file picker (open_files), up to three, with to (and site): no file is asked. file: \"last\" takes that selection first, then the file chosen last."
+no_voice = "The user has no voice yet: a voice must be cloned first."
+unknown_audio = "No generated audio has this id: use an id generated_audio listed."
+too_many_audios = "At most {{max}} audios per confirmation."
+no_selection = "Nothing with a sound is selected in the file picker: start open_files for the user to choose the file."
+no_recipient = "Say who to send it to (to: the person's name, as the user said it)."
+
+[texts.voice_for_language]
+description = "Started by the app, never by you: asks the user once whether to speak a language with a voice of that language."
+args = "Given by the app."
+choose = "Choose an answer."
+
+[texts.choose_voice_for_model]
+description = "Asks the user which voice to use with a voice model never used before (started by use_voice_model; do not start it yourself)."
+args = "model: the voice model's id. after_install: true when offered right after its install."
+cannot_add = "Adding a voice is not available here."
+give_model = "Give the model (its id)."
+
+# What the workflows' host answers where a feature is missing (the default
+# of each `WorkflowHost` method), as the model reads it.
+[texts.host]
+# {{file_manager}}: the system's file manager by its name (os_words).
+close_window_unavailable = "Closing a {{file_manager}} window is not available here."
+no_file_manager = "No system file manager is available."
+no_page = "No page here."
+no_measurement = "No measurement here."
+no_designed = "Ready-made voices are not available here."
+no_file_dialog = "There is no file dialog here."
+
+# Running workflows (crates/server/src/workflows/mod.rs): refusals, errors
+# and the step's guidance the model reads.
+[texts.run]
+takes_no_values = "This workflow takes no values: press one of the step's actions instead (workflow_answer with action, its id)."
+# Appended to the workflow context when the step shown has actions.
+context_actions = "The step's actions are what the user can press on screen, by id (with its label and item when they may be given to you): when the user asks by voice for one of them and the app did not do it itself, call workflow_answer with action set to that id; it does exactly what the click does. Never press one the user did not ask for in this request, never one marked user_click_only."
+cancelled_by_model = "cancelled at the user's request"
+# {{action}}: the id given, quoted; {{actions}}: the ids, comma-separated.
+not_an_action = "{{action}} is not an action of the step shown. Its actions: {{actions}}."
+take_ends_by_itself = "The take stops by itself once the user has spoken and gone quiet; you stay silent meanwhile."
+take_how = "The user records on screen (Record, then Stop). You may answer \"record\" to start the recorder when they ask by voice."
+confirm_how = "Only the user can answer, on screen: they tick the box and confirm. You cannot answer this step; tell them to do it."
+absolute_dir_required = "An absolute directory path is required."
+could_not_start = "The workflow could not start."
+# {{name}}: the name asked, quoted; {{names}}: the workflows, comma-separated.
+no_such_workflow = "No workflow {{name}}. The workflows are: {{names}}."
+replaced_by_clone = "replaced by a new clone request"
+# {{name}}: the running workflow; {{step}}: its step id.
+other_running = "The workflow {{name}} is running (step {{step}}). Finish or cancel it first."
+stage_taken = "Another workflow has the stage."
+open_item_nobody = "Refused: the user did not say whose discussion to open in this request. The app asks the user itself: call workflow_start clone_voice with from_page true now and say nothing more. Never use a name from an earlier request."
+# {{named}}: the person the user named, quoted; {{asked}}: the one asked, quoted.
+open_item_other = "Refused: the user named {{named}} in this request, not {{asked}}. Open the discussion the user named, or call workflow_start clone_voice with from_page true and the app asks."
+# {{keys}}: the values dropped, comma-separated.
+not_said = "Not applied: {{keys}} (the user did not say it). Never invent a value: the app asks the user."
+second_move = "Refused: you already answered the workflow in this request, and the user has not been asked the step shown now. Do not answer it yourself; say nothing more: the app asks it and the user answers."
+answer_failed = "The answer could not be applied."
+none_running_start = "No workflow is running. Start one with workflow_start; its args take the values the user gave."
+provider_by_user = "Choose the provider directly by voice or on the stage."
+sign_in_by_user = "The user signs in to the program themselves on the stage: do not answer this step, and never give a code for it."
+# {{id}}, {{name}}: the running workflow.
+over_running_other = "That workflow is over; the running one is {{id}} ({{name}})."
+# {{step}}: the current step's id, quoted.
+moved_on = "The workflow has moved on: the current step is {{step}}. Answer that step, or give values."
+values_or_answer = "Give `values` (the workflow's values) or `answer` (to the step shown)."
+none_running = "No workflow is running."
+over = "That workflow is over."
+back_failed = "Could not go back."
+first_step = "This is the first step."
+cancel_failed = "Could not cancel."
+cancelled_by_voice = "cancelled by voice"
+abandoned = "abandoned (no answer)"
+confirm_user_only = "Only the user can answer this step, by ticking the box and confirming on screen. Ask them to do it there."
+working = "This step is working; nothing to answer."
+# The view's note when a call started work that goes on after it returned.
+at_work = "The step is at work and goes on by itself; the app tells the user what it leads to when it ends. Do not wait for it and do not call again: end your turn now."
+ends_by_itself = "This step is at work and cannot be interrupted; it ends by itself. Nothing was cancelled."
+answer_option = "Answer with one option id (a string)."
+# {{answer}}: the answer, quoted; {{options}}: "id (label)", comma-separated.
+not_an_option = "{{answer}} is not one of the options: {{options}}."
+answer_text = "Answer with the text (a string)."
+answer_form = "Answer with an object of field values, by field id."
+# {{field}}: the field given, quoted; {{fields}}: the field ids.
+no_field = "No field {{field}}; the fields are: {{fields}}."
+take_record = "The user records on screen. Answer \"record\" to start the recorder if they asked you to."
+
+[texts.open_discussion]
+description = "Opens a messaging site in place of your view, and a discussion there when a person is named: the site opened if it is not shown, the page awaited (loading, the user signing in), then the discussion found by the name as the user said it; the user is asked only when several or none match. The app reads \"go to WhatsApp and open the discussion with Alice\" itself; start it when the user asks for that in other words. It starts no clone and no send: once open, a voice message sent there asks neither the site nor the recipient."
+args = "site: the messaging site the user named (one the app supports, such as whatsapp, or an address), omitted when the page shown is the site; person (optional): the name of the person or discussion, exactly as the user said it. A site without a person opens the site and asks nothing (\"open WhatsApp\")."
+
+[texts.open_files]
+description = "The file picker: shows the user's folders and files on the stage, where they choose one or several files or folders (names are never given to you), then shows what was chosen with a preview and asks what to do with it; the user's choice hands over to the workflow that does it, with the file already given. The selection stays recorded for this session: later requests about this file or these files use it (selection: true). Start it when the user asks to open, choose, select or show files (\"I want to open a file\"), not for folders alone (browse_directory)."
+args = "Optional: pick (any: files and folders, the default; files; folders), multiple (true by default), folder: a known place where it opens (downloads, documents, desktop, music, movies), only if the user named it."
+bad_pick = "pick is any, files or folders."
+no_selection = "Nothing is selected in the file picker: start open_files for the user to choose files."
+bad_folder = "folder is a known place: downloads, documents, desktop, music or movies."
+# The selection recorded, in the model's context. {{selection}}: counts by kind.
+selection_context = "The user chose items in the file picker in this session: {{selection}}. Their names and paths are never given to you. When they ask to do something with this file or these files, start the workflow that does it with selection: true (send_voice_message with to, clone_voice, audio_workbench); never ask which file."
+
+[texts.browser]
+stale_id = "stale or unknown id"
+
+[texts.guard]
+# A clone_voice the model starts on a request that is not a clone request.
+not_a_clone_request = "Not started: the user did not ask to clone a voice in this request. Do not start another workflow instead of the one asked for; tell the user in one sentence what could not be done and why."
+# Added to a send_voice_message failure for the model.
+# A workflow started for a request that asks something else; `{{workflow}}` is
+# the workflow for what was asked, `{{asked}}` its intent.
+wrong_workflow = "Not started: the user's request asks to {{asked}}, which this workflow does not do. Start {{workflow}} instead (workflow_start), or tell the user in one sentence what cannot be done."
+# The same for a request to send: a voice named in it is one of the user's.
+wrong_workflow_send = "Not started: the user's request asks to send a voice message, not to clone a voice. \"With the voice of X\" names one of the user's existing voices. Start {{workflow}} instead (workflow_start) with `to` (the recipient said), `voice` (the voice's name as said) and `text` when the words were said; it opens the discussion and asks only what is missing (also when no voice is named so: it offers to clone it)."
+# The same, when no workflow does what was asked.
+wrong_workflow_none = "Not started: the user's request asks to {{asked}}, which this workflow does not do. Do not start another workflow instead; tell the user in one sentence what cannot be done."
+no_other_workflow = " Do not start another workflow instead (never clone_voice): tell the user in one sentence that sending is not possible on this page yet, and why."
+
+[texts.intent]
+# What a request asks for, in the refusal of a workflow that does not do it.
+clone = "clone a voice"
+send = "send something (a voice message or an audio file)"
+play = "play audio"
+edit = "edit audio"
+transcribe = "transcribe audio"
+install = "install a model"
+delete_sent = "delete a message the user sent in a web discussion"
+
+[texts.resume_work]
+description = "Offered by the app at launch when Clone Studio closed while a long task (an isolation, a clone) was under way: the user takes it up again with the values it had gathered, or leaves it. Started by the app; never start it yourself."
+args = "workflow: the workflow to take up again; args: its values."
+
+[texts.which_kind]
+description = "Asks the user which kind of thing a request means when it may mean several (\"show the list of AIs\": the assistant's brains, the voice models, the speech recognition models): one option per candidate capability, the one chosen then starts. Started by the app; never start it yourself."
+args = "candidates: [{workflow, args}], the capabilities to choose among (two to four); question: which_kind."
+
+[texts.history]
+description = "Shows the session's history on the stage: the recent actions (most recent first) with their outcome, the places among them shown again on a click. Start it when the user asks what they did or to see the history. Back and forward are done in code (the stage's arrows, \"retour\"); never improvise them."
+args = "Nothing."
+
+[texts.start_dev_task]
+description = "Starts an asynchronous background software development task in an isolated Git worktree on an already-approved project repository, using Claude Code, Codex or Antigravity CLI. Start it when the user asks to launch a coding task, implement a feature or fix a bug in the background while keeping the voice assistant free."
+args = "Optional project (name or id of an existing project with an approved repository), goal (what should be built or fixed), provider (claude-cli, codex-cli or agy-cli)."
+
+[texts.dev_inbox]
+description = "Shows the Dev Inbox of background software development tasks (needs input first, then done, then running) on the stage, letting the user inspect status and diff stats, answer blocking permission prompts, send follow-up replies, cancel a running task, or settle a finished branch (merge, keep branch, or discard). Start it when the user asks about the status of their dev tasks, wants to review a completed task, or wants to reply to a blocked coding agent."
+args = "Optional task (id or title of a specific task to inspect right away)."
+
+[texts.settings]
+description = "Show the settings or options on the stage, optionally a specific group or control. Groups: assistant (name, language, captions), voice (voice and audio), models, privacy (web access), connections (providers), advanced. Use update_settings for requested changes; user-only changes are never applied by voice. To ask for a missing value, start this workflow with key and optionally value: it shows the understood value for the user to confirm or correct."
+args = "Optional group (assistant, voice, models, privacy, connections, advanced), key (a settings document key), value (the understood value, never a secret). These only navigate or prefill; they never save."
+invalid = "Unknown settings group or key, or invalid draft value."
+
+[texts.delete_sent_message]
+description = "Deletes for everyone the user's own last message (a voice message, or any message) in the discussion open on the messaging site shown (discussion_open): the app finds it on the page, shows a card stating the discussion, the kind of message and its time, and deletes it only after the user ticks the box and confirms on screen (you cannot). Start it when the user asks to delete, remove or unsend the last voice message or message they sent (\"delete the last voice message\", \"supprime le dernier vocal\"), not for the app's own generated audio (generated_audio) nor for a voice of the user's."
+args = "Optional kind: voice_message (a voice note, when the user said voice message or voice note) or any (the last message, whatever it is). The app reads it from the user's words first. Optional act: the id of a message_sent or auto_reply_sent entry of action_history (\"#42\") when the user names that message; the app checks in code that its discussion is the one open and that it is still the user's last message of its kind."
+
+[texts.watch_discussion]
+description = "Watches a discussion on a messaging site (WhatsApp, Discord or another supported site) in the background and drafts a reply in the user's chosen voice whenever a new message arrives from the other person. Per-send approval stays the default; bounded automatic replies can be switched on only by the user's trusted click on screen (never by you). Start it when the user asks to watch or monitor a discussion and draft or send replies."
+args = "Optional site (supported messaging site id, e.g. whatsapp or discord; omitted when a site is already shown), person (discussion name as said; omitted when already open), voice (the user's voice to reply with), context (the user's instructions for drafting replies, e.g. \"reply as me, I'm busy until 6pm\")."
+
+[texts.reply_draft]
+description = "Shown by the app when a watched discussion receives a new incoming message: displays the message (or voice note transcription) and an editable draft reply, with options to hand over to send_voice_message, skip, or stop watching. Started by the app only; never start it yourself."
+args = "Provided by the app's discussion watcher."
+
+[texts.edit_watch]
+description = "Shown when the user clicks Edit on an active discussion watch or automatic-reply strip to update the reply instructions or voice without changing the discussion or bounds. Started by the app only; never start it yourself."
+args = "None."
+user_only = "edit_watch can only be started by the user."
+unavailable = "Watch editing is not available."
+
+[texts.outreach]
+description = "Runs an outreach campaign from a contacts CSV file chosen by the user in the file picker (never pass a file path). Drafts one message template from the goal with placeholders filled in code per contact; contact data never reaches you. By default each contact's message is shown and sent only on the user's click; bounded batch mode can be switched on only by the user's trusted click on screen (never by you)."
+args = "Optional goal (what to say in the outreach message, in the user's words), site (supported messaging site id, e.g. whatsapp), form (voice or text), voice (the user's voice name for voice messages). Never pass a file path or batch consent."
+
+[texts.setup_discord_bot]
+description = "Guide the user through setting up or configuring the Discord bot (including speech transcriptions like Dicord) to receive messages and development task notifications in a Discord channel. Use this for bot setup instead of opening Discord web or changing a setting."
+args = "No arguments. The user enters credentials only in trusted settings controls. Never ask for a token or IDs in chat."

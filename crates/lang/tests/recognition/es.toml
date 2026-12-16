@@ -1,0 +1,104 @@
+# Lo que reconoce el español (ver crates/agent/tests/recognition.rs).
+# Machine-written; awaits a native speaker.
+
+[cancel]
+yes = ["¡Cancela!", "cancélalo", "olvídalo", "Cancela, por favor", "cancelar", "déjalo"]
+no = ["cancela el vídeo", "no lo canceles", "cancelación del pedido"]
+
+[back]
+yes = ["atrás", "vuelve atrás", "paso anterior"]
+no = ["vuelve a casa"]
+
+[sleep]
+yes = ["Nova, pausa", "Nova, duerme", "deja de escuchar", "ponte en pausa"]
+no = ["Nova, ¿cuánto dura la pausa del almuerzo?"]
+
+[wake]
+yes = ["Nova", "Nova, despierta", "Nova, ¿estás ahí?"]
+no = ["despierta", "buenos días a todos"]
+
+[stop]
+yes = ["Para.", "basta", "cállate", "Basta, por favor"]
+no = ["para mañana quiero un recordatorio"]
+
+[ordinals]
+"el primero" = 1
+"la segunda" = 2
+"la tercera" = 3
+"el último" = 10
+"2" = 2
+
+[numbers]
+"veintiuno" = 21
+"treinta y cinco" = 35
+"noventa y siete" = 97
+"dieciséis" = 16
+
+[device_kind]
+input = ["el micrófono del MacBook", "la entrada USB"]
+output = ["la salida HDMI", "los altavoces", "los bafles"]
+
+
+[cancel_all]
+yes = ["cancela todo"]
+no = ["cancela"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["Sí.", "Sí, es correcto.", "exacto"]
+no = ["no", "sí pero no"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["No.", "no es eso"]
+no = ["sí"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["escucha", "escuche"]
+no = ["no escuches"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["continúa", "sigue"]
+no = ["no sigas"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["desde un vídeo de YouTube", "con un vídeo"]
+no = ["con mi voz"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["desde un archivo de audio"]
+no = ["desde el micrófono"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["otra", "otro audio"]
+no = ["otra cosa"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["quita los últimos dos segundos", "corta el principio"]
+no = ["conserva todo"]
+
+[[concept]]
+key = "edit_words.undo"
+yes = ["deshacer", "deshaz el último cambio"]
+no = ["no deshagas nada"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["conserva de 3 a 9 segundos"]
+no = ["quita el final"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Me llamo Lucía."
+slot = "name"
+value = "Lucía"

@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "clis": [
+    {
+      "id": "agy-cli",
+      "vendor": "agy",
+      "program": "agy",
+      "name": "Antigravity",
+      "docs": "https://antigravity.google/docs",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%LOCALAPPDATA%\\agy\\bin"
+        ],
+        "linux": [
+          "~/.local/bin"
+        ],
+        "macos_arm64": [
+          "~/.local/bin",
+          "/opt/homebrew/bin"
+        ],
+        "macos_x86_64": [
+          "~/.local/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "script",
+            "url": "https://antigravity.google/cli/install.ps1",
+            "hosts": ["antigravity.google"],
+            "interpreter": "powershell",
+            "doc_line": "powershell -ExecutionPolicy ByPass -c \"irm https://antigravity.google/cli/install.ps1 | iex\""
+          }
+        ],
+        "macos": [
+          {
+            "kind": "script",
+            "url": "https://antigravity.google/cli/install.sh",
+            "hosts": ["antigravity.google"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://antigravity.google/cli/install.sh | bash"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "script",
+            "url": "https://antigravity.google/cli/install.sh",
+            "hosts": ["antigravity.google"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://antigravity.google/cli/install.sh | bash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "claude-cli",
+      "vendor": "claude",
+      "program": "claude",
+      "name": "Claude Code",
+      "docs": "https://code.claude.com/docs/en/setup",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%USERPROFILE%\\.local\\bin",
+          "%LOCALAPPDATA%\\Microsoft\\WinGet\\Links",
+          "%APPDATA%\\npm"
+        ],
+        "linux": [
+          "~/.local/bin",
+          "~/.claude/local",
+          "/usr/local/bin"
+        ],
+        "macos_arm64": [
+          "~/.local/bin",
+          "~/.claude/local",
+          "/opt/homebrew/bin",
+          "/usr/local/bin"
+        ],
+        "macos_x86_64": [
+          "~/.local/bin",
+          "~/.claude/local",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "script",
+            "url": "https://claude.ai/install.ps1",
+            "hosts": ["claude.ai", "downloads.claude.ai"],
+            "interpreter": "powershell",
+            "doc_line": "powershell -ExecutionPolicy ByPass -c \"irm https://claude.ai/install.ps1 | iex\""
+          },
+          {
+            "kind": "winget",
+            "id": "Anthropic.ClaudeCode"
+          },
+          {
+            "kind": "npm",
+            "package": "@anthropic-ai/claude-code"
+          }
+        ],
+        "macos": [
+          {
+            "kind": "script",
+            "url": "https://claude.ai/install.sh",
+            "hosts": ["claude.ai", "downloads.claude.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://claude.ai/install.sh | bash"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "--cask", "claude-code"]
+          },
+          {
+            "kind": "npm",
+            "package": "@anthropic-ai/claude-code"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "script",
+            "url": "https://claude.ai/install.sh",
+            "hosts": ["claude.ai", "downloads.claude.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://claude.ai/install.sh | bash"
+          },
+          {
+            "kind": "npm",
+            "package": "@anthropic-ai/claude-code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "codex-cli",
+      "vendor": "codex",
+      "program": "codex",
+      "name": "Codex",
+      "docs": "https://github.com/openai/codex#installation",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin",
+          "%USERPROFILE%\\.local\\bin",
+          "%APPDATA%\\npm"
+        ],
+        "linux": [
+          "~/.local/bin",
+          "~/.codex/packages/standalone/current/bin",
+          "/usr/local/bin"
+        ],
+        "macos_arm64": [
+          "~/.local/bin",
+          "~/.codex/packages/standalone/current/bin",
+          "/opt/homebrew/bin",
+          "/usr/local/bin"
+        ],
+        "macos_x86_64": [
+          "~/.local/bin",
+          "~/.codex/packages/standalone/current/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "script",
+            "url": "https://chatgpt.com/codex/install.ps1",
+            "hosts": ["chatgpt.com", "releases.openai.com"],
+            "interpreter": "powershell",
+            "env": {
+              "CODEX_NON_INTERACTIVE": "1"
+            },
+            "doc_line": "powershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\""
+          },
+          {
+            "kind": "npm",
+            "package": "@openai/codex"
+          }
+        ],
+        "macos": [
+          {
+            "kind": "script",
+            "url": "https://chatgpt.com/codex/install.sh",
+            "hosts": ["chatgpt.com", "releases.openai.com"],
+            "interpreter": "sh",
+            "env": {
+              "CODEX_NON_INTERACTIVE": "1"
+            },
+            "doc_line": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "--cask", "codex"]
+          },
+          {
+            "kind": "npm",
+            "package": "@openai/codex"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "script",
+            "url": "https://chatgpt.com/codex/install.sh",
+            "hosts": ["chatgpt.com", "releases.openai.com"],
+            "interpreter": "sh",
+            "env": {
+              "CODEX_NON_INTERACTIVE": "1"
+            },
+            "doc_line": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+          },
+          {
+            "kind": "npm",
+            "package": "@openai/codex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opencode-cli",
+      "vendor": "opencode",
+      "program": "opencode",
+      "name": "opencode",
+      "docs": "https://opencode.ai/docs",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%USERPROFILE%\\.opencode\\bin",
+          "%USERPROFILE%\\.local\\bin",
+          "%APPDATA%\\npm"
+        ],
+        "linux": [
+          "~/.opencode/bin",
+          "~/.local/bin",
+          "/usr/local/bin"
+        ],
+        "macos_arm64": [
+          "~/.opencode/bin",
+          "~/.local/bin",
+          "/opt/homebrew/bin",
+          "/usr/local/bin"
+        ],
+        "macos_x86_64": [
+          "~/.opencode/bin",
+          "~/.local/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "archive",
+            "url": "https://opencode.ai/update/api/latest/cli/opencode/opencode-windows-x64.zip",
+            "hosts": ["opencode.ai"],
+            "file": "opencode.exe",
+            "into": "%USERPROFILE%\\.opencode\\bin",
+            "doc_line": "$d=\"$env:USERPROFILE\\.opencode\\bin\"; $z=\"$env:TEMP\\opencode.zip\"; Invoke-WebRequest https://opencode.ai/update/api/latest/cli/opencode/opencode-windows-x64.zip -OutFile $z; Expand-Archive $z $d -Force; $p=[Environment]::GetEnvironmentVariable('Path','User'); if (\";$p;\" -notlike \"*;$d;*\") { [Environment]::SetEnvironmentVariable('Path', \"$p;$d\", 'User') }"
+          },
+          {
+            "kind": "npm",
+            "package": "@opencode/cli"
+          }
+        ],
+        "macos": [
+          {
+            "kind": "script",
+            "url": "https://opencode.ai/v2/install",
+            "hosts": ["opencode.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://opencode.ai/v2/install | bash"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "anomalyco/tap/opencode-v2"]
+          },
+          {
+            "kind": "npm",
+            "package": "@opencode/cli"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "script",
+            "url": "https://opencode.ai/v2/install",
+            "hosts": ["opencode.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://opencode.ai/v2/install | bash"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "anomalyco/tap/opencode-v2"]
+          },
+          {
+            "kind": "npm",
+            "package": "@opencode/cli"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grok-cli",
+      "vendor": "grok",
+      "program": "grok",
+      "name": "Grok",
+      "docs": "https://docs.x.ai/build/overview",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%USERPROFILE%\\.grok\\bin",
+          "%USERPROFILE%\\.local\\bin"
+        ],
+        "linux": [
+          "~/.grok/bin",
+          "~/.local/bin"
+        ],
+        "macos_arm64": [
+          "~/.grok/bin",
+          "~/.local/bin",
+          "/opt/homebrew/bin"
+        ],
+        "macos_x86_64": [
+          "~/.grok/bin",
+          "~/.local/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "script",
+            "url": "https://x.ai/cli/install.ps1",
+            "hosts": ["x.ai"],
+            "interpreter": "powershell",
+            "doc_line": "powershell -ExecutionPolicy ByPass -c \"irm https://x.ai/cli/install.ps1 | iex\""
+          }
+        ],
+        "macos": [
+          {
+            "kind": "script",
+            "url": "https://x.ai/cli/install.sh",
+            "hosts": ["x.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://x.ai/cli/install.sh | bash"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "script",
+            "url": "https://x.ai/cli/install.sh",
+            "hosts": ["x.ai"],
+            "interpreter": "bash",
+            "doc_line": "curl -fsSL https://x.ai/cli/install.sh | bash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copilot-cli",
+      "vendor": "copilot",
+      "program": "copilot",
+      "name": "GitHub Copilot CLI",
+      "docs": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%LOCALAPPDATA%\\Microsoft\\WinGet\\Links",
+          "%APPDATA%\\npm"
+        ],
+        "linux": [
+          "~/.local/bin",
+          "/usr/local/bin"
+        ],
+        "macos_arm64": [
+          "~/.local/bin",
+          "/opt/homebrew/bin",
+          "/usr/local/bin"
+        ],
+        "macos_x86_64": [
+          "~/.local/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "winget",
+            "id": "GitHub.Copilot"
+          },
+          {
+            "kind": "npm",
+            "package": "@github/copilot"
+          }
+        ],
+        "macos": [
+          {
+            "kind": "homebrew",
+            "args": ["install", "--cask", "copilot-cli"]
+          },
+          {
+            "kind": "npm",
+            "package": "@github/copilot"
+          },
+          {
+            "kind": "script",
+            "url": "https://gh.io/copilot-install",
+            "hosts": ["gh.io", "raw.githubusercontent.com"],
+            "final_path_prefix": "/github/copilot-cli/",
+            "interpreter": "bash",
+            "env": {
+              "GITHUB_TOKEN": "",
+              "PREFIX": "",
+              "VERSION": "latest"
+            },
+            "doc_line": "curl -fsSL https://gh.io/copilot-install | bash"
+          }
+        ],
+        "linux": [
+          {
+            "kind": "homebrew",
+            "args": ["install", "--cask", "copilot-cli"]
+          },
+          {
+            "kind": "npm",
+            "package": "@github/copilot"
+          },
+          {
+            "kind": "script",
+            "url": "https://gh.io/copilot-install",
+            "hosts": ["gh.io", "raw.githubusercontent.com"],
+            "final_path_prefix": "/github/copilot-cli/",
+            "interpreter": "bash",
+            "env": {
+              "GITHUB_TOKEN": "",
+              "PREFIX": "",
+              "VERSION": "latest"
+            },
+            "doc_line": "curl -fsSL https://gh.io/copilot-install | bash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemini-cli",
+      "vendor": "gemini",
+      "program": "gemini",
+      "name": "Gemini CLI",
+      "docs": "https://github.com/google-gemini/gemini-cli#installation",
+      "ensure_path": true,
+      "install_dirs": {
+        "windows": [
+          "%APPDATA%\\npm",
+          "%USERPROFILE%\\.local\\bin"
+        ],
+        "linux": [
+          "~/.local/bin",
+          "~/.npm-global/bin",
+          "/usr/local/bin"
+        ],
+        "macos_arm64": [
+          "~/.local/bin",
+          "~/.npm-global/bin",
+          "/opt/homebrew/bin",
+          "/usr/local/bin"
+        ],
+        "macos_x86_64": [
+          "~/.local/bin",
+          "~/.npm-global/bin",
+          "/usr/local/bin"
+        ]
+      },
+      "methods": {
+        "windows": [
+          {
+            "kind": "npm",
+            "package": "@google/gemini-cli"
+          }
+        ],
+        "macos": [
+          {
+            "kind": "npm",
+            "package": "@google/gemini-cli"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "gemini-cli"]
+          }
+        ],
+        "linux": [
+          {
+            "kind": "npm",
+            "package": "@google/gemini-cli"
+          },
+          {
+            "kind": "homebrew",
+            "args": ["install", "gemini-cli"]
+          }
+        ]
+      }
+    }
+  ]
+}

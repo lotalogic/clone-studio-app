@@ -1,0 +1,74 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "title",
+        "props": {
+          "level": 2,
+          "text": "Vos voix"
+        },
+        "type": "heading"
+      },
+      {
+        "id": "voices",
+        "props": {
+          "items": [
+            {
+              "badge": "Assistant",
+              "id": "v1",
+              "subtitle": "Français · OmniVoice",
+              "title": "Ma voix"
+            },
+            {
+              "actions": [
+                {
+                  "id": "play",
+                  "label": "Écouter"
+                }
+              ],
+              "id": "v2",
+              "subtitle": "Français · ZONOS3-Mini",
+              "title": "Maman"
+            }
+          ],
+          "select": "single"
+        },
+        "type": "list"
+      },
+      {
+        "id": "pick",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "id": "v1",
+              "label": "Ma voix"
+            },
+            {
+              "id": "v2",
+              "label": "Maman"
+            }
+          ],
+          "question": "Avec quelle voix ?"
+        },
+        "type": "choice"
+      },
+      {
+        "id": "ok",
+        "props": {
+          "label": "Choisir",
+          "tone": "primary"
+        },
+        "type": "button"
+      }
+    ],
+    "id": "root",
+    "props": {
+      "gap": "md"
+    },
+    "type": "stack"
+  },
+  "title": "Vos voix",
+  "type": "scene"
+}

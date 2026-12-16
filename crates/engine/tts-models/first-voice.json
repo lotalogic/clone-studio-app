@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "why": "Qwen3-TTS 0.6B on audio.cpp where this machine runs it on a graphics backend with at least 6 GB of graphics memory and its declared memory fits (3.44 GB of video memory measured on Vulkan with short requests, 5.9 GB during a runaway; the rest leaves room for the speech-to-text model), in the nine languages it has ready-made voices for. The user's request of 2026-12-06: the first choice with an NVIDIA or AMD card or on a MacBook.",
+      "backends": ["cuda", "rocm", "vulkan", "metal"],
+      "minVramGb": 6,
+      "languages": ["fr", "en", "de", "es", "it", "pt", "zh", "ja", "ko"],
+      "model": "qwen3-tts-audiocpp"
+    },
+    {
+      "why": "Arabic: no candidate but Voxtral TTS has an Arabic ready-made voice (a man's); ZONOS3-Mini would give an English one. Only on a graphics backend with 8 GB or more (6.4 GB working set measured on Vulkan, video memory not measured); on the processor it speaks four times slower than real time.",
+      "backends": ["cuda", "rocm", "vulkan", "metal"],
+      "minVramGb": 8,
+      "languages": ["ar"],
+      "model": "voxtral-tts"
+    },
+    {
+      "why": "Everywhere else ZONOS3-Mini with the default voices shipped with the app (the user's choice of 2026-11-25): light enough to stay beside the local language model. Its default voices cover fr, en, de, es, it, pt, nl, zh, ja, ko; any other language (Russian, Hebrew, Arabic without a large graphics card) is offered the English voices, as before.",
+      "model": "zonos3-mini"
+    }
+  ]
+}

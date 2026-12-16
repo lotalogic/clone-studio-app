@@ -1,0 +1,105 @@
+[package]
+name = "cs-engine"
+version = "0.1.0"
+edition = "2024"
+links = "cs_engine"
+license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
+description = "Clone Studio engine: model downloads, Python env, OmniVoice sidecar, ZONOS3-Mini server, speech-to-text"
+
+[dependencies]
+cs-lang = { path = "../lang" }
+async-trait = "0.1"
+base64 = "0.22"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+# WAV reading and resampling for ZONOS3-Mini's reference (same crates and
+# settings as cs-audio, which cs-engine must not depend on).
+hound = "3"
+log = "0.4"
+rubato = "5.1"
+# FFT for the reference's bandwidth (zonos/conditions.rs); already in the
+# tree through rubato.
+realfft = "3.5"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "http2"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+# Decoding of reference files and video audio, pure Rust. Formats and codecs
+# enabled: see `media/decode.rs` (SUPPORTED_FORMATS) and AGENTS.md. Opus comes
+# from symphonia-opus (MPL-2.0, pure Rust), which symphonia 0.6 lacks.
+symphonia = { version = "0.6.1", default-features = false, features = ["aac", "isomp4", "mp3", "flac", "vorbis", "pcm", "adpcm", "alac", "wav", "aiff", "caf", "ogg", "mkv"] }
+symphonia-opus = "0.1.3"
+thiserror = "2"
+# The TTS model manifests compiled into the app (`tts_models/`).
+toml = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "process", "io-util", "fs", "time", "net"] }
+tokio-util = "0.7"
+url = "2"
+# Speech-to-text runtime for every family (Whisper .bin, Parakeet GGUF), built
+# from source with CMake. Default features off: its default turns Metal on,
+# which must stay this crate's `metal` feature.
+transcribe-cpp = { version = "0.4.2", default-features = false }
+# DeepFilterNet 3, the reference cleaner's speech denoiser (`clean/deepfilter.rs`),
+# in process through upstream's libDF and its pure Rust ONNX runtime (tract).
+# MIT OR Apache-2.0. A git pin: the crates.io release (0.2.5, 2022) has no
+# inference. v0.5.6 is upstream's last release (2023-08-31). Default features
+# off: they embed the model in the binary (it is downloaded instead) and pull
+# in Ogg and FLAC readers.
+deep_filter = { git = "https://github.com/Rikorose/DeepFilterNet", rev = "978576aa8400552a4ce9730838c635aa30db5e61", default-features = false, features = ["tract"] }
+# The array type of deep_filter's API (its version, not a newer one).
+ndarray = "0.15"
+# The speaker model (CAM++, `speaker/models/campplus.rs`) through the same
+# pure Rust ONNX runtime deep_filter links: the exact version already in the
+# tree, so nothing new is built or downloaded.
+tract-onnx = "=0.19.16"
+
+# Release archives: llama.cpp ships `.tar.gz` for macOS and Linux and `.zip`
+# for Windows, uv likewise. Pure Rust readers on every platform, so the
+# extraction rules are tested everywhere. zip with only its flate2 reader
+# (flate2 is already here): no zopfli, bzip2, zstd, lzma or AES.
+flate2 = "1"
+tar = "0.4"
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# Windows: Job Objects (children.rs), process identity and memory readings
+# (children.rs, llm/memory.rs). The version already in the lockfile.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_JobObjects",
+    "Win32_System_Performance",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+# Spectra for the `deepfilter_check` example's measurements (already in the
+# tree through rubato).
+realfft = "3.5.1"
+
+[features]
+# GPU backends for speech-to-text, forwarded to transcribe-cpp. Enable at most
+# one. Without any, transcription runs on the CPU.
+# Vulkan and CUDA enable `dynamic-backends` (shared libtranscribe + loadable
+# backend modules): the app binary never hard-links vulkan-1.dll / libvulkan.so.1
+# or CUDA at startup, so machines without a GPU driver still launch and fall
+# back to the CPU backend. macOS keeps a static Metal build.
+metal = ["transcribe-cpp/metal"]
+cuda = ["transcribe-cpp/cuda", "transcribe-cpp/dynamic-backends"]
+vulkan = ["transcribe-cpp/vulkan", "transcribe-cpp/dynamic-backends"]
+# The cleaner test double (`clean::test_double`), for other crates' tests.
+# Never enabled in a build users get.
+test-cleaner = []
+# The speaker-model test double (`speaker::test_double`), for other crates'
+# tests. Never enabled in a build users get.
+test-speaker = []
+
+[lints]
+workspace = true

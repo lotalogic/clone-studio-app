@@ -1,0 +1,28 @@
+# 按类型询问工作流参数的问题。
+
+[texts.ask]
+site = "应该通过哪个聊天工具发送？"
+recipient = "发给谁？请说出或输入对话名称。"
+voice = "使用哪个声音？"
+text = "消息要说什么？请说出或输入。"
+send_form = "以语音消息还是文件形式发送？"
+value = "应该是什么？请说出或输入。"
+brain = "要问哪个 AI？"
+question = "你想问什么？请说出或输入。"
+project = "这个项目叫什么名字？请说出或输入。"
+voice_name = "这个声音应该叫什么？请说出来或输入。"
+
+[texts.field]
+recipient = "联系人或对话名称"
+text = "消息内容"
+question = "你的问题"
+project = "项目名称"
+voice_name = "声音名称"
+value = "回答"
+
+[texts.confirm]
+is_that_right = "“{{value}}”，对吗？"
+say_or_type_again = "好的，请再说一遍或重新输入。"
+yes = "是"
+continue_label = "继续"
+no_change = "不是，修改"

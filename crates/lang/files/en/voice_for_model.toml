@@ -1,0 +1,52 @@
+# "Use model X" for a model never used before: which voice to speak with.
+
+[texts]
+mine = "One of your voices"
+ready_made = "Ready-made voice"
+female = " · female"
+male = " · male"
+clone = "Clone a new voice with this model"
+# {{model}}: the model's name.
+title = "A voice for {{model}}"
+question = "Which voice should I speak with on {{model}}? Say “listen to the first one” to hear it."
+no_voice = "This model has no voice yet: clone one."
+# {{voice}}: a voice's name.
+listen = "Listen to {{voice}}"
+cloning = "All right, let's clone a new voice."
+choose = "Choose a voice."
+later = "Later"
+add = "Add {{voice}} to my voices"
+added = "{{voice}} is added to your voices."
+other_languages = "Voices of the other languages ({{n}})"
+installed_title = "{{model}} is installed"
+installed_question = "Here are its voices for your language. Which one should I speak with? Say “listen to the first one” to hear it, or “later”."
+licence = " · licence {{licence}}"
+licence_unknown = " · licence not stated"
+default_voice = " · its default voice"
+section.one = "{{language}} · 1 voice"
+section.other = "{{language}} · {{n}} voices"
+use = "Use {{voice}}"
+stop = "Stop {{voice}}"
+no_licence = "licence not stated"
+female_tag = "F"
+male_tag = "M"
+default_tag = "default"
+loading = "Loading {{model}}… the first sample takes a few seconds"
+choose_short = "Choose"
+not_in_use_yet = "{{model}} is installed but not in use yet: the assistant keeps its current voice until you choose one below."
+
+[lexicon]
+clone = ["clone", "clone a voice", "clone a new voice", "a new voice"]
+articles = ["the", "a"]
+female = ["female voice", "woman"]
+male = ["male voice", "man"]
+# Before a voice's name, left out.
+voice_prefix = []
+listen = ["listen to", "play"]
+# The voice just heard.
+this_one = ["that one", "this one"]
+pick = ["choose", "take"]
+later = ["later", "not now", "maybe later"]
+others = ["other languages", "the other languages", "show the other languages"]
+add = ["add", "add to my voices"]
+use = ["use", "use the voice"]

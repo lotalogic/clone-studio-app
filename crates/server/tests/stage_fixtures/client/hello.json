@@ -1,0 +1,10 @@
+{
+  "locale": "fr-FR",
+  "protocol": 1,
+  "token": "<the token from the URL fragment>",
+  "type": "hello",
+  "viewport": {
+    "h": 720,
+    "w": 900
+  }
+}

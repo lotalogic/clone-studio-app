@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "es_m"
+language = "es"
+gender = "male"
+# What is said in the recording.
+text = "Con esto, se acabó la ronda de aquella noche, y de allí a dos días el gobierno, con que se destroncaron y borraron todos sus designios"
+
+[audio]
+file = "voice.wav"
+sha256 = "0ae50ed374db7c7d6984e41758f4ebb5b2e6779e18a37ed96ea6e5423ff86cd1"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS spanish reader 3468"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 151; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 3468. Changes: cut to a short clip."
+sha256 = "35ce02205c6f23aed8b0b59e8e3253351a05ac0514a192ca311a34e370c74a56"
+changes = "0.46 s to 9.98 s of the recording kept (9.52 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

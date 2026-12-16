@@ -1,0 +1,199 @@
+# Assistant language: English. The reference file: every other language
+# falls back to it, key by key. See crates/agent/README.md, "Prompts".
+code = "en"
+name = "English"
+english_name = "English"
+machine_written = false
+# A day in a spoken date (chrono's format), the time is always %H:%M.
+date_format = "%Y-%m-%d"
+
+[prompt]
+# Added to the first paragraph: the language to answer in. Empty for
+# English, whose rules already are in English.
+answer = ""
+
+# Example phrasings the rules (prompts/rules/*.md) quote as {{ex.<key>}}:
+# what a user of this language says. Each value carries its own quotes.
+[examples]
+voice_change = "\"change your voice\", \"speak with X's voice\""
+this_video_voice = "\"the voice in this video\""
+authorisation_question = "\"Do you have this person's authorisation to clone their voice?\""
+isolate = "\"isolate the voices of this video\", \"remove the music and keep the voices\", \"clone the pilot's voice\""
+delete_all = "\"delete all the voices\""
+speed = "\"my voice X is too slow\", \"a bit faster\", \"back to normal speed\""
+speed_a_bit = "\"a bit\""
+speed_much = "\"much\""
+speed_normal = "\"normal\""
+is_that_better = "\"Is that better?\""
+models_which = "\"which voice models exist, which can I install?\""
+models_in_use = "\"Which one is in use?\""
+install_kokoro = "\"Install Kokoro\""
+where_installed = "\"Where is … installed?\", \"its licence?\", \"its size?\""
+load_chatterbox = "\"Load Chatterbox\""
+remove_qwen = "\"Remove Qwen\""
+switch_model = "\"Switch to Kokoro with voice X\" or \"use Qwen with my voice John\""
+show_something = "\"show my voices\", \"show yourself\""
+window = "\"show yourself\", \"hide\""
+# Inside JSON: no quotes of their own.
+scene_question = "Which voice?"
+scene_item = "My voice"
+clone_with_values = "\"clone my voice, John, in French\""
+captions_on = "\"show the text\", \"show what you say\", \"turn on captions\", \"show the text of the conversation\""
+captions_off = "\"hide the text\", \"turn off captions\""
+history = "\"show the history\""
+display_ack = "\"Here are the models.\""
+read_them = "\"read them to me\""
+open_page = "\"open lemonde.fr\", \"show me the Wikipedia page on Lyon\", \"search … and show me the page\""
+cookie_options = "accept or reject"
+close_page = "\"close the page\", \"come back\""
+clone_from_site = "\"clone Alice's voice from WhatsApp\""
+send_voice_message = "\"send her a voice message in her voice\""
+
+# What the app says itself (aloud, or shown), without any model.
+[phrases]
+greeting = "Hello! How can I help you?"
+sleep = "Okay, I'm pausing."
+wake = "I'm here."
+or = "or"
+
+[phrases.error]
+blocked = "I can't answer: {{cause}} It needs fixing in the settings."
+blocked_cli = "I can't answer: {{cause}}"
+still_blocked = "I still can't answer: {{cause}}"
+busy = "The service is busy right now. Try again in a moment."
+unreachable = "I can't reach the service. Try again in a moment."
+other = "I could not answer because of an error."
+
+# The {{cause}} of error.blocked and error.still_blocked.
+[phrases.cause]
+quota_exceeded = "the service account has no credit left."
+auth = "the service refused the access key."
+permission_denied = "the account is not allowed to use this model."
+model_not_found = "the chosen model is not available."
+unsupported_effort = "the model refuses the chosen effort level."
+insufficient_memory = "there is not enough free memory for the local model."
+local_model = "the local model is not ready."
+cli_not_found = "the command-line program was not found."
+cli_not_logged_in = "the command-line program is not signed in."
+cli_too_old = "the command-line program is too old."
+cli_untested = "this version of the command-line program was not tested."
+no_model = "no language model is ready."
+
+# The {{cause}} when the brain is a CLI ({{program}}: claude, codex).
+[phrases.cli]
+not_logged_in = "the {{program}} command is not signed in. Run it once in a terminal to sign in."
+not_found = "the {{program}} command is not on this computer. Install it, or enter its path in the settings."
+too_old = "the {{program}} command is too old. Update it in a terminal."
+untested = "this version of the {{program}} command was not tested with Clone Studio. Install the tested version in a terminal."
+quota_exceeded = "your subscription's usage limit is reached for {{program}}. Try again once it resets."
+
+[phrases.turn]
+step_limit = "I could not finish this request in a reasonable number of steps."
+malformed = "I could not use the tools correctly for this request."
+refused = "I can't help with this request."
+
+[phrases.quota]
+until = "Limit reached until {{date}} at {{time}}. You can switch to another intelligence or try again."
+reached = "Limit reached. You can switch to another intelligence or try again."
+
+[phrases.device]
+no_previous = "No previous device: nothing was switched since launch."
+already = "I'm already using {{device}}."
+open_failed = "{{device}} could not open ({{error}}); I'm staying on {{previous}}."
+hear_me = "Can you hear me on {{device}}?"
+record_with = "I'll record with {{device}}."
+listening_on = "I'm now listening on {{device}}. Say something so I can check."
+now_using = "I'm now using {{device}}."
+heard_nothing = "I heard nothing on {{device}}; going back to {{previous}}."
+listening_with = "I'm listening with {{device}}."
+speaking_on = "I'm speaking on {{device}}."
+which = "Which one: {{choices}}?"
+default = "the default device"
+previous = "the previous device"
+input_fallback = "{{device}} is not available; I'm listening with {{fallback}} for now."
+output_fallback = "{{device}} is not available; I'm speaking on {{fallback}} for now."
+both_fallback = "{{device}} is not available; I'm listening with {{input}} and speaking on {{output}} for now."
+back = "{{device}} is back; I'm using it again."
+chosen_input = "the chosen microphone"
+chosen_output = "the chosen speakers"
+
+[phrases.volume]
+unavailable = "System output volume is unavailable. {{error}}"
+level = "The volume is at {{percent}}%."
+ask = "What percentage would you like, from zero to one hundred?"
+
+[phrases.voice]
+several = "Several voices have this name. Choose one in Settings."
+using = "I’m using the voice {{voice}}."
+
+[phrases.brains]
+enable_stage = "Enable the stage to show the models."
+
+# "Can you edit your own code?", answered in code.
+[phrases.developer]
+active = "Yes. Developer mode is active. I can edit Clone Studio’s source directly in your repository. What would you like to change?"
+choose_repository = "Yes, in developer mode. Codex is already active. In Assistant settings, open Developer mode and choose the Clone Studio repository. Then tell me what to change."
+choose_codex = "Yes, with Codex. The repository is already selected. Switch to Codex in Assistant settings to request an edit."
+set_up = "Yes, using Codex in developer mode. In Assistant settings, select Codex, then choose the Clone Studio repository under Developer mode."
+preview = "Starting the test build."
+
+[phrases.owner]
+unsure = "I'm not sure it's you: say a slightly longer sentence."
+
+# How words are compared: case, accents and punctuation never count.
+# prefixes / suffixes: what may stick to a word (articles, particles).
+[matching]
+prefixes = []
+suffixes = []
+
+# Numbers: digits always work; these are the words.
+[numbers]
+decimal = "."
+# Between groups of three digits.
+group = ","
+and = ["and"]
+half = ["half"]
+last = ["last", "the last one", "last one"]
+
+[numbers.words]
+0 = ["zero"]
+1 = ["one"]
+2 = ["two"]
+3 = ["three"]
+4 = ["four"]
+5 = ["five"]
+6 = ["six"]
+7 = ["seven"]
+8 = ["eight"]
+9 = ["nine"]
+10 = ["ten"]
+11 = ["eleven"]
+12 = ["twelve"]
+13 = ["thirteen"]
+14 = ["fourteen"]
+15 = ["fifteen"]
+16 = ["sixteen"]
+17 = ["seventeen"]
+18 = ["eighteen"]
+19 = ["nineteen"]
+20 = ["twenty"]
+30 = ["thirty"]
+40 = ["forty"]
+50 = ["fifty"]
+60 = ["sixty"]
+70 = ["seventy"]
+80 = ["eighty"]
+90 = ["ninety"]
+100 = ["one hundred", "a hundred", "hundred"]
+
+[numbers.ordinals]
+1 = ["first", "1st"]
+2 = ["second", "2nd"]
+3 = ["third", "3rd"]
+4 = ["fourth", "4th"]
+5 = ["fifth", "5th"]
+6 = ["sixth", "6th"]
+7 = ["seventh", "7th"]
+8 = ["eighth", "8th"]
+9 = ["ninth", "9th"]
+10 = ["tenth", "10th"]

@@ -1,0 +1,384 @@
+# Machine-written (German): awaits review by a native speaker. The first
+# words of a new voice and the text read for a scripted take are this
+# language's own (src/lib/scripts.ts).
+
+[texts]
+first_words = "Hallo, das ist meine neue Stimme."
+script = "Am Samstag fuhr mein Onkel mit dem Zug nach Hamburg. Zwanzig Kinder warteten am Bahnsteig, und es gab Kirschkuchen bis spät in die Nacht."
+default_name = "Stimme {{n}}"
+isolated_name = "Stimme {{n}} des Videos"
+no_long_note = "Im geöffneten Gespräch wurde keine ausreichend lange Sprachnachricht gefunden."
+no_download = "Keine heruntergeladene Audiodatei gefunden."
+title = "Neue Stimme"
+continue = "Weiter"
+listen = "Anhören"
+use_selection = "Diese Auswahl verwenden"
+quoted = "„{{name}}“"
+understood = "Verstanden: {{what}}"
+voice_of = " „{{name}}“"
+my_voice_name = "Meine Stimme"
+change_model = "Modell wechseln"
+change_language = "Sprache ändern"
+
+[texts.look]
+woman = "Frau"
+man = "Mann"
+child = "Kind"
+teenager = "Jugendlich"
+young_adult = "junger Erwachsener"
+middle_aged = "mittleren Alters"
+elderly_female = "älter"
+elderly_male = "älter"
+very_low = "sehr tiefe Stimme"
+low = "tiefe Stimme"
+moderate = "mittlere Stimme"
+high = "hohe Stimme"
+very_high = "sehr hohe Stimme"
+
+[texts.quality]
+line = "Sprache {{speech}} s ({{speech_verdict}}) · Hintergrundgeräusch: {{noise_verdict}} ({{snr}} dB) · Übersteuerung: {{clipping}} · Stille: {{silence}}"
+good = "gut"
+fair = "mittel"
+poor = "schlecht"
+
+[texts.source]
+site = "Ja, eine Website"
+file = "Nein, eine Datei"
+video = "Nein, ein Video"
+ask = "„{{word}}“: Ist das eine Website?"
+address = "Wie lautet die Adresse von „{{word}}“?"
+address_label = "Die Adresse der Website"
+
+[texts.design]
+synthetic = "Das sind synthetische Stimmen, OmniVoice beschrieben: Sie ahmen niemanden nach."
+licence = "Die Gewichte von OmniVoice stehen unter CC-BY-NC: nur nicht kommerzielle Nutzung."
+unchecked = "OmniVoice hat das Stimmdesign auf Englisch und Chinesisch gelernt; in dieser Sprache wurde das Ergebnis nicht geprüft und kann instabil sein. Hören Sie vor dem Hinzufügen an."
+refused = "Fertige Stimmen brauchen OmniVoice, das nicht installiert ist. Installieren Sie es unter Modelle."
+no_fit = "Keine fertige Stimme passt zu dieser Beschreibung."
+
+[texts.look_said]
+female = "Frau"
+male = "Mann"
+young_adult = "jung"
+middle_aged = "mittleren Alters"
+elderly = "älter"
+low = "tief"
+high = "hoch"
+
+[texts.consent]
+speaker = "Das ist meine eigene Stimme, oder ich habe die Erlaubnis der sprechenden Person, sie zu klonen."
+video = "Das ist meine eigene Stimme, oder die Person in diesem Video hat mir erlaubt, ihre Stimme zu klonen."
+file = "Das ist meine eigene Stimme, oder die Person in dieser Aufnahme hat mir erlaubt, ihre Stimme zu klonen."
+title = "Einverständnis"
+say = "Um die Stimme zu erstellen, setzen Sie das Häkchen für das Einverständnis auf dem Bildschirm und bestätigen Sie dann."
+summary = "„{{name}}“ · {{language}} · {{model}}"
+confirm = "Die Stimme erstellen"
+rule = "Die Stimme einer Person ohne ihre Erlaubnis zu klonen, ist nicht erlaubt."
+
+[texts.facts]
+kept = "Für die Stimme behalten: {{secs}} s."
+trimmed = "Stille am Anfang und am Ende wurde entfernt."
+cut = "Nur etwa die ersten 10 Sekunden werden für die Stimme behalten: Das reicht und hält die Erzeugung schnell."
+capped = "Die Aufnahme hat bei der Grenze von 30 Sekunden gestoppt, das Ende fehlt vielleicht."
+warn = "Musik, Geräusche oder mehrere Stimmen in der Auswahl ergeben einen schlechten Klon. Hören Sie sie an: Wenn Sie etwas anderes als eine sprechende Person hören, wählen Sie einen anderen Moment."
+too_short_take = "Zu kurz zum Klonen: Es braucht mindestens 3 Sekunden Sprache. Nehmen Sie erneut auf."
+too_short_range = "Zu kurz zum Klonen: Es braucht mindestens 3 Sekunden Sprache. Wählen Sie einen längeren Moment."
+
+[texts.range]
+end_before_start = "Das Ende muss nach dem Anfang liegen."
+too_short = "Zu kurz: Wählen Sie mindestens 3 s."
+too_long = "Zu lang: Wählen Sie höchstens 20 s."
+past_end = "Das Ende liegt nach dem Ende der Datei ({{secs}} s)."
+title = "Die Auswahl festlegen"
+say = "Wählen Sie drei bis zwanzig Sekunden, in denen die Person allein spricht. Hören Sie an, dann verwenden Sie die Auswahl."
+
+[texts.details]
+ask_name_designed = "Wie möchten Sie diese Stimme nennen?"
+ask_language = "Welche Sprache spricht die Stimme{{voice}}?"
+ask_name = "Wie heißt diese Stimme?"
+ask_both = "Wie heißt diese Stimme, und welche Sprache spricht sie?"
+check = "Prüfen Sie den Namen und die Sprache, dann weiter."
+title = "Die Stimme benennen und ihre Sprache wählen"
+title_designed = "Die Stimme benennen"
+name = "Name"
+name_help = "Der Name ist nur für Sie, um die Stimme später wiederzufinden."
+language = "Welche Sprache spricht diese Stimme?"
+language_note = "Wenn Sie die Sprache ändern, entsteht ein neues Beispiel, das Sie vor dem Hinzufügen anhören."
+
+[texts.gallery]
+synthetic = "Synthetische Stimme"
+show_all = "Alle Stimmen zeigen"
+title = "Eine fertige Stimme wählen"
+say = "Hier sind die fertigen Stimmen auf {{language}}. Welche möchten Sie hören?"
+preparing = "Ich bereite die Stimme vor."
+preparing_label = "„{{label}}“ wird vorbereitet… (beim ersten Mal etwa zehn Sekunden)"
+listen_say = "Hören Sie zu."
+playing = "Das Beispiel wird abgespielt…"
+
+[texts.audition]
+say = "Das war „{{label}}“. Soll ich sie zu Ihren Stimmen hinzufügen, oder möchten Sie eine andere hören?"
+add = "Zu meinen Stimmen hinzufügen"
+replay = "Noch einmal anhören"
+other = "Eine andere Stimme"
+
+[texts.model]
+needs_transcript = "Braucht den Text der Aufnahme."
+no_transcript = "Keine Transkription nötig."
+non_commercial = " Nur nicht kommerzielle Nutzung."
+current = "Aktuelles Modell · {{description}}"
+no_clone = "Klont nicht: bietet nur fertige Stimmen"
+not_installed = "Nicht installiert"
+no_language = "Spricht kein {{language}}."
+title = "Welches Modell soll die Stimme erstellen?"
+say = "Welches Modell soll die Stimme{{voice}} erstellen? Die Stimme bleibt bei diesem Modell."
+none_clones = "Kein installiertes Modell kann eine Stimme klonen. Sagen Sie „installiere ZONOS3-Mini“ (etwa 1,2 GB) oder installieren Sie es unter Modelle; OmniVoice klont auch."
+none_speaks = "Kein installiertes Modell spricht diese Sprache. Installieren Sie eines unter Modelle, um fortzufahren."
+cloning_parts = "Nur für die fertigen Stimmen installiert: Klonen braucht die geschützten Dateien (Hugging-Face-Token in den Einstellungen hinzufügen, dann erneut installieren)"
+needs_token = "Klonen braucht ein Hugging-Face-Token"
+needs_terms = "Hugging Face hat das Token für die Klon-Dateien abgelehnt: Akzeptieren Sie die Bedingungen auf der Modellseite"
+enter_token = "Token für {{model}} eingeben"
+install_cloning = "Klonen für {{model}} installieren ({{size}})"
+install_model = "{{model}} installieren ({{size}})"
+
+[texts.record]
+title = "Die Stimme aufnehmen"
+say_script = "Drücken Sie Aufnehmen und lesen Sie den Text in Ihrem üblichen Tempo vor. Die Aufnahme endet von selbst, wenn Sie fertig sind."
+say_free = "Drücken Sie Aufnehmen und sprechen Sie zehn bis fünfzehn Sekunden ganz natürlich. Die Aufnahme endet von selbst, wenn Sie fertig sind."
+mic = "Mikrofon: {{device}}. Ich bin still, während Sie aufnehmen."
+lead_script = "Suchen Sie einen ruhigen Raum und lesen Sie in Ihrem üblichen Tempo, so wie Sie normalerweise sprechen. Sagen Sie die Zahlen auf Ihre Art. Lesen Sie den ganzen Text: Etwa die ersten 10 Sekunden werden für die Stimme behalten."
+lead_free = "Sprechen Sie 10 bis 15 Sekunden ganz natürlich auf {{language}}, in einem ruhigen Raum, als sprächen Sie mit einer bekannten Person."
+
+[texts.video]
+title = "Die Stimme aus einem Video nehmen"
+say = "Fügen Sie den YouTube-Link ein und geben Sie dann Anfang und Ende eines Moments an, in dem die Person allein spricht, 3 bis 20 Sekunden."
+link = "YouTube-Link"
+start = "Anfang"
+end = "Ende"
+why = "Zehn Sekunden einer klar sprechenden Person, ohne Musik oder andere Stimmen, sind alles, was der Klon braucht; alles Längere wird gekürzt."
+known = "Bereits heruntergeladen"
+
+[texts.file]
+title = "Die Stimme aus einer Datei nehmen"
+say = "Wählen Sie die Datei: Sagen Sie den Namen eines Ordners, um ihn zu öffnen, oder den Namen der Datei."
+path = "Oder fügen Sie den Pfad der Datei ein"
+formats = "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF und der Ton von MP4-, MOV-, MKV- und WebM-Videos. Die Datei bleibt, wo sie ist; Clone Studio liest sie nur."
+
+[texts.review]
+noisy = "Hintergrundgeräusche erkannt. Vor dem Klonen reduzieren?"
+clean = "Rauschen reduzieren"
+clean_unavailable = "Hintergrundgeräusche erkannt. Installieren Sie unter Modelle eine Audiobereinigung oder fahren Sie mit dem Original fort."
+title = "Die Aufnahme anhören"
+say = "Hören Sie sie an. Sollen wir weitermachen oder es noch einmal versuchen?"
+again_record = "Erneut aufnehmen"
+again_video = "Einen anderen Moment wählen"
+again_file = "Eine andere Auswahl wählen"
+clean_recommended = "Hintergrundgeräusche entfernen (empfohlen)"
+clean_optional = "Hintergrundgeräusche entfernen"
+continue_as_is = "Ohne Reinigung fortfahren"
+noisy_notice = "Hintergrundgeräusche erkannt (SNR {{snr}} dB). Reinigung vor dem Klonen empfohlen."
+noisy_no_cleaner = "Hintergrundgeräusche erkannt (SNR {{snr}} dB). Installieren Sie DeepFilterNet 3 unter Modelle oder fahren Sie fort."
+say_noisy = "Hintergrundgeräusche wurden erkannt. Soll ich sie entfernen oder fortfahren?"
+
+[texts.cleaning]
+title = "Reinigung"
+say = "Das Audio wird gereinigt."
+label = "Das Audio wird gereinigt…"
+
+[texts.version]
+title = "Welche Version soll geklont werden?"
+say = "Hören Sie beide an. Behalten Sie die gereinigte, wenn die Stimme noch wie die Person klingt, sonst das Original."
+cleaned = "Gereinigt"
+original = "Original"
+as_imported = "wie importiert"
+listen_cleaned = "Die gereinigte Version anhören"
+listen_original = "Das Original anhören"
+
+[texts.transcript]
+recognition = "Erkennung"
+recognising_say = "Ich erkenne, was gesagt wird."
+recognising_label = "Das Gesagte wird erkannt…"
+title_excerpt = "Prüfen, was gesagt wird"
+title_take = "Prüfen, was Sie gesagt haben"
+say = "Prüfen Sie den erkannten Text, korrigieren Sie ihn wenn nötig, dann weiter."
+label_excerpt = "Was in der Auswahl gesagt wird"
+label_take = "Was Sie gesagt haben"
+hint = "Der Klon ist besser, wenn dieser Text Wort für Wort zum Audio passt. Korrigieren Sie ihn wenn nötig."
+nothing = "Es wurde nichts erkannt. Tippen Sie selbst, was gesagt wird."
+
+[texts.cloning]
+title = "Die Stimme wird erstellt"
+say = "Ich erstelle die Stimme."
+label = "Das Stimmprofil wird erstellt…"
+
+[texts.result]
+title = "„{{name}}“ ist bereit"
+say = "Die Stimme „{{name}}“ ist bereit. Möchten Sie sie hören?"
+listen = "Anhören"
+finish = "Beenden"
+testing_title = "Test von „{{name}}“"
+testing_label = "Testsatz wird abgespielt…"
+listen_again = "Noch einmal anhören"
+say_tested = "Die Stimme „{{name}}“ ist bereit. Noch einmal anhören oder fertig?"
+
+[texts.answer]
+started = "Das Klonen hat begonnen."
+no_other_note = "Ich habe in diesem Gespräch keine andere ausreichend lange Sprachnachricht gefunden."
+no_such_note = "Diese Nachricht gibt es nicht."
+choose_note = "Wählen Sie eine Nachricht."
+choose_answer = "Wählen Sie eine Antwort."
+give_address = "Geben Sie die Adresse der Website an, zum Beispiel foobar.com."
+opening = "Ich öffne {{host}}."
+choose_language = "Wählen Sie eine Sprache aus der Liste."
+not_installed = "{{model}} ist nicht installiert. Installieren Sie es unter Modelle."
+not_spoken = "{{model}} spricht diese Sprache nicht."
+https = "Der Link muss mit https:// beginnen."
+time = "Geben Sie eine Zeit wie 1:05.3 ein."
+old_audio_kept = "Das zuvor heruntergeladene Audio bleibt erhalten."
+full_path = "Geben Sie den vollständigen Pfad der Datei an (beginnend mit /)."
+file_too_short = "Diese Datei ist zu kurz zum Klonen: Es braucht mindestens 3 Sekunden Sprache."
+type_transcript = "Tippen Sie, was gesagt wird, um fortzufahren."
+transcript_too_long = "Der Text ist zu lang (höchstens 1000 Zeichen)."
+tick = "Setzen Sie das Häkchen oben, um die Stimme zu erstellen."
+in_your_voices = "Die Stimme „{{name}}“ ist in Ihren Stimmen."
+does_not_fit = "Diese Antwort passt nicht zu diesem Schritt."
+not_prepared = "Die Stimme konnte nicht vorbereitet werden: {{error}}"
+not_added = "Die Stimme konnte nicht hinzugefügt werden: {{error}}"
+cleaned_by = "· {{cleaners}}, in {{secs}} s"
+not_cleaned = "Das Audio konnte nicht gereinigt werden. Das Original bleibt erhalten."
+stt_failed = "Die Spracherkennung ist fehlgeschlagen: {{error}}"
+not_created = "Die Stimme konnte nicht erstellt werden: {{error}}"
+closed = "Die Stimme wird gerade erstellt: Jetzt lässt sich nichts mehr ändern. Brechen Sie ab, um neu zu beginnen."
+late = "Die Aufnahme ist schon gemacht: Gehen Sie zurück, um das zu ändern."
+designed_omnivoice = "Fertige Stimmen sind OmniVoice-Stimmen."
+designed_no_source = "Eine fertige Stimme stammt aus keinem Video und keiner Datei."
+
+[lexicon]
+ordinal_fillers = ["hör", "hören", "anhören", "die", "der", "das", "stimme", "spiel", "spiele"]
+other_note_alone = ["eine andere", "noch eine", "andere"]
+other_note = ["eine andere sprachnachricht", "eine andere nachricht", "eine andere aufnahme", "noch eine nachricht", "eine andere"]
+recommended = ["die empfohlene", "empfohlen", "empfohlene", "die beste"]
+not_this_note = ["nicht diese", "nicht die"]
+
+[lexicon.modes]
+script = ["lesen", "einen text lesen", "den text", "text vorlesen"]
+free = ["frei", "frei sprechen"]
+video = ["video", "youtube"]
+file = ["datei", "eine datei", "audiodatei"]
+designed = ["fertig", "eine fertige stimme", "fertige stimme", "vorlage"]
+
+[lexicon.model_names]
+omnivoice = []
+zonos3_mini = []
+
+[lexicon.source]
+video = ["video", "videos"]
+file = ["datei"]
+mic = ["mikro", "mikrofon"]
+me = ["mir", "mich", "ich"]
+my_voice = ["meine stimme", "meiner stimme"]
+designed = ["fertige", "fertig"]
+site = ["website", "seite", "web", "webseite"]
+sites = []
+said_site = ["ja", "eine website", "website", "das ist eine website"]
+said_file = ["eine datei", "das ist eine datei", "datei"]
+said_video = ["youtube", "ein video", "das ist ein video"]
+
+[texts.mic]
+no_default = "Kein Standardmikrofon."
+several = "Mehrere Mikrofone passen: {{names}}. Welches?"
+unknown = "Kein Mikrofon mit diesem Namen. Die Mikrofone: {{names}}."
+in_use = "Gerade in Verwendung"
+keep = "{{device}} behalten"
+title = "Das Mikrofon wählen"
+say = "Mit welchem Mikrofon möchten Sie aufnehmen? Im Moment ist es {{device}}."
+lead = "Sprechen Sie: Die Animation reagiert auf das verwendete Mikrofon. Das gewählte wird auch das Mikrofon der App."
+
+[texts.candidates]
+none_received = "Von der Seite wurde keine Sprachnachrichtendatei empfangen."
+unreadable = "Die Sprachnachrichten wurden heruntergeladen, konnten aber nicht gelesen werden"
+label = "Nachricht {{n}} · {{secs}} s"
+recommended = " · empfohlen"
+tried = " · versucht"
+by_length = "{{secs}} Sekunden | die mit {{secs}} Sekunden"
+title = "Welche Sprachnachricht?"
+say = "Ich habe {{count}} Sprachnachrichten gefunden. Welche soll ich verwenden?"
+listen = "Nachricht {{n}} anhören"
+
+[texts.mode]
+script = "Den vorgeschlagenen Text lesen"
+free = "Frei sprechen"
+video = "Aus einem YouTube-Video"
+file = "Aus einer Audiodatei"
+designed = "Fertige Stimme"
+script_help = "Ein kurzer Text, der Ihren Akzent hervorhebt."
+free_help = "Sagen Sie, was Sie möchten; die Spracherkennung schreibt es auf."
+video_help = "Wählen Sie einen Moment, in dem die Person spricht. Kein Mikrofon nötig."
+file_help = "Eine Datei, die schon auf diesem Computer ist: eine Aufnahme oder ein Video."
+choose_designed = "Eine fertige Stimme wählen"
+designed_help = "Eine synthetische Stimme, ohne Aufnahme: Sie ahmt niemanden nach."
+site = "Aus {{site}}"
+site_help = "Eine Sprachnachricht dort: Die App öffnet den Chat und lässt Sie eine auswählen."
+ask = "Wie möchten Sie die Stimme{{voice}} aufnehmen? Einen Text lesen, frei sprechen, aus einem YouTube-Video oder aus einer Audiodatei?"
+ask_with_designed = "Wie möchten Sie die Stimme{{voice}} aufnehmen? Einen Text lesen, frei sprechen, aus einem YouTube-Video, aus einer Audiodatei, oder eine fertige Stimme wählen?"
+
+[lexicon.gallery]
+show_all = ["alle", "alle stimmen"]
+[lexicon.audition]
+add = ["hinzufügen", "füg sie hinzu", "behalte sie", "diese", "ja"]
+replay = ["noch einmal", "nochmal", "wiederholen", "spiel sie nochmal"]
+other = ["eine andere", "andere", "nein"]
+[lexicon.mic]
+keep = ["ok", "ja", "dieses", "behalten", "behalte es", "das gleiche", "dasselbe"]
+[lexicon.review]
+continue = ["ok", "weiter", "ja", "weitermachen", "mach weiter"]
+again = ["nochmal", "noch einmal", "neu", "nein"]
+clean = []
+[lexicon.version]
+cleaned = ["gereinigt", "gereinigte", "die gereinigte"]
+original = ["original", "das original"]
+[lexicon.result]
+listen = ["anhören", "hör sie an", "abspielen", "ja"]
+finish = ["beenden", "fertig", "nein", "weiter"]
+
+[texts.discussion]
+title = "Welcher Chat?"
+say = "Aus welchem Chat möchten Sie eine Stimme klonen?"
+label = "Name der Person oder des Chats"
+several = "Mehrere Chats passen: Wählen Sie einen."
+near = "Ist es „{{name}}“? Sagen Sie ja, oder sagen oder tippen Sie den Namen so, wie die Seite ihn zeigt."
+not_found = "Kein Chat namens „{{name}}“ wurde auf der Seite gefunden. Geben Sie den Namen so ein, wie die Seite ihn zeigt, oder wählen Sie unten."
+blocked = "Die Seite zeigt ein Fenster: Beantworten Sie es zuerst auf der Seite und drücken Sie dann Erneut versuchen. Es sagt: „{{asks}}“"
+failed = "Der Chat konnte auf der Seite nicht geöffnet werden."
+retry = "Erneut versuchen"
+show_page = "Ich öffne ihn selbst"
+opened = "Er ist offen, weiter"
+self_hint = "Öffnen Sie den Chat auf der Seite, kommen Sie zurück und drücken Sie „Er ist offen, weiter“."
+prefer_self = "Ich öffne ihn lieber selbst"
+
+[texts.token]
+title = "Ein Hugging-Face-Token für {{model}}"
+say = "Klonen mit {{model}} braucht ein Hugging-Face-Token. Akzeptieren Sie die Bedingungen des Modells auf seiner Seite, erstellen Sie ein Token vom Typ Read und fügen Sie es in den Einstellungen unter Hugging Face ein."
+step_terms = "1. Akzeptieren Sie die Bedingungen des Modells auf seiner Hugging-Face-Seite."
+step_create = "2. Erstellen Sie in Ihrem Hugging-Face-Konto ein Zugriffstoken vom Typ Read (Settings, Access Tokens)."
+step_paste = "3. Fügen Sie es in den Einstellungen von Clone Studio im Abschnitt Hugging Face ein, oder verwenden Sie das Token, das die Hugging-Face-CLI auf diesem Computer gespeichert hat."
+never_here = "Geben Sie das Token nur in den Einstellungen ein: nie hier und nie laut."
+open_page = "Modellseite öffnen"
+open_settings = "Einstellungen öffnen"
+done = "Erledigt, erneut prüfen"
+still_missing = "Noch kein Token gespeichert: Fügen Sie es in den Einstellungen unter Hugging Face ein."
+
+[texts.model_install]
+title = "{{model}} wird installiert"
+say = "Bestätigen Sie die Installation auf der Karte. Ich mache weiter, sobald sie abgeschlossen ist."
+label = "Warten auf die Installation…"
+not_done = "{{model}} wurde nicht installiert: Nichts wurde geändert."
+
+[texts.page_wait]
+title = "Die Seite"
+say = "Einen Moment, die Seite lädt."
+loading = "Die Seite lädt…"
+sign_in = "Melden Sie sich auf der Seite an (zum Beispiel per QR-Code): Ich mache weiter, sobald das erledigt ist."
+opening = "{{site}} wird geöffnet…"
+opening_say = "Einen Moment, ich öffne {{site}}."
+too_long = "{{site}} hat zu lange zum Öffnen gebraucht."
+not_opened = "{{site}} wurde nicht geöffnet: {{why}} Wählen Sie eine andere Quelle."

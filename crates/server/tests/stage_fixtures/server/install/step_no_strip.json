@@ -1,0 +1,41 @@
+[
+  {
+    "rev": 4,
+    "root": {
+      "children": [
+        {
+          "id": "answer",
+          "props": {
+            "cancellable": true,
+            "detail": "96,0 Mo / 384 Mo · model.safetensors",
+            "fraction": 0.25,
+            "install": "pocket-tts",
+            "label": "Téléchargement des fichiers…"
+          },
+          "trusted": true,
+          "type": "progress"
+        }
+      ],
+      "id": "wf",
+      "props": {
+        "title": "Installation de Pocket TTS"
+      },
+      "trusted": true,
+      "type": "card"
+    },
+    "title": "Installation de Pocket TTS",
+    "type": "scene"
+  },
+  {
+    "status": {
+      "detail": "model.safetensors",
+      "downloadedBytes": 96000000,
+      "model": "pocket-tts",
+      "name": "Pocket TTS",
+      "phase": "downloading",
+      "revision": 2,
+      "totalBytes": 384000000
+    },
+    "type": "installation"
+  }
+]

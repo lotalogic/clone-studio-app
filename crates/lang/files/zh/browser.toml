@@ -1,0 +1,62 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+no_back = "没有上一个文件夹。"
+no_forward = "没有下一个文件夹。"
+cleared = "已清除选择。"
+nothing_selected = "还没有选择任何内容。"
+use_path = "请使用绝对路径或已知位置。"
+denied = "Clone Studio 无法读取这个文件夹；请选择另一个。"
+denied_macos = "Clone Studio 无法读取这个文件夹。macOS 第一次会请求你的许可（系统设置、隐私与安全性、文件和文件夹）；请选择另一个文件夹或允许访问。"
+not_found = "这个文件夹已不存在。"
+not_a_folder = "这不是一个文件夹。"
+unreadable = "无法读取这个文件夹：{{error}}"
+display_only = "仅显示。"
+unplayable = "无法读取这种类型的文件。"
+at_root = "在根目录"
+which = "我看到 {{count}} 个：{{list}}。是哪一个？"
+show_all = "显示所有文件。"
+audio_only = "只显示音频和视频。"
+by_date = "最新的在前。"
+by_name = "按名称。"
+
+[texts.places]
+home = "个人"
+desktop = "桌面"
+documents = "文稿"
+downloads = "下载"
+music = "音乐"
+movies = "影片"
+videos = "视频"
+
+[lexicon]
+that_one = ["这个", "那个"]
+back = ["后退", "返回", "上一个文件夹"]
+forward = ["前进", "下一个文件夹"]
+select_all = ["全选", "全部选择"]
+select_none = ["取消全选", "清除选择"]
+confirm = ["打开它们", "打开所选", "确认", "好了"]
+select_words = ["选择", "选中", "勾选", "添加"]
+unselect_words = ["取消选择", "取消勾选", "移除"]
+also = ["也"]
+and_words = ["和", "还有"]
+up = ["上一级", "返回上一级", "父文件夹", "上一层"]
+show_all = ["显示全部", "全部显示", "所有文件", "显示所有文件"]
+audio_only = ["只要音频", "只显示音频", "仅音频"]
+by_date = ["按日期", "按日期排序", "最新的在前"]
+by_name = ["按名称", "按名称排序", "按名字排序"]
+newest = ["最新的", "最近的", "最新"]
+dir_words = ["文件夹", "目录"]
+file_words = ["文件", "录音"]
+filler = ["打开", "去", "到", "进入", "那个", "这个", "选", "选择", "用", "我的", "叫", "名为", "请", "好"]
+
+[lexicon.places]
+home = ["个人", "主目录", "家目录"]
+desktop = ["桌面"]
+documents = ["文稿", "文档"]
+downloads = ["下载"]
+music = ["音乐"]
+movies = ["影片", "视频", "电影"]
+
+[texts.selected]
+other = "已选择 {{n}} 项。"

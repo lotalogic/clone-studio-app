@@ -1,0 +1,10 @@
+# The running applications or windows, to bring one to the front.
+
+[texts]
+previous = "Previous"
+next = "Next"
+done = "Done"
+windows = "Windows"
+applications = "Applications"
+empty = "The list is empty."
+which = "Which application should come to the front?"

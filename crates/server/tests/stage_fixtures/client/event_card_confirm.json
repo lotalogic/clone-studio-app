@@ -1,0 +1,7 @@
+{
+  "id": "host-card-1-confirm",
+  "name": "press",
+  "rev": 9,
+  "type": "event",
+  "value": "confirm"
+}

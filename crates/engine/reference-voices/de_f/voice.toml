@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "de_f"
+language = "de"
+gender = "female"
+# What is said in the recording.
+text = "Seine Brust hob sich, doch nur ein einziges Mal, als wenn sein Herz des despotischen Zwanges müde, sich gegen seinen Willen ausdehnte"
+
+[audio]
+file = "voice.wav"
+sha256 = "f185b20e0ccf6f6943b19c11921b8489510d81bb25fe67f197ea7119da5337e9"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS german reader 8223"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 33; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8223. Changes: cut to a short clip."
+sha256 = "084872e4fce4c0bcfafcc9eb4241235bc07438b2eb2022add538edab7ff886dc"
+changes = "0.00 s to 8.25 s of the recording kept (8.25 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

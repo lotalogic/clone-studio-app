@@ -1,0 +1,9 @@
+# Machine-written (Italian); awaits a native speaker.
+# Frequent small words of this language (see en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "il", "lo", "la", "gli", "le", "è", "e", "che", "di", "un", "una", "non", "per", "con",
+    "sono", "ho", "del", "della", "mi", "ti", "si", "ciao", "qui", "anche", "ma", "come",
+    "posso", "questo", "grazie",
+]

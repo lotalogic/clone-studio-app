@@ -1,0 +1,47 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+input = "入力"
+output = "出力"
+in_use = "{{kind}}：{{device}}。"
+none = "{{kind}}：なし。"
+unplugged = "選んだデバイスが接続されていません：システムのものを使います。"
+[texts.other_inputs]
+other = "ほかに {{count}} 個の入力が使えます。"
+[texts.other_outputs]
+other = "ほかに {{count}} 個の出力が使えます。"
+
+[lexicon]
+filler = ["の", "を", "に", "で", "その", "この", "私の"]
+generic = ["マイク", "入力", "出力", "スピーカー", "オーディオ", "デバイス", "音", "内蔵"]
+default = ["デフォルト", "システム", "既定"]
+previous = ["前", "前の", "元", "元の", "以前の"]
+back = ["戻して", "戻る"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["マイク", "入力"]
+output_words = ["出力", "スピーカー"]
+
+[lexicon.headphones]
+said = ["ヘッドホン", "ヘッドセット", "イヤホン"]
+names = []
+[lexicon.screen]
+said = ["ディスプレイ", "モニター", "テレビ", "画面"]
+names = []
+[lexicon.speakers]
+said = []
+names = []
+
+[texts.workflow]
+title = "オーディオデバイス"
+say = "オーディオデバイスです。"
+microphone = "マイク"
+output = "出力"
+in_use = " · 使用中"
+system_default = " · システムのデフォルト"
+test = "出力をテスト"
+done = "完了"
+unknown = "不明なデバイスです。"
+choose = "デバイスを選んでください。"
+
+[lexicon.workflow]
+done = ["完了", "閉じて", "終わり"]

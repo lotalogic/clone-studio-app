@@ -1,0 +1,44 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "host-install-title",
+        "props": {
+          "level": 2,
+          "text": "Installation de Pocket TTS"
+        },
+        "trusted": true,
+        "type": "heading"
+      },
+      {
+        "id": "host-install-progress",
+        "props": {
+          "detail": "258 Mo / 384 Mo · fr/voices/cosette.safetensors",
+          "fraction": 0.671875,
+          "install": "pocket-tts",
+          "label": "Téléchargement des fichiers…"
+        },
+        "trusted": true,
+        "type": "progress"
+      },
+      {
+        "id": "host-install-cancel",
+        "props": {
+          "icon": "close",
+          "label": "Annuler",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      }
+    ],
+    "id": "host-install",
+    "props": {
+      "gap": "md"
+    },
+    "trusted": true,
+    "type": "stack"
+  },
+  "type": "scene"
+}

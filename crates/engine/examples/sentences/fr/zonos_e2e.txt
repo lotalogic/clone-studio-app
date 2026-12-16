@@ -1,0 +1,2 @@
+# Digits and a percentage for the text normaliser (zonos_e2e).
+Le 14 juillet 1789, plus de 600 personnes marchaient vers la Bastille. Aujourd'hui, 75 % des Français connaissent cette date.

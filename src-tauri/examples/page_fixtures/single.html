@@ -1,0 +1,44 @@
+<!doctype html><meta charset=utf-8><title>Chats</title>
+<!-- A messaging app in a narrow view: one pane at a time. The chat list
+     stays in the document and the open conversation is a full-size layer
+     over it (no ARIA, no backdrop), holding the message list and the
+     composer. At /single?banner a "get the app" layer floats over the
+     messages but leaves the composer free. Neither is a dialog that stops
+     the host; at /single?cover the same layer covers the composer and
+     does. -->
+<style>
+body{margin:0;font:14px sans-serif}
+#app{position:fixed;inset:0}
+#side{position:absolute;inset:0;overflow:auto}
+#conv{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column}
+#conv header{padding:8px;border-bottom:1px solid #ccc}
+#msgs{flex:1;overflow:auto;padding:8px}
+#compose{display:flex;padding:8px;border-top:1px solid #ccc}
+#compose div[contenteditable]{flex:1;border:1px solid #aaa;min-height:24px}
+#banner{position:fixed;left:10%;right:10%;top:15%;bottom:30%;background:#fff;border:1px solid #888;padding:16px}
+[role=row]{padding:8px;border-bottom:1px solid #eee}
+</style>
+<div id=app>
+  <div id=side><div role=grid aria-label="Chat list" id=grid></div></div>
+  <div id=conv>
+    <header><span title="Alice Taylor">Alice Taylor</span></header>
+    <div id=msgs role=application></div>
+    <footer id=compose><div contenteditable=true role=textbox aria-label="Type a message"></div><button aria-label="Voice message">mic</button></footer>
+  </div>
+</div>
+<script>
+const grid = document.getElementById('grid');
+['Alice Taylor', 'Bob Miller', 'Carol Taylor', 'Bob', 'Carol'].forEach((n, i) => {
+  grid.insertAdjacentHTML('beforeend', `<div role=row aria-rowindex=${i + 1}><div role=gridcell tabindex=0>${n}</div></div>`);
+});
+const msgs = document.getElementById('msgs');
+for (let i = 0; i < 12; i++) {
+  msgs.insertAdjacentHTML('beforeend', `<div role=row><span>Message ${i}</span> <small>12:${10 + i}</small></div>`);
+}
+if (location.search === '?cover') {
+  document.body.insertAdjacentHTML('beforeend', '<div id=banner style="bottom:0"><h2>Get the app</h2><p>Faster on your phone.</p><button>Open the app</button><button>Learn more</button><button>Settings</button></div>');
+}
+if (location.search === '?banner') {
+  document.body.insertAdjacentHTML('beforeend', '<div id=banner><h2>Get the app</h2><p>Faster on your phone.</p><button>Open the app</button><button>Learn more</button><button>Settings</button></div>');
+}
+</script>

@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "שמע שנוצר"
+say = "הנה קובצי השמע שיצרת. איזה?"
+empty = "עדיין אין שמע שנוצר."
+listen = "האזנה"
+send = "שליחה…"
+export = "ייצוא"
+delete = "מחיקה"
+done = "סיום"
+play_label = "האזנה: {{voice}}, {{secs}} ש׳"
+to_title = "שליחת השמע הזה"
+to_say = "למי לשלוח, ובאיזו אפליקציית הודעות?"
+to_label = "נמען"
+site_label = "אפליקציית הודעות"
+to_submit = "המשך"
+delete_title = "למחוק את השמע הזה?"
+delete_yes = "מחיקה"
+delete_no = "להשאיר"
+deleted = "השמע נמחק."
+exported = "השמע יוצא."
+choose_first = "בחרו קודם שמע."
+meta = "{{secs}} ש׳ · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "נוצר ב־{{secs}} ש׳"
+unknown = "השמע הזה כבר לא קיים."
+
+[lexicon]
+show = ["הצג את השמע שנוצר"]
+
+[patterns]
+send = ["שלח {_} ל{name}"]

@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "it_m"
+language = "it"
+gender = "male"
+# What is said in the recording.
+text = "I morti hanno l'aria di credere che il forte sia perdere la vita e che tutto sia finito con essa."
+
+[audio]
+file = "voice.wav"
+sha256 = "d8ba331b359dd07204e164d85c117c2ffd7a43f9d63226522a35f5e8565d466a"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS italian reader 8582"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config italian, split test, row 62; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8582. Changes: cut to a short clip."
+sha256 = "68b2cef32562cc89394ab2fa60955e5c0e98135cc93315f0f41bf861c5fbced4"
+changes = "0.94 s to 7.29 s of the recording kept (6.35 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

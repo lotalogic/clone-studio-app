@@ -1,0 +1,9 @@
+id = "telegram"
+name = "Telegram"
+hosts = ["web.telegram.org"]
+open = "https://web.telegram.org/"
+said = ["telegram", "télégram", "telegramme"]
+
+[send]
+audio = ["voice_message", "document"]
+other = ["document"]

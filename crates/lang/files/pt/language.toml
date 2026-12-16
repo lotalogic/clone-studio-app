@@ -1,0 +1,183 @@
+# Glossário (escrito por um programa, a rever): voz / vozes; clonar, clonagem;
+# gravação, gravar; trecho (excerpt); impressão de voz (voice print); modelo;
+# cérebro (brain); baixar (download); arquivo (file); pasta (folder); tela
+# (screen); Definições (Settings); Modelos (Models); assistente; etapa (step);
+# fluxo (workflow). Português do Brasil, compreensível em Portugal.
+# Assistant language: Portuguese. Machine-written: to be reviewed by a
+# native speaker (the phrases are spoken aloud). Same keys as en.toml.
+code = "pt"
+name = "Português"
+english_name = "Portuguese"
+machine_written = true
+date_format = "%d/%m"
+
+[prompt]
+answer = "The user speaks Portuguese: answer in Portuguese, unless they address you in another language, and say numbers, dates and times as they are said in Portuguese."
+
+[examples]
+voice_change = "«muda de voz», «fala com a voz de X», «usa a voz X»"
+this_video_voice = "«a voz deste vídeo»"
+authorisation_question = "«Tem a autorização desta pessoa para clonar a voz dela?»"
+isolate = "«separa as vozes deste vídeo», «tira a música e mantém as vozes», «clona a voz do piloto»"
+delete_all = "«apaga todas as vozes»"
+speed = "«a minha voz X está lenta demais», «um pouco mais rápido», «volta à velocidade normal»"
+speed_a_bit = "«um pouco»"
+speed_much = "«muito»"
+speed_normal = "«normal»"
+is_that_better = "«Assim está melhor?»"
+models_which = "«que modelos de voz existem, quais posso instalar?»"
+models_in_use = "«Qual está a ser usado?»"
+install_kokoro = "«Instala o Kokoro»"
+where_installed = "«Onde está instalado …?», «a licença?», «o tamanho?»"
+load_chatterbox = "«Carrega o Chatterbox»"
+remove_qwen = "«Remove o Qwen»"
+switch_model = "«Muda para o Kokoro com a voz X» ou «usa o Qwen com a minha voz John»"
+show_something = "«mostra as minhas vozes», «mostra-te»"
+window = "«mostra-te», «esconde-te»"
+scene_question = "Que voz?"
+scene_item = "A minha voz"
+clone_with_values = "«clona a minha voz, John, em português»"
+captions_on = "«mostra o texto», «mostra o texto da conversa», «mostra o que dizes», «ativa as legendas»"
+captions_off = "«esconde o texto», «tira as legendas»"
+history = "«mostra o histórico», «relê o que dissemos»"
+display_ack = "«Aqui estão os modelos.»"
+read_them = "«lê-mos»"
+open_page = "«abre publico.pt», «mostra-me a página da Wikipédia sobre Lisboa», «procura … e mostra-me a página»"
+cookie_options = "«Aceitar tudo», «Rejeitar tudo»"
+close_page = "«fecha a página», «volta»"
+
+[phrases]
+greeting = "Olá! Como posso ajudar?"
+sleep = "Está bem, vou fazer uma pausa."
+wake = "Estou aqui."
+or = "ou"
+
+[phrases.error]
+blocked = "Não posso responder: {{cause}} É preciso corrigir isso nas definições."
+blocked_cli = "Não posso responder: {{cause}}"
+still_blocked = "Continuo sem poder responder: {{cause}}"
+busy = "O serviço está sobrecarregado neste momento. Tenta de novo daqui a pouco."
+unreachable = "Não consigo contactar o serviço. Tenta de novo daqui a pouco."
+other = "Não consegui responder por causa de um erro."
+
+[phrases.cause]
+quota_exceeded = "a conta do serviço já não tem crédito."
+auth = "o serviço recusa a chave de acesso."
+permission_denied = "a conta não tem acesso a este modelo."
+model_not_found = "o modelo escolhido não está disponível."
+unsupported_effort = "o modelo recusa o nível de raciocínio escolhido."
+insufficient_memory = "não há memória livre suficiente para o modelo local."
+local_model = "o modelo local não está pronto."
+cli_not_found = "o programa de linha de comandos não foi encontrado."
+cli_not_logged_in = "o programa de linha de comandos não tem sessão iniciada."
+cli_too_old = "o programa de linha de comandos é demasiado antigo."
+cli_untested = "esta versão do programa de linha de comandos não foi testada."
+no_model = "nenhum modelo de linguagem está pronto."
+
+[phrases.cli]
+not_logged_in = "o comando {{program}} não tem sessão iniciada. Execute-o uma vez num terminal para iniciar sessão."
+not_found = "o comando {{program}} não está neste computador. Instale-o ou indique o caminho dele nas definições."
+too_old = "o comando {{program}} é demasiado antigo. Atualize-o num terminal."
+untested = "esta versão do comando {{program}} não foi testada com o Clone Studio. Instale a versão testada num terminal."
+quota_exceeded = "o limite de utilização da sua subscrição foi atingido para {{program}}. Tente de novo quando for reposto."
+
+[phrases.turn]
+step_limit = "Não consegui terminar este pedido num número razoável de passos."
+malformed = "Não consegui usar as ferramentas corretamente para este pedido."
+refused = "Não posso ajudar com este pedido."
+
+[phrases.quota]
+until = "Limite atingido até {{date}} às {{time}}. Pode mudar de inteligência ou tentar de novo."
+reached = "Limite atingido. Pode mudar de inteligência ou tentar de novo."
+
+[phrases.device]
+no_previous = "Não há dispositivo anterior: nada foi mudado desde o arranque."
+already = "Já estou a usar {{device}}."
+open_failed = "{{device}} não abriu ({{error}}); continuo com {{previous}}."
+hear_me = "Ouve-me em {{device}}?"
+record_with = "Vou gravar com {{device}}."
+listening_on = "Agora estou a ouvir em {{device}}. Diga alguma coisa para eu verificar."
+now_using = "Agora estou a usar {{device}}."
+heard_nothing = "Não ouvi nada em {{device}}; volto a {{previous}}."
+listening_with = "Estou a ouvir com {{device}}."
+speaking_on = "Estou a falar em {{device}}."
+which = "Qual: {{choices}}?"
+default = "o dispositivo predefinido"
+previous = "o dispositivo anterior"
+
+[phrases.volume]
+unavailable = "O volume do sistema não está disponível. {{error}}"
+level = "O volume está a {{percent}} por cento."
+ask = "Que percentagem queres, entre zero e cem?"
+
+[phrases.voice]
+several = "Várias vozes têm este nome. Escolhe a tua voz nas definições."
+using = "Estou a usar a voz {{voice}}."
+
+[phrases.brains]
+enable_stage = "Ative o palco para mostrar os modelos."
+
+[phrases.developer]
+active = "Sim. O modo de programador está ativo. Posso alterar o código do Clone Studio diretamente no teu repositório. O que queres mudar?"
+choose_repository = "Sim, no modo de programador. O Codex já está ativo. Nas definições do assistente, abre Modo de programador e escolhe o repositório do Clone Studio. Depois diz-me o que mudar."
+choose_codex = "Sim, com o Codex. O repositório já está escolhido. Seleciona o Codex nas definições do assistente para me pedir uma alteração."
+set_up = "Sim, com o Codex no modo de programador. Nas definições do assistente, seleciona o Codex e depois escolhe o repositório do Clone Studio em Modo de programador."
+preview = "Vou compilar a versão de teste."
+
+[phrases.owner]
+unsure = "Não tenho a certeza de que seja você: diga uma frase um pouco mais longa."
+
+# Como as palavras são comparadas: maiúsculas, acentos e pontuação não contam.
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = ","
+group = "."
+and = ["e"]
+half = ["meio", "meia"]
+last = ["último", "última", "o último", "a última"]
+
+[numbers.words]
+0 = ["zero"]
+1 = ["um", "uma"]
+2 = ["dois", "duas"]
+3 = ["três"]
+4 = ["quatro"]
+5 = ["cinco"]
+6 = ["seis"]
+7 = ["sete"]
+8 = ["oito"]
+9 = ["nove"]
+10 = ["dez"]
+11 = ["onze"]
+12 = ["doze"]
+13 = ["treze"]
+14 = ["catorze", "quatorze"]
+15 = ["quinze"]
+16 = ["dezesseis", "dezasseis"]
+17 = ["dezessete", "dezassete"]
+18 = ["dezoito"]
+19 = ["dezenove", "dezanove"]
+20 = ["vinte"]
+30 = ["trinta"]
+40 = ["quarenta"]
+50 = ["cinquenta", "cinqüenta"]
+60 = ["sessenta"]
+70 = ["setenta"]
+80 = ["oitenta"]
+90 = ["noventa"]
+100 = ["cem", "cento"]
+
+[numbers.ordinals]
+1 = ["primeiro", "primeira", "1º", "1ª", "1o", "1a"]
+2 = ["segundo", "segunda", "2º", "2ª", "2o", "2a"]
+3 = ["terceiro", "terceira", "3º", "3ª", "3o"]
+4 = ["quarto", "quarta", "4º", "4ª", "4o"]
+5 = ["quinto", "quinta", "5º", "5ª", "5o"]
+6 = ["sexto", "sexta", "6º", "6ª", "6o"]
+7 = ["sétimo", "sétima", "7º", "7ª", "7o"]
+8 = ["oitavo", "oitava", "8º", "8ª", "8o"]
+9 = ["nono", "nona", "9º", "9ª", "9o"]
+10 = ["décimo", "décima", "10º", "10ª", "10o"]

@@ -1,0 +1,45 @@
+# What is wrong with a range of a file or a video the user chose (cs-engine
+# RangeProblem), shown on the stage. {{secs}}: seconds with one decimal;
+# {{start}}, {{end}}, {{length}}: clock times such as 1:05.
+
+[texts]
+not_positive = "The start and end of the selection must be positive times."
+length = "The selection is {{secs}} s long; choose {{min}} to {{max}} seconds."
+ends_after_file = "The selection ends at {{end}} but the file is {{length}} long."
+ends_after_video = "The selection ends at {{end}} but the video is {{length}} long."
+too_little_file = "Only {{secs}} s of audio was found between {{start}} and {{end}}; choose a range inside the file."
+too_little_video = "Only {{secs}} s of audio was found between {{start}} and {{end}}; choose a range inside the video."
+no_audio = "No audio was found between {{start}} and {{end}}."
+listen_too_long = "Choose up to {{max}} seconds to listen to."
+
+# What is wrong with a video or audio link (cs-engine MediaProblem).
+# {{length}}, {{max}}: clock times.
+link_not_a_link = "This is not a video or audio link. Paste the https address of the page that plays it."
+link_not_public = "This link points to this computer or the local network: Clone Studio only downloads from public sites."
+link_playlist = "This link is a playlist or a channel: paste the link of a single video or audio."
+link_live = "Live streams cannot be used. Try again once the stream has ended."
+link_login = "This video needs a signed-in account, and Clone Studio does not use your accounts. Choose a public video, or download the audio yourself and use it as a file."
+link_unsupported = "No video or audio could be found at this link."
+link_unavailable = "This video cannot be downloaded: it may be private, removed or blocked in your country."
+link_too_long = "This video is {{length}} long; videos up to {{max}} can be used."
+link_network = "The site could not be reached. Check your internet connection and try again."
+link_no_audio = "This video's audio is not in a format Clone Studio can read."
+link_tool = "The download did not work. Try again in a moment."
+
+# A failure of the engine's work (cs-engine WorkProblem). {{needed}},
+# {{available}}: gigabytes with one decimal.
+work_separator_memory = "Not enough free memory to separate the voices: it needs about {{needed}} GB and {{available}} GB is free. Close other applications, then try again."
+work_model_memory = "Not enough free memory to load the model now. Close other applications, then try again."
+work_separator_missing = "The voice separator is not installed."
+work_speaker_missing = "The voice recognition model (CAM++) is not installed."
+work_no_speech = "No speech was found in this part of the video."
+work_no_voices = "No voice could be told apart in this part of the video."
+work_cancelled = "Cancelled."
+work_network = "A download failed. Check your internet connection and try again."
+work_disk = "A file of Clone Studio could not be read or written. Check the free space on the disk."
+work_decode = "The audio could not be read."
+work_transcription = "The speech-to-text model failed. Try again, or choose another one in Models."
+work_process = "The voice tool stopped unexpectedly. Try again."
+work_file_missing = "The file cannot be found: it may have been moved, renamed or deleted."
+work_file_unsupported = "This file's audio is not in a format Clone Studio can read."
+work_file_too_big = "This file is too long or too large to be used."

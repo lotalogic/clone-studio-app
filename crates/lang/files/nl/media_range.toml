@@ -1,0 +1,12 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+# Problemen met een gekozen fragment van een bestand of video.
+
+[texts]
+not_positive = "Begin en einde van de selectie moeten positieve tijden zijn."
+length = "De selectie duurt {{secs}} s; kies {{min}} tot {{max}} seconden."
+ends_after_file = "De selectie eindigt op {{end}}, maar het bestand duurt {{length}}."
+ends_after_video = "De selectie eindigt op {{end}}, maar de video duurt {{length}}."
+too_little_file = "Slechts {{secs}} s geluid tussen {{start}} en {{end}}; kies een fragment binnen het bestand."
+too_little_video = "Slechts {{secs}} s geluid tussen {{start}} en {{end}}; kies een fragment binnen de video."
+no_audio = "Geen geluid tussen {{start}} en {{end}}."
+listen_too_long = "Kies hoogstens {{max}} seconden om te beluisteren."

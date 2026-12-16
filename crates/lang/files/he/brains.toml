@@ -1,0 +1,34 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+local_model = "המודל המקומי"
+locally = "{{model}} מקומית"
+through = "{{model}} דרך {{provider}}"
+switching_local = "עובר אל {{who}}; הבקשות הבאות שלכם נשארות במחשב הזה."
+switching_hosted = "עובר אל {{who}}; הבקשות הבאות שלכם יישלחו אליו."
+using = "אני משתמש ב-{{who}}."
+using_effort = "אני משתמש ב-{{who}}, מאמץ {{effort}}."
+none = "לא נבחרה בינה."
+
+[lexicon]
+articles = []
+through = ["דרך", "באמצעות"]
+
+[lexicon.providers]
+local = ["מקומי", "המודל המקומי", "מודל מקומי", "המחשב הזה"]
+anthropic = ["קלוד"]
+openai = ["צ'אט ג'י פי טי", "צ'אטג'יפיטי"]
+google = ["ג'מיני", "גוגל"]
+custom = ["מותאם", "נקודת קצה מותאמת"]
+claude_cli = ["קלוד קוד"]
+codex_cli = ["קודקס"]
+agy_cli = ["אנטיגרביטי"]
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["מאמץ מינימלי"]
+low = ["מאמץ נמוך"]
+medium = ["מאמץ בינוני"]
+high = ["מאמץ גבוה"]
+xhigh = ["מאמץ גבוה מאוד"]
+max = ["מאמץ מרבי"]

@@ -1,0 +1,24 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[lexicon]
+show = [
+    "volume", "qual è il volume", "a quanto è il volume", "mostra il volume",
+    "fammi vedere il volume", "mostrami il volume",
+]
+preambles = ["vorrei", "voglio", "puoi", "potresti", "può", "potrebbe"]
+verbs = [
+    "metti", "mettere", "alza", "alzare", "abbassa", "abbassare", "cambia", "cambiare",
+    "regola", "regolare", "imposta", "impostare", "porta", "portare",
+]
+objects = ["il volume del sistema", "il volume", "l'audio", "il suono"]
+to = ["a", "al"]
+homophones = []
+set_phrases = []
+set_to = []
+direct = ["alza a", "abbassa a", "alzalo a", "abbassalo a"]
+follow_up = ["mettilo a", "mettilo al", "mettilo", "a", "al"]
+percent = ["per cento", "percento"]
+
+pronoun = ["mettilo", "alzalo", "abbassalo", "portalo"]
+correction = ["no ho detto", "ho detto", "volevo dire", "no"]
+correction_split = ["no"]

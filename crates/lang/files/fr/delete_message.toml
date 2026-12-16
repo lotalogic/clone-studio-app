@@ -1,0 +1,45 @@
+# Supprimer son dernier message dans la discussion ouverte sur une
+# messagerie (delete_sent_message) : ses étapes et ce qu'elles disent.
+
+[texts]
+title = "Supprimer un message envoyé"
+reading = "Lecture de la discussion…"
+no_discussion = "Aucune discussion n’est ouverte sur une messagerie. Ouvrez d’abord la discussion, puis redemandez."
+unsupported = "Supprimer un message sur {{site}} n’est pas pris en charge : cela n’y a pas été essayé."
+no_sides = "Je ne distingue pas vos messages de ceux des autres dans cette discussion, je ne supprime donc rien."
+none_voice = "Aucun message vocal de vous parmi les derniers messages de cette discussion."
+none_any = "Aucun message de vous parmi les derniers messages de cette discussion."
+confirm_say = "Est-ce bien le message à supprimer pour tous ? Cochez la case et confirmez ; c’est irréversible."
+confirm_title = "Supprimer ce message pour tous ?"
+check = "Je veux supprimer ce message pour tous les participants de la discussion. C’est irréversible."
+confirm = "Supprimer pour tous"
+keep = "Le garder"
+tick = "Cochez la case pour confirmer la suppression."
+discussion = "Discussion : {{name}} ({{site}})"
+kind_voice = "Votre message vocal"
+kind_voice_secs = "Votre message vocal, {{secs}} s"
+kind_text = "Votre message : {{text}}"
+shown_at = "Affiché à {{time}}"
+deleting = "Suppression du message…"
+deleted = "Le message est supprimé pour tous."
+unverified = "J’ai appuyé sur supprimer, mais je n’ai pas vu le message disparaître. Vérifiez la discussion."
+changed = "La discussion a changé : vérifiez à nouveau le message avant de confirmer."
+changed_none = "La discussion a changé et il ne reste aucun message de vous à supprimer. Rien n’a été supprimé."
+no_menu = "Je n’ai pas pu ouvrir le menu du message sur la page. Rien n’a été supprimé."
+no_item = "Le menu du message n’a pas d’option de suppression que je connaisse. Rien n’a été supprimé."
+no_everyone = "Le site ne propose pas de supprimer ce message pour tous, peut-être parce qu’il est trop ancien. Rien n’a été supprimé."
+failed = "La page n’a pas répondu. Rien n’a été supprimé."
+# {{id}}: the act's id, as #42.
+no_act = "Il n’y a pas d’action {{id}} dans l’historique de cette session."
+# {{id}}: the act's id, as #42.
+not_sent = "L’action {{id}} n’est pas un message envoyé par l’application."
+other_discussion = "Ce message a été envoyé dans une autre discussion. Ouvrez-la d’abord, puis redemandez."
+not_last = "Ce message n’est plus votre dernier ici, je ne supprime rien."
+
+[lexicon]
+delete = ["supprime", "supprimer", "supprimes", "supprimez", "efface", "effacer", "effacez", "retire", "retirer", "retirez"]
+last = ["dernier", "dernière", "plus récent", "je viens d'envoyer", "que je viens d'envoyer"]
+sent = ["envoyé", "envoyée", "j'ai envoyé", "que j'ai envoyé"]
+voice = ["vocal", "message vocal", "note vocale", "mémo vocal", "message audio"]
+message = ["message", "texto", "msg"]
+generated = ["généré", "générée", "générés", "générées", "onglet générer"]

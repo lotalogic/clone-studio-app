@@ -1,0 +1,95 @@
+<!doctype html><html><head><!-- A messenger that records its microphone with MediaRecorder, an
+     AudioWorklet and a ScriptProcessor (the page view's virtual microphone:
+     page_mic.js). The same page as examples/page_mic_probe.rs, for the
+     Windows self-test (src/page_selftest.rs). -->
+<meta charset="utf-8"><title>Messenger</title></head>
+<body><header><div role="button" tabindex="0" aria-label="Alice Martin">Alice Martin</div></header>
+<footer id="composer"><button id="rec" aria-label="Voice message">mic</button></footer>
+<script>
+window.__r = {log: [], done: false};
+const analyse = (x, rate) => {
+  // Voiced length (20 ms frames over 0.05 RMS) and the frequency by zero
+  // crossings over the voiced frames.
+  const n = Math.round(rate * 0.02);
+  let voiced = 0, crossings = 0, voicedSamples = 0, peak = 0;
+  for (let i = 0; i + n <= x.length; i += n) {
+    let s = 0;
+    for (let j = i; j < i + n; j++) s += x[j] * x[j];
+    if (Math.sqrt(s / n) > 0.05) {
+      voiced++;
+      voicedSamples += n;
+      for (let j = i + 1; j < i + n; j++) if ((x[j - 1] < 0) !== (x[j] < 0)) crossings++;
+    }
+  }
+  for (const v of x) peak = Math.max(peak, Math.abs(v));
+  return {secs: +(x.length / rate).toFixed(2), voiced_secs: +(voiced * 0.02).toFixed(2),
+    hz: voicedSamples ? Math.round(crossings / 2 / (voicedSamples / rate)) : 0, peak: +peak.toFixed(3)};
+};
+const join = (parts) => {
+  const out = new Float32Array(parts.reduce((a, p) => a + p.length, 0));
+  let at = 0;
+  for (const p of parts) { out.set(p, at); at += p.length; }
+  return out;
+};
+document.getElementById('rec').addEventListener('click', async (ev) => {
+  const R = window.__r;
+  R.log.push('record clicked, trusted=' + ev.isTrusted);
+  try {
+    try { R.perm = (await navigator.permissions.query({name: 'microphone'})).state; } catch (e) { R.perm = 'error ' + e.name; }
+    R.devices = (await navigator.mediaDevices.enumerateDevices()).map((d) => d.kind);
+    const s = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}});
+    R.gum = 'ok';
+    const t = s.getAudioTracks()[0];
+    R.label = t.label; R.settings = t.getSettings(); R.kind = t.kind; R.state = t.readyState;
+    const chunks = [];
+    const mr = new MediaRecorder(s);
+    R.mime = mr.mimeType;
+    mr.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+    mr.start(250);
+    const ctx = new AudioContext();
+    R.page_ctx = ctx.state;
+    const mod = URL.createObjectURL(new Blob([`registerProcessor('cap', class extends AudioWorkletProcessor {
+      process(i) { const c = i[0] && i[0][0]; if (c) this.port.postMessage(c.slice(0)); return true; } })`],
+      {type: 'application/javascript'}));
+    await ctx.audioWorklet.addModule(mod);
+    const src = ctx.createMediaStreamSource(s);
+    const node = new AudioWorkletNode(ctx, 'cap');
+    const wk = [];
+    node.port.onmessage = (e) => wk.push(e.data);
+    const sp = ctx.createScriptProcessor(4096, 1, 1);
+    const spk = [];
+    sp.onaudioprocess = (e) => spk.push(e.inputBuffer.getChannelData(0).slice(0));
+    const mute = ctx.createGain();
+    mute.gain.value = 0;
+    src.connect(node); node.connect(mute);
+    src.connect(sp); sp.connect(mute);
+    mute.connect(ctx.destination);
+    R.page_ctx_after = ctx.state;
+    const send = document.createElement('button');
+    send.setAttribute('aria-label', 'Send');
+    send.textContent = '>';
+    send.addEventListener('click', () => {
+      R.log.push('send clicked');
+      mr.onstop = async () => {
+        const blob = new Blob(chunks, {type: mr.mimeType});
+        R.blob = {size: blob.size, type: blob.type};
+        try {
+          const dec = await ctx.decodeAudioData(await blob.arrayBuffer());
+          R.recorded = analyse(dec.getChannelData(0), dec.sampleRate);
+        } catch (e) { R.recorded = 'decode error ' + e.name; }
+        R.worklet = analyse(join(wk), ctx.sampleRate);
+        R.processor = analyse(join(spk), ctx.sampleRate);
+        t.stop();
+        ctx.close();
+        R.done = true;
+      };
+      mr.stop();
+      send.remove();
+    });
+    document.getElementById('composer').append(send);
+  } catch (e) {
+    R.gum = 'error ' + e.name;
+    R.done = true;
+  }
+});
+</script></body></html>

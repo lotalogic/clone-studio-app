@@ -1,0 +1,18 @@
+# A oferta, ao iniciar, de retomar o que estava em curso quando
+# o Clone Studio fechou (`resume_work.rs`).
+
+[texts]
+title = "Retomar?"
+say = "O Clone Studio fechou durante {{task}}. Quer retomar de onde parou?"
+resume = "Retomar"
+discard = "Não, deixar"
+choose = "Retomar ou deixar?"
+some_task = "uma tarefa"
+
+[texts.task]
+isolate_voices = "o isolamento das vozes de um vídeo"
+clone_voice = "a clonagem de uma voz"
+
+[lexicon]
+resume = ["sim", "retoma", "retomar", "continua", "ok"]
+discard = ["não", "deixa", "esquece", "não obrigado"]

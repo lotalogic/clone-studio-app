@@ -1,0 +1,6 @@
+# « Combien de temps met ta voix ? » : les dernières mesures, dites.
+
+[texts]
+none = "Aucune voix n’a encore été générée dans cette session."
+generated = "La dernière génération avec {{model}} a pris {{ms}} millisecondes. Sa lecture n’a pas été mesurée. "
+played = "Pour le dernier son joué par {{model}}, il s’est écoulé {{ms}} millisecondes entre l’envoi au moteur et la sortie audio, dont {{wait}} millisecondes d’attente avant la demande de lecture."

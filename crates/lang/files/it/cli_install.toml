@@ -1,0 +1,18 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts.error]
+network = "Nessuna connessione di rete al server del fornitore: non è stato possibile scaricare il programma di installazione ({{error}})."
+not_pinned = "Rifiutato: il programma di installazione proveniva da {{host}}, che non è del fornitore."
+permission = "Il programma di installazione non ha il permesso di scrivere dove installa il programma (spesso ~/.local/bin). Ultime righe: {{tail}}"
+timeout = "L’installazione ha richiesto più di 15 minuti ed è stata interrotta."
+cancelled = "Installazione annullata."
+failed = "Il programma di installazione non è riuscito (uscita {{code}}). Ultime righe: {{tail}}"
+by_signal = "per un segnale"
+missing = "L’installazione è terminata ma {{program}} non si trova dove dovrebbe."
+
+[texts]
+bad_path = "Il percorso indicato nelle Impostazioni ({{path}}) non è utilizzabile: lo corregga o lo cancelli nelle impostazioni dell’assistente."
+installed = "{{name}}{{version}} è installato ({{path}})."
+installed_off_path = "{{name}}{{version}} è installato in {{path}}. Quella cartella non è ancora nel PATH del terminale: Clone Studio usa il percorso completo."
+old_copy_remove = "Nota: il terminale eseguirà ancora la vecchia copia ({{old}}). Per rimuoverla: {{command}}"
+old_copy = "Nota: il terminale eseguirà ancora la vecchia copia ({{old}}); Clone Studio usa quella nuova."

@@ -1,0 +1,77 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+quoted = "“{{name}}”"
+your_answer = "你的回答"
+listen = "试听"
+read_card = "阅读模型卡和许可证"
+
+[texts.clone]
+by_assistant = "助手请求"
+by_agent = "一个智能体请求"
+title = "{{who}}克隆一个声音：“{{name}}”"
+facts = "语言：{{language}} · 模型：{{model}} · 录音：{{secs}} 秒。回答之前请先试听。"
+consent = "这是我自己的声音，或者录音中说话的人已经允许我克隆他们的声音。"
+confirm = "批准并克隆"
+cancel = "拒绝"
+
+[texts.deletion]
+title.other = "删除 {{n}} 个声音？"
+facts = "助手请求删除这些声音。助手自己的声音永远不会被删除。已经生成的音频会保留。此操作无法撤销。"
+confirm.other = "删除 {{n}} 个声音"
+cancel = "保留它们"
+
+[texts.install]
+kind_voice = "语音模型（文字转语音）"
+kind_speech_to_text = "语音转文字模型"
+installed_speech_to_text = "这个模型会转写你接下来的听写。"
+installed_voice = "这将成为新声音的默认模型。"
+facts = "一个{{kind}}，许可证 {{licence}}，下载到这台电脑。"
+after = "安装后，你可以选择是否使用它。"
+title = "安装 {{name}}？"
+title_use = "使用 {{name}}？"
+confirm = "接受 {{licence}} 并下载（{{size}}）"
+licence_check = "我接受 {{licence}} 许可证"
+licence_click = "要下载它，请勾选方框接受其许可证，然后点击。"
+confirm_use = "使用它"
+cancel = "以后再说"
+gate = "作者条款（英文）：{{terms}}"
+gate_page = "克隆文件受保护：请用您的 Hugging Face 账户在 {{url}} 接受这些条款。"
+presets_only = "没有 Hugging Face 令牌时只安装现成声音；在设置中添加令牌并重新安装即可克隆。"
+with_cloning = "您的 Hugging Face 令牌将用于受保护的克隆文件。"
+languages = "语言：{{list}}。"
+confirm_presets_only = "仅安装现成声音（{{size}}）"
+also_cloning = "同时安装克隆功能（需要令牌）"
+runtime = "它需要 {{runtime}} 引擎（{{size}}），会在它之前安装。"
+
+[texts.removal]
+facts = "助手请求移除这个语音模型：它的文件和 Python 环境（{{size}}）将从这台电脑上删除。"
+voices_stay = "这些声音会保留，但在重新安装之前无法说话：{{list}}。"
+title = "移除 {{name}}？"
+confirm = "移除模型"
+cancel = "保留它"
+
+[texts.entry]
+title = "将 {{name}} 添加到模型目录？"
+unverified = "由助手创建，未经 Clone Studio 验证。"
+facts = "由 Clone Studio 的 {{adapter}} 适配器运行的语音模型。来源：{{sources}}。权重许可证（从模型卡读取）：{{licence}}；代码：{{code}}。下载：{{size}}。语言：{{languages}}。"
+claimed = "助手说许可证是 {{claimed}}；模型卡上写的不同。"
+non_commercial = "此许可证不允许商业用途。"
+after = "现在不会下载任何内容：添加后会提供安装。"
+confirm = "添加到目录"
+cancel = "拒绝"
+
+[texts.stay]
+title = "在这台电脑上保持 {{host}} 的登录状态？"
+later = "下次就不用再登录了。"
+reload = "页面将重新加载：之后请再登录一次。"
+kept = "仅保存在这台电脑上：该网站的 Cookie 和数据，存放在单独的空间中。可在设置或页面栏中清除。"
+confirm = "是，保持登录"
+cancel = "这次不用"
+never = "此网站永不"
+
+[texts.pending]
+badge = "待处理（{{n}}）"
+heading = "等待你的回答"
+show = "显示"
+dismiss = "忽略"

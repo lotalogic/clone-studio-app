@@ -1,0 +1,29 @@
+# The desktop workflow and the file manager's windows (src-tauri/src/desktop.rs,
+# desktop_mac.rs, desktop_windows.rs), as the model reads them.
+# English for every language (rules for the model, never shown to the user).
+
+[texts]
+# {{file_manager}}: Finder or File Explorer.
+not_opened = "No matching {{file_manager}} window was opened by the assistant this session."
+unverified = "Could not verify the {{file_manager}} result."
+args = "kind: apps (default) or windows. Use workflow_answer to select the row matching the requested application."
+choose_kind = "Choose apps or windows."
+choose_app = "Choose a listed application."
+
+[texts.mac]
+description = "Show running macOS applications or windows. Select a row by click or voice to bring its application (for example Chrome) to the foreground."
+no_automation = "Could not start macOS automation."
+finder_failed = "Finder did not complete the request. Check Clone Studio’s Finder access in Privacy & Security → Automation."
+desktop_failed = "Could not read the desktop or activate the selected application."
+no_window_id = "Finder did not return a window identifier."
+list_failed = "Could not read desktop list."
+
+[texts.windows]
+description = "Show running Windows applications or windows. Select a row by click or voice to bring its application (for example Chrome) to the foreground."
+read_failed = "Could not read File Explorer's windows."
+open_failed = "File Explorer could not open the folder."
+no_window_id = "File Explorer did not return a window identifier."
+background_tab = "The folder is open in a background File Explorer tab beside other tabs; the app closes only the tab shown, so close that tab yourself (Ctrl+W), or show it and ask again."
+close_failed = "File Explorer did not close the window."
+app_gone = "The application is no longer running."
+not_front = "The application did not come to the front."

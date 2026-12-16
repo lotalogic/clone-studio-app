@@ -1,0 +1,66 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+no_back = "Kein vorheriger Ordner."
+no_forward = "Kein nächster Ordner."
+cleared = "Auswahl gelöscht."
+nothing_selected = "Noch nichts ausgewählt."
+use_path = "Verwenden Sie einen absoluten Pfad oder einen bekannten Ort."
+denied = "Clone Studio kann diesen Ordner nicht lesen; wählen Sie einen anderen."
+denied_macos = "Clone Studio kann diesen Ordner nicht lesen. macOS fragt beim ersten Mal nach Ihrer Erlaubnis (Systemeinstellungen, Datenschutz & Sicherheit, Dateien und Ordner); wählen Sie einen anderen Ordner oder erlauben Sie den Zugriff."
+not_found = "Dieser Ordner existiert nicht mehr."
+not_a_folder = "Das ist kein Ordner."
+unreadable = "Dieser Ordner kann nicht gelesen werden: {{error}}"
+display_only = "Nur Anzeige."
+unplayable = "Dieser Dateityp kann nicht gelesen werden."
+at_root = "auf oberster Ebene"
+which = "Ich sehe {{count}}: {{list}}. Welche?"
+show_all = "Alle Dateien werden angezeigt."
+audio_only = "Nur Audio und Video."
+by_date = "Neueste zuerst."
+by_name = "Nach Name."
+
+[texts.places]
+home = "Benutzerordner"
+desktop = "Schreibtisch"
+documents = "Dokumente"
+downloads = "Downloads"
+music = "Musik"
+movies = "Filme"
+videos = "Videos"
+
+[lexicon]
+that_one = ["diese", "dieses", "den da"]
+back = ["zurück", "vorheriger ordner", "der vorherige ordner", "geh zurück"]
+forward = ["vorwärts", "nächster ordner", "der nächste ordner", "geh vorwärts"]
+select_all = ["alles auswählen", "wähle alles aus", "alle auswählen"]
+select_none = ["auswahl aufheben", "nichts auswählen", "auswahl löschen"]
+confirm = ["öffne sie", "auswahl öffnen", "bestätigen", "das ist alles", "fertig"]
+select_words = ["wähle", "auswählen", "markiere", "nimm", "füge"]
+unselect_words = ["abwählen", "entferne", "demarkiere"]
+also = ["auch", "noch", "aus", "hinzu"]
+and_words = ["und", "dann"]
+up = ["eine ebene höher", "nach oben", "übergeordneter ordner", "geh nach oben", "zurück nach oben"]
+show_all = ["alle anzeigen", "zeig alles", "alle dateien", "zeig alle dateien"]
+audio_only = ["nur audio", "nur ton"]
+by_date = ["nach datum", "nach datum sortieren", "neueste zuerst"]
+by_name = ["nach name", "nach namen", "nach name sortieren"]
+newest = ["die neueste", "das neueste", "die letzte", "neueste", "aktuellste"]
+dir_words = ["ordner", "verzeichnis"]
+file_words = ["datei", "aufnahme"]
+filler = [
+    "öffne", "geh", "gehe", "zu", "in", "den", "die", "das", "der", "ein", "eine", "wähle",
+    "nimm", "benutze", "mein", "meine", "namens", "genannt", "bitte", "ok",
+]
+
+[lexicon.places]
+home = ["benutzerordner", "home", "persönlicher ordner"]
+desktop = ["schreibtisch", "desktop"]
+documents = ["dokumente", "dokument"]
+downloads = ["downloads", "download", "heruntergeladen"]
+music = ["musik"]
+movies = ["filme", "videos", "film"]
+
+[texts.selected]
+one = "1 Element ausgewählt."
+other = "{{n}} Elemente ausgewählt."

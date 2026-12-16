@@ -1,0 +1,15 @@
+# Machine-written (German): awaits review by a native speaker. Asked once
+# per language: speak it with a voice of that language?
+
+[texts]
+question = "Soll ich Deutsch mit einer deutschen Stimme sprechen, {{voice}}?"
+use = "Ja, {{voice}} verwenden"
+keep = "Nein, {{main}} behalten"
+later = "Später"
+listen = "Anhören"
+
+[lexicon]
+use = ["ja", "ja bitte", "verwende sie", "nimm sie"]
+keep = ["nein", "behalte deine stimme", "nein danke"]
+later = ["später", "nicht jetzt"]
+listen = ["anhören", "lass mich hören", "hör an"]

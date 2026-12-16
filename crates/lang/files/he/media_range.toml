@@ -1,0 +1,12 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+# בעיות בקטע שהמשתמש בחר מקובץ או מסרטון.
+
+[texts]
+not_positive = "ההתחלה והסוף של הבחירה חייבים להיות זמנים חיוביים."
+length = "הבחירה נמשכת {{secs}} ש׳; בחרו בין {{min}} ל-{{max}} שניות."
+ends_after_file = "הבחירה מסתיימת ב-{{end}} אבל הקובץ נמשך {{length}}."
+ends_after_video = "הבחירה מסתיימת ב-{{end}} אבל הסרטון נמשך {{length}}."
+too_little_file = "נמצאו רק {{secs}} ש׳ של שמע בין {{start}} ל-{{end}}; בחרו קטע בתוך הקובץ."
+too_little_video = "נמצאו רק {{secs}} ש׳ של שמע בין {{start}} ל-{{end}}; בחרו קטע בתוך הסרטון."
+no_audio = "לא נמצא שמע בין {{start}} ל-{{end}}."
+listen_too_long = "בחרו עד {{max}} שניות להאזנה."

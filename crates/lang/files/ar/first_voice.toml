@@ -1,0 +1,6 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "هذه أصوات جاهزة (Kokoro). لا يوجد فيها صوت عربي؛ يمكنك الحصول على المزيد باستنساخ صوت (ZONOS3-Mini أو OmniVoice) أو من معرض الأصوات الجاهزة في OmniVoice."
+zonos_note = "هذه هي الأصوات الافتراضية في ZONOS3-Mini: صوت أنثوي وصوت ذكوري لكل لغة. يمكنك الحصول على المزيد باستنساخ صوت."
+presets_note = "هذه أصوات {{model}} الجاهزة للغتك. يمكنك أيضًا استنساخ صوت به."

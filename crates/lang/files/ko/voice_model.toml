@@ -1,0 +1,7 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+preview = "안녕하세요, 제 목소리입니다."
+now_using = "이제 {{voice}} 목소리로 {{model}}을(를) 사용합니다."
+install_first = "먼저 {{model}}을(를) 설치해야 합니다. 화면에서 다운로드를 확인해 주세요."
+already = "이미 {{model}}을(를) 사용하고 있습니다."

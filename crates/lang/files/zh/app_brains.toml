@@ -1,0 +1,22 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "请在设置中添加 API 密钥。"
+model = "请在设置中选择一个模型。"
+base_url = "请在设置中输入端点 URL。"
+cli_not_logged_in = "请登录该程序，并在设置中检查它的连接。"
+cli_too_old = "请更新该命令行程序。"
+cli_untested = "请安装该程序经过测试的版本。"
+cli_not_found = "请安装该程序，或在设置中选择它的路径。"
+cli_unchecked = "请在设置中检查该程序的连接。"
+runtime_unsupported = "这台电脑上无法使用本地运行时。"
+runtime_missing = "请在设置中安装本地运行时。"
+local_model = "请在设置中安装本地模型。"
+
+[texts]
+insufficient_memory = "内存不足。需要 {{needed}}，可用 {{free}}。"
+program_not_at_path = "找不到配置的可执行文件：{{path}}"
+not_installed = "{{name}} 未安装。"
+cli_not_a_brain_yet = "{{name}} 已安装（{{version}}），但 Clone Studio 目前还不能把它用作助手的智能。请选择其他选项。"
+cli_signed_in_not_a_brain_yet = "{{name}} 已登录，但 Clone Studio 目前还不能把它用作助手的智能。请选择其他选项。"
+cli_signed_out_not_a_brain_yet = "{{name}} 已安装但未登录，而且 Clone Studio 目前还不能把它用作助手的智能。请选择其他选项。"

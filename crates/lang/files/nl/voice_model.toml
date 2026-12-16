@@ -1,0 +1,7 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+preview = "Hallo, dit is mijn stem."
+now_using = "Ik gebruik nu {{model}}, met de stem {{voice}}."
+install_first = "{{model}} moet eerst worden geïnstalleerd: bevestig de download op het scherm."
+already = "Ik gebruik {{model}} al."

@@ -1,0 +1,93 @@
+{
+  "rev": 9,
+  "root": {
+    "children": [
+      {
+        "id": "phrase",
+        "props": {
+          "size": "lg",
+          "text": "Le petit chat gris joue tranquillement avec une pelote de laine sous la grande table."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "count",
+        "props": {
+          "fraction": 0.0,
+          "label": "0 phrase(s) sur 6"
+        },
+        "trusted": true,
+        "type": "progress"
+      },
+      {
+        "id": "quiet",
+        "props": {
+          "text": "Je me tais pendant l’enregistrement."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "autoStop": "phrase",
+          "expectSecs": 5.4,
+          "maxSecs": 25.0,
+          "state": "idle"
+        },
+        "trusted": true,
+        "type": "recorder"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Phrase 1 sur 6"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Phrase 1 sur 6",
+  "type": "scene"
+}

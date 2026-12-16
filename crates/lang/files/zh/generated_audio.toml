@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "生成的音频"
+say = "这是您生成的音频。选哪一个？"
+empty = "还没有生成的音频。"
+listen = "试听"
+send = "发送…"
+export = "导出"
+delete = "删除"
+done = "完成"
+play_label = "试听：{{voice}}，{{secs}} 秒"
+to_title = "发送此音频"
+to_say = "发给谁？通过哪个消息应用？"
+to_label = "收件人"
+site_label = "消息应用"
+to_submit = "继续"
+delete_title = "删除此音频？"
+delete_yes = "删除"
+delete_no = "保留"
+deleted = "音频已删除。"
+exported = "音频已导出。"
+choose_first = "请先选择一个音频。"
+meta = "{{secs}} 秒 · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "生成用时 {{secs}} 秒"
+unknown = "此音频已不存在。"
+
+[lexicon]
+show = ["显示生成的音频", "列出生成的音频"]
+
+[patterns]
+send = ["把 {_} 发给 {name}"]

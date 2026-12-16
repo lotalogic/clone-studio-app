@@ -1,0 +1,22 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "Voeg de API-sleutel toe in Instellingen."
+model = "Kies een model in Instellingen."
+base_url = "Vul de URL van het endpoint in bij Instellingen."
+cli_not_logged_in = "Log in bij het programma en controleer de verbinding in Instellingen."
+cli_too_old = "Werk het opdrachtregelprogramma bij."
+cli_untested = "Installeer de geteste versie van het programma."
+cli_not_found = "Installeer het programma of kies het pad in Instellingen."
+cli_unchecked = "Controleer de verbinding van het programma in Instellingen."
+runtime_unsupported = "De lokale runtime is niet beschikbaar op deze computer."
+runtime_missing = "Installeer de lokale runtime in Instellingen."
+local_model = "Installeer het lokale model in Instellingen."
+
+[texts]
+insufficient_memory = "Onvoldoende geheugen. Nodig: {{needed}}, beschikbaar: {{free}}."
+program_not_at_path = "Ingesteld programma niet gevonden: {{path}}"
+not_installed = "{{name}} is niet geïnstalleerd."
+cli_not_a_brain_yet = "{{name}} is geïnstalleerd ({{version}}), maar Clone Studio kan het nog niet als intelligentie van de assistent gebruiken. Kies een ander."
+cli_signed_in_not_a_brain_yet = "{{name}} is aangemeld, maar Clone Studio kan het nog niet als intelligentie van de assistent gebruiken. Kies een ander."
+cli_signed_out_not_a_brain_yet = "{{name}} is geïnstalleerd maar niet aangemeld, en Clone Studio kan het nog niet als intelligentie van de assistent gebruiken. Kies een ander."

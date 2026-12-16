@@ -1,0 +1,44 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+mine = "أحد أصواتك"
+ready_made = "صوت جاهز"
+female = " · أنثوي"
+male = " · ذكوري"
+clone = "استنساخ صوت جديد بهذا النموذج"
+title = "صوت لـ {{model}}"
+question = "بأي صوت أتكلم باستخدام {{model}}؟ قل «استمع إلى الأول» لتسمعه."
+no_voice = "لا يملك هذا النموذج أي صوت بعد: استنسخ صوتًا."
+listen = "استمع إلى {{voice}}"
+cloning = "حسنًا، لنستنسخ صوتًا جديدًا."
+choose = "اختر صوتًا."
+later = "لاحقًا"
+add = "إضافة {{voice}} إلى أصواتي"
+added = "أُضيف {{voice}} إلى أصواتك."
+other_languages = "أصوات اللغات الأخرى ({{n}})"
+installed_title = "تم تثبيت {{model}}"
+installed_question = "هذه أصواته للغتك. بأيّها أتحدث؟ قل «استمع إلى الأول» لسماعه، أو «لاحقًا»."
+licence = " · الترخيص {{licence}}"
+licence_unknown = " · الترخيص غير مذكور"
+default_voice = " · صوته الافتراضي"
+section.one = "{{language}} · صوت واحد"
+section.other = "{{language}} · {{n}} أصوات"
+use = "استخدام {{voice}}"
+stop = "إيقاف {{voice}}"
+no_licence = "الترخيص غير مذكور"
+female_tag = "أنثى"
+male_tag = "ذكر"
+default_tag = "افتراضي"
+loading = "جارٍ تحميل {{model}}… يستغرق أول استماع بضع ثوانٍ"
+choose_short = "اختيار"
+not_in_use_yet = "تم تثبيت {{model}} لكنه غير مستخدم بعد: يحتفظ المساعد بصوته الحالي حتى تختار صوتًا أدناه."
+
+[lexicon]
+clone = ["استنسخ", "استنسخ صوتا", "استنسخ صوتا جديدا", "صوت جديد"]
+articles = []
+female = ["صوت أنثوي", "صوت امرأة", "امرأة", "أنثى"]
+male = ["صوت ذكوري", "صوت رجل", "رجل", "ذكر"]
+voice_prefix = ["صوت"]
+listen = ["استمع إلى", "استمع الى", "شغل", "أسمعني"]
+this_one = ["هذا", "هذه", "ذلك"]
+pick = ["اختر", "خذ"]

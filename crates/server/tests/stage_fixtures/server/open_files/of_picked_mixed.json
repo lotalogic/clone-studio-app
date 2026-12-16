@@ -1,0 +1,194 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "of-name-0",
+            "props": {
+              "icon": "audio",
+              "text": "Interview.m4a · Audio"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-play-0",
+            "props": {
+              "clip": "file-1",
+              "durationSecs": 42.0,
+              "label": "Écouter",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          }
+        ],
+        "id": "of-item-0",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "children": [
+          {
+            "id": "of-name-1",
+            "props": {
+              "icon": "audio",
+              "text": "note.ogg · Audio"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-play-1",
+            "props": {
+              "clip": "file-2",
+              "durationSecs": 42.0,
+              "label": "Écouter",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          }
+        ],
+        "id": "of-item-1",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "children": [
+          {
+            "id": "of-name-2",
+            "props": {
+              "icon": "image",
+              "text": "picture.png · Image"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-img-2",
+            "props": {
+              "alt": "picture.png",
+              "height": 3,
+              "paste": "p0123456789abcdef",
+              "width": 4
+            },
+            "trusted": true,
+            "type": "image"
+          }
+        ],
+        "id": "of-item-2",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "children": [
+          {
+            "id": "of-name-3",
+            "props": {
+              "icon": "file",
+              "text": "readme.txt · Texte"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-text-3",
+            "props": {
+              "clamp": 4,
+              "mono": true,
+              "size": "sm",
+              "text": "First line of the notes\nSecond line\nThird line"
+            },
+            "trusted": true,
+            "type": "text"
+          }
+        ],
+        "id": "of-item-3",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "children": [
+          {
+            "id": "of-name-4",
+            "props": {
+              "icon": "folder",
+              "text": "Docs · Dossier"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "of-count-4",
+            "props": {
+              "size": "sm",
+              "text": "2 éléments",
+              "tone": "muted"
+            },
+            "trusted": true,
+            "type": "text"
+          }
+        ],
+        "id": "of-item-4",
+        "props": {
+          "gap": "sm"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "play",
+              "id": "listen",
+              "label": "Écouter"
+            },
+            {
+              "icon": "play",
+              "id": "listen_all",
+              "label": "Écouter à la suite"
+            },
+            {
+              "icon": "file",
+              "id": "change",
+              "label": "Changer la sélection"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "5 éléments sélectionnés"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

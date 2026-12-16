@@ -1,0 +1,36 @@
+# The system output volume asked by voice ("what is the volume", "set the
+# volume to 40 percent"). Whole utterances only.
+
+[lexicon]
+# Shows the volume.
+show = ["volume", "show volume", "what is the volume"]
+# Before a request ("I would like…"), dropped.
+preambles = []
+# Verbs of a request "<verb> <object> to <level>".
+verbs = []
+# What the verb acts on.
+objects = []
+# Before the level, after the object.
+to = []
+# Speech to text's spelling of "set it" heard as another word, with the
+# object and "to": only read with an explicit level.
+homophones = []
+# Whole requests, alone or followed by set_to and a level.
+set_phrases = [
+    "set the volume", "set volume", "increase the volume", "raise the volume",
+    "lower the volume", "turn up the volume", "turn down the volume",
+]
+set_to = ["to", "a"]
+# A verb and "to", then the level.
+direct = []
+# An answer to "what percentage?": dropped before the level.
+follow_up = []
+# The unit after the level.
+percent = ["percent", "per cent"]
+
+# Said while a volume question waits, or the slider is shown: "set it to …"
+# (the object left out), a correction before the level, and the word that
+# starts a correction in the middle ("… no, set it to 30").
+pronoun = []
+correction = []
+correction_split = []

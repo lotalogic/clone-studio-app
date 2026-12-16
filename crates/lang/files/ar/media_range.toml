@@ -1,0 +1,12 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+# مشكلات في مقطع اختاره المستخدم من ملف أو فيديو.
+
+[texts]
+not_positive = "يجب أن تكون بداية التحديد ونهايته أوقاتًا موجبة."
+length = "مدة التحديد {{secs}} ث؛ اختر من {{min}} إلى {{max}} ثانية."
+ends_after_file = "ينتهي التحديد عند {{end}} لكن مدة الملف {{length}}."
+ends_after_video = "ينتهي التحديد عند {{end}} لكن مدة الفيديو {{length}}."
+too_little_file = "لم يُعثر إلا على {{secs}} ث من الصوت بين {{start}} و{{end}}؛ اختر مقطعًا داخل الملف."
+too_little_video = "لم يُعثر إلا على {{secs}} ث من الصوت بين {{start}} و{{end}}؛ اختر مقطعًا داخل الفيديو."
+no_audio = "لا يوجد صوت بين {{start}} و{{end}}."
+listen_too_long = "اختر {{max}} ثانية على الأكثر للاستماع."

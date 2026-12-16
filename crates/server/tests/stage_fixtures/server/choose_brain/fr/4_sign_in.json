@@ -1,0 +1,84 @@
+{
+  "rev": 16,
+  "root": {
+    "children": [
+      {
+        "id": "sign-in-command",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "codex login"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "sign-in-note",
+        "props": {
+          "text": "La connexion se fait dans le programme de l’éditeur et votre navigateur : Clone Studio ne voit jamais vos identifiants.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "codex login",
+              "id": "open-terminal",
+              "label": "Ouvrir un terminal"
+            },
+            {
+              "id": "check",
+              "label": "J’ai fini, vérifier"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Connexion à Codex"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Connexion à Codex",
+  "type": "scene"
+}

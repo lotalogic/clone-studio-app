@@ -1,0 +1,5 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+clone_of_owner = "声音过滤已关闭：助手正在用你自己的声音说话。选择另一个助手声音即可重新开启。"
+filter_off_done = "声音过滤器已关闭。可在设置中重新开启。"

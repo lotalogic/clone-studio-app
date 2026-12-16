@@ -1,0 +1,7 @@
+[lexicon]
+clone = ["clone", "cloner", "clones", "clonez", "clonons", "clonage", "clone la", "clone le"]
+send = ["envoie", "envoyer", "envoies", "envoyez", "envoyons", "partage", "partager", "transfere", "transferer", "balance"]
+play = ["joue", "jouer", "ecoute", "ecouter", "fais ecouter", "lis", "lance"]
+edit = ["coupe", "couper", "edite", "editer", "modifie", "raccourcis"]
+transcribe = ["transcris", "transcrire", "transcription", "ecris ce qu il dit"]
+install = ["installe", "installer", "telecharge le modele"]

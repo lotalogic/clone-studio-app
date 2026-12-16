@@ -1,0 +1,31 @@
+[texts]
+title = "Audios générés"
+say = "Voici vos audios générés. Lequel ?"
+empty = "Aucun audio généré pour l’instant."
+listen = "Écouter"
+send = "Envoyer…"
+export = "Exporter"
+delete = "Supprimer"
+done = "Terminer"
+play_label = "Écouter : {{voice}}, {{secs}} s"
+to_title = "Envoyer cet audio"
+to_say = "À qui faut-il l’envoyer, et par quelle messagerie ?"
+to_label = "Destinataire"
+site_label = "Messagerie"
+to_submit = "Continuer"
+delete_title = "Supprimer cet audio ?"
+delete_yes = "Supprimer"
+delete_no = "Le garder"
+deleted = "Audio supprimé."
+exported = "Audio exporté."
+choose_first = "Choisissez d’abord un audio."
+meta = "{{secs}} s · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "générée en {{secs}} s"
+unknown = "Cet audio n’existe plus."
+
+[lexicon]
+show = ["affiche les audios générés", "affiche moi les audios générés", "affiche les fichiers audio générés", "affiche moi les fichiers audio générés", "montre les audios générés", "montre moi les audios générés", "liste les audios générés", "liste moi les audios générés", "liste les voix générées", "liste moi les voix générées", "liste les voix dans l'onglet générer", "liste moi les voix dans l'onglet générer", "montre ce que j'ai généré", "montre moi ce que j'ai généré"]
+
+[patterns]
+send = ["envoie {_} à {name} par {site}", "envoie {_} à {name} sur {site}", "envoie {_} à {name} via {site}", "envoie {_} sur {site} à {name}", "envoie {_} par {site} à {name}", "envoie {_} via {site} à {name}", "envoie {_} à {name}", "envoie à {name} par {site}", "envoie à {name} sur {site}", "envoie à {name}"]

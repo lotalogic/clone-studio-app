@@ -1,0 +1,55 @@
+# Les modifications dites d'un extrait (« enlève les 2 dernières secondes »,
+# « garde de 3 à 9 secondes », « défais ») et ce que l'éditeur répond.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "Il ne resterait rien : l’extrait dure {{clip}}."
+past_end = "{{at}} dépasse la fin : l’extrait dure {{clip}}."
+bad_range = "La fin doit venir après le début."
+no_amount = "Dites combien de secondes couper, par exemple « enlève les 2 dernières secondes »."
+nothing_to_undo = "Il n’y a rien à annuler."
+silent = "L’extrait est silencieux."
+same_as_source = "Je ne remplace jamais le fichier d’origine : choisissez un autre nom."
+gone = "Cet extrait n’est plus là."
+too_short_to_clone = "Cet extrait dure {{clip}} : il en faut au moins {{min}} pour cloner une voix. Dites « défais » ou choisissez un passage plus long."
+too_short_mark = "Trop court pour cloner ({{clip}} : il en faut au moins {{min}})."
+
+[texts.secs_words]
+one = "{{n}} seconde"
+other = "{{n}} secondes"
+
+[lexicon]
+cut = [
+    "enlève", "enlever", "enlevez", "enlèves", "retire", "retirer", "retirez", "coupe", "couper",
+    "coupez", "supprime", "supprimer", "supprimez", "efface", "effacer", "effacez", "vire",
+]
+keep = ["garde", "garder", "gardez", "conserve", "conserver", "conservez"]
+negations = ["pas", "ne", "n", "jamais"]
+end = ["dernier", "dernière", "derniers", "dernières", "fin"]
+start = ["premier", "première", "premiers", "premières", "début"]
+last_one = ["dernière", "dernier"]
+first_one = ["première", "premier"]
+second_word = ["seconde"]
+undo = [
+    "défais", "défaire", "défaites", "annule la dernière modification", "annule la modification",
+    "annule le dernier changement", "annule la dernière coupe", "annule la coupe",
+    "annule cette modification",
+]
+undo_anywhere = ["défais", "défaire", "défaites"]
+restore = [
+    "rétablis l'original", "rétablir l'original", "rétablissez l'original", "remets l'original",
+    "remettre l'original", "remets la version originale", "restaure l'original",
+    "reviens à l'original", "retour à l'original", "rétablis la version originale",
+]
+focus = ["modifie", "modifier", "modifiez", "édite", "éditer", "éditez"]
+voice = ["voix"]
+number = ["numéro", "n"]
+range_from = ["de", "entre", "du"]
+range_to = ["à", "et", "au"]
+cut_from = ["à partir de", "après"]
+article = []
+
+[lexicon.units]
+seconds = ["seconde", "secondes"]
+milliseconds = ["milliseconde", "millisecondes"]
+minutes = []

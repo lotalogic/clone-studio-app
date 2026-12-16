@@ -1,0 +1,80 @@
+# Le sélecteur de fichiers (le workflow open_files) : choisir des fichiers et des dossiers, puis ce qu'on en fait.
+
+[texts]
+listen_all = "Écouter à la suite"
+forgotten = "Sélection oubliée."
+pick_title = "Choisir des fichiers"
+pick_say = "Choisissez un ou plusieurs fichiers ou dossiers, puis appuyez sur Ouvrir."
+pick_one_say = "Choisissez un fichier."
+pick_folders_title = "Choisir des dossiers"
+pick_folders_say = "Choisissez un ou plusieurs dossiers."
+what_file = "Que voulez-vous faire avec ce fichier ?"
+what_folder = "Que voulez-vous faire avec ce dossier ?"
+listen = "Écouter"
+send = "Envoyer comme message vocal…"
+send_file = "Envoyer comme document…"
+send_too_many = "{{max}} fichiers au plus par envoi."
+clone = "Cloner cette voix"
+edit = "Modifier"
+transcribe = "Transcrire"
+open_folder = "Voir le contenu"
+change = "Changer la sélection"
+close = "Fermer"
+kind_audio = "Audio"
+kind_video = "Vidéo"
+kind_image = "Image"
+kind_text = "Texte"
+kind_folder = "Dossier"
+kind_other = "Fichier"
+to_title = "Envoyer comme message vocal"
+to_say = "À qui voulez-vous l’envoyer ?"
+to_label = "Destinataire"
+not_here = "Choisissez l’une des actions proposées."
+transcribed_by = "Transcrit par {{model}} ({{language}})"
+here_transcript = "Voici la transcription."
+
+[texts.what_several]
+one = "Que voulez-vous faire avec cet élément ?"
+other = "Que voulez-vous faire avec ces {{n}} éléments ?"
+
+[texts.picked_title]
+one = "Élément sélectionné"
+other = "{{n}} éléments sélectionnés"
+
+[texts.folder_count]
+one = "1 élément"
+other = "{{n}} éléments"
+
+[texts.more_items]
+one = "… et 1 autre"
+other = "… et {{n}} autres"
+
+[lexicon]
+listen_all = ["écoute-les tous", "écouter à la suite", "écoute à la suite", "joue-les tous", "écoute tout"]
+show_selection = ["ce fichier", "ces fichiers", "le fichier sélectionné", "les fichiers sélectionnés", "montre la sélection", "montre-moi la sélection", "affiche la sélection", "reviens au fichier", "retourne au fichier", "reviens à la sélection", "reviens aux fichiers"]
+open = ["je veux ouvrir un fichier", "ouvre un fichier", "ouvrir un fichier", "choisis un fichier", "choisis des fichiers", "sélectionne des fichiers", "sélectionne un fichier", "montre mes fichiers", "affiche mes fichiers", "affiche-moi un explorateur de fichiers", "ouvre un explorateur de fichiers", "affiche le sélecteur de fichiers", "ouvre le sélecteur de fichiers"]
+open_verbs = ["ouvre", "ouvrir", "ouvrez", "affiche", "afficher", "affichez", "montre", "montrer", "montrez", "choisis", "choisir", "choisissez", "sélectionne", "sélectionner", "sélectionnez", "parcourir"]
+file_words = ["fichier", "fichiers"]
+folder_words = ["dossier", "dossiers", "répertoire", "répertoires"]
+open_not = ["pas", "ne", "finder", "ferme"]
+open_folders = ["explorateur de dossiers", "ouvre l'explorateur de dossiers", "affiche l'explorateur de dossiers", "ouvre un dossier", "montre un dossier"]
+forget = ["oublie la sélection", "efface la sélection", "oublie ces fichiers", "oublie ce fichier", "désélectionne tout"]
+this_words = ["ce", "cet", "cette", "ces", "ça"]
+# Words that point only as a pronoun (also articles): at the end of the request, or before a verb or one of after_pronoun.
+this_pronouns = ["le", "la", "les", "l"]
+after_pronoun = ["avec", "en", "sur", "dans", "pour", "par", "à", "comme", "depuis"]
+# What a pointing word may point at in the chosen files ("this recording").
+this_things = ["voix", "audio", "enregistrement", "son", "vocal", "extrait", "morceau"]
+# Words that name the chosen files.
+selection_words = ["sélection", "sélectionné", "sélectionnés", "sélectionnée", "sélectionnées", "choisi", "choisis", "choisie", "choisies"]
+listen = ["écoute", "écouter", "écoute-le", "joue", "joue-le", "fais écouter"]
+send = ["envoie", "envoyer", "envoie-le", "envoie-le comme message vocal"]
+clone = ["clone", "cloner", "clone cette voix", "clone la voix", "clone-le"]
+edit = ["modifie", "modifier", "modifie-le", "édite", "édite-le", "coupe-le"]
+transcribe = ["transcris", "transcrire", "transcris-le", "transcription"]
+open_folder = ["ouvre-le", "voir le contenu", "montre le contenu", "ouvre le dossier"]
+change = ["change", "changer la sélection", "change la sélection", "un autre fichier", "d'autres fichiers"]
+close = ["ferme", "fermer", "termine", "c'est tout"]
+
+[patterns]
+recipient = ["{name} sur {site}", "{name} par {site}", "{name} via {site}"]

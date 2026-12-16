@@ -1,0 +1,62 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts.kind]
+url = "링크"
+youtube = "YouTube 링크"
+urls = "링크 {{n}}개"
+audio_path = "오디오 또는 동영상 파일 경로"
+json = "JSON"
+code = "코드({{language}})"
+email = "이메일"
+prose = "텍스트"
+plain = "짧은 텍스트"
+
+[texts.actions]
+open_video = "영상 열기"
+clone_video = "이 영상에서 목소리 복제"
+open_page = "페이지 열기"
+summarise_page = "페이지 요약"
+open_first = "첫 번째 링크 열기"
+summarise_pages = "페이지 요약"
+clone_file = "이 파일에서 목소리 복제"
+explain = "설명"
+summarise = "요약"
+reply = "답장 초안 작성"
+translate = "번역"
+read_aloud = "소리 내어 읽기"
+generate_audio = "목소리로 오디오 생성"
+describe_image = "이미지 설명"
+extract_text = "텍스트 추출"
+send = "보내기"
+dont_send = "보내지 않기"
+switch_brain = "다른 모델 선택"
+close = "닫기"
+
+[texts]
+characters = "{{n}}자"
+lines = "{{n}}줄"
+cut = "잘림({{n}} 중)"
+megabytes = "{{n}}MB"
+kilobytes = "{{n}}kB"
+pasted_image = "붙여 넣은 이미지"
+pasted_text = "붙여 넣은 텍스트"
+rest_not_shown = "\n… (나머지는 표시되지 않습니다. 어시스턴트는 전체 텍스트를 받았습니다)"
+image_alt = "붙여 넣은 이미지"
+sent_to = "{{to}}(으)로 보냄"
+secret = "비밀 정보처럼 보입니다. 어시스턴트에게 보낼까요?"
+not_sent = "보내지 않았습니다. 이 화면에만 남아 있습니다."
+cannot_see = "현재 모델은 이미지를 볼 수 없습니다. 분석하려면 이미지를 볼 수 있는 모델(Claude, ChatGPT…)을 선택하세요."
+analysing = "분석 중…"
+what_to_do = "이걸로 무엇을 할까요?"
+title = "붙여 넣음"
+shown = "(붙여 넣음)"
+step_on_screen = "화면에 단계가 표시되어 있습니다. 다른 것을 붙여 넣기 전에 끝내거나 취소하세요."
+say_secret = "비밀 정보처럼 보이는데, 저에게 보낼까요?"
+say_cannot_see = "현재 모델로는 이미지를 볼 수 없어요. 다른 모델을 선택할까요?"
+busy = "어시스턴트가 바쁩니다. 잠시 후 다시 시도하세요."
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "이걸로 무엇을 할까요?"
+
+[lexicon]
+email_headers = ["보낸 사람:", "받는 사람:", "제목:"]
+email_words = ["안녕하세요", "드림", "올림", "감사합니다"]

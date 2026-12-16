@@ -1,0 +1,72 @@
+# Projects (`cs_server::projects`, the `new_project` workflow): work the
+# assistant does with one brain, started and resumed by voice.
+
+[texts]
+title = "Project"
+ask_name = "What should this project be called? Say it or type it."
+name_field = "Project name"
+ask_goal = "What should this project do? Say it or type it."
+goal_field = "The goal"
+ask_brain = "Which model do you want to use for this project? Your assistant's model will remain unchanged."
+voice_hint = "Say: “start a project” or “resume the project …”"
+in_use = "in use"
+ready = "ready"
+# {{pct}}: remaining percentage (0..100).
+quota_left = "{{pct}}% quota left"
+# {{provider}}: provider display name; {{pct}}: remaining percentage.
+quota_low_warning = "Low remaining quota for {{provider}} ({{pct}}% left). Consider switching to another provider."
+# {{provider}}: provider display name.
+quota_low_generic = "Remaining quota is low for {{provider}}. Consider switching to another provider."
+quota_window_five_hour = "5h"
+quota_window_weekly = "weekly"
+# A brain that cannot run coding turns, on a project in the app's own code.
+no_worker = "This provider has no compatible project coding agent."
+# {{title}}: the project's title; {{brain}}: the brain as it is said.
+created = "Project “{{title}}” created with {{brain}}."
+resumed = "Back to the project “{{title}}” with {{brain}}."
+dictate = "Dictate what you want done."
+developer_on = "The project will use a separate session. Dictate a task for its coding agent."
+choose_repository = "In Projects, choose the repository to attach to this project. You can then start a coding task there."
+not_app = "To start a coding task, open Projects and choose the project's repository."
+open_projects = "Open Projects"
+close = "Close"
+no_brain = "No intelligence is ready. Set one up in the Assistant settings first."
+# {{site}}: messaging site name (e.g. WhatsApp).
+watch_offer = "This project mentions {{site}}. Watch a discussion on {{site}} or choose an intelligence instead?"
+# {{site}}: messaging site name.
+watch_start = "Watch a discussion on {{site}}"
+watch_brain = "Choose an intelligence instead"
+
+[lexicon]
+# Starts a project; what follows is its goal.
+new_project = [
+    "start a new project", "begin a new project", "create a new project",
+    "open a new project", "make a new project", "start a project",
+    "begin a project", "create a project", "launch a project", "new project",
+]
+# Before the goal, ignored ("new project, I want you to optimise your code").
+goal_lead = [
+    "i want you to", "i would like you to", "i'd like you to", "i need you to",
+    "the goal is to", "the goal is", "so that you", "to",
+]
+# Names the project to work on, or to come back to; what follows is its name.
+work_on = [
+    "i want to work on the project", "work on the project", "i want to work on", "i would like to work on", "i'd like to work on",
+    "i wish to work on", "let's work on", "work on", "resume the project",
+    "resume project", "continue the project", "go back to the project",
+    "back to the project", "resume the", "resume", "continue the",
+]
+# Before the name, ignored ("resume the real-estate project" -> "real-estate").
+name_lead = ["the project", "project", "the", "my"]
+# After the name, ignored ("I want to work on Clone Studio please", "resume the real-estate project").
+name_end = ["project please", "project now", "project", "please", "now", "again"]
+# The app's own source code, as a project's name.
+app = ["clone studio", "clonestudio", "your code", "your own code", "your source code"]
+# Spoken choice on the messaging-project watch offer.
+watch_yes = [
+    "yes", "watch", "watch the discussion", "watch a discussion", "start watching",
+    "go ahead", "sure",
+]
+watch_brain_choice = [
+    "brain", "intelligence", "choose a brain", "choose an intelligence", "ai", "no",
+]

@@ -1,0 +1,51 @@
+# Mel-Band RoFormer (vocals) by Kimberley Jensen: the voice separator of
+# "isolate the voices of a video". Facts checked on 2026-11-25 against the
+# Hugging Face API (revision, size, LFS SHA-256; the file was downloaded once
+# and its hash matched), PyPI, and the voice isolation trial
+# (~/Dev/voice-isolation-trial).
+id = "melband-roformer-vocals"
+name = "Mel-Band RoFormer (vocals)"
+description = "A music source separator (Kimberley Jensen's vocals model): removes music and sound effects and keeps the voices, before the voices are told apart."
+upstream = [
+    "https://huggingface.co/KimberleyJSN/melbandroformer",
+    "https://github.com/lucidrains/BS-RoFormer",
+]
+stem = "vocals"
+sample_rate = 44100
+channels = 2
+devices = ["cpu"]
+python = { range = ">=3.10, <3.14", managed = "3.12" }
+# Seconds of work per second of audio on the trial machine (CPU, 120 s in
+# 116 s): the time estimate shown before a long isolation.
+secs_per_audio_sec = 0.97
+notes = [
+    "The fp32 original (913 MB) was approved by the user on 2026-11-25; the trial ran Kijai's fp16 conversion in float32, which gives the same network.",
+    "CPU by measurement: 120 s of audio in 116 s at a 3.7 GB peak footprint; MPS needed two workarounds (STFT on the CPU, complex scatter emulated) for 75 s at 8.9 GB.",
+    "The network code is lucidrains' BS-RoFormer 0.3.10 (MIT), the module the checkpoint was trained with: Kim's own repository has no licence, so neither its code nor its configuration file is shipped (the configuration's numbers are in the adapter).",
+    "Never put DeepFilterNet 3 before speaker detection: it hurt speaker verification in every condition of the speaker trial.",
+]
+
+[license]
+code = "MIT"
+code_url = "https://github.com/lucidrains/BS-RoFormer/blob/main/LICENSE"
+weights = "MIT"
+weights_url = "https://huggingface.co/KimberleyJSN/melbandroformer"
+commercial_use = true
+notice = "Weights by Kimberley Jensen (MIT), network code by Phil Wang (lucidrains, MIT)."
+
+[[files]]
+path = "MelBandRoformer.ckpt"
+repo = "KimberleyJSN/melbandroformer"
+revision = "ac9b0614ab3cd7f77219e18ba494dfd93956c348"
+size = 913106900
+sha256 = "87201f4d31afb5bc79993230fc49446918425574db48c01c405e44f365c7559e"
+
+[memory]
+source = "measured"
+min_bytes = 2900000000
+max_bytes = 3800000000
+note = "voice isolation trial of 2026-11-25 on the M2 Pro (CPU, float32, 120 s of stereo 44.1 kHz audio): maximum resident set 2.9 GB, peak physical footprint 3.7 GB; max rounded up"
+
+[environment]
+estimate_bytes = 1000000000
+note = "estimated from the locked packages on macOS arm64: torch 2.8.0 CPU (about 0.4 GB installed), librosa with numba, llvmlite and scipy (about 0.4 GB), the rest small; the environment was not installed by the trial"

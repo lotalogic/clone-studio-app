@@ -1,0 +1,79 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+quoted = "«{{name}}»"
+your_answer = "Su respuesta"
+listen = "Escuchar"
+read_card = "Leer la ficha del modelo y la licencia"
+
+[texts.clone]
+by_assistant = "El asistente pide"
+by_agent = "Un agente pide"
+title = "{{who}} clonar una voz: «{{name}}»"
+facts = "Idioma: {{language}} · Modelo: {{model}} · Grabación: {{secs}} s. Escúchela antes de responder."
+consent = "Es mi propia voz, o la persona que habla en esta grabación me ha dado permiso para clonar su voz."
+confirm = "Aprobar y clonar"
+cancel = "Rechazar"
+
+[texts.deletion]
+title.one = "¿Eliminar 1 voz?"
+title.other = "¿Eliminar {{n}} voces?"
+facts = "El asistente ha pedido eliminar estas voces. Su propia voz nunca se elimina. El audio ya generado se conserva. No se puede deshacer."
+confirm.one = "Eliminar la voz"
+confirm.other = "Eliminar {{n}} voces"
+cancel = "Conservarlas"
+
+[texts.install]
+kind_voice = "modelo de voz (texto a voz)"
+kind_speech_to_text = "modelo de reconocimiento de voz"
+installed_speech_to_text = "Este modelo transcribirá sus próximos dictados."
+installed_voice = "Será el modelo predeterminado para las voces nuevas."
+facts = "Un {{kind}}, licencia {{licence}}, descargado en este equipo."
+after = "Después de la instalación, podrá elegir si usarlo."
+title = "¿Instalar {{name}}?"
+title_use = "¿Usar {{name}}?"
+confirm = "Aceptar {{licence}} y descargar ({{size}})"
+licence_check = "Acepto la licencia {{licence}}"
+licence_click = "Para descargarlo, marque la casilla para aceptar su licencia y luego haga clic."
+confirm_use = "Usarlo"
+cancel = "Ahora no"
+gate = "Condiciones del autor (en inglés): {{terms}}"
+gate_page = "Los archivos de clonación están protegidos: acepte estas condiciones con su cuenta de Hugging Face en {{url}}."
+presets_only = "Sin token de Hugging Face solo se instalan sus voces listas; añada un token en Ajustes y vuelva a instalarlo para clonar."
+with_cloning = "Su token de Hugging Face se usa para los archivos de clonación protegidos."
+languages = "Idiomas: {{list}}."
+confirm_presets_only = "Instalar solo las voces listas ({{size}})"
+also_cloning = "Instalar también la clonación (requiere token)"
+runtime = "Necesita el motor {{runtime}} ({{size}}), que se instala justo antes."
+
+[texts.removal]
+facts = "El asistente ha pedido eliminar este modelo de voz: sus archivos y su entorno de Python ({{size}}) se borran de este equipo."
+voices_stay = "Estas voces se conservan, pero no podrán hablar hasta que se vuelva a instalar: {{list}}."
+title = "¿Eliminar {{name}}?"
+confirm = "Eliminar el modelo"
+cancel = "Conservarlo"
+
+[texts.entry]
+title = "¿Añadir {{name}} al catálogo de modelos?"
+unverified = "Creada por el asistente, no verificada por Clone Studio."
+facts = "Un modelo de voz ejecutado por el adaptador {{adapter}} de Clone Studio. Fuente: {{sources}}. Licencia de los pesos (leída en la ficha del modelo): {{licence}}; código: {{code}}. Descarga: {{size}}. Idiomas: {{languages}}."
+claimed = "El asistente indicó la licencia {{claimed}}; la ficha del modelo dice otra cosa."
+non_commercial = "Esta licencia no permite el uso comercial."
+after = "No se descarga nada ahora: una vez añadida, se ofrece su instalación."
+confirm = "Añadir al catálogo"
+cancel = "Rechazar"
+
+[texts.stay]
+title = "¿Mantener la sesión de {{host}} en este ordenador?"
+later = "La próxima vez no tendrá que volver a iniciar sesión."
+reload = "La página se recargará: después inicie sesión una vez más."
+kept = "Se guarda solo en este ordenador: las cookies y los datos del sitio, en un espacio aparte. Se puede olvidar en los ajustes o con la barra de la página."
+confirm = "Sí, mantener la sesión"
+cancel = "Esta vez no"
+never = "Nunca para este sitio"
+
+[texts.pending]
+badge = "En espera ({{n}})"
+heading = "Esperando su respuesta"
+show = "Mostrar"
+dismiss = "Descartar"

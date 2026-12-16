@@ -1,0 +1,61 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "1 installé · 12 à installer",
+              "icon": "mouth",
+              "id": "family-voice",
+              "label": "Synthèse vocale"
+            },
+            {
+              "description": "1 installé · 22 à installer",
+              "icon": "ear",
+              "id": "family-speech_to_text",
+              "label": "Reconnaissance vocale"
+            },
+            {
+              "description": "3 intelligences · 2 à installer",
+              "icon": "brain",
+              "id": "family-language",
+              "label": "Intelligence"
+            },
+            {
+              "description": "1 installé",
+              "icon": "sparkle",
+              "id": "family-cleaner",
+              "label": "Nettoyage audio"
+            },
+            {
+              "description": "1 installé · 2 à installer",
+              "icon": "wave",
+              "id": "family-voice_detector",
+              "label": "Détection de la voix"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "dismissible": true,
+      "title": "Modèles"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

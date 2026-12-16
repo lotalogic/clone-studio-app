@@ -1,0 +1,49 @@
+# Spoken answers to a workflow step: cancel, back, start a take, and the
+# spoken forms of the buttons a step shows.
+
+[texts]
+background = "Continue in the background"
+back = "Back"
+cancel = "Cancel"
+ok = "OK"
+
+[lexicon]
+background = ["in the background", "continue in the background", "do it in the background", "keep going in the background"]
+# The whole utterance cancels the workflow.
+cancel = ["cancel", "cancel it", "cancel that", "never mind", "forget it", "abort"]
+# The whole utterance closes what is on screen (as a cancel), on any step,
+# when no button of the step is named so.
+close = ["close", "close it", "close this", "close that", "close the window", "quit", "exit"]
+# The whole utterance goes back one step.
+back = ["back", "go back", "previous", "previous step"]
+# Starts the recorder, in an utterance of at most four words.
+record = ["go", "start", "record", "start recording", "begin"]
+# Dropped at either end of an utterance.
+polite = ["please", "thanks", "thank you"]
+# Turns a choice into a question for the model ("not the video").
+choice_negations = ["not", "no", "dont", "don", "cancel", "except", "instead"]
+# Turns a spoken action into something else ("don't cancel").
+action_negations = ["not", "don", "dont", "never"]
+# Before an ordinal said alone ("the first").
+ordinal_articles = ["the"]
+
+# A button's label starting with one of these words is also pressed by the
+# others of its group, with the rest of the label or alone.
+[lexicon.verbs]
+cancel = ["cancel", "cancel it", "cancel that", "cancelled", "canceled"]
+back = ["back", "go back"]
+skip = ["skip", "skip it"]
+listen = ["listen", "listen to it", "play it"]
+continue = ["continue", "go on", "carry on"]
+stop = ["stop", "stop it"]
+retry = ["retry", "try again"]
+finish = ["done", "finish", "i'm done"]
+redo = []
+choose = []
+start = []
+keep = []
+test = []
+download = []
+install = []
+record = []
+use = []

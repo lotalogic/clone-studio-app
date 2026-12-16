@@ -1,0 +1,8 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[lexicon]
+clone_prefixes = ["clon"]
+name_before = ["voz de", "llámala", "llámalo", "ponle de nombre", "nómbrala"]
+name_after = []
+not_names = ["alguien", "esta", "este", "esa", "ese", "mi", "su", "sus", "la", "el", "una", "un", "me", "mí"]
+in_language = ["en"]

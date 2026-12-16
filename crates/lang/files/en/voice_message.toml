@@ -1,0 +1,104 @@
+# A voice message sent into the conversation open on the page shown
+# (send_voice_message): its steps and what they show.
+
+[texts]
+site_unsupported = "Sending through {{site}} is not supported yet: it has not been tried."
+show_page = "Show the page"
+page_shown = "The page is in front: answer its window or open the discussion, then press “It's open, continue”."
+which_site = "Which messaging service should it go through?"
+site_last = "Last used"
+change_site = "Change the service"
+site_too_long = "The site did not open in time. Choose it again or another one."
+which_file = "Which audio file should be sent? Choose it in the list or type its path."
+file_label = "Audio file"
+file_line = "File: {{name}}"
+file_reminder = "The file is sent as it is, as a voice message."
+file_too_long = "This file lasts {{secs}} s; a voice message can last {{max}} s at most."
+file_unreadable = "This file cannot be read as audio: {{why}}"
+choose_file = "Choose a file in the list, or type its full path."
+unknown = "The message was probably sent: check in the discussion."
+finish = "Done"
+send_anyway = "Send anyway"
+maybe_sent_already = "A message may already have been sent."
+listen_nth = "Listen to message {{n}}"
+sent_some = "{{sent}} of {{total}} sent; the rest stopped:"
+generated_reminder = "The recipient must know it is a generated voice."
+opening_chat = "Opening the discussion…"
+title = "Voice message"
+which_voice = "With which voice?"
+what_text = "What should the message say? Say it or type it."
+the_message = "The message"
+generating = "Generating the voice…"
+# {{where}}: one of the two below.
+confirm_title = "Send this voice message to {{where}}?"
+where_chat = "the conversation “{{chat}}” on {{site}}"
+where_open = "the conversation open on {{site}}"
+listen_then_confirm = "Listen to it, then confirm sending on screen."
+check = "I checked the message, the voice and the conversation"
+send = "Send"
+cancel = "Cancel"
+listen = "Listen"
+# {{done}} and {{total}}: whole seconds.
+recording = "Recording… {{done}} s / {{total}} s"
+voice_line = "Voice: {{name}}"
+chat_line = "Conversation (the page's text): {{chat}}"
+someone_else = "This voice was cloned from someone else’s voice: send this message only with their agreement."
+choose_voice = "Choose a voice."
+no_voice_named = "None of your voices is named {{name}}."
+# A voice of a name that exists with several models: {{model}} its model.
+voice_with_model = "{{name}} · {{model}}"
+name_models = "{{name}} exists with several models: which one?"
+clone_named = "Clone the voice of {{name}}…"
+tick = "Tick the box to confirm sending."
+not_here = "That answer does not fit here."
+too_long_speech = "The message lasts {{secs}} s: {{max}} s at most. Shorten it."
+too_many = "Too many voice messages sent within a minute: try again in a moment."
+sent = "Voice message sent."
+say_or_type = "Say or type the message."
+too_long_text = "Too long: {{max}} characters at most."
+send_as_voice = "Send as a voice message"
+send_as_file = "Send as an audio file"
+as_file_note = "As an audio file, it shows in the discussion as an attached file, not as a voice message."
+as_wav_note = "It will be a WAV file: larger, and the site may show it as a document."
+recording_failed_try_file = "The recording did not work on this site. Send the audio file instead?"
+attachment_name = "Voice message"
+
+
+# The send form, when the site takes several for this content.
+which_form = "Send it as a voice message or as a document?"
+form_voice = "As a voice message"
+form_document = "As a document"
+send_as_document = "Send as a document"
+document_reminder = "The file is sent as it is, as a document."
+document_unreadable = "This file cannot be sent: {{why}}"
+file_too_big = "This file is {{size}} MB; a file sent can be {{max}} MB at most."
+# On the confirmation: dictate or record another message, the rest kept.
+size_mb = "{{n}} MB"
+size_kb = "{{n}} KB"
+again = "Start again"
+change_voice = "Change the voice"
+# The user's own voice, recorded as it is.
+own_voice = "My own voice (record it)"
+record_say = "Speak your message now; the recording ends by itself when you stop."
+own_line = "Your own voice, as recorded"
+own_reminder = "It is your own voice, sent as it was recorded."
+own_too_short = "Nothing was heard: speak your message again."
+to_whom = "Who should it go to? Say or type the name of the discussion."
+
+[texts.send_several]
+other = "Send {{n}} voice messages"
+
+[texts.send_several_files]
+other = "Send {{n}} audio files"
+
+[lexicon]
+# Said with a send: the form it takes.
+as_voice_message = ["as a voice message", "as a voice note", "as voice message", "as an audio message"]
+as_document = ["as a document", "as a file", "as an attachment", "as a document file"]
+# On the confirmation: another take or text, the rest kept.
+again = ["start again", "start over", "again", "redo it", "record it again", "once more", "do it again"]
+change_voice = ["change the voice", "change voice", "another voice", "other voice", "a different voice"]
+# Words that only say a value replaces the one before ("to Bob instead").
+instead = ["instead", "rather", "instead of that"]
+# The user's own voice, recorded.
+own_voice = ["my voice", "my own voice", "with my voice", "with my own voice", "in my voice"]

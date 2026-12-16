@@ -1,0 +1,14 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+question = "说这种语言时，要我用这种语言的声音 {{voice}} 吗？"
+use = "好，用 {{voice}}"
+keep = "不，保留 {{main}}"
+later = "以后再说"
+listen = "试听"
+
+[lexicon]
+use = ["好", "好的", "是", "用吧", "用它", "可以"]
+keep = ["不", "不用", "不要", "保留你的声音", "不用了谢谢"]
+later = ["以后", "以后再说", "现在不要", "等会儿"]
+listen = ["试听", "听一下", "让我听听"]

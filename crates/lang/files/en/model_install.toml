@@ -1,0 +1,28 @@
+# A model's installation, as its progress block shows it.
+
+[texts]
+preparing = "Preparing"
+downloading = "Downloading the files"
+installing = "Installing the dependencies"
+finishing = "Finishing"
+installed = "Installed"
+cancelled = "Installation cancelled"
+failed = "Installation failed"
+# {{n}}: a number with its decimal separator.
+megabytes = "{{n}} MB"
+gigabytes = "{{n}} GB"
+hf_token_missing = "A Hugging Face token is needed for the protected files: add yours in Settings (Hugging Face), after accepting the model's terms on its page."
+hf_token_invalid = "Hugging Face refused the token: check it in Settings (Hugging Face)."
+hf_terms = "This Hugging Face account has not accepted the model's terms: accept them on its page, then try again."
+title = "Installing {{name}}"
+done_title = "{{name}} is installed"
+failed_title = "The installation of {{name}} failed"
+cancel = "Cancel"
+retry = "Try again"
+installed_say = "{{name}} is installed."
+# Why an install failed, after "{{name}} could not be installed:" ({{name}}: the model).
+failed_runtime_not_in_build = "The runtime of {{name}} is not part of this build of the app."
+failed_network = "The download did not complete. Check the internet connection, then try again."
+failed_disk_full = "There is not enough free space on the disk."
+failed_disk = "A file could not be written on this computer."
+failed_checksum = "A downloaded file is damaged. Try again."

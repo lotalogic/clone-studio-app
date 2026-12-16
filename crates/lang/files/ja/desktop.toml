@@ -1,0 +1,10 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+previous = "前へ"
+next = "次へ"
+done = "完了"
+windows = "ウインドウ"
+applications = "アプリケーション"
+empty = "リストは空です。"
+which = "どのアプリケーションを前面に出しますか？"

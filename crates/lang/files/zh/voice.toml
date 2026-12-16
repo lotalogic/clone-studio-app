@@ -1,0 +1,36 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+background = "在后台继续"
+back = "返回"
+cancel = "取消"
+ok = "确定"
+
+[lexicon]
+background = ["在后台", "在后台继续", "后台运行"]
+cancel = ["取消", "取消吧", "算了", "不要了", "放弃", "全部取消", "别弄了"]
+back = ["返回", "后退", "上一步", "回到上一步", "退回去"]
+record = ["开始", "开始录音", "录音", "录吧", "开始吧", "来吧"]
+polite = ["请", "谢谢", "麻烦你", "好吗", "吧"]
+choice_negations = ["不", "不要", "别", "除了", "而不是", "取消"]
+action_negations = ["不", "不要", "别", "没有", "从不"]
+ordinal_articles = []
+
+[lexicon.verbs]
+cancel = ["取消", "取消吧", "取消掉", "算了"]
+back = ["返回", "后退", "回去"]
+skip = ["跳过", "跳过这个", "下一个"]
+listen = ["试听", "听", "听一下", "播放", "放一下", "让我听听"]
+continue = ["继续", "接着来", "继续吧"]
+stop = ["停止", "停", "停下"]
+retry = ["重试", "再试一次", "重新试"]
+finish = ["完成", "好了", "结束", "我好了"]
+redo = ["重做", "再来一次", "重新录"]
+choose = ["选择", "选"]
+start = ["开始"]
+keep = ["保留", "留着"]
+test = ["测试", "试一下"]
+download = ["下载"]
+install = ["安装"]
+record = ["录音", "录制"]
+use = ["使用", "用"]

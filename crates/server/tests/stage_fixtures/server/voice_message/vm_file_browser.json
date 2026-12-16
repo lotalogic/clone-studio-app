@@ -1,0 +1,143 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "files",
+        "props": {
+          "canBack": false,
+          "canForward": false,
+          "canUp": true,
+          "crumbs": [
+            {
+              "id": "c1-0",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-1",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-2",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-3",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-4",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-5",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-6",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-7",
+              "label": "tmp"
+            },
+            {
+              "id": "c1-8",
+              "label": "root"
+            },
+            {
+              "id": "c1-9",
+              "label": "Music"
+            }
+          ],
+          "entries": [
+            {
+              "duration": 42.0,
+              "id": "e1-0",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "Interview with a long file name, part two.m4a",
+              "size": 1
+            },
+            {
+              "duration": 42.0,
+              "id": "e1-1",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "Voice note 1.ogg",
+              "size": 1
+            }
+          ],
+          "folder": "d0",
+          "hidden": 1,
+          "multiple": false,
+          "page": 0,
+          "pages": 1,
+          "pick": "audio",
+          "places": [],
+          "showAll": false,
+          "sort": "name",
+          "total": 2
+        },
+        "trusted": true,
+        "type": "files"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "path",
+              "kind": "text",
+              "label": "Fichier audio",
+              "placeholder": "/Users/…/message.m4a"
+            }
+          ],
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Message vocal"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

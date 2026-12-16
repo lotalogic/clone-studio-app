@@ -1,0 +1,125 @@
+# Eine Web-Diskussion beobachten und Antworten in der gewählten Stimme entwerfen
+# (`watch_discussion.rs`, `reply_draft.rs`).
+
+[texts]
+title = "Diskussion beobachten"
+site = "Welchen Messengerdienst soll ich beobachten?"
+who = "Welche Diskussion soll ich beobachten?"
+voice = "Welche Stimme soll ich für Antworten verwenden?"
+voice_missing = "Es gibt keine Stimme namens „{{name}}“. Wählen Sie unten eine aus."
+voice_which_model = "Sie haben mehrere Stimmen namens {{name}}. Welche?"
+voice_model_disabled = "Anderes Modell ({{model}} auf diesem Gerät erforderlich)"
+voice_different_model = "Dieses Gerät hat nicht genug Arbeitsspeicher für zwei Sprachmodelle gleichzeitig. Wählen Sie eine {{model}}-Stimme."
+context_ask = "Welche Anweisungen soll ich für die Antwortentwürfe befolgen? Sprechen oder tippen Sie sie."
+context_default = "Antworte natürlich an meiner Stelle, nach dem Gespräch."
+context_label = "Antwortanweisungen"
+no_voice = "Sie haben noch keine Stimme. Klonen oder erstellen Sie zuerst eine."
+no_page = "Webseiten sind hier nicht verfügbar."
+strip = "Beobachtet: {{name}}"
+started = "Ich beobachte diese Diskussion. Bei jeder neuen Nachricht entwerfe ich eine Antwort."
+stopped = "Beobachtung der Diskussion beendet."
+stopped_navigated = "Beobachtung beendet: Die Diskussion ist nicht mehr geöffnet."
+stopped_idle = "Beobachtung nach 30 Minuten ohne neue Nachricht beendet."
+
+[texts.reply]
+title = "Neue Nachricht von {{name}}"
+received_text = "Empfangene Nachricht"
+received_voice = "Sprachnachricht (transkribiert)"
+received_voice_unreadable = "Sprachnachricht empfangen (konnte nicht transkribiert werden)"
+voice_line = "Antwortstimme: {{voice}}"
+field_label = "Antwortvorschlag"
+send_voice = "Als Sprachnachricht senden"
+skip = "Nicht antworten"
+stop_watching = "Beobachtung beenden"
+say_text = "Neue Nachricht von {{name}}: „{{received}}“. Antwortvorschlag: „{{draft}}“."
+say_voice = "Neue Sprachnachricht von {{name}}, transkribiert: „{{received}}“. Antwortvorschlag: „{{draft}}“."
+say_text_no_draft = "Neue Nachricht von {{name}}: „{{received}}“. Tippen oder diktieren Sie Ihre Antwort."
+say_voice_no_draft = "Neue Sprachnachricht von {{name}}, transkribiert: „{{received}}“. Tippen oder diktieren Sie Ihre Antwort."
+say_voice_unreadable = "Neue Sprachnachricht von {{name}}, konnte nicht transkribiert werden. Tippen oder diktieren Sie Ihre Antwort."
+draft_failed = "Es konnte kein Antwortentwurf erstellt werden. Tippen oder diktieren Sie Ihre Antwort unten."
+empty_reply = "Sprechen oder tippen Sie zuerst eine Antwort."
+skipped = "Keine Antwort gesendet. Beobachtung läuft weiter."
+
+[texts.auto]
+enable_start = "Automatisch antworten…"
+enable_from_draft = "Ab jetzt automatisch antworten"
+confirm_title = "Automatische Antworten aktivieren"
+confirm_say = "Prüfen Sie die Angaben und setzen Sie das Häkchen, um automatische Antworten zu aktivieren."
+confirm_check = "Ich verstehe, dass Clone Studio in dieser Diskussion automatisch Sprachantworten innerhalb dieser Grenzen sendet"
+confirm_start = "Automatische Antworten starten"
+tick = "Setzen Sie das Häkchen, um automatische Antworten zu aktivieren."
+fact_discussion = "Diskussion: {{name}} ({{site}})"
+fact_voice = "Antwortstimme: {{voice}}"
+fact_context = "Anweisungen: {{context}}"
+fact_limits = "Dauer: {{mins}} Min. (max. 4 Std.) · Höchstens {{max}} Antworten (max. 50)"
+duration_label = "Dauer: {{mins}} Min."
+duration_less = "−15 Min."
+duration_more = "+15 Min."
+replies_label = "Max. Antworten: {{max}}"
+replies_less = "−5"
+replies_more = "+5"
+strip = "Automatische Antworten: {{name}}, noch {{left}}, bis {{until}}"
+stop_button = "Stopp"
+started = "Automatische Antworten für diese Diskussion aktiviert."
+replied = "Antwort an {{name}}: „{{preview}}“."
+stopped = "Automatische Antworten gestoppt."
+stopped_time = "Automatische Antworten gestoppt: Zeitlimit erreicht."
+stopped_count = "Automatische Antworten gestoppt: Antwortlimit erreicht."
+stopped_navigated = "Automatische Antworten gestoppt: Die Diskussion ist nicht mehr geöffnet."
+preselected = "Automatische Antworten angefordert: Das Bestätigen der Anweisungen öffnet den Bestätigungsbildschirm. Nichts wird automatisch gesendet, bevor du das Kästchen ankreuzt und bestätigst."
+draft_only = "Nur Antworten entwerfen"
+
+[lexicon]
+stop = [
+    "hör auf zu beobachten",
+    "beobachtung beenden",
+    "beobachtung stoppen",
+    "nicht mehr beobachten",
+    "diskussion nicht mehr beobachten",
+]
+stop_auto = [
+    "stoppe die automatischen antworten",
+    "automatische antworten stoppen",
+    "automatische antworten beenden",
+    "nicht mehr automatisch antworten",
+]
+person_before = [
+    "unterhaltung mit",
+    "diskussion mit",
+    "chat mit",
+    "nachricht von",
+    "nachrichten von",
+    "antworte",
+    "kontakt",
+]
+auto_reply = [
+    "sprich für mich",
+    "antworte an meiner stelle",
+    "antworte für mich",
+    "antwortet für mich",
+    "automatisch antworten",
+    "antworte automatisch",
+    "automatische antworten",
+    "mit meiner stimme automatisch antworten",
+]
+
+[texts.paused]
+strip = "{{name}} wird beobachtet: pausiert, solange das Mikrofon belegt ist"
+resumed = "Ich beobachte {{name}} wieder. Während der Pause empfangene Nachrichten: {{n}}."
+set_aside = "Neue Nachricht von {{name}}: in der Liste der ausstehenden Elemente behalten."
+
+[texts.edit]
+button = "Bearbeiten"
+title = "Antworten bearbeiten"
+say = "Bearbeiten Sie die Anweisungen oder ändern Sie die Stimme und speichern Sie."
+change_voice = "Stimme ändern"
+save = "Speichern"
+saved = "Antworteinstellungen aktualisiert."
+inactive = "Keine Überwachung aktiv."
+
+[texts.phase]
+transcribing = "{{name}} · Sprachnachricht wird transkribiert…"
+drafting = "{{name}} · Antwort wird verfasst…"
+generating = "{{name}} · Stimme wird erzeugt…"
+sending = "{{name}} · Sprachnachricht wird gesendet…"
+waiting = "{{name}} · Versand in wenigen Sekunden…"

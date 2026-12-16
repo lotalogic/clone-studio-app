@@ -1,0 +1,10 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+previous = "السابق"
+next = "التالي"
+done = "تم"
+windows = "النوافذ"
+applications = "التطبيقات"
+empty = "القائمة فارغة."
+which = "أي تطبيق تريد إظهاره في المقدمة؟"

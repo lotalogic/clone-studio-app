@@ -1,0 +1,25 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+title = "询问其他 AI"
+title_provider = "询问 {{provider}}"
+asking = "我正在询问 {{provider}}。"
+here_is = "这是 {{provider}} 的回答。"
+follow_up = "继续提问"
+close = "关闭"
+follow_up_label = "您的下一个问题"
+not_one_off = "无法用于单次提问：此程序只能作为助手运行。"
+failed = "{{provider}} 无法回答：{{cause}}"
+not_ready = "{{provider}} 尚未设置：{{why}}"
+cancelled = "已停止。问题没有得到回答。"
+too_long = "问题太长。请缩短后重新发送。"
+earlier_dropped = "为保持对话简短，最早的几轮已被省略。"
+cut = "（回答在此被截断：内容太长，无法完整显示。）"
+
+[lexicon]
+ask = ["问", "问问", "去问", "请问", "让"]
+connector = ["帮我", "给我"]
+addressed = []
+ask_end = []
+follow_up = ["继续提问", "再问", "下一个问题", "另一个问题"]
+close = ["关闭", "关掉", "好了", "就这样"]

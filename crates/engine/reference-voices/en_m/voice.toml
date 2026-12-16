@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "en_m"
+language = "en"
+gender = "male"
+# What is said in the recording.
+text = "The North Wind and the Sun were disputing which was the stronger, when a traveller came along wrapped in a warm cloak."
+
+[audio]
+file = "voice.wav"
+sha256 = "00c7baeb2fb7a8c1c6198e045b5e853a7ccc04002a51a09b4be3dd7c96994f73"
+
+[source]
+dataset = "Voice-Zero (LibriVox selection) via kyutai/tts-voices voice-zero"
+speaker = "voice-zero/stuart_bell (LibriVox reader)"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav"
+licence = "CC0-1.0"
+licenceUrl = "https://creativecommons.org/publicdomain/zero/1.0/"
+attribution = "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0)."
+sha256 = "00c7baeb2fb7a8c1c6198e045b5e853a7ccc04002a51a09b4be3dd7c96994f73"
+changes = "none"
+textSource = "speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-04); the opening of a fable often read for recordings; not checked by ear"

@@ -1,0 +1,19 @@
+# Kokoro-82M through kokoro-onnx: the Python project of its adapter.
+# Embedded into the Rust binary (cs-engine `tts_models`) and installed with
+# `uv sync --frozen` into <root>/python-envs/kokoro/. After any change here
+# run `uv lock` in this directory so uv.lock stays in sync.
+[project]
+name = "clone-studio-tts-kokoro"
+version = "0.1.0"
+requires-python = ">=3.10, <3.13"
+dependencies = [
+    "kokoro-onnx==0.6.1",
+    # misaki without extras: its espeak G2P needs only phonemizer and
+    # espeakng-loader (misaki[en] would add phonemizer-fork, which clashes).
+    "misaki==0.9.4",
+    "espeakng-loader==0.2.4",
+    "numpy",
+]
+
+[tool.uv]
+package = false

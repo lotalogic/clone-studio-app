@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "pt_m"
+language = "pt"
+gender = "male"
+# What is said in the recording.
+text = "Era Marcella chorando a morte do pae, talvez pungida pelo abandono em que o tinha deixado."
+
+[audio]
+file = "voice.wav"
+sha256 = "02cb5e488a7dd78469c354b3c1ea4f650429c679da48418601a805fab0d69101"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS portuguese reader 12670"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config portuguese, split test, row 301; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12670. Changes: cut to a short clip."
+sha256 = "77a7fdebb42c5b5c942bac3a0a42a50d5f3f285073a0aaa558858dd2be1e5398"
+changes = "0.19 s to 8.50 s of the recording kept (8.31 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

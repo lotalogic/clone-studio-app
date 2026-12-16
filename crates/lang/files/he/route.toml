@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["שכפל", "לשכפל"]
+send = ["שלח", "לשלוח", "תשלח"]
+play = ["נגן", "השמע"]
+edit = ["ערוך", "חתוך"]
+transcribe = ["תמלל"]
+install = ["התקן"]

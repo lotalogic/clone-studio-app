@@ -1,0 +1,5 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+stop = ["stopp", "stop", "halt", "aufhören", "hör auf", "sei still", "ruhe", "still", "genug", "abbrechen"]
+barge_in = ["warte", "warten sie", "moment", "einen moment", "sekunde", "eine sekunde", "pause", "entschuldigung"]

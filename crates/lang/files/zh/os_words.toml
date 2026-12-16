@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "在访达中打开"
+open_explorer = "在文件资源管理器中打开"
+open_file_manager = "在文件管理器中打开"
+browse_finder = "用访达浏览"
+browse_files = "浏览文件"

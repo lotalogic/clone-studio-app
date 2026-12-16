@@ -1,0 +1,35 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+or_list = "{{items}} ou {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "Francês"
+en = "Inglês"
+de = "Alemão"
+es = "Espanhol"
+it = "Italiano"
+pt = "Português"
+nl = "Neerlandês"
+zh = "Chinês"
+ja = "Japonês"
+ko = "Coreano"
+ar = "Árabe"
+he = "Hebraico"
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "francês"
+en = "inglês"
+de = "alemão"
+es = "espanhol"
+it = "italiano"
+pt = "português"
+nl = "neerlandês"
+zh = "chinês"
+ja = "japonês"
+ko = "coreano"
+ar = "árabe"
+he = "hebraico"
+hi = "hindi"

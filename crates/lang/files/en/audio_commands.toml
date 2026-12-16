@@ -1,0 +1,27 @@
+# The audio devices asked about or switched by voice, decided in code:
+# whole short utterances only.
+
+[lexicon]
+# Both lists, said briefly.
+list = [
+    "what are the audio inputs and outputs", "what audio inputs and outputs are there",
+    "which audio devices are there", "list the audio devices", "list audio devices",
+    "list the audio inputs and outputs",
+]
+# The microphone in use.
+which_input = [
+    "which microphone are you using", "which mic are you using", "what microphone are you using",
+    "what mic are you using", "which input are you using",
+]
+# The output in use.
+which_output = [
+    "which output are you using", "which output are you speaking on", "what output are you using",
+    "which speaker are you using",
+]
+# The stage's device scene.
+show = ["show the audio devices", "show audio devices", "show me the audio devices"]
+# Start a switch; the rest names the device.
+switch = ["switch to", "change to", "use", "go back to", "back to", "set"]
+# The rest names an input, or an output.
+input_words = ["mic", "microphone", "input"]
+output_words = ["output", "speakers", "speaker"]

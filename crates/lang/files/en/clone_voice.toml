@@ -1,0 +1,523 @@
+# The New voice flow on the stage (clone_voice): its steps, what they say
+# and show, and the words read in code on each.
+
+[texts]
+# Said with a new voice, in its own language.
+first_words = "Hello, this is my new voice."
+# Read aloud for a scripted take, in the voice's language (src/lib/scripts.ts).
+script = "On Saturday we drove to the harbour. Laura bought a hot water bottle and half a dozen scones, then laughed: “We can’t park the car here after four.”"
+# The name proposed for a new voice.
+default_name = "Voice {{n}}"
+# A voice taken from an isolated video: {{n}} is its number there.
+isolated_name = "Voice {{n}} of the video"
+no_long_note = "No voice note long enough was found in the open conversation."
+no_download = "No downloaded audio file was found."
+title = "New voice"
+continue = "Continue"
+listen = "Listen"
+use_selection = "Use this selection"
+# A voice's or a card's name, quoted.
+quoted = "“{{name}}”"
+# "Understood: Read the suggested text · “Ana” · French"
+understood = "Understood: {{what}}"
+# After "the voice" in a question, when its name is known (note the space).
+voice_of = " “{{name}}”"
+my_voice_name = "My voice"
+change_model = "Change model"
+change_language = "Change language"
+
+# A ready-made voice's label: "Woman · young adult · low voice".
+[texts.look]
+woman = "Woman"
+man = "Man"
+child = "child"
+teenager = "teenager"
+young_adult = "young adult"
+middle_aged = "middle-aged"
+elderly_female = "older"
+elderly_male = "older"
+very_low = "very low voice"
+low = "low voice"
+moderate = "medium voice"
+high = "high voice"
+very_high = "very high voice"
+
+# What was measured on a voice note ({{speech}} and {{snr}}: whole numbers).
+[texts.quality]
+line = "Speech {{speech}} s ({{speech_verdict}}) · background noise: {{noise_verdict}} ({{snr}} dB) · clipping: {{clipping}} · silence: {{silence}}"
+good = "good"
+fair = "fair"
+poor = "poor"
+
+# "« foobar », is it a website?"
+[texts.source]
+site = "Yes, a website"
+file = "No, a file"
+video = "No, a video"
+
+
+# Ready-made voices (OmniVoice's voice design).
+ask = "“{{word}}”: is it a website?"
+address = "What is the address of “{{word}}”?"
+address_label = "The site's address"
+
+[texts.design]
+synthetic = "These are synthetic voices, described to OmniVoice: they imitate nobody."
+licence = "OmniVoice’s weights are licensed CC-BY-NC: non-commercial use only."
+unchecked = "OmniVoice learned voice design in English and Chinese; in this language the result was not checked and may be unstable. Listen before adding."
+refused = "Ready-made voices need OmniVoice, which is not installed. Install it from Models."
+no_fit = "No ready-made voice fits that description."
+
+# A described voice said back, word by word ("woman young deep").
+[texts.look_said]
+female = "woman"
+male = "man"
+young_adult = "young"
+middle_aged = "middle-aged"
+elderly = "older"
+low = "deep"
+high = "high"
+
+# The consent box, by where the voice comes from.
+[texts.conflict]
+# A voice of the name given already exists with some of the models ticked.
+# {{name}}: the name; {{models}}: the models it exists with, joined.
+title = "«\u00A0{{name}}\u00A0» already exists"
+say = "A voice named {{name}} already exists with {{models}}. Overwrite it, keep both under another name, or cancel?"
+confirm_title = "Replace «\u00A0{{name}}\u00A0» ({{models}}) with the new voice"
+check = "I want to replace it: its recording and profile are replaced by the new ones; its settings, tuning and generated audio stay."
+overwrite = "Overwrite"
+keep_both = "Keep both (choose another name)"
+# One line per voice that would be replaced.
+existing = "{{name}} · {{model}} · {{language}}"
+# A voice being replaced is the one the assistant speaks with.
+assistant = "This is the voice the assistant speaks with: it will speak with the new one."
+# Ticked models that do not exist under the name yet: {{models}} joined.
+joins = "This adds {{models}} to «\u00A0{{name}}\u00A0»."
+another_name = "Choose another name for the new voice."
+tick = "Tick the box to confirm that the voice is replaced."
+
+[texts.consent]
+speaker = "This is my own voice, or I have the speaker’s permission to clone it."
+video = "This is my own voice, or the person speaking in this video has given me permission to clone their voice."
+file = "This is my own voice, or the person speaking in this recording has given me permission to clone their voice."
+
+# What was kept of the reference ({{secs}}: one decimal).
+title = "Consent"
+say = "To create the voice, tick the consent box on screen, then confirm."
+summary = "«\u00A0{{name}}\u00A0» · {{language}} · {{model}}"
+confirm = "Create the voice"
+rule = "Cloning someone’s voice without their permission is not allowed."
+
+[texts.facts]
+kept = "Kept for the voice: {{secs}} s."
+trimmed = "Silence at the start and end was removed."
+cut = "Only about the first 10 seconds are kept for the voice: that is enough, and it keeps generation fast."
+capped = "The recording stopped at the 30 second limit, so the end may be cut off."
+warn = "Music, noise or several voices in the selection make a poor clone. Listen to it: if you hear anything but one person speaking, choose another moment."
+too_short_take = "Too short to clone: at least 3 seconds of speech are needed. Record again."
+too_short_range = "Too short to clone: at least 3 seconds of speech are needed. Choose a longer moment."
+
+# A range of a video or a file ({{secs}}: one decimal).
+[texts.range]
+end_before_start = "The end must come after the start."
+too_short = "Too short: select at least 3 s."
+too_long = "Too long: select at most 20 s."
+past_end = "The end is after the end of the file ({{secs}} s)."
+title = "Choose the selection"
+say = "Choose three to twenty seconds where the person speaks alone. Listen, then use the selection."
+
+# Name and language of the voice.
+[texts.details]
+ask_name_designed = "What do you want to call this voice?"
+ask_language = "Which language does the voice{{voice}} speak?"
+ask_name = "What is this voice called?"
+ask_both = "What is this voice called, and which language does it speak?"
+check = "Check the name and the language, then continue."
+title = "Name the voice and choose its language"
+title_designed = "Name the voice"
+name = "Name"
+name_help = "The name is only for you, to find the voice later."
+language = "Which language does this voice speak?"
+language_note = "Changing the language makes a new sample, to hear before adding the voice."
+
+# The ready-made voices; {{language}}: named mid-sentence.
+[texts.gallery]
+synthetic = "Synthetic voice"
+show_all = "Show every voice"
+title = "Choose a ready-made voice"
+say = "Here are the ready-made voices, in {{language}}. Which one do you want to hear?"
+preparing = "Preparing the voice."
+preparing_label = "Preparing “{{label}}”… (about ten seconds the first time)"
+listen_say = "Listen."
+playing = "Playing the sample…"
+
+[texts.audition]
+say = "That was “{{label}}”. Shall I add it to your voices, or do you want to hear another one?"
+add = "Add to my voices"
+replay = "Hear it again"
+other = "Another voice"
+
+# The voice models; {{language}}: named mid-sentence.
+[texts.model]
+needs_transcript = "Needs the text of the recording."
+no_transcript = "No transcript needed."
+non_commercial = " Non-commercial use only."
+current = "Current model · {{description}}"
+no_clone = "Does not clone: offers ready-made voices only"
+not_installed = "Not installed"
+no_language = "Does not speak {{language}}."
+title = "Which model should create the voice?"
+say = "Which model should create the voice{{voice}}? The voice stays with this model."
+none_clones = "No installed model can clone a voice. Say “install ZONOS3-Mini” (about 1.2 GB), or install it from Models; OmniVoice clones too."
+none_speaks = "No installed model speaks this language. Install one from Models to continue."
+cloning_parts = "Installed for its ready-made voices only: cloning needs its protected files (add a Hugging Face token in Settings, then install it again)"
+needs_token = "Cloning needs a Hugging Face token"
+needs_terms = "Hugging Face refused the token for its cloning files: accept the terms on its page"
+enter_token = "Enter the token for {{model}}"
+install_cloning = "Install cloning for {{model}} ({{size}})"
+install_model = "Install {{model}} ({{size}})"
+# The model of the voice being made again (from_voice).
+same_as_voice = "The model of “{{name}}” already"
+
+[texts.models]
+# The model step's boxes: one voice is made with each model ticked.
+lead = "Tick one model or several: a voice is made with each, from the same recording."
+none_ticked = "Tick at least one model that can make this voice."
+# A voice made, on the result step. {{secs}}: the seconds its clone took.
+made = "{{name}} · {{model}} · made in {{secs}} s"
+failed = "{{model}}: not made. {{error}}"
+time = "Made in {{secs}} s."
+
+[texts.models_go]
+one = "Make the voice"
+other = "Make {{n}} voices"
+
+[texts.keep]
+# The consent step's switch: the recording stays with the voices made.
+label = "Keep the original recording"
+help_on = "Kept with the voice, on this computer only: it can be made again later with other models. Untick it and the recording is deleted once the voices are made."
+help_off = "The recording is deleted once the voices are made: they cannot be made again with other models."
+
+[texts.from_voice]
+# A voice made again from the recording kept with another voice.
+# {{name}}: that voice's name; {{model}}: the model of the new one.
+name = "{{name}} ({{model}})"
+unknown = "None of your voices is called “{{name}}”."
+several = "Several of your voices are called “{{name}}”: say which one, or choose it in Voices."
+no_original = "“{{name}}” keeps no original recording: it was made before recordings were kept with voices, or without one. Clone it from its source again, or record a new take."
+same_model = "“{{name}}” is already made with {{model}}: choose another model."
+no_other_model = "No other installed model can clone a voice in {{language}}. Install one from Models first."
+# Shown on the steps of such a clone.
+line = "From the recording kept with “{{name}}” ({{secs}} s). That voice stays as it is."
+
+[texts.record]
+title = "Record the voice"
+say_script = "Press Record and read the text aloud at your usual pace. The recording stops by itself when you are done."
+say_free = "Press Record and speak naturally for ten to fifteen seconds. The recording stops by itself when you are done."
+mic = "Microphone: {{device}}. I stay quiet while you record."
+lead_script = "Find a quiet room and read at your usual pace, the way you normally speak. Say the numbers your own way. Read the whole text: about the first 10 seconds are kept for the voice."
+lead_free = "Speak naturally in {{language}} for 10 to 15 seconds, in a quiet room, as if you were talking to someone you know."
+
+[texts.video]
+title = "Take the voice from a video"
+say = "Give the link of the video or audio (the Paste button, typed or said), then give the start and end of a moment where the person speaks alone, 3 to 20 seconds."
+link = "Video or audio link"
+start = "Start"
+end = "End"
+why = "Ten seconds of one person speaking clearly, without music or other voices, is all the clone needs; anything longer is cut."
+known = "Already downloaded"
+
+[texts.file]
+title = "Take the voice from a file"
+say = "Choose the file: say a folder's name to open it, or the file's name."
+path = "Or paste the file's path"
+formats = "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF, and the sound of MP4, MOV, MKV and WebM videos. The file stays where it is; Clone Studio only reads it."
+
+[texts.review]
+noisy = "Background noise was detected. Reduce it before cloning?"
+clean = "Reduce noise"
+clean_unavailable = "Background noise was detected. Install an audio cleaner in Models to reduce it, or continue with the original."
+title = "Listen to the take"
+say = "Listen to it. Shall we continue, or do it again?"
+again_record = "Record again"
+again_video = "Choose another moment"
+again_file = "Choose another selection"
+clean_recommended = "Remove background noise (recommended)"
+clean_optional = "Remove background noise"
+continue_as_is = "Continue without cleaning"
+noisy_notice = "Background noise detected (SNR {{snr}} dB). Removing it is recommended before cloning."
+noisy_no_cleaner = "Background noise detected (SNR {{snr}} dB). Install DeepFilterNet 3 in Models to remove it, or continue as is."
+say_noisy = "Background noise was detected. Shall I remove it, or continue as is?"
+
+[texts.cleaning]
+title = "Cleaning"
+say = "Cleaning the audio."
+label = "Cleaning the audio…"
+
+[texts.version]
+title = "Which version should be cloned?"
+say = "Listen to both. Keep the cleaned one if the voice still sounds like the person, otherwise the original."
+cleaned = "Cleaned"
+original = "Original"
+as_imported = "as imported"
+listen_cleaned = "Listen to the cleaned version"
+listen_original = "Listen to the original"
+
+[texts.transcript]
+recognition = "Recognition"
+recognising_say = "Recognising what is said."
+recognising_label = "Recognising what is said…"
+title_excerpt = "Check what is said"
+title_take = "Check what you said"
+say = "Check the recognised text, correct it if needed, then continue."
+label_excerpt = "What is said in the selection"
+label_take = "What you said"
+hint = "The clone is better when this text matches the audio word for word. Correct it if needed."
+nothing = "Nothing was recognised. Type what is said yourself."
+
+[texts.cloning]
+title = "Creating the voice"
+say = "Creating the voice."
+label = "Creating the voice profile…"
+
+[texts.result]
+title = "“{{name}}” is ready"
+say = "The voice “{{name}}” is ready. Do you want to hear it?"
+listen = "Hear it"
+finish = "Finish"
+testing_title = "Testing “{{name}}”"
+testing_label = "Playing a test sentence…"
+listen_again = "Hear it again"
+say_tested = "The voice “{{name}}” is ready. Hear it again or finish?"
+
+# Answers refused, and what the flow says when it ends or fails.
+[texts.answer]
+started = "The cloning has started."
+no_other_note = "I found no other voice note long enough in this conversation."
+no_such_note = "There is no such note."
+choose_note = "Choose a note."
+choose_answer = "Choose an answer."
+give_address = "Give the site's address, for example foobar.com."
+opening = "Opening {{host}}."
+choose_language = "Choose a language from the list."
+not_installed = "{{model}} is not installed. Install it from Models."
+not_spoken = "{{model}} does not speak this language."
+https = "The link must start with https://."
+time = "Type a time such as 1:05.3."
+old_audio_kept = "The audio downloaded before is kept."
+full_path = "Give the full path of the file (starting with /)."
+file_too_short = "This file is too short to clone: at least 3 seconds of speech are needed."
+type_transcript = "Type what is said to continue."
+transcript_too_long = "The text is too long (1000 characters at most)."
+tick = "Tick the box above to create the voice."
+in_your_voices = "The voice “{{name}}” is in your voices."
+does_not_fit = "That answer does not fit this step."
+not_prepared = "The voice could not be prepared: {{error}}"
+not_added = "The voice could not be added: {{error}}"
+# {{secs}}: one decimal.
+cleaned_by = "· {{cleaners}}, in {{secs}} s"
+not_cleaned = "The audio could not be cleaned. The original audio is kept."
+stt_failed = "Speech recognition failed: {{error}}"
+not_created = "The voice could not be created: {{error}}"
+closed = "The voice is being created: nothing can change now. Cancel to start again."
+late = "The take is already made: go back to change that."
+designed_omnivoice = "Ready-made voices are OmniVoice voices."
+designed_no_source = "A ready-made voice comes from no video or file."
+
+[lexicon]
+# Words around an ordinal naming a ready-made voice ("listen to the third one").
+ordinal_fillers = ["listen", "to", "the", "voice", "one", "play"]
+# Another voice note: the whole utterance, a phrase in it, or a refusal of this one.
+other_note_alone = []
+other_note = ["another one", "another voice note", "another note", "a different note", "a different one"]
+# The note recommended.
+recommended = ["the recommended one", "recommended", "the best one"]
+not_this_note = ["not this one", "not that one"]
+# Every model of the model step at once ("with all of them").
+all_models = ["all of them", "all the models", "every model", "all models", "with all", "all three", "both", "both of them"]
+# Keep both voices of one name: the new one under another name (the overwrite step).
+keep_both = ["keep both", "keep both of them", "keep the two", "another name", "a different name", "other name"]
+
+# Where the voice comes from, as the user names it.
+# How the reference is made: aliases of the mode step's options.
+[lexicon.modes]
+page = ["the discussion", "this discussion", "the page", "the conversation", "the voice messages"]
+script = ["read", "read a text", "the text", "script"]
+free = ["freely", "free"]
+video = ["video", "youtube", "a link", "from a link", "a video link"]
+file = ["file", "a file", "audio"]
+designed = ["ready-made", "a ready-made voice", "preset"]
+
+# Model names (proper names, every language).
+[lexicon.model_names]
+omnivoice = ["omnivoice", "omni voice", "omni"]
+zonos3_mini = ["zonos", "zonos mini", "zonos 3", "zonos 3 mini", "zonos3 mini"]
+
+[lexicon.source]
+video = ["video", "videos"]
+file = ["file"]
+mic = ["mic", "microphone"]
+me = ["me"]
+my_voice = ["my voice"]
+designed = ["ready-made"]
+site = ["site", "sites", "web"]
+# Messaging and social services, by their names.
+sites = [
+    "whatsapp", "telegram", "messenger", "facebook", "instagram", "signal", "discord", "slack",
+    "teams", "skype", "snapchat", "tiktok", "wechat", "viber", "twitter", "linkedin", "gmail",
+    "outlook", "imessage", "threads", "reddit", "soundcloud", "twitch",
+]
+# The answers to "is it a website?".
+said_site = ["yes", "a website", "website", "it's a website"]
+said_file = ["a file", "it's a file", "file"]
+said_video = ["youtube", "a video", "it's a video", "a video link"]
+
+# A microphone named by voice; {{names}}: the microphones, comma-separated.
+[texts.mic]
+no_default = "No default microphone."
+several = "Several microphones fit: {{names}}. Which one?"
+unknown = "No microphone by that name. The microphones: {{names}}."
+
+# Voice notes downloaded from a page, to choose from.
+in_use = "In use now"
+keep = "Keep {{device}}"
+title = "Choose the microphone"
+say = "Which microphone do you want to record with? Right now it is {{device}}."
+lead = "Speak: the animation reacts to the microphone in use. The one you choose also becomes the app's microphone."
+
+[texts.candidates]
+none_received = "No voice note file was received from the page."
+unreadable = "The voice notes were downloaded but could not be read"
+label = "Note {{n}} · {{secs}} s"
+recommended = " · recommended"
+tried = " · tried"
+# Ways to name a note by its length, separated by "|".
+by_length = "{{secs}} seconds | the {{secs}} second one"
+title = "Which voice note?"
+say = "I found {{count}} voice notes. Which one should I use?"
+listen = "Listen to note {{n}}"
+
+# How the reference is made.
+[texts.mode]
+# Offered when a discussion is open on a messaging site shown.
+page = "From the discussion open on the page"
+page_help = "Its voice messages: the app finds them and lets you choose one."
+script = "Read the suggested text"
+free = "Speak freely"
+video = "From a video or audio link"
+file = "From an audio file"
+designed = "Ready-made voice"
+script_help = "A short text written to bring out your accent."
+free_help = "Say what you like; speech recognition writes it down."
+video_help = "Pick a moment where the person speaks. No microphone needed."
+file_help = "A file already on this computer: a recording or a video."
+choose_designed = "Choose a ready-made voice"
+designed_help = "A synthetic voice, no recording: it imitates nobody."
+site = "From {{site}}"
+site_help = "A voice message there: the app opens the discussion and lets you choose one."
+# {{voice}}: voice_of, or nothing.
+ask = "How do you want to record the voice{{voice}}? Read a text, speak freely, from a video or audio link, or from an audio file?"
+ask_with_designed = "How do you want to record the voice{{voice}}? Read a text, speak freely, from a video or audio link, from an audio file, or choose a ready-made voice?"
+
+# The answers of the steps, besides their buttons' labels.
+[lexicon.gallery]
+show_all = ["all", "every voice"]
+[lexicon.audition]
+add = ["add", "add it", "keep it", "this one", "yes"]
+replay = ["replay", "again", "play it again"]
+other = ["another", "another one", "other", "no"]
+[lexicon.mic]
+keep = ["ok", "yes", "this one", "keep", "keep it", "the same"]
+[lexicon.review]
+continue = ["ok", "continue", "yes", "next", "go on"]
+again = ["again", "redo", "no"]
+clean = ["clean", "remove noise", "denoise", "clean it", "clean the audio"]
+[lexicon.version]
+cleaned = ["cleaned", "clean"]
+original = ["original"]
+[lexicon.result]
+listen = ["listen", "hear it", "play it", "yes"]
+finish = ["finish", "done", "no", "next"]
+
+# A voice note on a messaging page: whose discussion to open (asked by the app
+# when the request named nobody). {{name}}: as the user typed or said it.
+[texts.discussion]
+title = "Which discussion?"
+say = "Which discussion do you want to clone a voice from?"
+label = "Name of the person or discussion"
+several = "Several discussions match: choose one."
+# Asked when no discussion matched the name and one listed is close to it.
+near = "Is it “{{name}}”? Say yes, or say or type the name as the page shows it."
+not_found = "No discussion named “{{name}}” was found on the page. Type the name as the page shows it, or choose below."
+blocked = "The page shows a window: answer it on the page first, then press Try again. It says: “{{asks}}”"
+failed = "The discussion could not be opened on the page."
+retry = "Try again"
+show_page = "I'll open it myself"
+opened = "It's open, continue"
+self_hint = "Open the discussion on the page, come back here and press “It's open, continue”."
+prefer_self = "I'd rather open it myself"
+
+[texts.token]
+title = "A Hugging Face token for {{model}}"
+say = "Cloning with {{model}} needs a Hugging Face token. Accept the model's terms on its page, create a Read token, and paste it in Settings, Hugging Face."
+step_terms = "1. Accept the model's terms on its Hugging Face page."
+step_create = "2. In your Hugging Face account, create an access token of type Read (Settings, Access Tokens)."
+step_paste = "3. Paste it in Clone Studio's Settings, Hugging Face section, or use the token the Hugging Face CLI saved on this computer."
+never_here = "Type the token in the settings only: never here, and never aloud."
+open_page = "Open the model's page"
+open_settings = "Open the settings"
+done = "Done, check again"
+still_missing = "No token is set yet: paste it in Settings, Hugging Face."
+
+[texts.model_install]
+title = "Installing {{model}}"
+say = "Confirm the installation on the card. I go on once it is installed."
+label = "Waiting for the installation…"
+not_done = "{{model}} was not installed: nothing changed."
+
+[texts.page_wait]
+title = "The page"
+say = "One moment, the page is loading."
+loading = "The page is loading…"
+sign_in = "Sign in on the page (scan the QR code, for example): I'll go on as soon as it's done."
+opening = "Opening {{site}}…"
+opening_say = "One moment, I'm opening {{site}}."
+too_long = "{{site}} took too long to open."
+not_opened = "{{site}} did not open: {{why}} Choose another source."
+
+[texts.page_notes]
+title = "Voice messages"
+say = "I'm looking for the voice messages of this discussion."
+looking = "Looking for voice messages…"
+looking_up = "Looking for voice messages further up… (screen {{screen}} of {{of}})"
+more_up = "Look further up"
+other_chat = "Another discussion"
+
+[texts.notes]
+none_here = "No voice message is shown in this discussion."
+none_at_all = "No voice message in this discussion, back to its start."
+too_short = "The voice messages found are too short to clone a voice (at least {{min}} s are needed): {{lengths}}."
+not_saved = "Voice messages were found, but none could be downloaded from the page."
+heard_not_found = "No discussion with that name was found on the page. Type the name as the page shows it, or choose below."
+
+[texts.notes_none_up]
+one = "No voice message in this discussion, after looking {{n}} screen further up."
+other = "No voice message in this discussion, after looking {{n}} screens further up."
+
+[texts.notes_unreadable]
+one = "A voice message was found, but its length could not be read. Play it once on the page (its length then shows), then press “It's open, continue”; or download it yourself and clone the voice from the file."
+other = "{{n}} voice messages were found, but their length could not be read. Play one once on the page (its length then shows), then press “It's open, continue”; or download it yourself and clone the voice from the file."
+
+[texts.video_way]
+title = "Isolate the voices, or choose an excerpt?"
+say = "Should I isolate the voices of this link so you choose one, or will you give the start and end of an excerpt?"
+isolate = "Isolate the voices and choose one"
+isolate_note = "The app separates each voice; useful with music or several speakers."
+range = "Choose an excerpt (start and end)"
+range_note = "You give the moment where the person speaks alone, 3 to 20 seconds."
+to_isolation = "Opening the isolation of the voices…"
+
+[lexicon.link_use]
+isolate = ["isolate", "isolate the voices", "isolate a voice", "separate the voices", "by isolating", "isolating the voices"]
+range = ["an excerpt", "the excerpt", "choose an excerpt", "a passage", "start and end", "choose the moment", "a range"]

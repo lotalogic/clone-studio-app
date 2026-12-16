@@ -1,0 +1,81 @@
+# Les valeurs d'une voix en cours de clonage, lues dans n'importe quelle
+# phrase à n'importe quelle étape : le mode, le nom, la langue, le modèle,
+# l'allure d'une voix toute prête.
+
+[lexicon]
+in_language = ["en"]
+name_markers = [
+    "elle s'appelle", "il s'appelle", "elle s'appellera", "il s'appellera", "s'appelle",
+    "s'appellera", "appelle-la", "appelle-le", "appelez-la", "nomme-la", "appelons-la", "appelle",
+    "nommons-la", "son nom est", "son nom c'est", "le nom est", "le nom c'est", "le nom sera",
+    "le nom", "nom", "la voix de", "voix de",
+]
+fillers = [
+    "s'il te plaît", "s'il vous plaît", "je voudrais", "j'aimerais", "je veux", "on va dire",
+    "ma propre voix", "clone ma voix", "cloner ma voix", "elle parle", "il parle", "la langue",
+    "le modèle", "avec le modèle", "c'est", "ce sera", "ça sera", "d'accord", "euh", "heu", "hum",
+    "alors", "donc", "bon", "ben", "eh", "oui", "ouais", "non", "voilà", "et", "puis", "aussi",
+    "plutôt", "mettons", "disons", "ma", "voix", "parle", "langue", "modèle", "mode", "avec",
+    "utilise", "merci", "en", "le", "la", "les", "l", "un", "une", "d", "de", "du",
+]
+accept = [
+    "oui", "d'accord", "c'est bon", "continue", "continuer", "on continue", "valide", "parfait",
+    "suivant",
+]
+negations = ["pas", "sauf", "sans", "jamais"]
+common = [
+    "je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "le", "la", "les", "l", "un",
+    "une", "des", "de", "du", "d", "que", "qui", "quoi", "comment", "pourquoi", "est", "sont",
+    "ai", "as", "suis", "es", "veux", "peux", "fais", "faire", "dis", "mais", "ou", "si", "ce",
+    "ça", "cette", "mon", "ton", "son", "mes", "tes", "ses", "pour", "par", "sur", "dans", "pas",
+    "ne", "plus", "tout", "rien", "quelque", "chose", "fichier", "vidéo", "texte", "attends",
+    "attend", "arrête", "aide",
+]
+listen = [
+    "fais-moi écouter", "je veux écouter", "on écoute", "écoute", "écouter", "écoutons", "celle",
+    "celui", "plutôt",
+]
+
+[lexicon.languages]
+fr = ["français", "française"]
+en = ["anglais", "anglaise"]
+de = ["allemand", "allemande"]
+es = ["espagnol", "espagnole", "castillan"]
+it = ["italien", "italienne"]
+pt = ["portugais", "portugaise"]
+nl = ["néerlandais", "néerlandaise", "hollandais", "flamand"]
+ja = ["japonais"]
+zh = ["chinois"]
+ko = ["coréen"]
+ar = ["arabe"]
+he = ["hébreu"]
+
+[lexicon.modes]
+script = [
+    "lire le texte proposé", "lire le texte", "lire un texte", "en lisant le texte",
+    "en lisant un texte", "en lisant", "lisant", "lire", "lecture", "le texte",
+]
+free = ["parler librement", "en parlant librement", "librement", "libre", "en parlant"]
+video = [
+    "depuis une vidéo youtube", "d'une vidéo youtube", "depuis une vidéo", "une vidéo youtube",
+    "une vidéo", "vidéo youtube", "vidéo",
+]
+designed = [
+    "choisir une voix toute prête", "une voix toute prête", "voix toute prête",
+    "voix toutes prêtes", "toute prête", "toutes prêtes", "une voix prête", "voix prêtes",
+    "une voix par défaut", "voix par défaut", "les voix par défaut", "une voix de synthèse",
+    "voix de synthèse", "une voix synthétique", "voix synthétique", "synthétique", "galerie",
+]
+file = [
+    "depuis un fichier audio", "depuis un fichier", "un fichier audio", "d'un fichier",
+    "un fichier", "fichier audio", "fichier",
+]
+
+[lexicon.look]
+female = ["femme", "femmes", "féminine", "féminin", "fille"]
+male = ["homme", "hommes", "masculine", "masculin", "garçon"]
+young_adult = ["jeune", "jeunes"]
+middle_aged = ["d'âge moyen", "âge moyen", "d'âge mûr", "entre deux âges", "quarantaine", "cinquantaine"]
+elderly = ["âgée", "âgées", "âgé", "âgés", "vieille", "vieux", "vieil"]
+low = ["à la voix grave", "voix grave", "grave", "plus grave", "basse"]
+high = ["à la voix aiguë", "voix aiguë", "aiguë", "aigu", "plus aiguë"]

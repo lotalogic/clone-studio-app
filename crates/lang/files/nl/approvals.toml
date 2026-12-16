@@ -1,0 +1,79 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+quoted = "‘{{name}}’"
+your_answer = "Je antwoord"
+listen = "Luisteren"
+read_card = "De modelkaart en licentie lezen"
+
+[texts.clone]
+by_assistant = "De assistent vraagt"
+by_agent = "Een agent vraagt"
+title = "{{who}} om een stem te klonen: ‘{{name}}’"
+facts = "Taal: {{language}} · Model: {{model}} · Opname: {{secs}} s. Luister ernaar voordat je antwoordt."
+consent = "Dit is mijn eigen stem, of de persoon in deze opname heeft me toestemming gegeven om zijn of haar stem te klonen."
+confirm = "Goedkeuren en klonen"
+cancel = "Weigeren"
+
+[texts.deletion]
+title.one = "1 stem verwijderen?"
+title.other = "{{n}} stemmen verwijderen?"
+facts = "De assistent vroeg om deze stemmen te verwijderen. Zijn eigen stem wordt nooit verwijderd. Al gemaakte audio blijft bewaard. Dit kan niet ongedaan worden gemaakt."
+confirm.one = "De stem verwijderen"
+confirm.other = "{{n}} stemmen verwijderen"
+cancel = "Houden"
+
+[texts.install]
+kind_voice = "stemmodel (tekst naar spraak)"
+kind_speech_to_text = "spraakherkenningsmodel"
+installed_speech_to_text = "Dit model schrijft je volgende dictaten uit."
+installed_voice = "Dit wordt het standaardmodel voor nieuwe stemmen."
+facts = "Een {{kind}}, licentie {{licence}}, gedownload naar deze computer."
+after = "Na de installatie kun je kiezen of je het gebruikt."
+title = "{{name}} installeren?"
+title_use = "{{name}} gebruiken?"
+confirm = "{{licence}} accepteren en downloaden ({{size}})"
+licence_check = "Ik accepteer de licentie {{licence}}"
+licence_click = "Vink het vakje aan om de licentie te accepteren en klik dan om het te downloaden."
+confirm_use = "Gebruiken"
+cancel = "Niet nu"
+gate = "Voorwaarden van de auteur (in het Engels): {{terms}}"
+gate_page = "De kloonbestanden zijn beschermd: accepteer deze voorwaarden met uw Hugging Face-account op {{url}}."
+presets_only = "Zonder Hugging Face-token worden alleen de kant-en-klare stemmen geïnstalleerd; voeg een token toe in Instellingen en installeer opnieuw om te klonen."
+with_cloning = "Uw Hugging Face-token wordt gebruikt voor de beschermde kloonbestanden."
+languages = "Talen: {{list}}."
+confirm_presets_only = "Alleen de kant-en-klare stemmen installeren ({{size}})"
+also_cloning = "Ook klonen installeren (token nodig)"
+runtime = "Het heeft de engine {{runtime}} ({{size}}) nodig, die vlak ervoor wordt geïnstalleerd."
+
+[texts.removal]
+facts = "De assistent vroeg om dit stemmodel te verwijderen: de bestanden en de Python-omgeving ({{size}}) worden van deze computer gewist."
+voices_stay = "Deze stemmen blijven, maar kunnen pas weer spreken als het opnieuw is geïnstalleerd: {{list}}."
+title = "{{name}} verwijderen?"
+confirm = "Het model verwijderen"
+cancel = "Houden"
+
+[texts.entry]
+title = "{{name}} toevoegen aan de modelcatalogus?"
+unverified = "Gemaakt door de assistent, niet gecontroleerd door Clone Studio."
+facts = "Een stemmodel dat wordt uitgevoerd door de adapter {{adapter}} van Clone Studio. Bron: {{sources}}. Licentie van de gewichten (gelezen uit de modelkaart): {{licence}}; code: {{code}}. Download: {{size}}. Talen: {{languages}}."
+claimed = "De assistent noemde de licentie {{claimed}}; de modelkaart zegt iets anders."
+non_commercial = "Deze licentie staat geen commercieel gebruik toe."
+after = "Er wordt nu niets gedownload: zodra het is toegevoegd, wordt de installatie aangeboden."
+confirm = "Aan de catalogus toevoegen"
+cancel = "Weigeren"
+
+[texts.stay]
+title = "Aangemeld blijven bij {{host}} op deze computer?"
+later = "U hoeft de volgende keer niet opnieuw aan te melden."
+reload = "De pagina wordt opnieuw geladen: meld u daarna nog één keer aan."
+kept = "Alleen op deze computer bewaard: de cookies en gegevens van de site, in een eigen opslag. Te vergeten in de instellingen of via de balk van de pagina."
+confirm = "Ja, aangemeld blijven"
+cancel = "Deze keer niet"
+never = "Nooit voor deze site"
+
+[texts.pending]
+badge = "Wachtend ({{n}})"
+heading = "Wacht op je antwoord"
+show = "Tonen"
+dismiss = "Negeren"

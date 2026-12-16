@@ -1,0 +1,186 @@
+# Assistant language: German. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+# Glossary (as in src/i18n/de.ts): voice = Stimme, voice model =
+# Stimmmodell, speech to text = Spracherkennung, clone = klonen, consent =
+# Einverständnis, take = Aufnahme, ready-made voice = fertige Stimme, voice
+# print = Stimmabdruck, brain = Gehirn, stage = Bühne, settings =
+# Einstellungen. The user is addressed with "Sie" in what the app shows.
+code = "de"
+name = "Deutsch"
+english_name = "German"
+machine_written = true
+date_format = "%d.%m."
+
+[prompt]
+answer = "The user speaks German: answer in German, unless they address you in another language, and say numbers, dates and times as they are said in German."
+
+[examples]
+voice_change = "„wechsle die Stimme“, „sprich mit der Stimme von X“, „nimm die Stimme X“"
+this_video_voice = "„die Stimme in diesem Video“"
+authorisation_question = "„Haben Sie die Erlaubnis dieser Person, ihre Stimme zu klonen?“"
+isolate = "„trenne die Stimmen in diesem Video“, „entferne die Musik und behalte die Stimmen“, „klone die Stimme des Piloten“"
+delete_all = "„lösche alle Stimmen“"
+speed = "„meine Stimme X ist zu langsam“, „etwas schneller“, „wieder normale Geschwindigkeit“"
+speed_a_bit = "„etwas“"
+speed_much = "„viel“"
+speed_normal = "„normal“"
+is_that_better = "„Ist es so besser?“"
+models_which = "„welche Stimmmodelle gibt es, welche kann ich installieren?“"
+models_in_use = "„Welches wird benutzt?“"
+install_kokoro = "„Installiere Kokoro“"
+where_installed = "„Wo ist … installiert?“, „seine Lizenz?“, „seine Größe?“"
+load_chatterbox = "„Lade Chatterbox“"
+remove_qwen = "„Entferne Qwen“"
+switch_model = "„Wechsle zu Kokoro mit der Stimme X“ oder „nimm Qwen mit meiner Stimme John“"
+show_something = "„zeig meine Stimmen“, „zeig dich“"
+window = "„zeig dich“, „versteck dich“"
+scene_question = "Welche Stimme?"
+scene_item = "Meine Stimme"
+clone_with_values = "„klone meine Stimme, John, auf Deutsch“"
+captions_on = "„zeig den Text“, „zeig den Text des Gesprächs“, „zeig, was du sagst“, „Untertitel an“"
+captions_off = "„versteck den Text“, „Untertitel aus“"
+history = "„zeig den Verlauf“, „was haben wir gesagt?“"
+display_ack = "„Hier sind die Modelle.“"
+read_them = "„lies sie mir vor“"
+open_page = "„öffne spiegel.de“, „zeig mir die Wikipedia-Seite über Berlin“, „suche … und zeig mir die Seite“"
+cookie_options = "„Alle akzeptieren“, „Alle ablehnen“"
+close_page = "„schließ die Seite“, „komm zurück“"
+
+[phrases]
+greeting = "Hallo! Wie kann ich Ihnen helfen?"
+sleep = "In Ordnung, ich mache eine Pause."
+wake = "Ich bin da."
+or = "oder"
+
+[phrases.error]
+blocked = "Ich kann nicht antworten: {{cause}} Das muss in den Einstellungen behoben werden."
+blocked_cli = "Ich kann nicht antworten: {{cause}}"
+still_blocked = "Ich kann immer noch nicht antworten: {{cause}}"
+busy = "Der Dienst ist gerade überlastet. Versuch es gleich noch einmal."
+unreachable = "Ich erreiche den Dienst nicht. Versuch es gleich noch einmal."
+other = "Ich konnte wegen eines Fehlers nicht antworten."
+
+[phrases.cause]
+quota_exceeded = "das Konto des Dienstes hat kein Guthaben mehr."
+auth = "der Dienst lehnt den Zugangsschlüssel ab."
+permission_denied = "das Konto hat keinen Zugriff auf dieses Modell."
+model_not_found = "das gewählte Modell ist nicht verfügbar."
+unsupported_effort = "das Modell lehnt die gewählte Denkstufe ab."
+insufficient_memory = "es ist nicht genug freier Speicher für das lokale Modell da."
+local_model = "das lokale Modell ist nicht bereit."
+cli_not_found = "das Kommandozeilenprogramm wurde nicht gefunden."
+cli_not_logged_in = "das Kommandozeilenprogramm ist nicht angemeldet."
+cli_too_old = "das Kommandozeilenprogramm ist zu alt."
+cli_untested = "diese Version des Kommandozeilenprogramms wurde nicht getestet."
+no_model = "kein Sprachmodell ist bereit."
+
+[phrases.cli]
+not_logged_in = "der Befehl {{program}} ist nicht angemeldet. Starten Sie ihn einmal in einem Terminal, um sich anzumelden."
+not_found = "der Befehl {{program}} ist auf diesem Computer nicht vorhanden. Installieren Sie ihn oder geben Sie seinen Pfad in den Einstellungen an."
+too_old = "der Befehl {{program}} ist zu alt. Aktualisieren Sie ihn in einem Terminal."
+untested = "diese Version des Befehls {{program}} wurde mit Clone Studio nicht getestet. Installieren Sie die getestete Version in einem Terminal."
+quota_exceeded = "das Nutzungslimit Ihres Abonnements für {{program}} ist erreicht. Versuchen Sie es wieder, sobald es zurückgesetzt ist."
+
+[phrases.turn]
+step_limit = "Ich konnte diese Anfrage nicht in einer vernünftigen Anzahl von Schritten erledigen."
+malformed = "Ich konnte die Werkzeuge für diese Anfrage nicht richtig benutzen."
+refused = "Bei dieser Anfrage kann ich nicht helfen."
+
+[phrases.quota]
+until = "Limit erreicht bis {{date}} um {{time}}. Sie können die KI wechseln oder es erneut versuchen."
+reached = "Limit erreicht. Sie können die KI wechseln oder es erneut versuchen."
+
+[phrases.device]
+no_previous = "Kein vorheriges Gerät: seit dem Start wurde nichts gewechselt."
+already = "Ich benutze bereits {{device}}."
+open_failed = "{{device}} ließ sich nicht öffnen ({{error}}); ich bleibe bei {{previous}}."
+hear_me = "Hören Sie mich über {{device}}?"
+record_with = "Ich nehme mit {{device}} auf."
+listening_on = "Ich höre jetzt über {{device}}. Sagen Sie etwas, damit ich es prüfen kann."
+now_using = "Ich benutze jetzt {{device}}."
+heard_nothing = "Ich habe über {{device}} nichts gehört; ich wechsle zurück zu {{previous}}."
+listening_with = "Ich höre mit {{device}}."
+speaking_on = "Ich spreche über {{device}}."
+which = "Welches: {{choices}}?"
+default = "das Standardgerät"
+previous = "das vorherige Gerät"
+
+[phrases.volume]
+unavailable = "Die Systemlautstärke ist nicht verfügbar. {{error}}"
+level = "Die Lautstärke ist bei {{percent}} Prozent."
+ask = "Welchen Prozentwert möchtest du, zwischen null und hundert?"
+
+[phrases.voice]
+several = "Mehrere Stimmen haben diesen Namen. Wähle deine Stimme in den Einstellungen."
+using = "Ich benutze die Stimme {{voice}}."
+
+[phrases.brains]
+enable_stage = "Schalten Sie die Bühne ein, um die Modelle anzuzeigen."
+
+[phrases.developer]
+active = "Ja. Der Entwicklermodus ist aktiv. Ich kann den Code von Clone Studio direkt in deinem Repository ändern. Was möchtest du ändern?"
+choose_repository = "Ja, im Entwicklermodus. Codex ist bereits aktiv. Öffne in den Einstellungen des Assistenten den Entwicklermodus und wähle das Repository von Clone Studio. Dann sag mir, was ich ändern soll."
+choose_codex = "Ja, mit Codex. Das Repository ist bereits gewählt. Wähle Codex in den Einstellungen des Assistenten, um eine Änderung anzufragen."
+set_up = "Ja, mit Codex im Entwicklermodus. Wähle in den Einstellungen des Assistenten Codex und dann unter Entwicklermodus das Repository von Clone Studio."
+preview = "Ich starte den Build der Testversion."
+
+[phrases.owner]
+unsure = "Ich bin nicht sicher, dass Sie es sind: Sagen Sie einen etwas längeren Satz."
+
+# How words are compared: case, accents and punctuation never count
+# (ß is compared as ss).
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = ","
+group = "."
+# Units come first and stick to the tens: "einundzwanzig".
+and = []
+inner_and = ["und"]
+half = ["halb", "halbe", "halben", "einhalb"]
+last = ["letzte", "letzter", "letztes", "letzten", "die letzte", "der letzte"]
+
+[numbers.words]
+0 = ["null"]
+1 = ["eins", "ein", "eine", "einen"]
+2 = ["zwei", "zwo"]
+3 = ["drei"]
+4 = ["vier"]
+5 = ["fünf"]
+6 = ["sechs"]
+7 = ["sieben"]
+8 = ["acht"]
+9 = ["neun"]
+10 = ["zehn"]
+11 = ["elf"]
+12 = ["zwölf"]
+13 = ["dreizehn"]
+14 = ["vierzehn"]
+15 = ["fünfzehn"]
+16 = ["sechzehn"]
+17 = ["siebzehn"]
+18 = ["achtzehn"]
+19 = ["neunzehn"]
+20 = ["zwanzig"]
+30 = ["dreißig"]
+40 = ["vierzig"]
+50 = ["fünfzig"]
+60 = ["sechzig"]
+70 = ["siebzig"]
+80 = ["achtzig"]
+90 = ["neunzig"]
+100 = ["hundert", "einhundert"]
+
+[numbers.ordinals]
+1 = ["erste", "erster", "erstes", "ersten"]
+2 = ["zweite", "zweiter", "zweites", "zweiten"]
+3 = ["dritte", "dritter", "drittes", "dritten"]
+4 = ["vierte", "vierter", "viertes", "vierten"]
+5 = ["fünfte", "fünfter", "fünftes", "fünften"]
+6 = ["sechste", "sechster", "sechstes", "sechsten"]
+7 = ["siebte", "siebter", "siebtes", "siebten", "siebente"]
+8 = ["achte", "achter", "achtes", "achten"]
+9 = ["neunte", "neunter", "neuntes", "neunten"]
+10 = ["zehnte", "zehnter", "zehntes", "zehnten"]

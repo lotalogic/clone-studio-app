@@ -1,0 +1,25 @@
+# Machine-written (ar): awaits review by a native speaker.
+
+[texts]
+title = "السجل"
+prompt = "هذا ما قمت به. هل تريد العودة إلى أحدها؟"
+close = "إغلاق"
+empty = "لا شيء بعد."
+just_now = "الآن"
+minutes_ago.other = "منذ {{n}} دقيقة"
+done = "تم"
+cancelled = "أُلغي"
+failed = "فشل"
+open = "جارٍ"
+not_restorable = "لا يمكن عرضه مجددًا"
+busy = "هناك خطوة قيد التنفيذ: ألغها قبل الرجوع."
+nothing_before = "لا شيء قبله."
+nothing_after = "لا شيء بعده."
+
+[lexicon]
+back = ["رجوع", "ارجع", "الشاشة السابقة", "الصفحة السابقة"]
+forward = ["تقدم", "الشاشة التالية", "الصفحة التالية"]
+list = ["اعرض السجل", "السجل", "ماذا فعلت"]
+to_files = ["ارجع إلى الملف", "ارجع إلى الملفات", "ارجع إلى التحديد"]
+to_list = ["ارجع إلى القائمة"]
+to_editor = ["ارجع إلى المحرر"]

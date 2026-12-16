@@ -1,0 +1,25 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+date_format = "%d-%m-%Y"
+on_date = "op {{date}}"
+earlier = "eerder"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "Hergebruiken"
+again = "Opnieuw downloaden"
+question = "Al gedownload {{when}}. Hergebruiken of opnieuw downloaden?"
+audio_downloaded = " · audio gedownload {{when}}"
+voices_isolated_at = " · {{n}} stem(men) gescheiden {{when}}"
+excerpt_taken = " · fragment genomen {{when}}"
+gone = "Wat {{when}} is gedownload, is er niet meer: ik download het opnieuw."
+older = "Er bestaat een scheiding van {{when}} met een vorige versie: ik doe het opnieuw met de huidige."
+reused = "Audio al gedownload {{when}}: hergebruikt."
+
+[texts.question_voices]
+one = "Al gedownload {{when}}, met {{n}} gescheiden stem. Dat resultaat hergebruiken of opnieuw downloaden?"
+other = "Al gedownload {{when}}, met {{n}} gescheiden stemmen. Dat resultaat hergebruiken of opnieuw downloaden?"
+
+[lexicon]
+reuse = ["hergebruiken", "hergebruik", "hervatten", "dezelfde", "gebruik die", "houd het"]
+again = ["opnieuw", "nog eens", "opnieuw downloaden", "begin opnieuw", "overnieuw"]

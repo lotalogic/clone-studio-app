@@ -1,0 +1,62 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts.kind]
+url = "Link"
+youtube = "Link YouTube"
+urls = "{{n}} link"
+audio_path = "Percorso di un file audio o video"
+json = "JSON"
+code = "Codice ({{language}})"
+email = "Email"
+prose = "Testo"
+plain = "Testo breve"
+
+[texts.actions]
+open_video = "Apri il video"
+clone_video = "Clona una voce da questo video"
+open_page = "Apri la pagina"
+summarise_page = "Riassumi la pagina"
+open_first = "Apri il primo link"
+summarise_pages = "Riassumi le pagine"
+clone_file = "Clona una voce da questo file"
+explain = "Spiega"
+summarise = "Riassumi"
+reply = "Scrivi una bozza di risposta"
+translate = "Traduci"
+read_aloud = "Leggilo ad alta voce"
+generate_audio = "Genera audio con una voce"
+describe_image = "Descrivi l’immagine"
+extract_text = "Estrai il testo"
+send = "Invia"
+dont_send = "Non inviare"
+switch_brain = "Scegli un altro modello"
+close = "Chiudi"
+
+[texts]
+characters = "{{n}} caratteri"
+lines = "{{n}} righe"
+cut = "tagliato (su {{n}})"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "Immagine incollata"
+pasted_text = "Testo incollato"
+rest_not_shown = "\n… (il resto non è mostrato; l’assistente ha tutto il testo)"
+image_alt = "L’immagine incollata"
+sent_to = "Inviato a {{to}}"
+secret = "Sembra un segreto: inviarlo all’assistente?"
+not_sent = "Non inviato: resta qui, solo su questo schermo."
+cannot_see = "Il modello attuale non vede le immagini. Scelga un modello che possa farlo (Claude, ChatGPT…) per analizzarla."
+analysing = "Analisi in corso…"
+what_to_do = "Cosa devo farne?"
+title = "Incollato"
+shown = "(Incollato)"
+step_on_screen = "C’è un passaggio sullo schermo: lo completi o lo annulli prima di incollare altro."
+say_secret = "Sembra un segreto: vuole inviarmelo?"
+say_cannot_see = "Con il modello attuale non posso vedere le immagini. Vuole sceglierne un altro?"
+busy = "L’assistente è occupato: riprovi tra un momento."
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "Cosa devo farne?"
+
+[lexicon]
+email_headers = ["da:", "a:", "oggetto:"]
+email_words = ["gentile ", "cordiali saluti", "saluti", "ciao ", "salve"]

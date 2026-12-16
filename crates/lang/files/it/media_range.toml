@@ -1,0 +1,12 @@
+# Machine-written (Italian); awaits a native speaker.
+# Problemi con un tratto scelto di un file o di un video.
+
+[texts]
+not_positive = "L'inizio e la fine della selezione devono essere tempi positivi."
+length = "La selezione dura {{secs}} s; scegli da {{min}} a {{max}} secondi."
+ends_after_file = "La selezione finisce a {{end}}, ma il file dura {{length}}."
+ends_after_video = "La selezione finisce a {{end}}, ma il video dura {{length}}."
+too_little_file = "Solo {{secs}} s di audio tra {{start}} e {{end}}; scegli un tratto all'interno del file."
+too_little_video = "Solo {{secs}} s di audio tra {{start}} e {{end}}; scegli un tratto all'interno del video."
+no_audio = "Nessun audio tra {{start}} e {{end}}."
+listen_too_long = "Scegli al massimo {{max}} secondi da ascoltare."

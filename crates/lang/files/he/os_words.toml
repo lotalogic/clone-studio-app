@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "לפתוח ב-Finder"
+open_explorer = "לפתוח בסייר הקבצים"
+open_file_manager = "לפתוח במנהל הקבצים"
+browse_finder = "לעיין עם Finder"
+browse_files = "לעיין בקבצים"

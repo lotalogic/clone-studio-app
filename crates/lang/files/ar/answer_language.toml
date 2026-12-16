@@ -1,0 +1,5 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+# The script tells Arabic apart: no marker words needed.
+
+[lexicon]
+markers = []

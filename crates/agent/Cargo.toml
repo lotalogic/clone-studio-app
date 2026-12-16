@@ -1,0 +1,74 @@
+[package]
+name = "cs-agent"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
+description = "Clone Studio assistant: the LLM agent loop, its chat providers (local llama-server, Anthropic, OpenAI, OpenAI-compatible) and spoken answers"
+
+[dependencies]
+tempfile = "3"
+async-trait = "0.1"
+# Images pasted on the stage go to the APIs as base64.
+base64 = "0.22"
+# The local provider leases the managed llama-server from the engine.
+cs-engine = { path = "../engine" }
+cs-lang = { path = "../lang" }
+# The tools are cs-server's, called in-process: one implementation for MCP
+# clients and for this agent.
+cs-server = { path = "../server" }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+# Readable text of the pages `web_fetch` reads: the HTML standard's tokenizer
+# (entities, comments, broken markup read as a browser would). Already in the
+# tree (Tauri's webview side).
+html5ever = "0.40"
+idna = "1"
+log = "0.4"
+# The sign-in step runs a vendor CLI in a pseudo-terminal (ConPTY on Windows,
+# a Unix pty elsewhere) and mirrors its screen (cli/pty.rs). MIT.
+portable-pty = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "http2", "multipart"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# SHA-256 of a vendor install script, logged before it runs (cli/install.rs).
+sha2 = "0.10"
+# A vendor's program archive (opencode on Windows, cli/install.rs): the same
+# zip as cs-engine's, its flate2 reader only. MIT.
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
+thiserror = "2"
+# The assistant language files (prompts/lang/*.toml, prompts/rules/lines.toml).
+toml = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "process", "io-util", "fs"] }
+tokio-tungstenite = { version = "0.29", features = ["rustls-tls-webpki-roots"] }
+tokio-util = "0.7"
+# Columns a character takes on the mirrored terminal screen (cli/screen.rs).
+unicode-width = "0.2"
+url = "2"
+
+[target.'cfg(unix)'.dependencies]
+# Signals to a vendor CLI's process group (cancel, timeout).
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+# A vendor CLI and everything it starts live in one Job Object, killed as a
+# whole (the Unix process group's counterpart); the user's PATH is read from
+# the registry (no login shell on Windows). Same version as cs-audio's.
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_JobObjects",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Registry",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+# Raw-mode key reading for the fake menu program of the pty tests only.
+crossterm = { version = "0.29", default-features = false, features = ["events", "windows"] }
+hound = "3"
+# A tiny HTTP server for the provider tests (fixtures over real sockets).
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+tokio = { version = "1", features = ["io-std", "io-util", "net", "test-util"] }
+
+[lints]
+workspace = true

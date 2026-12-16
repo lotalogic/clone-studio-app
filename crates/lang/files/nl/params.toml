@@ -1,0 +1,28 @@
+# De vraag die een workflowparameter op type opvraagt.
+
+[texts.ask]
+site = "Via welke berichtendienst moet het worden verzonden?"
+recipient = "Naar wie moet het? Zeg of typ de naam van het gesprek."
+voice = "Met welke stem?"
+text = "Wat moet het bericht zeggen? Zeg het of typ het."
+send_form = "Als spraakbericht of als document verzenden?"
+value = "Welke waarde? Zeg het of typ het."
+brain = "Aan welke AI moet ik het vragen?"
+question = "Wat wil je vragen? Zeg het of typ het."
+project = "Hoe moet dit project heten? Zeg het of typ het."
+voice_name = "Hoe moet deze stem heten? Zeg of typ het."
+
+[texts.field]
+recipient = "Naam van de persoon of het gesprek"
+text = "Het bericht"
+question = "Je vraag"
+project = "Projectnaam"
+voice_name = "Stemnaam"
+value = "Het antwoord"
+
+[texts.confirm]
+is_that_right = "‘{{value}}’, klopt dat?"
+say_or_type_again = "Goed. Zeg of typ het opnieuw."
+yes = "Ja"
+continue_label = "Doorgaan"
+no_change = "Nee, wijzigen"

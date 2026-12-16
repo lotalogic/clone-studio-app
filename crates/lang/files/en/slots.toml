@@ -1,0 +1,67 @@
+# The values of a voice being cloned, read from any utterance at any step:
+# the mode, the name, the language, the model, a ready-made voice's look.
+# Every word must be explained, or the utterance goes to the model.
+
+[lexicon]
+# Before a language's name ("in English").
+in_language = ["in"]
+# Introduce the name that follows.
+name_markers = ["its name is", "the name is", "call it", "name it", "named", "called", "name"]
+# Words that explain themselves.
+fillers = [
+    "i would like", "i want", "my own voice", "my voice", "the voice", "it speaks", "please",
+    "thanks", "so", "um", "uh", "well", "and", "yes", "yeah", "no", "voice", "language", "model",
+    "with", "use", "in", "the", "a", "an", "ok", "okay",
+]
+# On the details step, keep what it shows.
+accept = ["yes", "ok", "okay", "next", "go on", "that's fine", "continue"]
+# Right before a phrase, it is not read ("not the video").
+negations = ["not", "except", "without"]
+# Never part of a name.
+common = [
+    "the", "an", "is", "are", "what", "how", "why", "who", "i", "you", "it", "this", "that", "my",
+    "your", "do", "does", "can", "to", "of", "for", "on", "at", "be", "was", "stop", "help", "wait",
+    "a", "assistant",
+]
+# Fillers of a request for a ready-made voice.
+listen = ["listen to", "let me hear", "listen", "hear", "play", "one"]
+
+# A language's names, by its code (every language's are accepted).
+[lexicon.languages]
+fr = ["french"]
+en = ["english"]
+de = ["german"]
+es = ["spanish"]
+it = ["italian"]
+pt = ["portuguese"]
+nl = ["dutch"]
+ja = ["japanese"]
+zh = ["chinese"]
+ko = ["korean"]
+ar = ["arabic"]
+he = ["hebrew"]
+
+# How the reference is made.
+[lexicon.modes]
+script = [
+    "read the suggested text", "read the text", "read a text", "by reading the text",
+    "by reading", "reading", "read", "script",
+]
+free = ["speak freely", "speaking freely", "freely", "free"]
+video = ["from a youtube video", "from a video", "a youtube video", "a video", "youtube", "video"]
+designed = [
+    "choose a ready-made voice", "a ready-made voice", "ready-made voice", "ready-made voices",
+    "ready-made", "a preset voice", "preset voice", "preset", "a default voice", "default voice",
+    "a synthetic voice", "synthetic voice", "synthetic", "gallery",
+]
+file = ["from an audio file", "from a file", "an audio file", "audio file", "a file", "file"]
+
+# A ready-made voice's look (cs_engine::design: gender, age, pitch).
+[lexicon.look]
+female = ["woman", "women", "female", "girl", "lady"]
+male = ["man", "men", "male", "guy"]
+young_adult = ["young", "younger"]
+middle_aged = ["middle-aged"]
+elderly = ["senior", "elderly", "old", "older"]
+low = ["with a deep voice", "deep voice", "deep", "deeper", "low", "lower"]
+high = ["with a high voice", "high-pitched", "high", "higher"]

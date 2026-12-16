@@ -1,0 +1,75 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "iso-offer-what",
+        "props": {
+          "text": "for tests"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "iso-offer-facts",
+        "props": {
+          "text": "melband-roformer-vocals · 913 Mo · licence MIT. Il fonctionne sur cet ordinateur ; rien n’est envoyé."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "cancelLabel": "Pas maintenant",
+          "check": {
+            "label": "J’accepte la licence MIT"
+          },
+          "confirmLabel": "Accepter la licence MIT et télécharger (913 Mo)",
+          "title": "Installer melband-roformer-vocals ?"
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Un modèle à télécharger"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

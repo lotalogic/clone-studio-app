@@ -1,0 +1,14 @@
+# What speech to text writes on silence or noise, in any language: every
+# language's forms are used whatever the language spoken. Each entry is a
+# phrase seen in the wild, not a guess.
+
+[lexicon]
+# Credits and outros of subtitled videos, matched at the start of the text.
+credits = ["thanks for watching", "thank you for watching", "subtitles by"]
+# Anywhere in the text: the subtitling community's signature.
+credit_marks = ["amara.org"]
+# Whole texts invented on noise that a person could also say: rejected
+# without enough voice behind them.
+weak = ["thank you", "thank you very much", "thanks", "you", "bye"]
+# Hesitation sounds.
+fillers = ["uh", "um", "ah", "oh", "hmm", "hm", "mm", "mmh", "mhm"]

@@ -1,0 +1,147 @@
+# The owner's voice print (owner_voice) and its deletion (forget_owner_voice):
+# the first name, the assistant's voice, the sentences to read, the print.
+
+[texts]
+recording_was_stopped_before = "The recording was stopped before the end of the sentence. Record it again and read it to the end: the recording stops by itself."
+heard_too_faintly_move = "I heard you too faintly. Move closer to the microphone or speak a little louder, then record again."
+sound_clips_voice_comes = "The sound clips: your voice comes in too loud. Move a little away from the microphone, then record again."
+too_much_noise_around = "Too much noise around: your voice does not stand out from it. Find a quieter place if you can, or move closer to the microphone, then record again."
+if_still_does_not = " If it still does not work, I will keep the next take if it is usable, or you can skip this sentence."
+one_more_sentence_have = "One more sentence, to have enough of your voice."
+no_sentence_was_kept = "No sentence was kept, so there is no print for now. You can try again, perhaps somewhere quieter, or choose Later."
+say_type_first_name = "Say or type your first name."
+usable_limits_some_words = " · Usable with limits: some words are mispronounced"
+current_voice = " · Current voice"
+suggested = " · Suggested"
+listen = "Listen"
+choose_voice = "Choose this voice"
+voice_print_ready_listen = "Your voice print is ready: I will listen only to you. Would you like to try it?"
+voice_recorded_filter_turn = "Your voice is recorded. The filter will turn on once the speaker recognition model is installed."
+what_first_name = "What is your first name?"
+what_assistant_name = "What would you like to call me?"
+all_right_say_type_assistant = "All right. Say or type the name you want to give me."
+assistant_name = "Assistant's name"
+assistant_name_title = "My name"
+assistant_name_lead = "You will say it to talk to me, put me to sleep and wake me. Type it or say it."
+say_type_assistant_name = "Say or type the name you want to give me."
+assistant_name_invalid = "That name cannot be used: a name is 1 to 24 letters (spaces, hyphens and apostrophes inside). Type or say another one."
+all_right_say_type = "All right. Say or type your first name."
+first_name = "First name"
+name_title = "Your first name"
+yes = "Yes"
+continue = "Continue"
+use_address_type_say = "I will use it to address you. Type it or say it."
+no_change = "No, change it"
+cancel = "Cancel"
+later = "Later"
+my_assistant_voice = "My assistant voice"
+choose_my_voice_say = "Choose my voice. Say “listen to the second one” to hear it, or click Listen."
+other_languages = "Other languages"
+listen_only = "Listen only to you"
+can_learn_recognise_voice = "I can learn to recognise your voice and ignore other people's. You just read six sentences, about thirty seconds. Shall we?"
+start = "Start"
+what_kept_recorded_sentences = "What is kept: your recorded sentences and a print of your voice (numbers), in the app's folder, on this computer. Nothing is sent to any assistant or service. You can delete it all at any time: Assistant → Settings → My voice → Delete, or by asking me."
+filter_not_lock_recording = "It is a filter, not a lock: a recording of your voice would pass, and so may a very similar voice."
+use_now = "In use now"
+choose_microphone = "Choose the microphone"
+press_record_read_sentence = "Press Record and read the sentence aloud, the way you usually speak. Take the time to read it first: the recording waits for you to start and stops by itself at the end."
+next_sentence = "Next sentence."
+stay_quiet_while_record = "I stay quiet while you record."
+redo_previous_sentence = "Redo the previous sentence"
+skip_sentence = "Skip this sentence"
+my_own_voice = "My own voice"
+am_memorising_my_own = "I am memorising my own voice so that I do not mistake it for yours."
+memorising_my_own_voice = "Memorising my own voice so that I do not mistake it for yours…"
+voice_recognition = "Voice recognition"
+later_sentences_are_kept = "Later: your sentences are kept and the print is computed by itself once the model is installed (Models → Voice recognition)."
+preparing = "Preparing…"
+voice_print = "Your voice print"
+computing_print = "Computing the print…"
+try = "Try it"
+record_again = "Record again"
+done = "Done"
+some_sentences_do_not = "Some sentences do not sound like the others (noise, another voice?). If the filter recognises you poorly, choose Record again somewhere quiet."
+test_title = "Try it"
+press_record_say_any = "Press Record and say any sentence."
+all_right_another_time = "All right, another time."
+done_said = "Done."
+answer_does_not_fit = "That answer does not fit here."
+model_could_not_downloaded = "The model could not be downloaded. Your sentences are kept: the print will be made once the model is installed."
+delete_voice_print = "Delete your voice print"
+delete_voice_print_tick = "To delete your voice print, tick the box and confirm on screen."
+delete_print_recorded_sentences = "Delete the print and the recorded sentences?"
+understand_assistant_listen_every = "I understand the assistant will listen to every voice again."
+delete = "Delete"
+keep = "Keep"
+voice_print_deleted = "Your voice print is deleted."
+tick_box_confirm = "Tick the box to confirm."
+take_ended_early = "The take ended too early: I heard only about {{heard}} s of voice, this sentence needs at least {{need}} s. Record it again, reading it in one go to the end."
+heard_part = "I heard only part of the sentence (about {{heard}} s of voice, it needs at least {{need}} s). Record it again, reading all of it."
+female_voice = "female voice"
+male_voice = "male voice"
+megabytes = "{{n}} MB"
+is_that_right = "{{name}}, is that right?"
+continue_with = "Continue with {{voice}}"
+no_voice_for_language = "There is no ready-made voice in {{language}} yet: the English ones come first. You can then clone a voice in {{language}}."
+voices_in = "{{language}} voices"
+keep_mic = "Keep {{device}}"
+which_mic = "Which microphone do you want to record with? Right now it is {{device}}."
+one_more_title = "One more sentence"
+sentence_of = "Sentence {{i}} of {{n}}"
+sentences_done = "{{i}} of {{n}} sentences"
+quiet_with_mic = "Microphone: {{device}}. I stay quiet while you record."
+download_ask = "To recognise your voice I need to download a small model of {{size}}."
+install_facts = "{{model}} · {{size}} · licence {{licence}}. It runs on this computer; nothing is sent."
+installing = "Installing {{model}}"
+recognised = "Recognised: it is you."
+not_recognised = "Not recognised. Try again somewhere quieter, or record again."
+
+# {{language}}: a language's name; {{n}}: its number of voices.
+[texts.group]
+one = "{{language}} · 1 voice"
+other = "{{language}} · {{n}} voices"
+
+# The sentences read for the print: about 5 s each, varied sounds; 7 and 8
+# only when the first six hold too little speech.
+[texts.phrases]
+p1 = "The little grey cat plays quietly with a ball of wool under the big kitchen table."
+p2 = "I would like a large cup of hot chocolate, two croissants and a glass of apple juice."
+p3 = "On Sunday mornings the children often sing cheerful songs with their grandmother."
+p4 = "An old red car drives slowly along the narrow road that leads to the next village."
+p5 = "Could you close the kitchen window, please? It is really very cold this evening."
+p6 = "Zoe drank a large glass of fresh orange juice by the beach, under the warm summer sun."
+p7 = "My neighbour is fixing his blue bike in the garden while the dog waits for its walk."
+p8 = "We will leave at eight to visit the museum, then have lunch by the river at noon."
+
+[lexicon]
+name_yes = ["yes", "yeah", "yep", "ok", "that's right", "that's it", "right", "correct", "exactly", "yes that's right"]
+name_skip = ["skip", "skip it", "later", "not now"]
+name_no = ["that's wrong", "not quite", "no", "nope", "wrong"]
+yes_lead = ["yes"]
+keep_suggested = ["continue", "keep it", "the suggested one"]
+start = ["yes", "let's go", "go", "ok"]
+later = ["later", "not now", "no"]
+keep_mic = ["yes", "keep", "the same", "ok"]
+try = ["try", "test", "yes"]
+record_again = ["redo", "again"]
+done = ["done", "finish", "no"]
+skip_phrase = ["skip", "skip it", "next", "next sentence"]
+redo_phrase = ["redo", "again"]
+gender_articles = ["the", "a"]
+male = ["male voice", "man's voice", "man"]
+female = ["female voice", "woman's voice", "woman"]
+next_voice = ["the next one", "next"]
+other_voice = ["the other one", "the other"]
+listen_lead = ["listen to", "play"]
+that_one = ["that one", "this one"]
+pick_lead = ["choose", "take"]
+show_lead = ["show", "show me"]
+voices_lead = ["the"]
+voices_tail = ["voices"]
+name_endings = []
+
+# The first name said: {name} is kept as said (case, hyphens).
+[patterns]
+name = ["my name is {name}", "my name's {name}", "i'm {name}", "i am {name}", "call me {name}"]
+# The name given to the assistant, said: {name} is kept as said.
+assistant_name = ["call yourself {name}", "your name is {name}", "your name will be {name}", "i'll call you {name}", "i will call you {name}"]

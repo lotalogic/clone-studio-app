@@ -1,0 +1,22 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+open = "Abrirlo"
+again = "Descargarlo de nuevo"
+again_title = "Descargando de nuevo"
+downloading = "Descargando…"
+known_title = "Ya descargado"
+known_question = "Ya se descargó {{when}} en {{folder}}: ¿abrirlo o descargarlo de nuevo?"
+wrong_answer = "Esa respuesta no corresponde aquí."
+file_from_page = "Archivo de una página web"
+video_audio = "Audio de un vídeo"
+voices_isolated = " · {{n}} voz/voces aisladas"
+excerpts = " · {{n}} fragmento(s)"
+nothing_kept = "Todavía no hay nada guardado."
+kept = "Esto es lo que he guardado."
+close = "Cerrar"
+close_the_list = "Cerrar la lista."
+
+[lexicon]
+open = ["abrir", "ábrelo", "ábrela", "muéstralo", "ábralo"]
+close = ["cerrar", "cierra", "ciérralo", "listo", "hecho"]

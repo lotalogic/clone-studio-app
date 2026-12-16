@@ -1,0 +1,5 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[lexicon]
+stop = ["توقف", "قف", "كفى", "اسكت", "اصمت", "يكفي", "توقف عن الكلام", "ألغ", "الغ"]
+barge_in = ["انتظر", "لحظة", "مهلا"]

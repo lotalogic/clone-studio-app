@@ -1,0 +1,33 @@
+# The generated audio on the stage (generated_audio) and sending one.
+
+[texts]
+title = "Generated audio"
+say = "Here is your generated audio. Which one?"
+empty = "No generated audio yet."
+listen = "Listen"
+send = "Send…"
+export = "Export"
+delete = "Delete"
+done = "Done"
+play_label = "Listen: {{voice}}, {{secs}} s"
+to_title = "Send this audio"
+to_say = "Who should I send it to, and through which messaging site?"
+to_label = "Recipient"
+site_label = "Messaging site"
+to_submit = "Continue"
+delete_title = "Delete this audio?"
+delete_yes = "Delete"
+delete_no = "Keep it"
+deleted = "Audio deleted."
+exported = "Audio exported."
+choose_first = "Choose an audio first."
+meta = "{{secs}} s · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "generated in {{secs}} s"
+unknown = "This audio no longer exists."
+
+[lexicon]
+show = ["show the generated audio", "show me the generated audio", "show the generated audio files", "show me the generated audio files", "list the generated audio", "list the generated voices", "list the voices in the generate tab", "show what i generated", "show me what i generated"]
+
+[patterns]
+send = ["send {_} to {name} on {site}", "send {_} to {name} via {site}", "send {_} to {name} through {site}", "send {_} on {site} to {name}", "send {_} via {site} to {name}", "send {_} through {site} to {name}", "send {_} to {name}", "send to {name} on {site}", "send to {name}"]

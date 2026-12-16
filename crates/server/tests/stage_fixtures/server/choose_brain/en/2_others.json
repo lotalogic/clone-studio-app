@@ -1,0 +1,74 @@
+{
+  "rev": 2,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "API key, billed per use · Ajoutez la clé API dans les réglages.",
+              "icon": "claude",
+              "id": "anthropic",
+              "label": "Claude (Anthropic)"
+            },
+            {
+              "description": "API key, billed per use · Ajoutez la clé API dans les réglages.",
+              "icon": "chatgpt",
+              "id": "openai",
+              "label": "ChatGPT (OpenAI)"
+            },
+            {
+              "description": "On this computer · Gemma 4 12B · 9.5 GB of memory · does not fit in memory here",
+              "icon": "chip",
+              "id": "local",
+              "label": "Local LLM"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Other options"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Other options",
+  "type": "scene"
+}

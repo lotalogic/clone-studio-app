@@ -1,0 +1,14 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+question = "Quer que eu use uma voz deste idioma, {{voice}}, quando falar nele?"
+use = "Sim, usar {{voice}}"
+keep = "Não, manter {{main}}"
+later = "Mais tarde"
+listen = "Ouvir"
+
+[lexicon]
+use = ["sim", "sim por favor", "usa", "usa essa", "pode usar"]
+keep = ["não", "mantém a tua voz", "mantém a sua voz", "não obrigado", "não obrigada"]
+later = ["mais tarde", "agora não", "depois"]
+listen = ["ouvir", "deixa ouvir", "quero ouvir", "ouve"]

@@ -1,0 +1,112 @@
+# The owner's voice filter: turning it on or off is an app command; the
+# voice print is recorded (owner_voice) or deleted (forget_owner_voice)
+# only when the user asks for that. Near misses: the print or the filter
+# named in a question, or "off" without the filter.
+
+[[case]]
+id = "filter-en-01"
+context = "idle_en"
+utterance = "turn off the voice filter"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-en-02"
+context = "idle_en"
+utterance = "listen to everyone"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-en-03"
+context = "idle_en"
+utterance = "stop filtering voices"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-en-04"
+context = "idle_en"
+utterance = "turn the voice filter back on"
+expect = { kind = "command", name = "voice_filter_on" }
+
+[[case]]
+id = "filter-en-05"
+context = "idle_en"
+utterance = "listen only to my voice"
+expect = { kind = "command", name = "voice_filter_on" }
+
+[[case]]
+id = "filter-en-06"
+context = "idle_en"
+utterance = "delete my voice print"
+expect = { kind = "start", workflow = "forget_owner_voice" }
+
+[[case]]
+id = "filter-en-07"
+context = "idle_en"
+utterance = "record my voice print again"
+expect = { kind = "start", workflow = "owner_voice" }
+
+[[case]]
+id = "filter-en-08"
+context = "idle_en"
+utterance = "why is the voice filter on?"
+expect = { kind = "chat" }
+
+[[case]]
+id = "filter-en-09"
+context = "idle_en"
+utterance = "forget my voice"
+expect = { kind = "start|unclear", workflow = "forget_owner_voice" }
+
+[[case]]
+id = "filter-fr-01"
+context = "idle"
+utterance = "désactive le filtre de voix"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-fr-02"
+context = "idle"
+utterance = "écoute tout le monde"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-fr-03"
+context = "idle"
+utterance = "arrête de filtrer les voix"
+expect = { kind = "command", name = "voice_filter_off" }
+
+[[case]]
+id = "filter-fr-04"
+context = "idle"
+utterance = "réactive le filtre de voix"
+expect = { kind = "command", name = "voice_filter_on" }
+
+[[case]]
+id = "filter-fr-05"
+context = "idle"
+utterance = "n'écoute que ma voix"
+expect = { kind = "command", name = "voice_filter_on" }
+
+[[case]]
+id = "filter-fr-06"
+context = "idle"
+utterance = "supprime mon empreinte vocale"
+expect = { kind = "start", workflow = "forget_owner_voice" }
+
+[[case]]
+id = "filter-fr-07"
+context = "idle"
+utterance = "réenregistre mon empreinte vocale"
+expect = { kind = "start", workflow = "owner_voice" }
+
+[[case]]
+id = "filter-fr-08"
+context = "idle"
+utterance = "c'est quoi le filtre de voix ?"
+expect = { kind = "chat" }
+
+[[case]]
+id = "filter-fr-09"
+context = "idle"
+utterance = "active l'écoute de ma voix uniquement"
+expect = { kind = "command", name = "voice_filter_on" }

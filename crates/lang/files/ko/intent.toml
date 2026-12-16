@@ -1,0 +1,8 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[lexicon]
+clone_prefixes = ["복제", "클론"]
+name_before = ["의 목소리", "이름은", "이라고 불러", "라고 불러"]
+name_after = ["목소리"]
+not_names = ["누군가", "이", "그", "저", "내", "제", "그녀", "그의", "whatsapp", "youtube", "telegram", "messenger", "왓츠앱", "유튜브", "텔레그램"]
+in_language = ["로", "으로"]

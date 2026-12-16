@@ -1,0 +1,56 @@
+{
+  "rev": 2,
+  "root": {
+    "children": [
+      {
+        "id": "ab-thread",
+        "props": {
+          "format": "markdown",
+          "icon": "chatgpt",
+          "model": "GPT-6",
+          "name": "ChatGPT (OpenAI)",
+          "turns": [
+            {
+              "role": "user",
+              "text": "me faire un résumé de Dune"
+            },
+            {
+              "role": "assistant",
+              "text": "## Dune\n\n- **Paul** <img src=x onerror=alert(1)>\n\n| a | b |\n|---|---|\n| 1 | 2 |"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "transcript"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "pencil",
+              "id": "follow-up",
+              "label": "Poser une autre question"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "ChatGPT (OpenAI)"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "ChatGPT (OpenAI)",
+  "type": "scene"
+}

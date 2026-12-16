@@ -1,0 +1,34 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+local_model = "het lokale model"
+locally = "{{model}} lokaal"
+through = "{{model}} via {{provider}}"
+switching_local = "Ik schakel over naar {{who}}; je volgende vragen blijven op deze computer."
+switching_hosted = "Ik schakel over naar {{who}}; je volgende vragen gaan daarheen."
+using = "Ik gebruik {{who}}."
+using_effort = "Ik gebruik {{who}}, denkniveau {{effort}}."
+none = "Er is geen intelligentie gekozen."
+
+[lexicon]
+articles = ["de", "het"]
+through = ["via", "met"]
+
+[lexicon.providers]
+local = ["lokaal", "lokaal model", "het lokale model", "deze computer"]
+anthropic = []
+openai = []
+google = []
+custom = ["eigen endpoint", "aangepast"]
+claude_cli = []
+codex_cli = []
+agy_cli = []
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["minimale inspanning"]
+low = ["lage inspanning"]
+medium = ["gemiddelde inspanning"]
+high = ["hoge inspanning"]
+xhigh = ["zeer hoge inspanning"]
+max = ["maximale inspanning"]

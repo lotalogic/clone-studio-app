@@ -1,0 +1,74 @@
+# Il selettore di file (workflow open_files).
+
+[texts]
+listen_all = "Ascolta di seguito"
+forgotten = "Selezione dimenticata."
+pick_title = "Scegli file"
+pick_say = "Scegli uno o più file o cartelle, poi premi Apri."
+pick_one_say = "Scegli un file."
+pick_folders_title = "Scegli cartelle"
+pick_folders_say = "Scegli una o più cartelle."
+what_file = "Cosa vuoi fare con questo file?"
+what_folder = "Cosa vuoi fare con questa cartella?"
+listen = "Ascolta"
+send = "Invia come messaggio vocale…"
+send_too_many = "Al massimo {{max}} file per invio."
+clone = "Clona questa voce"
+edit = "Modifica"
+transcribe = "Trascrivi"
+open_folder = "Vedi il contenuto"
+change = "Cambia la selezione"
+close = "Chiudi"
+kind_audio = "Audio"
+kind_video = "Video"
+kind_image = "Immagine"
+kind_text = "Testo"
+kind_folder = "Cartella"
+kind_other = "File"
+to_title = "Invia come messaggio vocale"
+to_say = "A chi lo invio?"
+to_label = "Destinatario"
+not_here = "Scegli una delle azioni mostrate."
+transcribed_by = "Trascritto da {{model}} ({{language}})"
+here_transcript = "Ecco la trascrizione."
+
+[texts.what_several]
+one = "Cosa vuoi fare con questo elemento?"
+other = "Cosa vuoi fare con questi {{n}} elementi?"
+
+[texts.picked_title]
+one = "Elemento selezionato"
+other = "{{n}} elementi selezionati"
+
+[texts.folder_count]
+one = "1 elemento"
+other = "{{n}} elementi"
+
+[texts.more_items]
+one = "… e 1 altro"
+other = "… e altri {{n}}"
+
+[lexicon]
+listen_all = ["ascoltali tutti", "ascolta di seguito"]
+show_selection = ["questo file", "il file selezionato", "mostra la selezione", "torna al file", "torna alla selezione"]
+open = ["apri un file", "scegli un file", "mostra i miei file"]
+open_verbs = ["apri", "aprire", "mostra", "mostrare", "scegli", "seleziona"]
+file_words = ["file"]
+folder_words = ["cartella", "cartelle", "directory"]
+open_not = ["non", "finder", "chiudi"]
+open_folders = ["apri una cartella"]
+forget = ["dimentica la selezione", "cancella la selezione"]
+this_words = ["questo", "questa", "questi", "queste"]
+# Words that point only as a pronoun (also articles): at the end of the request, or before a verb or one of after_pronoun.
+this_pronouns = ["lo", "la"]
+listen = ["ascolta", "riproduci"]
+send = ["invia", "invialo"]
+clone = ["clona", "clona questa voce"]
+edit = ["modifica", "modificalo"]
+transcribe = ["trascrivi", "trascrivilo"]
+open_folder = ["aprila", "vedi il contenuto"]
+change = ["cambia la selezione", "un altro file"]
+close = ["chiudi", "fatto"]
+
+[patterns]
+recipient = ["{name} su {site}", "{name} via {site}"]

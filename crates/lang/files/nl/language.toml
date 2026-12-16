@@ -1,0 +1,185 @@
+# Assistant language: Dutch. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+# Glossary (as in src/i18n/nl.ts): voice = stem, voice model = stemmodel,
+# speech to text = spraakherkenning, clone = klonen, consent = toestemming,
+# take = opname, ready-made voice = kant-en-klare stem, voice print =
+# stemafdruk, brain = brein, stage = podium, settings = Instellingen. What
+# the app shows addresses the user with "je", as the interface does.
+code = "nl"
+name = "Nederlands"
+english_name = "Dutch"
+machine_written = true
+date_format = "%d-%m"
+
+[prompt]
+answer = "The user speaks Dutch: answer in Dutch, unless they address you in another language, and say numbers, dates and times as they are said in Dutch."
+
+[examples]
+voice_change = "'verander je stem', 'praat met de stem van X', 'neem de stem X'"
+this_video_voice = "'de stem in deze video'"
+authorisation_question = "'Heeft u toestemming van deze persoon om diens stem te klonen?'"
+isolate = "'scheid de stemmen in deze video', 'haal de muziek weg en houd de stemmen', 'kloon de stem van de piloot'"
+delete_all = "'verwijder alle stemmen'"
+speed = "'mijn stem X is te traag', 'iets sneller', 'terug naar normale snelheid'"
+speed_a_bit = "'iets'"
+speed_much = "'veel'"
+speed_normal = "'normaal'"
+is_that_better = "'Is het zo beter?'"
+models_which = "'welke stemmodellen zijn er, welke kan ik installeren?'"
+models_in_use = "'Welke wordt er gebruikt?'"
+install_kokoro = "'Installeer Kokoro'"
+where_installed = "'Waar is … geïnstalleerd?', 'de licentie?', 'de grootte?'"
+load_chatterbox = "'Laad Chatterbox'"
+remove_qwen = "'Verwijder Qwen'"
+switch_model = "'Ga naar Kokoro met de stem X' of 'gebruik Qwen met mijn stem John'"
+show_something = "'laat mijn stemmen zien', 'laat je zien'"
+window = "'laat je zien', 'verberg je'"
+scene_question = "Welke stem?"
+scene_item = "Mijn stem"
+clone_with_values = "'kloon mijn stem, John, in het Nederlands'"
+captions_on = "'laat de tekst zien', 'laat de tekst van het gesprek zien', 'laat zien wat je zegt', 'zet de ondertiteling aan'"
+captions_off = "'verberg de tekst', 'zet de ondertiteling uit'"
+history = "'laat de geschiedenis zien', 'lees terug wat we zeiden'"
+display_ack = "'Hier zijn de modellen.'"
+read_them = "'lees ze me voor'"
+open_page = "'open nos.nl', 'laat me de Wikipedia-pagina over Amsterdam zien', 'zoek … en laat me de pagina zien'"
+cookie_options = "'Alles accepteren', 'Alles weigeren'"
+close_page = "'sluit de pagina', 'kom terug'"
+
+[phrases]
+greeting = "Hallo! Waarmee kan ik u helpen?"
+sleep = "Goed, ik neem een pauze."
+wake = "Ik ben er."
+or = "of"
+
+[phrases.error]
+blocked = "Ik kan niet antwoorden: {{cause}} Dit moet in de instellingen worden opgelost."
+blocked_cli = "Ik kan niet antwoorden: {{cause}}"
+still_blocked = "Ik kan nog steeds niet antwoorden: {{cause}}"
+busy = "De dienst is op dit moment overbelast. Probeer het zo meteen opnieuw."
+unreachable = "Ik kan de dienst niet bereiken. Probeer het zo meteen opnieuw."
+other = "Ik kon door een fout niet antwoorden."
+
+[phrases.cause]
+quota_exceeded = "het account van de dienst heeft geen tegoed meer."
+auth = "de dienst weigert de toegangssleutel."
+permission_denied = "het account heeft geen toegang tot dit model."
+model_not_found = "het gekozen model is niet beschikbaar."
+unsupported_effort = "het model weigert het gekozen denkniveau."
+insufficient_memory = "er is niet genoeg vrij geheugen voor het lokale model."
+local_model = "het lokale model is niet klaar."
+cli_not_found = "het opdrachtregelprogramma is niet gevonden."
+cli_not_logged_in = "het opdrachtregelprogramma is niet aangemeld."
+cli_too_old = "het opdrachtregelprogramma is te oud."
+cli_untested = "deze versie van het opdrachtregelprogramma is niet getest."
+no_model = "er is geen taalmodel klaar."
+
+[phrases.cli]
+not_logged_in = "de opdracht {{program}} is niet aangemeld. Start hem één keer in een terminal om aan te melden."
+not_found = "de opdracht {{program}} staat niet op deze computer. Installeer hem, of geef zijn pad op in de instellingen."
+too_old = "de opdracht {{program}} is te oud. Werk hem bij in een terminal."
+untested = "deze versie van de opdracht {{program}} is niet getest met Clone Studio. Installeer de geteste versie in een terminal."
+quota_exceeded = "de gebruikslimiet van uw abonnement is bereikt voor {{program}}. Probeer het opnieuw zodra die is hersteld."
+
+[phrases.turn]
+step_limit = "Ik kon dit verzoek niet in een redelijk aantal stappen afronden."
+malformed = "Ik kon de hulpmiddelen voor dit verzoek niet goed gebruiken."
+refused = "Met dit verzoek kan ik niet helpen."
+
+[phrases.quota]
+until = "Limiet bereikt tot {{date}} om {{time}}. U kunt van intelligentie wisselen of het opnieuw proberen."
+reached = "Limiet bereikt. U kunt van intelligentie wisselen of het opnieuw proberen."
+
+[phrases.device]
+no_previous = "Geen vorig apparaat: sinds het starten is er niets gewisseld."
+already = "Ik gebruik al {{device}}."
+open_failed = "{{device}} kon niet openen ({{error}}); ik blijf bij {{previous}}."
+hear_me = "Hoort u mij via {{device}}?"
+record_with = "Ik neem op met {{device}}."
+listening_on = "Ik luister nu via {{device}}. Zeg iets zodat ik het kan controleren."
+now_using = "Ik gebruik nu {{device}}."
+heard_nothing = "Ik hoorde niets via {{device}}; ik ga terug naar {{previous}}."
+listening_with = "Ik luister met {{device}}."
+speaking_on = "Ik spreek via {{device}}."
+which = "Welke: {{choices}}?"
+default = "het standaardapparaat"
+previous = "het vorige apparaat"
+
+[phrases.volume]
+unavailable = "Het systeemvolume is niet beschikbaar. {{error}}"
+level = "Het volume staat op {{percent}} procent."
+ask = "Welk percentage wil je, tussen nul en honderd?"
+
+[phrases.voice]
+several = "Meerdere stemmen hebben deze naam. Kies je stem in de instellingen."
+using = "Ik gebruik de stem {{voice}}."
+
+[phrases.brains]
+enable_stage = "Zet het podium aan om de modellen te tonen."
+
+[phrases.developer]
+active = "Ja. De ontwikkelaarsmodus is actief. Ik kan de code van Clone Studio direct in je repository aanpassen. Wat wil je veranderen?"
+choose_repository = "Ja, in de ontwikkelaarsmodus. Codex is al actief. Open in de instellingen van de assistent de ontwikkelaarsmodus en kies de repository van Clone Studio. Zeg me daarna wat ik moet veranderen."
+choose_codex = "Ja, met Codex. De repository is al gekozen. Kies Codex in de instellingen van de assistent om een wijziging te vragen."
+set_up = "Ja, met Codex in de ontwikkelaarsmodus. Kies in de instellingen van de assistent Codex en daarna de repository van Clone Studio onder Ontwikkelaarsmodus."
+preview = "Ik start de build van de testversie."
+
+[phrases.owner]
+unsure = "Ik weet niet zeker of u het bent: zeg een iets langere zin."
+
+# How words are compared: case, accents and punctuation never count.
+[matching]
+prefixes = []
+suffixes = []
+
+[numbers]
+decimal = ","
+group = "."
+# Units come first and stick to the tens: "eenentwintig", "tweeëntwintig".
+and = []
+inner_and = ["en"]
+half = ["half", "halve", "anderhalf"]
+last = ["laatste", "de laatste", "het laatste"]
+
+[numbers.words]
+0 = ["nul"]
+1 = ["een", "één", "eentje"]
+2 = ["twee"]
+3 = ["drie"]
+4 = ["vier"]
+5 = ["vijf"]
+6 = ["zes"]
+7 = ["zeven"]
+8 = ["acht"]
+9 = ["negen"]
+10 = ["tien"]
+11 = ["elf"]
+12 = ["twaalf"]
+13 = ["dertien"]
+14 = ["veertien"]
+15 = ["vijftien"]
+16 = ["zestien"]
+17 = ["zeventien"]
+18 = ["achttien"]
+19 = ["negentien"]
+20 = ["twintig"]
+30 = ["dertig"]
+40 = ["veertig"]
+50 = ["vijftig"]
+60 = ["zestig"]
+70 = ["zeventig"]
+80 = ["tachtig"]
+90 = ["negentig"]
+100 = ["honderd", "eenhonderd"]
+
+[numbers.ordinals]
+1 = ["eerste", "1ste", "1e"]
+2 = ["tweede", "2de", "2e"]
+3 = ["derde", "3de", "3e"]
+4 = ["vierde", "4de", "4e"]
+5 = ["vijfde", "5de", "5e"]
+6 = ["zesde", "6de", "6e"]
+7 = ["zevende", "7de", "7e"]
+8 = ["achtste", "8ste", "8e"]
+9 = ["negende", "9de", "9e"]
+10 = ["tiende", "10de", "10e"]

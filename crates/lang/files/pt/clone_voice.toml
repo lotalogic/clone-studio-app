@@ -1,0 +1,378 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+# O fluxo Nova voz (clone_voice). As primeiras palavras de uma nova voz e o
+# texto lido numa gravação com roteiro são deste idioma (src/lib/scripts.ts).
+
+[texts]
+first_words = "Olá, esta é a minha nova voz."
+script = "Ontem à tarde, a tia Diana fez um bolo de laranja. As crianças correram pela rua, e depois ouvimos a chuva cair devagar."
+default_name = "Voz {{n}}"
+isolated_name = "Voz {{n}} do vídeo"
+no_long_note = "Não foi encontrada nenhuma mensagem de voz suficientemente longa na conversa aberta."
+no_download = "Não foi encontrado nenhum arquivo de áudio baixado."
+title = "Nova voz"
+continue = "Continuar"
+listen = "Ouvir"
+use_selection = "Usar esta seleção"
+quoted = "“{{name}}”"
+understood = "Entendido: {{what}}"
+voice_of = " “{{name}}”"
+my_voice_name = "Minha voz"
+change_model = "Trocar modelo"
+change_language = "Mudar idioma"
+
+[texts.look]
+woman = "Mulher"
+man = "Homem"
+child = "criança"
+teenager = "adolescente"
+young_adult = "jovem adulta"
+middle_aged = "meia-idade"
+elderly_female = "idosa"
+elderly_male = "idoso"
+very_low = "voz muito grave"
+low = "voz grave"
+moderate = "voz média"
+high = "voz aguda"
+very_high = "voz muito aguda"
+
+[texts.quality]
+line = "Fala {{speech}} s ({{speech_verdict}}) · ruído de fundo: {{noise_verdict}} ({{snr}} dB) · saturação: {{clipping}} · silêncio: {{silence}}"
+good = "bom"
+fair = "razoável"
+poor = "fraco"
+
+[texts.source]
+site = "Sim, um site"
+file = "Não, um arquivo"
+video = "Não, um vídeo"
+ask = "“{{word}}”: é um site?"
+address = "Qual é o endereço de “{{word}}”?"
+address_label = "O endereço do site"
+
+[texts.design]
+synthetic = "São vozes sintéticas, descritas ao OmniVoice: não imitam ninguém."
+licence = "Os pesos do OmniVoice têm licença CC-BY-NC: apenas uso não comercial."
+unchecked = "O OmniVoice aprendeu a criar vozes em inglês e em chinês; neste idioma o resultado não foi verificado e pode ser instável. Ouça antes de adicionar."
+refused = "As vozes prontas precisam do OmniVoice, que não está instalado. Instale-o em Modelos."
+no_fit = "Nenhuma voz pronta corresponde a essa descrição."
+
+[texts.look_said]
+female = "mulher"
+male = "homem"
+young_adult = "jovem"
+middle_aged = "meia-idade"
+elderly = "idosa"
+low = "grave"
+high = "aguda"
+
+[texts.consent]
+speaker = "Esta é a minha própria voz, ou tenho a autorização da pessoa que fala para cloná-la."
+video = "Esta é a minha própria voz, ou a pessoa que fala neste vídeo deu-me autorização para clonar a voz dela."
+file = "Esta é a minha própria voz, ou a pessoa que fala nesta gravação deu-me autorização para clonar a voz dela."
+title = "Consentimento"
+say = "Para criar a voz, marque a caixa de consentimento na tela e depois confirme."
+summary = "« {{name}} » · {{language}} · {{model}}"
+confirm = "Criar a voz"
+rule = "Clonar a voz de alguém sem a sua autorização não é permitido."
+
+[texts.facts]
+kept = "Guardado para a voz: {{secs}} s."
+trimmed = "O silêncio no início e no fim foi removido."
+cut = "Só cerca dos primeiros 10 segundos são guardados para a voz: é o suficiente, e mantém a geração rápida."
+capped = "A gravação parou no limite de 30 segundos, por isso o fim pode ter sido cortado."
+warn = "Música, ruído ou várias vozes na seleção dão um clone fraco. Ouça-a: se ouvir algo além de uma pessoa a falar, escolha outro momento."
+too_short_take = "Curto demais para clonar: são precisos pelo menos 3 segundos de fala. Grave de novo."
+too_short_range = "Curto demais para clonar: são precisos pelo menos 3 segundos de fala. Escolha um momento mais longo."
+
+[texts.range]
+end_before_start = "O fim tem de vir depois do início."
+too_short = "Curto demais: selecione pelo menos 3 s."
+too_long = "Longo demais: selecione no máximo 20 s."
+past_end = "O fim fica depois do fim do arquivo ({{secs}} s)."
+title = "Escolha a seleção"
+say = "Escolha de três a vinte segundos em que a pessoa fala sozinha. Ouça e depois use a seleção."
+
+[texts.details]
+ask_name_designed = "Que nome quer dar a esta voz?"
+ask_language = "Que idioma fala a voz{{voice}}?"
+ask_name = "Como se chama esta voz?"
+ask_both = "Como se chama esta voz, e que idioma fala?"
+check = "Verifique o nome e o idioma e depois continue."
+title = "Dê um nome à voz e escolha o idioma"
+title_designed = "Dê um nome à voz"
+name = "Nome"
+name_help = "O nome é só para você, para encontrar a voz mais tarde."
+language = "Que idioma fala esta voz?"
+language_note = "Mudar o idioma cria uma nova amostra, para ouvir antes de adicionar a voz."
+
+[texts.gallery]
+synthetic = "Voz sintética"
+show_all = "Mostrar todas as vozes"
+title = "Escolha uma voz pronta"
+say = "Aqui estão as vozes prontas, em {{language}}. Qual quer ouvir?"
+preparing = "Preparando a voz."
+preparing_label = "Preparando “{{label}}”… (cerca de dez segundos da primeira vez)"
+listen_say = "Ouça."
+playing = "Tocando a amostra…"
+
+[texts.audition]
+say = "Esta foi “{{label}}”. Adiciono-a às suas vozes, ou quer ouvir outra?"
+add = "Adicionar às minhas vozes"
+replay = "Ouvir de novo"
+other = "Outra voz"
+
+[texts.model]
+needs_transcript = "Precisa do texto da gravação."
+no_transcript = "Não precisa de transcrição."
+non_commercial = " Apenas uso não comercial."
+current = "Modelo atual · {{description}}"
+no_clone = "Não clona: oferece apenas vozes prontas"
+not_installed = "Não instalado"
+no_language = "Não fala {{language}}."
+title = "Que modelo deve criar a voz?"
+say = "Que modelo deve criar a voz{{voice}}? A voz fica com este modelo."
+none_clones = "Nenhum modelo instalado consegue clonar uma voz. Diga “instala o ZONOS3-Mini” (cerca de 1,2 GB), ou instale-o em Modelos; o OmniVoice também clona."
+none_speaks = "Nenhum modelo instalado fala este idioma. Instale um em Modelos para continuar."
+cloning_parts = "Instalado só para as vozes prontas: clonar precisa dos ficheiros protegidos (adicione um token do Hugging Face nas Definições e instale de novo)"
+needs_token = "Clonar precisa de um token do Hugging Face"
+needs_terms = "O Hugging Face recusou o token para os ficheiros de clonagem: aceite as condições na página dele"
+enter_token = "Introduzir o token para {{model}}"
+install_cloning = "Instalar a clonagem de {{model}} ({{size}})"
+install_model = "Instalar {{model}} ({{size}})"
+
+[texts.record]
+title = "Grave a voz"
+say_script = "Toque em Gravar e leia o texto em voz alta no seu ritmo habitual. A gravação para sozinha quando terminar."
+say_free = "Toque em Gravar e fale naturalmente durante dez a quinze segundos. A gravação para sozinha quando terminar."
+mic = "Microfone: {{device}}. Fico em silêncio enquanto grava."
+lead_script = "Procure um lugar calmo e leia no seu ritmo habitual, como fala normalmente. Diga os números à sua maneira. Leia o texto inteiro: só cerca dos primeiros 10 segundos são guardados para a voz."
+lead_free = "Fale naturalmente em {{language}} durante 10 a 15 segundos, num lugar calmo, como se falasse com alguém conhecido."
+
+[texts.video]
+title = "Tirar a voz de um vídeo"
+say = "Cole o link do YouTube e depois indique o início e o fim de um momento em que a pessoa fala sozinha, de 3 a 20 segundos."
+link = "Link do YouTube"
+start = "Início"
+end = "Fim"
+why = "Dez segundos de uma pessoa a falar claramente, sem música nem outras vozes, é tudo o que o clone precisa; o resto é cortado."
+known = "Já baixado"
+
+[texts.file]
+title = "Tirar a voz de um arquivo"
+say = "Escolha o arquivo: diga o nome de uma pasta para abri-la, ou o nome do arquivo."
+path = "Ou cole o caminho do arquivo"
+formats = "MP3, M4A, WAV, FLAC, OGG, Opus, AIFF, CAF e o som de vídeos MP4, MOV, MKV e WebM. O arquivo fica onde está; o Clone Studio só o lê."
+
+[texts.review]
+noisy = "Foi detetado ruído de fundo. Reduzir antes de clonar?"
+clean = "Reduzir ruído"
+clean_unavailable = "Foi detetado ruído de fundo. Instale um filtro de áudio em Modelos para o reduzir ou continue com o original."
+title = "Ouça a gravação"
+say = "Ouça-a. Continuamos, ou faço de novo?"
+again_record = "Gravar de novo"
+again_video = "Escolher outro momento"
+again_file = "Escolher outra seleção"
+clean_recommended = "Remover ruído de fundo (recomendado)"
+clean_optional = "Remover ruído de fundo"
+continue_as_is = "Continuar sem limpar"
+noisy_notice = "Ruído de fundo detetado (SNR {{snr}} dB). Recomenda-se limpar antes de clonar."
+noisy_no_cleaner = "Ruído de fundo detetado (SNR {{snr}} dB). Instale o DeepFilterNet 3 em Modelos para limpar ou continue assim."
+say_noisy = "Foi detetado ruído de fundo. Quer removê-lo ou continuar assim?"
+
+[texts.cleaning]
+title = "Limpeza"
+say = "Limpando o áudio."
+label = "Limpando o áudio…"
+
+[texts.version]
+title = "Que versão deve ser clonada?"
+say = "Ouça as duas. Fique com a limpa se a voz ainda soar como a pessoa, senão com a original."
+cleaned = "Limpa"
+original = "Original"
+as_imported = "tal como importada"
+listen_cleaned = "Ouvir a versão limpa"
+listen_original = "Ouvir a original"
+
+[texts.transcript]
+recognition = "Reconhecimento"
+recognising_say = "Reconhecendo o que é dito."
+recognising_label = "Reconhecendo o que é dito…"
+title_excerpt = "Verifique o que é dito"
+title_take = "Verifique o que disse"
+say = "Verifique o texto reconhecido, corrija-o se for preciso e depois continue."
+label_excerpt = "O que é dito na seleção"
+label_take = "O que disse"
+hint = "O clone fica melhor quando este texto corresponde ao áudio palavra por palavra. Corrija-o se for preciso."
+nothing = "Nada foi reconhecido. Escreva você mesmo o que é dito."
+
+[texts.cloning]
+title = "Criando a voz"
+say = "Criando a voz."
+label = "Criando o perfil da voz…"
+
+[texts.result]
+title = "“{{name}}” está pronta"
+say = "A voz “{{name}}” está pronta. Quer ouvi-la?"
+listen = "Ouvir"
+finish = "Terminar"
+testing_title = "A testar «{{name}}»"
+testing_label = "A reproduzir uma frase de teste…"
+listen_again = "Ouvir novamente"
+say_tested = "A voz «{{name}}» está pronta. Ouvir novamente ou terminar?"
+
+[texts.answer]
+started = "A clonagem já começou."
+no_other_note = "Não encontrei nenhuma outra mensagem de voz suficientemente longa nesta conversa."
+no_such_note = "Essa mensagem não existe."
+choose_note = "Escolha uma mensagem."
+choose_answer = "Escolha uma resposta."
+give_address = "Indique o endereço do site, por exemplo foobar.com."
+opening = "Abrindo {{host}}."
+choose_language = "Escolha um idioma da lista."
+not_installed = "{{model}} não está instalado. Instale-o em Modelos."
+not_spoken = "{{model}} não fala este idioma."
+https = "O link tem de começar por https://."
+time = "Escreva um tempo como 1:05.3."
+old_audio_kept = "O áudio baixado antes é mantido."
+full_path = "Indique o caminho completo do arquivo (começando por /)."
+file_too_short = "Este arquivo é curto demais para clonar: são precisos pelo menos 3 segundos de fala."
+type_transcript = "Escreva o que é dito para continuar."
+transcript_too_long = "O texto é longo demais (1000 caracteres no máximo)."
+tick = "Marque a caixa acima para criar a voz."
+in_your_voices = "A voz “{{name}}” está nas suas vozes."
+does_not_fit = "Essa resposta não serve nesta etapa."
+not_prepared = "Não foi possível preparar a voz: {{error}}"
+not_added = "Não foi possível adicionar a voz: {{error}}"
+cleaned_by = "· {{cleaners}}, em {{secs}} s"
+not_cleaned = "Não foi possível limpar o áudio. O áudio original é mantido."
+stt_failed = "O reconhecimento de fala falhou: {{error}}"
+not_created = "Não foi possível criar a voz: {{error}}"
+closed = "A voz está sendo criada: já nada pode mudar. Cancele para recomeçar."
+late = "A gravação já foi feita: volte atrás para mudar isso."
+designed_omnivoice = "As vozes prontas são vozes do OmniVoice."
+designed_no_source = "Uma voz pronta não vem de nenhum vídeo nem arquivo."
+
+[texts.mic]
+no_default = "Nenhum microfone padrão."
+several = "Vários microfones correspondem: {{names}}. Qual?"
+unknown = "Nenhum microfone com esse nome. Os microfones: {{names}}."
+in_use = "Em uso agora"
+keep = "Manter {{device}}"
+title = "Escolha o microfone"
+say = "Com que microfone quer gravar? Neste momento é {{device}}."
+lead = "Fale: a animação reage ao microfone em uso. O que escolher passa também a ser o microfone da aplicação."
+
+[texts.candidates]
+none_received = "Nenhum arquivo de mensagem de voz foi recebido da página."
+unreadable = "As mensagens de voz foram baixadas mas não puderam ser lidas"
+label = "Mensagem {{n}} · {{secs}} s"
+recommended = " · recomendada"
+tried = " · experimentada"
+by_length = "{{secs}} segundos | a de {{secs}} segundos"
+title = "Que mensagem de voz?"
+say = "Encontrei {{count}} mensagens de voz. Qual devo usar?"
+listen = "Ouvir a mensagem {{n}}"
+
+[texts.mode]
+script = "Ler o texto sugerido"
+free = "Falar livremente"
+video = "De um vídeo do YouTube"
+file = "De um arquivo de áudio"
+designed = "Voz pronta"
+script_help = "Um texto curto escrito para revelar o seu sotaque."
+free_help = "Diga o que quiser; o reconhecimento de fala escreve-o."
+video_help = "Escolha um momento em que a pessoa fala. Não precisa de microfone."
+file_help = "Um arquivo que já está neste computador: uma gravação ou um vídeo."
+choose_designed = "Escolher uma voz pronta"
+designed_help = "Uma voz sintética, sem gravação: não imita ninguém."
+ask = "Como quer gravar a voz{{voice}}? Ler um texto, falar livremente, de um vídeo do YouTube, ou de um arquivo de áudio?"
+ask_with_designed = "Como quer gravar a voz{{voice}}? Ler um texto, falar livremente, de um vídeo do YouTube, de um arquivo de áudio, ou escolher uma voz pronta?"
+
+[lexicon]
+ordinal_fillers = ["ouvir", "ouve", "ouça", "a", "o", "voz", "toca"]
+other_note_alone = ["outro", "outra", "mais um", "mais uma"]
+other_note = ["outra mensagem", "outra mensagem de voz", "outro áudio", "uma mensagem diferente", "outra diferente"]
+recommended = ["a recomendada", "recomendada", "a melhor"]
+not_this_note = ["essa não", "esta não", "não essa", "não esta"]
+
+[lexicon.modes]
+script = ["ler", "ler um texto", "o texto", "roteiro"]
+free = ["livremente", "livre"]
+video = ["vídeo", "youtube"]
+file = ["arquivo", "um arquivo", "áudio", "ficheiro"]
+designed = ["pronta", "uma voz pronta", "predefinida"]
+
+[lexicon.model_names]
+omnivoice = []
+zonos3_mini = []
+
+[lexicon.source]
+video = ["vídeo", "vídeos"]
+file = ["arquivo", "ficheiro"]
+mic = ["micro", "microfone"]
+me = ["mim", "eu"]
+my_voice = ["minha voz", "a minha voz"]
+designed = ["pronta"]
+site = ["site", "sites", "web"]
+sites = []
+said_site = ["sim", "um site", "site", "é um site"]
+said_file = ["um arquivo", "é um arquivo", "arquivo"]
+said_video = ["youtube", "um vídeo", "é um vídeo"]
+
+[lexicon.gallery]
+show_all = ["todas", "todas as vozes"]
+[lexicon.audition]
+add = ["adicionar", "adiciona", "fica com ela", "essa", "esta", "sim"]
+replay = ["de novo", "outra vez", "ouvir de novo", "toca de novo"]
+other = ["outra", "outra voz", "não"]
+[lexicon.mic]
+keep = ["ok", "sim", "este", "esse", "mantém", "manter", "o mesmo"]
+[lexicon.review]
+continue = ["ok", "continuar", "continua", "sim", "seguinte", "segue"]
+again = ["de novo", "outra vez", "refazer", "não"]
+clean = []
+[lexicon.version]
+cleaned = ["limpa", "a limpa", "limpo"]
+original = ["original", "a original"]
+[lexicon.result]
+listen = ["ouvir", "ouve", "toca", "sim"]
+finish = ["terminar", "termina", "pronto", "não", "seguinte"]
+
+[texts.discussion]
+title = "Qual conversa?"
+say = "De qual conversa quer clonar uma voz?"
+label = "Nome da pessoa ou da conversa"
+several = "Várias conversas correspondem: escolha uma."
+near = "É «{{name}}»? Diga sim, ou diga ou escreva o nome como a página o mostra."
+not_found = "Nenhuma conversa «{{name}}» foi encontrada na página. Escreva o nome como a página o mostra, ou escolha abaixo."
+blocked = "A página mostra uma janela: responda-lhe primeiro na página e depois prima Tentar de novo. Diz: «{{asks}}»"
+failed = "Não foi possível abrir a conversa na página."
+retry = "Tentar de novo"
+show_page = "Eu abro"
+opened = "Está aberta, continuar"
+self_hint = "Abra a conversa na página, volte aqui e prima «Está aberta, continuar»."
+prefer_self = "Prefiro abri-la eu"
+
+[texts.token]
+title = "Um token do Hugging Face para {{model}}"
+say = "Clonar com {{model}} precisa de um token do Hugging Face. Aceite as condições do modelo na página dele, crie um token do tipo Read e cole-o nas Definições, Hugging Face."
+step_terms = "1. Aceite as condições do modelo na página dele no Hugging Face."
+step_create = "2. Na sua conta Hugging Face, crie um token de acesso do tipo Read (Settings, Access Tokens)."
+step_paste = "3. Cole-o nas Definições do Clone Studio, secção Hugging Face, ou use o token que a CLI do Hugging Face guardou neste computador."
+never_here = "Escreva o token só nas definições: nunca aqui, nunca em voz alta."
+open_page = "Abrir a página do modelo"
+open_settings = "Abrir as definições"
+done = "Feito, verificar de novo"
+still_missing = "Ainda não há nenhum token guardado: cole-o nas Definições, Hugging Face."
+
+[texts.model_install]
+title = "A instalar {{model}}"
+say = "Confirme a instalação no cartão. Continuo assim que estiver instalado."
+label = "À espera da instalação…"
+not_done = "{{model}} não foi instalado: nada mudou."
+
+[texts.page_wait]
+title = "A página"
+say = "Um momento, a página está a carregar."
+loading = "A página está a carregar…"
+sign_in = "Inicie sessão na página (lendo o código QR, por exemplo): continuo assim que terminar."

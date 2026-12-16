@@ -1,0 +1,35 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+or_list = "{{items}} o {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "Francés"
+en = "Inglés"
+de = "Alemán"
+es = "Español"
+it = "Italiano"
+pt = "Portugués"
+nl = "Neerlandés"
+zh = "Chino"
+ja = "Japonés"
+ko = "Coreano"
+ar = "Árabe"
+he = "Hebreo"
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "francés"
+en = "inglés"
+de = "alemán"
+es = "español"
+it = "italiano"
+pt = "portugués"
+nl = "neerlandés"
+zh = "chino"
+ja = "japonés"
+ko = "coreano"
+ar = "árabe"
+he = "hebreo"
+hi = "hindi"

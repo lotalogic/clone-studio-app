@@ -1,0 +1,3 @@
+# The macOS `say` voices that read the two references, one per line (e2e).
+Thomas
+Amélie

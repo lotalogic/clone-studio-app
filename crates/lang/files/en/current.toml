@@ -1,0 +1,6 @@
+# The mark beside the item in use in every list (devices, voices, models).
+
+[texts]
+in_use = "In use"
+assistant = "Assistant's voice"
+default = "Default"

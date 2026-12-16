@@ -1,0 +1,40 @@
+# Machine-written (German): awaits review by a native speaker. A button's
+# label is an infinitive ("Abbrechen"), said as an imperative ("brich ab").
+
+[texts]
+background = "Im Hintergrund fortsetzen"
+back = "Zurück"
+cancel = "Abbrechen"
+ok = "OK"
+
+[lexicon]
+background = ["im hintergrund", "im hintergrund fortsetzen", "mach im hintergrund weiter"]
+cancel = [
+    "abbrechen", "brich ab", "brechen sie ab", "abbruch", "vergiss es", "lass es", "lass gut sein",
+    "alles abbrechen",
+]
+back = ["zurück", "geh zurück", "gehe zurück", "vorheriger schritt", "voriger schritt", "einen schritt zurück"]
+record = ["los", "starten", "start", "aufnehmen", "nimm auf", "aufnahme starten", "beginnen", "fang an", "leg los"]
+polite = ["bitte", "danke", "danke schön", "dankeschön", "vielen dank"]
+choice_negations = ["nicht", "nein", "kein", "keine", "abbrechen", "außer", "lieber", "stattdessen"]
+action_negations = ["nicht", "kein", "keine", "nie", "niemals"]
+ordinal_articles = ["der", "die", "das", "den"]
+
+[lexicon.verbs]
+cancel = ["abbrechen", "brich ab", "brechen sie ab", "abgebrochen", "abbruch"]
+back = ["zurück", "geh zurück", "gehe zurück", "zurückgehen"]
+skip = ["überspringen", "überspring", "überspringe"]
+listen = ["anhören", "hör an", "hör es an", "hör dir das an", "abspielen", "spiel ab", "spiel es ab"]
+continue = ["weiter", "fortfahren", "mach weiter", "weitermachen", "weiter geht's"]
+stop = ["stoppen", "stopp", "stop", "anhalten", "halt an"]
+retry = ["erneut versuchen", "nochmal versuchen", "versuch es nochmal", "noch einmal"]
+finish = ["beenden", "fertig", "ich bin fertig", "abschließen"]
+redo = ["wiederholen", "wiederhole", "nochmal machen", "neu machen"]
+choose = ["wählen", "wähle", "auswählen", "ich wähle"]
+start = ["starten", "start", "beginnen", "fang an", "los"]
+keep = ["behalten", "behalte", "behalt"]
+test = ["testen", "teste", "ausprobieren", "probier"]
+download = ["herunterladen", "lade herunter", "lad herunter", "runterladen"]
+install = ["installieren", "installiere", "installier"]
+record = ["aufnehmen", "nimm auf", "aufzeichnen"]
+use = ["verwenden", "verwende", "benutzen", "benutze", "nimm"]

@@ -1,0 +1,6 @@
+# Machine-written (pt): awaits review by a native speaker. Comandos de reprodução enquanto toca um áudio pedido.
+
+[lexicon]
+stop = ["para", "pare", "chega", "silêncio", "cala-te", "cala a boca"]
+pause = ["pausa", "pausar", "põe em pausa", "espera"]
+resume = ["continua", "continue", "retoma", "retomar", "toca", "tirar a pausa"]

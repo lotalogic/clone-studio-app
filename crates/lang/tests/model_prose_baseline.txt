@@ -1,0 +1,7 @@
+# Sentences for the model still written in code, per file (no_words.rs):
+# each is to move to crates/lang/files/model/ (`mt!`). Lower a line when
+# its sentences go; never raise one; remove it at 0.
+# count path
+2 crates/agent/src/agent.rs
+1 crates/server/src/current.rs
+1 crates/server/src/stage/approvals.rs

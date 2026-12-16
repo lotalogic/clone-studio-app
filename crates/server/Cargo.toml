@@ -1,0 +1,71 @@
+[package]
+name = "cs-server"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
+description = "Clone Studio local API: an MCP server over Streamable HTTP on 127.0.0.1, for agents"
+
+[dependencies]
+chrono = "0.4"
+async-trait = "0.1"
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio", "ws"] }
+# The stage's audio frames carry 24 spectrum bytes as base64.
+base64 = "0.22"
+# The built stage page inside the binary, for release (feature `embed-stage`).
+include_dir = { version = "0.7", optional = true }
+cs-engine = { path = "../engine" }
+cs-lang = { path = "../lang" }
+# Random bytes for the access token, from the OS.
+getrandom = "0.4.3"
+# The reference audio of a clone request is copied as a WAV (same crate as
+# cs-engine and cs-audio).
+hound = "3"
+log = "0.4"
+# The official MCP SDK: protocol types, version negotiation and the
+# Streamable HTTP transport (with its own Host/Origin checks and body limit).
+rmcp = { version = "3.11.0", default-features = false, features = ["server", "transport-streamable-http-server"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+# Constant-time comparison of the access token.
+subtle = "2.6.1"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "time", "fs"] }
+tokio-util = "0.7"
+# Checks the web links the stage may open (http/https only).
+url = "2"
+futures-util = { version = "0.3", default-features = false, features = ["std", "sink"] }
+
+[target.'cfg(windows)'.dependencies]
+# The file browser's places (known folders, drives) and the stage window
+# (finding the browser in App Paths, opening the default browser, focusing
+# and closing our window). Same version as cs-audio's.
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_Registry",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[features]
+# Serve the stage page from the binary (stage/dist at build time) instead of
+# a directory. Off until the page is built in release pipelines.
+embed-stage = ["dep:include_dir"]
+
+[dev-dependencies]
+# A WebSocket client for the stage tests and the demo.
+tokio-tungstenite = "0.29"
+# rmcp's own MCP client, to test the server against a real client.
+rmcp = { version = "3.11.0", default-features = false, features = ["client", "transport-streamable-http-client-reqwest"] }
+reqwest = { version = "0.12", default-features = false, features = ["json"] }
+hound = "3"
+tempfile = "3"
+# The speaker-model test double, for the owner's voice tests.
+cs-engine = { path = "../engine", features = ["test-speaker"] }
+# stdin for the `serve` example.
+tokio = { version = "1", features = ["io-std", "io-util", "test-util"] }
+
+[lints]
+workspace = true

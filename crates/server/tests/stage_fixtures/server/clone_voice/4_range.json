@@ -1,0 +1,96 @@
+{
+  "rev": 6,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Depuis un fichier audio · « F » · Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "file",
+        "props": {
+          "text": "message.m4a · 42.0 s · AAC"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "durationSecs": 42.0,
+          "end": 10.0,
+          "maxSecs": 20.0,
+          "minSecs": 3.0,
+          "source": "file-1",
+          "start": 0.0
+        },
+        "trusted": true,
+        "type": "range"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          },
+          {
+            "id": "use",
+            "props": {
+              "icon": "check",
+              "label": "Utiliser cette sélection",
+              "tone": "primary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Choisissez la sélection"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Choisissez la sélection",
+  "type": "scene"
+}

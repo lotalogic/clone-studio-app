@@ -1,0 +1,179 @@
+# Watching a web discussion and drafting replies in the user's chosen voice
+# (`watch_discussion.rs`, `reply_draft.rs`).
+
+[texts]
+title = "Watch a discussion"
+site = "Which messaging service should I watch?"
+who = "Which discussion should I watch?"
+voice = "Which voice should I use for replies?"
+# {{name}}: the voice name the user said, not found.
+voice_missing = "No voice is named “{{name}}”. Choose one below."
+# {{name}}: a voice name shared by several models.
+voice_which_model = "You have several voices named {{name}}. Which one?"
+# {{model}}: the assistant's active voice model required on this machine.
+voice_model_disabled = "Different model ({{model}} required on this machine)"
+voice_different_model = "This machine does not have enough memory to load two voice models at the same time. Choose a {{model}} voice."
+context_ask = "What instructions should I follow to draft replies? Say or type them."
+context_default = "Reply naturally in my place, from what the conversation says."
+context_label = "Reply instructions"
+no_voice = "You do not have a voice yet. Clone or create one first."
+no_page = "Web pages are not available here."
+# {{name}}: the watched discussion's title (stage work strip only).
+strip = "Watching: {{name}}"
+started = "I am watching this discussion. I will draft a reply whenever a new message arrives."
+stopped = "Stopped watching the discussion."
+stopped_navigated = "Stopped watching: the discussion is no longer open."
+stopped_idle = "Stopped watching after 30 minutes without a new message."
+
+[texts.reply]
+# {{name}}: the watched discussion's title.
+title = "New message from {{name}}"
+received_text = "Message received"
+received_voice = "Voice message (transcribed)"
+received_voice_unreadable = "Voice message received (could not be transcribed)"
+# {{voice}}: the chosen voice's name.
+voice_line = "Reply voice: {{voice}}"
+field_label = "Suggested reply"
+send_voice = "Send as a voice message"
+skip = "Don't reply"
+stop_watching = "Stop watching"
+# {{name}}, {{received}}, {{draft}}: spoken read-out of what arrived and the suggested reply.
+say_text = "New message from {{name}}: “{{received}}”. Suggested reply: “{{draft}}”."
+say_voice = "New voice message from {{name}}, transcribed: “{{received}}”. Suggested reply: “{{draft}}”."
+say_text_no_draft = "New message from {{name}}: “{{received}}”. Type or dictate your reply."
+say_voice_no_draft = "New voice message from {{name}}, transcribed: “{{received}}”. Type or dictate your reply."
+say_voice_unreadable = "New voice message from {{name}}, could not be transcribed. Type or dictate your reply."
+draft_failed = "Could not draft a reply automatically. Type or dictate your reply below."
+empty_reply = "Say or type a reply first."
+skipped = "No reply sent. Still watching."
+
+[texts.auto]
+enable_start = "Reply automatically…"
+enable_from_draft = "Reply automatically from now on"
+confirm_title = "Enable automatic replies"
+confirm_say = "Check the details and tick the box to enable automatic replies."
+confirm_check = "I understand Clone Studio will send voice replies automatically in this discussion within these limits"
+confirm_start = "Start automatic replies"
+tick = "Tick the box to enable automatic replies."
+# {{name}}: discussion title; {{site}}: site label.
+fact_discussion = "Discussion: {{name}} ({{site}})"
+# {{voice}}: chosen voice name.
+fact_voice = "Reply voice: {{voice}}"
+# {{context}}: user's reply instructions.
+fact_context = "Instructions: {{context}}"
+# {{mins}}: duration in minutes; {{max}}: max replies.
+fact_limits = "Duration: {{mins}} min (max 4 h) · At most {{max}} replies (max 50)"
+# {{mins}}: duration in minutes.
+duration_label = "Duration: {{mins}} min"
+duration_less = "−15 min"
+duration_more = "+15 min"
+# {{max}}: max replies.
+replies_label = "Max replies: {{max}}"
+replies_less = "−5"
+replies_more = "+5"
+# {{name}}: discussion; {{left}}: replies remaining; {{until}}: HH:MM end time.
+strip = "Automatic replies: {{name}}, {{left}} left, until {{until}}"
+stop_button = "Stop"
+started = "Automatic replies enabled for this discussion."
+# {{name}}: discussion; {{preview}}: short preview of the reply sent.
+replied = "Replied to {{name}}: “{{preview}}”."
+stopped = "Automatic replies stopped."
+stopped_time = "Automatic replies stopped: time limit reached."
+stopped_count = "Automatic replies stopped: reply limit reached."
+stopped_navigated = "Automatic replies stopped: the discussion is no longer open."
+preselected = "Automatic replies requested: confirming the instructions opens the confirmation screen. Nothing is sent automatically until you tick the box and confirm."
+draft_only = "Draft replies only"
+
+[lexicon]
+# Spoken order to stop watching the discussion (instant core).
+stop = [
+    "stop watching",
+    "stop watching the discussion",
+    "stop watching this discussion",
+    "stop watching the chat",
+    "stop watching this chat",
+    "stop watching the conversation",
+    "stop monitoring",
+    "stop monitoring the discussion",
+]
+stop_auto = [
+    "stop the automatic replies",
+    "stop automatic replies",
+    "stop auto replies",
+    "stop replying automatically",
+    "turn off automatic replies",
+    "disable automatic replies",
+]
+# Phrases right before a contact or discussion name in a watch / messaging request.
+person_before = [
+    "open the discussion with",
+    "open the conversation with",
+    "open the chat with",
+    "watch the discussion with",
+    "watch the conversation with",
+    "watch the chat with",
+    "discussion with",
+    "conversation with",
+    "chat with",
+    "channel",
+    "voice message from",
+    "voice messages from",
+    "messages from",
+    "message from",
+    "reply to",
+    "respond to",
+    "answer to",
+    "talk to",
+    "contact",
+]
+# Phrases asking the assistant to reply automatically (preselects the option,
+# which still requires the trusted confirm click).
+auto_reply = [
+    "talk for me",
+    "speak for me",
+    "talk in my place",
+    "speak in my place",
+    "reply in my place",
+    "answer in my place",
+    "reply for me",
+    "replies for me",
+    "answer for me",
+    "answers for me",
+    "respond for me",
+    "responds for me",
+    "reply automatically",
+    "replies automatically",
+    "answer automatically",
+    "respond automatically",
+    "auto reply",
+    "auto-reply",
+    "automatic reply",
+    "automatic replies",
+    "reply with my voice automatically",
+    "reply automatically with my voice",
+    "transcribe and reply for me",
+    "transcribes and replies for me",
+]
+
+# The watch while a workflow has the microphone and the speaker to itself.
+# {{name}}: the watched discussion; {{n}}: messages seen meanwhile.
+[texts.paused]
+strip = "Watching {{name}}: paused while the microphone is in use"
+resumed = "Watching {{name}} again. Messages received during the pause: {{n}}."
+set_aside = "New message from {{name}}: kept in the waiting list."
+
+[texts.edit]
+button = "Edit"
+title = "Edit replies"
+say = "Edit the instructions or change the voice, then save."
+change_voice = "Change voice"
+save = "Save"
+saved = "Reply settings updated."
+inactive = "No discussion watch is active."
+
+[texts.phase]
+transcribing = "{{name}} · Transcribing voice note…"
+drafting = "{{name}} · Drafting reply…"
+generating = "{{name}} · Generating voice…"
+sending = "{{name}} · Sending voice message…"
+waiting = "{{name}} · Sending in a few seconds…"

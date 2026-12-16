@@ -1,0 +1,17 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[lexicon]
+show = ["볼륨", "음량", "볼륨 보여 줘", "볼륨 얼마야", "음량 얼마야", "지금 볼륨 몇이야"]
+preambles = []
+verbs = []
+objects = []
+to = []
+homophones = []
+set_phrases = ["볼륨 설정", "볼륨 맞춰", "음량 맞춰", "볼륨 올려", "볼륨 높여", "볼륨 내려", "볼륨 낮춰", "음량 올려", "음량 내려"]
+set_to = ["으로", "로"]
+direct = []
+follow_up = []
+percent = ["퍼센트", "프로"]
+pronoun = []
+correction = []
+correction_split = []

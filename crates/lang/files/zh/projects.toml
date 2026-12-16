@@ -1,0 +1,40 @@
+# 项目（`cs_server::projects`，`new_project` 流程）。
+
+[texts]
+title = "项目"
+ask_name = "这个项目叫什么名字？请说出或输入。"
+name_field = "项目名称"
+ask_goal = "这个项目要做什么？请说出或输入。"
+goal_field = "目标"
+ask_brain = "你想为这个项目使用哪个模型？助手的模型将保持不变。"
+voice_hint = "说出：“开始一个项目”或“继续项目 …”"
+in_use = "使用中"
+ready = "就绪"
+quota_left = "剩余 {{pct}}% 配额"
+quota_low_warning = "{{provider}} 剩余配额偏低（剩余 {{pct}}%）。建议切换其他提供商。"
+quota_low_generic = "{{provider}} 剩余配额偏低。建议切换其他提供商。"
+quota_window_five_hour = "5 小时"
+quota_window_weekly = "每周"
+no_worker = "此提供商没有与项目兼容的编程智能体。"
+created = "已用 {{brain}} 创建项目“{{title}}”。"
+resumed = "已用 {{brain}} 回到项目“{{title}}”。"
+dictate = "请口述你想做的事。"
+developer_on = "项目将使用独立会话。请口述要交给编程智能体的任务。"
+choose_repository = "请在“项目”中选择要关联到此项目的代码库，之后即可在其中启动编码任务。"
+not_app = "要启动编码任务，请打开“项目”并选择项目的代码库。"
+open_projects = "打开项目"
+close = "关闭"
+no_brain = "没有就绪的智能。请先在助手设置中设置一个。"
+watch_offer = "这个项目提到了 {{site}}。要监听 {{site}} 上的对话，还是改为选择一个智能？"
+watch_start = "监听 {{site}} 上的对话"
+watch_brain = "改为选择一个智能"
+
+[lexicon]
+new_project = ["开始一个新项目", "创建一个新项目", "新建一个项目", "开始一个项目", "创建一个项目", "开始新项目", "新建项目", "新项目"]
+goal_lead = ["我想让你", "我希望你", "目标是", "让你", "来"]
+work_on = ["我想做", "我想处理", "我要做", "继续项目", "回到项目", "继续", "处理"]
+name_lead = ["项目", "这个项目", "我的"]
+name_end = ["项目", "吧"]
+app = ["clone studio", "clonestudio", "你的代码", "你自己的代码"]
+watch_yes = ["是", "好的", "监听", "监听对话", "开始监听"]
+watch_brain_choice = ["智能", "选择智能", "大脑", "不", "不要"]

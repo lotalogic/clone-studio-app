@@ -1,0 +1,134 @@
+# Campagne de prospection depuis un fichier CSV de contacts (`outreach.rs`,
+# `workflows/outreach.rs`).
+
+[texts]
+title = "Campagne de prospection"
+pick_file = "Choisissez le fichier CSV de contacts à utiliser."
+file_unreadable = "Impossible de lire ce fichier. Choisissez un fichier CSV de contacts lisible."
+file_too_large = "Ce fichier est trop volumineux. Choisissez un fichier CSV plus petit."
+file_empty = "Aucun contact n’a été trouvé dans ce fichier CSV."
+contacts_loaded = "{{count}} contacts chargés."
+site = "Quelle messagerie utiliser pour cette campagne ?"
+form = "Comment envoyer les messages : en message vocal ou en message texte ?"
+form_voice = "Messages vocaux"
+form_text = "Messages texte"
+voice = "Quelle voix utiliser pour les messages vocaux ?"
+voice_missing = "Aucune voix ne s’appelle « {{name}} ». Choisissez-en une ci-dessous."
+voice_which_model = "Vous avez plusieurs voix nommées {{name}}. Laquelle ?"
+goal_ask = "Quel est l’objectif de cette campagne ? Dites-le ou écrivez-le."
+goal_label = "Objectif de la campagne"
+drafting = "Rédaction du modèle de message…"
+draft_failed = "Impossible de rédiger un modèle automatiquement. Écrivez ou dictez votre modèle ci-dessous."
+template_title = "Modèle de message"
+template_say = "Voici le modèle de message rédigé. Modifiez-le si besoin, puis passez contact par contact ou choisissez le mode par lot."
+template_label = "Modèle de message"
+template_empty = "Dites ou écrivez d’abord un modèle de message."
+template_too_long = "Le modèle de message est trop long ({{max}} caractères au maximum)."
+placeholder_hint = "Variables remplies en code pour chaque contact : {first_name}, {name}, {company}."
+preview_title = "Aperçu pour {{name}}"
+start_review = "Passer contact par contact"
+redraft = "Rédiger à nouveau"
+batch_open = "Envoyer par lot…"
+opening_contact = "Ouverture du contact {{current}} sur {{total}}…"
+contact_title = "Contact {{current}} sur {{total}} : {{name}}"
+contact_say = "Message prêt pour {{name}}. Envoyer, passer ou arrêter."
+contact_message_label = "Message à envoyer"
+send_voice = "Envoyer en message vocal"
+send_text = "Envoyer en message texte"
+next = "Suivant"
+skip = "Passer"
+stop = "Arrêter"
+open_page = "Ouvrir la page moi-même"
+retry_open = "Réessayer l’ouverture"
+contact_not_found = "Aucune discussion trouvée pour {{name}}. Choisissez une ligne, ouvrez-la vous-même ou passez."
+contact_several = "Plusieurs discussions correspondent. Choisissez la bonne ci-dessous ou passez."
+text_confirm_title = "Envoyer le message texte"
+text_confirm_say = "Vérifiez le destinataire et le message, puis cochez la case et confirmez l’envoi."
+text_confirm_check = "Je souhaite envoyer ce message texte à ce contact maintenant"
+text_confirm_send = "Envoyer le message texte"
+text_confirm_tick = "Cochez la case pour envoyer ce message texte."
+fact_recipient = "Destinataire : {{name}} ({{site}})"
+contact_sent = "Message envoyé à {{name}}."
+text_send_failed = "Impossible d’envoyer le message texte sur cette page."
+finished = "Campagne terminée : {{sent}} envoyés, {{skipped}} passés."
+stopped = "Campagne arrêtée : {{sent}} envoyés, {{skipped}} passés."
+summary_line = "{{count}} contacts · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Démarrer l’envoi par lot"
+confirm_say = "Vérifiez le nombre de contacts, le modèle, la forme et les limites, puis cochez la case pour lancer le mode par lot."
+confirm_check = "Je comprends que Clone Studio enverra ce message aux contacts du fichier dans ces limites et à ce rythme"
+confirm_start = "Lancer le mode par lot"
+tick = "Cochez la case pour lancer le mode par lot."
+fact_contacts = "Contacts dans le fichier : {{count}}"
+fact_template = "Modèle : {{template}}"
+fact_form_voice = "Forme : message vocal avec {{voice}} ({{site}})"
+fact_form_text = "Forme : message texte ({{site}})"
+fact_limits = "Au plus {{max}} contacts (max 100) · Rythme : 1 contact toutes les {{mins}} min (min 2 min)"
+contacts_label = "Contacts max : {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+pace_label = "Rythme : {{mins}} min / contact"
+pace_less = "−1 min"
+pace_more = "+1 min"
+strip = "Prospection : {{done}} / {{limit}} ({{site}})"
+stop_button = "Arrêter"
+started = "Envoi par lot démarré. Vous pouvez l’arrêter à tout moment."
+stopped = "Envoi par lot arrêté."
+finished = "Envoi par lot terminé : {{sent}} envoyés, {{failed}} ignorés."
+stopped_limit = "Limite de l’envoi par lot atteinte : {{sent}} envoyés, {{failed}} ignorés."
+stopped_page = "Envoi par lot arrêté : la page de messagerie n’est plus disponible."
+
+[lexicon]
+campaign = [
+    "campagne de prospection",
+    "prospection",
+    "contacter les personnes",
+    "contacter les gens",
+    "contacte les personnes",
+    "contacte les gens",
+    "contacter mes contacts",
+    "fichier de contacts",
+    "liste de contacts",
+    "démarcher les personnes",
+    "démarcher les contacts",
+]
+form_voice = [
+    "vocal",
+    "vocaux",
+    "message vocal",
+    "messages vocaux",
+    "en vocal",
+    "par vocal",
+    "audio",
+]
+form_text = [
+    "texte",
+    "message texte",
+    "messages texte",
+    "en texte",
+    "par texte",
+    "écrit",
+    "par écrit",
+]
+stop = [
+    "arrête la prospection",
+    "arrêter la prospection",
+    "stop la prospection",
+    "arrête la campagne",
+    "arrêter la campagne",
+    "arrête le lot",
+    "arrête l envoi par lot",
+    "arrête les envois",
+]
+action_next = ["suivant", "contact suivant"]
+action_skip = ["passer", "passe", "ignorer", "ignore"]
+action_stop = ["arrêter", "arrête", "stop", "terminer"]
+goal_conj = ["et", "pour"]
+col_first_name = ["prenom", "prénom", "first name", "first_name"]
+col_last_name = ["nom de famille", "nom_de_famille", "last name", "last_name"]
+col_name = ["nom", "nom complet", "contact", "destinataire", "personne"]
+col_phone = ["telephone", "téléphone", "tel", "tél", "portable", "mobile", "gsm", "numero", "numéro", "whatsapp"]
+col_handle = ["pseudo", "identifiant", "utilisateur", "compte", "handle", "discord"]
+col_site = ["site", "plateforme", "service", "canal", "messagerie", "reseau", "réseau"]
+col_company = ["entreprise", "societe", "société", "organisation", "compagnie"]

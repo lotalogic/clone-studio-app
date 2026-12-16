@@ -1,0 +1,62 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+no_back = "이전 폴더가 없습니다."
+no_forward = "다음 폴더가 없습니다."
+cleared = "선택을 지웠습니다."
+nothing_selected = "아직 선택된 것이 없습니다."
+use_path = "절대 경로나 알려진 위치를 사용하세요."
+denied = "Clone Studio가 이 폴더를 읽을 수 없습니다. 다른 폴더를 선택하세요."
+denied_macos = "Clone Studio가 이 폴더를 읽을 수 없습니다. 처음에는 macOS가 권한을 묻습니다(시스템 설정, 개인정보 보호 및 보안, 파일 및 폴더). 다른 폴더를 선택하거나 허용하세요."
+not_found = "이 폴더는 더 이상 없습니다."
+not_a_folder = "폴더가 아닙니다."
+unreadable = "이 폴더를 읽을 수 없습니다: {{error}}"
+display_only = "표시만 됩니다."
+unplayable = "이 형식의 파일은 읽을 수 없습니다."
+at_root = "최상위에"
+which = "{{count}}개가 보입니다: {{list}}. 어느 것인가요?"
+show_all = "모든 파일을 표시합니다."
+audio_only = "오디오와 동영상만 표시합니다."
+by_date = "최신순입니다."
+by_name = "이름순입니다."
+
+[texts.places]
+home = "홈"
+desktop = "데스크탑"
+documents = "문서"
+downloads = "다운로드"
+music = "음악"
+movies = "동영상"
+videos = "동영상"
+
+[lexicon]
+that_one = ["그거", "이거"]
+back = ["뒤로", "이전 폴더"]
+forward = ["앞으로", "다음 폴더"]
+select_all = ["모두 선택", "전체 선택"]
+select_none = ["선택 해제", "모두 선택 해제"]
+confirm = ["열어줘", "선택한 것 열어", "확인", "다 됐어"]
+select_words = ["선택", "추가"]
+unselect_words = ["해제", "빼줘"]
+also = ["도"]
+and_words = ["그리고", "와", "과"]
+up = ["위로", "상위 폴더", "한 단계 위로", "위 폴더"]
+show_all = ["전부 보여 줘", "모두 보여 줘", "모든 파일", "전체 보기"]
+audio_only = ["오디오만", "소리 파일만"]
+by_date = ["날짜순", "날짜순으로", "최신순"]
+by_name = ["이름순", "이름순으로"]
+newest = ["가장 최근", "최신", "최근 것", "제일 최근 거"]
+dir_words = ["폴더", "디렉터리"]
+file_words = ["파일", "녹음"]
+filler = ["열어", "열어 줘", "가", "가 줘", "선택", "골라", "써", "내", "제", "이라는", "라는", "거", "것", "좀"]
+
+[lexicon.places]
+home = ["홈", "홈 폴더"]
+desktop = ["데스크탑", "바탕화면", "데스크톱"]
+documents = ["문서", "도큐먼트"]
+downloads = ["다운로드"]
+music = ["음악"]
+movies = ["동영상", "영화", "비디오"]
+
+[texts.selected]
+other = "{{n}}개 선택됨."

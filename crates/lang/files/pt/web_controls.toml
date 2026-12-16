@@ -1,0 +1,15 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[lexicon]
+pause = ["pausa", "pausar", "retomar"]
+send = ["enviar"]
+discard = ["apagar", "eliminar", "excluir", "descartar", "cancelar"]
+download = ["baixar", "transferir", "guardar", "salvar"]
+options = ["opç", "menu", "mais", "ações"]
+sign_in = ["entrar", "iniciar sessão", "fazer login"]
+qr = ["qr", "digitalizar", "escanear", "ligar um dispositivo", "conectar um dispositivo", "dispositivos conectados"]
+close = ["fechar", "agora não", "mais tarde", "talvez mais tarde", "ignorar", "dispensar"]
+ack = ["continuar", "ok", "entendi", "concluído"]
+choice = ["cookie", "cookies", "consentimento", "rastreamento", "privacidade", "dados pessoais", "termos", "condições", "política", "aceitar", "concordo", "notificações", "localização", "câmera", "microfone", "assinar", "inscrever", "premium", "pagamento", "baixar o aplicativo", "abrir o aplicativo", "usar o aplicativo", "sair", "apagar", "senha"]
+consent = ["cookie", "cookies", "consentimento", "rastreamento", "rgpd", "lgpd"]
+refuse = ["recusar", "rejeitar", "rejeitar tudo", "recusar tudo", "continuar sem aceitar", "apenas essenciais", "somente necessários", "apenas necessários", "usar apenas cookies necessários"]

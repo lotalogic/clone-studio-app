@@ -1,0 +1,108 @@
+# Campagna di contatto da un file CSV (`outreach.rs`, `workflows/outreach.rs`).
+
+[texts]
+title = "Campagna di contatto"
+pick_file = "Scegli il file CSV dei contatti da usare."
+file_unreadable = "Impossibile leggere questo file. Scegli un file CSV di contatti leggibile."
+file_too_large = "Questo file è troppo grande. Scegli un file CSV più piccolo."
+file_empty = "Nessun contatto trovato in questo file CSV."
+contacts_loaded = "{{count}} contatti caricati."
+site = "Quale servizio di messaggistica devo usare per questa campagna?"
+form = "Come inviare i messaggi: come messaggi vocali o di testo?"
+form_voice = "Messaggi vocali"
+form_text = "Messaggi di testo"
+voice = "Quale voce devo usare per i messaggi vocali?"
+voice_missing = "Non esiste una voce chiamata «{{name}}». Scegline una qui sotto."
+voice_which_model = "Hai più voci chiamate {{name}}. Quale?"
+goal_ask = "Qual è l’obiettivo di questa campagna? Dillo o scrivilo."
+goal_label = "Obiettivo della campagna"
+drafting = "Stesura del modello di messaggio…"
+draft_failed = "Impossibile creare un modello automaticamente. Scrivi o detta il tuo modello qui sotto."
+template_title = "Modello di messaggio"
+template_say = "Ecco il modello creato. Modificalo se necessario, poi verifica contatto per contatto o scegli la modalità a lotti."
+template_label = "Modello di messaggio"
+template_empty = "Dì o scrivi prima un modello di messaggio."
+template_too_long = "Il modello di messaggio è troppo lungo (al massimo {{max}} caratteri)."
+placeholder_hint = "Segnaposto compilati nel codice per ogni contatto: {first_name}, {name}, {company}."
+preview_title = "Anteprima per {{name}}"
+start_review = "Controlla contatto per contatto"
+redraft = "Riscrivi modello"
+batch_open = "Invia a lotti…"
+opening_contact = "Apertura contatto {{current}} di {{total}}…"
+contact_title = "Contatto {{current}} di {{total}}: {{name}}"
+contact_say = "Messaggio pronto per {{name}}. Invia, salta o ferma."
+contact_message_label = "Messaggio da inviare"
+send_voice = "Invia come messaggio vocale"
+send_text = "Invia messaggio di testo"
+next = "Avanti"
+skip = "Salta"
+stop = "Ferma"
+open_page = "Apri la pagina da solo"
+retry_open = "Riprova ad aprire"
+contact_not_found = "Nessuna chat trovata per {{name}}. Scegli una riga, aprila tu stesso o salta."
+contact_several = "Più chat corrispondono. Scegli quella giusta qui sotto o salta."
+text_confirm_title = "Invia messaggio di testo"
+text_confirm_say = "Controlla destinatario e messaggio, spunta la casella e conferma per inviare."
+text_confirm_check = "Voglio inviare questo messaggio di testo a questo contatto ora"
+text_confirm_send = "Invia messaggio di testo"
+text_confirm_tick = "Spunta la casella per inviare questo messaggio di testo."
+fact_recipient = "Destinatario: {{name}} ({{site}})"
+contact_sent = "Messaggio inviato a {{name}}."
+text_send_failed = "Impossibile inviare il messaggio di testo su questa pagina."
+finished = "Campagna terminata: {{sent}} inviati, {{skipped}} saltati."
+stopped = "Campagna fermata: {{sent}} inviati, {{skipped}} saltati."
+summary_line = "{{count}} contatti · {{form}} · {{site}}"
+
+[texts.batch]
+confirm_title = "Avvia invio a lotti"
+confirm_say = "Controlla numero di contatti, modello, formato e limiti, poi spunta la casella per avviare."
+confirm_check = "Comprendo che Clone Studio invierà questo messaggio ai contatti del file entro questi limiti e questo ritmo"
+confirm_start = "Avvia modalità a lotti"
+tick = "Spunta la casella per avviare la modalità a lotti."
+fact_contacts = "Contatti nel file: {{count}}"
+fact_template = "Modello: {{template}}"
+fact_form_voice = "Formato: messaggio vocale con {{voice}} ({{site}})"
+fact_form_text = "Formato: messaggio di testo ({{site}})"
+fact_limits = "Al massimo {{max}} contatti (max 100) · Ritmo: 1 contatto ogni {{mins}} min (min 2 min)"
+contacts_label = "Max contatti: {{max}}"
+contacts_less = "−5"
+contacts_more = "+5"
+pace_label = "Ritmo: {{mins}} min / contatto"
+pace_less = "−1 min"
+pace_more = "+1 min"
+strip = "Campagna: {{done}} / {{limit}} ({{site}})"
+stop_button = "Ferma"
+started = "Invio a lotti avviato. Puoi fermarlo in qualsiasi momento."
+stopped = "Invio a lotti fermato."
+finished = "Invio a lotti terminato: {{sent}} inviati, {{failed}} saltati."
+stopped_limit = "Limite dell’invio a lotti raggiunto: {{sent}} inviati, {{failed}} saltati."
+stopped_page = "Invio a lotti fermato: la pagina di messaggistica non è più disponibile."
+
+[lexicon]
+campaign = [
+    "campagna di contatto",
+    "campagna",
+    "contattare le persone",
+    "contatta le persone",
+    "file dei contatti",
+    "lista contatti",
+]
+form_voice = ["voce", "vocale", "messaggio vocale", "messaggi vocali", "audio"]
+form_text = ["testo", "messaggio di testo", "messaggi di testo", "scritto"]
+stop = [
+    "ferma la campagna",
+    "interrompi la campagna",
+    "ferma i lotti",
+    "ferma l invio",
+]
+action_next = ["avanti", "prossimo", "prossimo contatto"]
+action_skip = ["salta", "ignora"]
+action_stop = ["ferma", "stop", "termina"]
+goal_conj = ["e", "per"]
+col_first_name = ["nome", "primo nome"]
+col_last_name = ["cognome"]
+col_name = ["nome completo", "contatto", "destinatario", "persona"]
+col_phone = ["telefono", "cellulare", "numero", "tel"]
+col_handle = ["utente", "username", "handle", "account"]
+col_site = ["sito", "piattaforma", "servizio", "canale"]
+col_company = ["azienda", "societa", "società", "organizzazione"]

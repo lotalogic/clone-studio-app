@@ -1,0 +1,13 @@
+{
+  "stt": {
+    "id": "nemotron-3.5-asr",
+    "installed": true,
+    "name": "Nemotron 3.5 ASR"
+  },
+  "tts": {
+    "id": "zonos3-mini",
+    "installed": true,
+    "name": "ZONOS3-Mini"
+  },
+  "type": "models"
+}

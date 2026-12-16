@@ -1,0 +1,97 @@
+# Les modèles d'une famille sur la scène (models_list) : ceux qui sont
+# installés, puis ceux qu'on peut installer, chacun avec Installer.
+
+[texts]
+title_all = "Modèles"
+title_voice = "Modèles de voix"
+title_speech_to_text = "Modèles de reconnaissance vocale"
+title_language = "Modèles de langage"
+title_cleaner = "Modèles de nettoyage audio"
+title_voice_detector = "Modèles de détection de la voix"
+say = "Voici les modèles : ceux qui sont installés, puis ceux que vous pouvez installer."
+installed = "Installés"
+available.one = "À installer · 1 modèle"
+available.other = "À installer · {{n}} modèles"
+available_matching = "À installer, correspondant à « {{words}} »"
+nothing_installed = "Aucun n’est installé."
+nothing_available = "Tout est installé."
+install = "Installer {{model}}"
+close = "Fermer"
+show_all = "Tout afficher"
+choose = "Choisissez un modèle à installer, ou fermez la liste."
+several = "Plusieurs modèles correspondent : dites son nom complet, ou appuyez sur Installer sur l’un d’eux."
+none_fits = "Aucun modèle de la liste ne porte ce nom."
+use = "Utiliser {{model}}"
+now_used = "{{model}} est maintenant le modèle de reconnaissance vocale utilisé."
+already_in_use = "{{model}} est déjà utilisé."
+already_installed = "{{model}} est déjà installé : appuyez sur Utiliser, ou dites « utilise {{model}} »."
+already_installed_only = "{{model}} est déjà installé."
+not_installed = "{{model}} n’est pas encore installé : appuyez sur Installer, ou dites « installe {{model}} »."
+not_installed_several = "Aucun modèle installé ne porte ce nom : ceux qu’on peut installer sont affichés."
+several_installed = "Plusieurs modèles installés correspondent : dites son nom complet, ou appuyez sur Utiliser sur l’un d’eux."
+in_use = "en cours d’utilisation"
+loaded = "chargé"
+clones = "clone des voix"
+presets = "voix toutes prêtes"
+family_voice = "voix"
+family_speech_to_text = "reconnaissance vocale"
+family_language = "langage"
+family_cleaner = "nettoyage audio"
+family_voice_detector = "détection de la voix"
+installed_elsewhere = "S’installe depuis les réglages de l’assistant ou à la première utilisation."
+
+too_large_tag = "trop lourd pour cet ordinateur"
+too_large = "Trop lourd pour cet ordinateur : il faut environ {{need}}, {{available}} disponibles ({{total}} en tout)."
+too_large_total = "Trop lourd pour cet ordinateur : il faut environ {{need}}, {{total}} en tout."
+too_large_available = "Trop lourd pour cet ordinateur : il faut environ {{need}}, {{available}} disponibles."
+install_too_large = "Installer quand même (trop lourd pour cet ordinateur)"
+caution_may_answer = "Peut répondre à ce qui a été dit au lieu de le transcrire (une question ou une commande courte) : peu adapté aux commandes vocales."
+made_for.one = "Spécialisé en {{language}} · 1 modèle"
+made_for.other = "Spécialisés en {{language}} · {{n}} modèles"
+general.one = "Généraliste et multilingue · 1 modèle"
+general.other = "Généralistes et multilingues · {{n}} modèles"
+other_languages.one = "Langue {{language}} non prise en charge · 1 modèle"
+other_languages.other = "Langue {{language}} non prise en charge · {{n}} modèles"
+
+section_voice = "Synthèse vocale"
+section_speech_to_text = "Reconnaissance vocale"
+section_language = "Intelligence"
+section_cleaner = "Nettoyage audio"
+section_voice_detector = "Détection de la voix"
+count_installed.one = "1 installé"
+count_installed.other = "{{n}} installés"
+count_available.one = "1 à installer"
+count_available.other = "{{n}} à installer"
+count_ready.one = "1 intelligence"
+count_ready.other = "{{n}} intelligences"
+brains_title = "Les modèles d’intelligence de l’assistant"
+local_installed = "Modèles locaux installés"
+nothing_installed_local = "Aucun modèle local n’est installé."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "Variante : {{family}}"
+variant_installed = "installé"
+
+[lexicon]
+show = ["montre", "montre moi", "montre nous", "affiche", "affiche moi", "liste", "liste moi", "donne moi", "fais moi voir", "je veux voir", "quels sont", "c'est quoi", "quels", "je voudrais voir", "n'affiche que", "ne montre que", "ne montre moi que", "ne liste que", "affiche seulement", "affiche moi seulement", "affiche uniquement", "affiche moi uniquement", "affiche juste", "affiche moi juste", "montre seulement", "montre moi seulement", "montre uniquement", "montre moi uniquement", "montre juste", "montre moi juste", "liste seulement", "liste uniquement"]
+every = ["les modèles", "modèles", "tous les modèles", "les modèles disponibles", "les modèles installés", "la liste des modèles", "la liste de tous les modèles"]
+voice = ["les modèles de voix", "modèles de voix", "les modèles de voix disponibles", "modèles de voix disponibles", "tous les modèles de voix", "la liste des modèles de voix", "les modèles de voix installables", "les modèles de voix que je peux installer", "les modèles vocaux", "modèles vocaux", "les modèles vocaux disponibles", "modèles vocaux disponibles", "tous les modèles vocaux", "la liste des modèles vocaux", "les modèles vocaux installables", "les modèles vocaux que je peux installer", "les modèles de synthèse vocale", "modèles de synthèse vocale", "les modèles de synthèse vocale disponibles", "modèles de synthèse vocale disponibles", "tous les modèles de synthèse vocale", "la liste des modèles de synthèse vocale", "les modèles de synthèse vocale installables", "les modèles de synthèse vocale que je peux installer", "les modèles de synthèse", "modèles de synthèse", "les modèles de synthèse disponibles", "modèles de synthèse disponibles", "tous les modèles de synthèse", "la liste des modèles de synthèse", "les modèles de synthèse installables", "les modèles de synthèse que je peux installer", "les modèles tts", "modèles tts", "les modèles tts disponibles", "modèles tts disponibles", "tous les modèles tts", "la liste des modèles tts", "les modèles tts installables", "les modèles tts que je peux installer", "les modèles text to speech", "modèles text to speech", "les modèles text to speech disponibles", "modèles text to speech disponibles", "tous les modèles text to speech", "la liste des modèles text to speech", "les modèles text to speech installables", "les modèles text to speech que je peux installer"]
+speech_to_text = ["les modèles de reconnaissance vocale", "modèles de reconnaissance vocale", "les modèles de reconnaissance vocale disponibles", "modèles de reconnaissance vocale disponibles", "tous les modèles de reconnaissance vocale", "la liste des modèles de reconnaissance vocale", "les modèles de reconnaissance vocale installables", "les modèles de reconnaissance vocale que je peux installer", "les modèles de reconnaissance de la parole", "modèles de reconnaissance de la parole", "les modèles de reconnaissance de la parole disponibles", "modèles de reconnaissance de la parole disponibles", "tous les modèles de reconnaissance de la parole", "la liste des modèles de reconnaissance de la parole", "les modèles de reconnaissance de la parole installables", "les modèles de reconnaissance de la parole que je peux installer", "les modèles de transcription", "modèles de transcription", "les modèles de transcription disponibles", "modèles de transcription disponibles", "tous les modèles de transcription", "la liste des modèles de transcription", "les modèles de transcription installables", "les modèles de transcription que je peux installer", "les modèles speech to text", "modèles speech to text", "les modèles speech to text disponibles", "modèles speech to text disponibles", "tous les modèles speech to text", "la liste des modèles speech to text", "les modèles speech to text installables", "les modèles speech to text que je peux installer", "les modèles stt", "modèles stt", "les modèles stt disponibles", "modèles stt disponibles", "tous les modèles stt", "la liste des modèles stt", "les modèles stt installables", "les modèles stt que je peux installer", "les modèles whisper", "modèles whisper", "les modèles whisper disponibles", "modèles whisper disponibles", "tous les modèles whisper", "la liste des modèles whisper", "les modèles whisper installables", "les modèles whisper que je peux installer", "les modèles de reconnaissance de voix", "modèles de reconnaissance de voix", "les modèles de reconnaissance de voix disponibles", "modèles de reconnaissance de voix disponibles", "tous les modèles de reconnaissance de voix", "la liste des modèles de reconnaissance de voix", "les modèles de reconnaissance de voix installables", "les modèles de reconnaissance de voix que je peux installer"]
+language = ["les llm", "les llms", "llm", "llms", "les modèles llm", "les grands modèles de langage", "les modèles de langage", "modèles de langage", "les modèles de langage disponibles", "modèles de langage disponibles", "tous les modèles de langage", "la liste des modèles de langage", "les modèles de langage installables", "les modèles de langage que je peux installer", "les modèles locaux", "modèles locaux", "les modèles locaux disponibles", "modèles locaux disponibles", "tous les modèles locaux", "la liste des modèles locaux", "les modèles locaux installables", "les modèles locaux que je peux installer", "les modèles llm", "modèles llm", "les modèles llm disponibles", "modèles llm disponibles", "tous les modèles llm", "la liste des modèles llm", "les modèles llm installables", "les modèles llm que je peux installer"]
+cleaner = ["les modèles de nettoyage audio", "modèles de nettoyage audio", "les modèles de nettoyage audio disponibles", "modèles de nettoyage audio disponibles", "tous les modèles de nettoyage audio", "la liste des modèles de nettoyage audio", "les modèles de nettoyage audio installables", "les modèles de nettoyage audio que je peux installer", "les modèles de nettoyage", "modèles de nettoyage", "les modèles de nettoyage disponibles", "modèles de nettoyage disponibles", "tous les modèles de nettoyage", "la liste des modèles de nettoyage", "les modèles de nettoyage installables", "les modèles de nettoyage que je peux installer", "les modèles de débruitage", "modèles de débruitage", "les modèles de débruitage disponibles", "modèles de débruitage disponibles", "tous les modèles de débruitage", "la liste des modèles de débruitage", "les modèles de débruitage installables", "les modèles de débruitage que je peux installer", "les modèles de réduction de bruit", "modèles de réduction de bruit", "les modèles de réduction de bruit disponibles", "modèles de réduction de bruit disponibles", "tous les modèles de réduction de bruit", "la liste des modèles de réduction de bruit", "les modèles de réduction de bruit installables", "les modèles de réduction de bruit que je peux installer"]
+voice_detector = ["les modèles de détection de la voix", "modèles de détection de la voix", "les modèles de détection de la voix disponibles", "modèles de détection de la voix disponibles", "tous les modèles de détection de la voix", "la liste des modèles de détection de la voix", "les modèles de détection de la voix installables", "les modèles de détection de la voix que je peux installer", "les modèles de détection vocale", "modèles de détection vocale", "les modèles de détection vocale disponibles", "modèles de détection vocale disponibles", "tous les modèles de détection vocale", "la liste des modèles de détection vocale", "les modèles de détection vocale installables", "les modèles de détection vocale que je peux installer", "les modèles vad", "modèles vad", "les modèles vad disponibles", "modèles vad disponibles", "tous les modèles vad", "la liste des modèles vad", "les modèles vad installables", "les modèles vad que je peux installer"]
+brain = ["cerveau", "cerveaux", "le cerveau", "les cerveaux", "les cerveaux de l'assistant", "intelligence", "intelligences", "l'intelligence", "les intelligences", "modèle d'intelligence", "modèles d'intelligence", "le modèle d'intelligence", "les modèles d'intelligence", "les modèles d'intelligence de l'assistant", "les intelligences de l'assistant"]
+install = ["installe", "installe moi", "installer", "télécharge", "télécharge moi", "je veux", "mets"]
+install_verb = ["installe", "installe moi", "installer", "télécharge", "télécharge moi"]
+model_word = ["le modèle", "modèle", "le", "la", "un", "celui qui s'appelle", "le modèle qui s'appelle"]
+model_after = ["s'il te plaît", "s'il vous plaît", "stp"]
+close = ["ferme", "ferme la liste", "c'est bon", "c'est tout", "terminé"]
+show_all = ["tout afficher", "affiche tout", "montre tout", "toute la liste", "tous"]
+use = ["utilise", "utilise moi", "utiliser", "utilise le modèle", "utiliser le modèle", "passe sur", "passe sur le modèle", "passe à", "passe au modèle", "bascule sur", "bascule sur le modèle", "reviens sur", "active", "active le modèle", "sélectionne", "sélectionne le modèle", "choisis", "choisis le modèle", "prends", "prends le modèle"]
+use_verb = ["utilise le modèle", "utiliser le modèle", "passe sur le modèle", "passe au modèle", "bascule sur le modèle", "active", "active le modèle", "sélectionne le modèle", "choisis le modèle", "prends le modèle"]

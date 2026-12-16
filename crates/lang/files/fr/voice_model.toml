@@ -1,0 +1,7 @@
+# « Utilise le modèle X » : ce que l'assistant en dit.
+
+[texts]
+preview = "Bonjour, voici ma voix."
+now_using = "J’utilise maintenant {{model}}, avec la voix {{voice}}."
+install_first = "Il faut d’abord installer {{model}} : confirmez le téléchargement à l’écran."
+already = "J’utilise déjà {{model}}."

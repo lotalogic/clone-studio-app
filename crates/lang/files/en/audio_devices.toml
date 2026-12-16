@@ -1,0 +1,75 @@
+# The audio inputs and outputs: their spoken summary and how a device is
+# named when said ("the AirPods", "the MacBook mic", "the default one").
+
+[texts]
+input = "Input"
+output = "Output"
+# {{kind}}: input or output above; {{device}}: the device's own name.
+in_use = "{{kind}}: {{device}}."
+none = "{{kind}}: none."
+unplugged = "The chosen device is unplugged: the system's is used."
+# {{count}}: the number, spelled and capitalised ("Two").
+[texts.other_inputs]
+one = "{{count}} other input available."
+other = "{{count}} other inputs available."
+[texts.other_outputs]
+one = "{{count}} other output available."
+other = "{{count}} other outputs available."
+
+[lexicon]
+# Words that never tell two devices apart.
+filler = ["the", "a", "an", "my", "your", "of", "on", "to", "with", "this", "that"]
+# The kind's own words: they say which list, not which device.
+generic = [
+    "mic", "mike", "microphone", "microphones", "input", "inputs", "output", "outputs",
+    "speaker", "speakers", "audio", "device", "sound", "built", "builtin", "in",
+]
+# The system default device.
+default = ["default", "system"]
+# The device used before the last switch.
+previous = ["previous", "old", "before"]
+# Said with "previous" ("go back to the old one").
+back = ["back", "go"]
+# A headset's hands-free endpoint, as device names spell it (Bluetooth
+# HFP: "Headset (WH-1000XM4 Hands-Free AG Audio)").
+hands_free = ["hands free", "handsfree"]
+# Which list the words name.
+input_words = ["mic", "microphone", "input"]
+output_words = ["output", "speakers", "speaker", "loudspeakers", "loudspeaker"]
+
+# A family of devices, said in a word, and the words device names spell it
+# with (brands are the same in every language).
+[lexicon.headphones]
+said = ["headphones", "headset", "earphones", "earbuds"]
+names = ["headphones", "headset", "airpods", "earpods", "buds", "beats", "bose", "jabra", "wh"]
+[lexicon.screen]
+said = ["display", "monitor", "tv", "hdmi"]
+# Windows names a screen's sound after the graphics card that carries it:
+# "DELL U2720Q (NVIDIA High Definition Audio)", "1 - SyncMaster (AMD …)".
+names = [
+    "display", "monitor", "hdmi", "displayport", "tv", "lg", "dell", "samsung", "syncmaster",
+    "nvidia", "amd",
+]
+# Speakers as people say it; the system's own word ("Speakers") only says
+# the list (see generic).
+[lexicon.speakers]
+said = ["loudspeakers", "loudspeaker"]
+names = ["speakers", "speaker"]
+
+# The stage's device scene (the audio_devices workflow).
+[texts.workflow]
+title = "Audio devices"
+# Said when the scene shows: never the list, the screen shows it.
+say = "Here are the audio devices."
+microphone = "Microphone"
+output = "Output"
+in_use = " · in use"
+system_default = " · system default"
+test = "Test the output"
+done = "Done"
+unknown = "Unknown device."
+choose = "Choose a device."
+
+[lexicon.workflow]
+# Closes the scene.
+done = ["done", "close"]

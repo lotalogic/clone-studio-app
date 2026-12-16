@@ -1,0 +1,27 @@
+# The session's navigation history: back, forward, the list of actions.
+
+[texts]
+title = "History"
+prompt = "Here is what you did. Go back to one of them?"
+close = "Close"
+empty = "Nothing yet."
+just_now = "just now"
+minutes_ago.one = "{{n}} minute ago"
+minutes_ago.other = "{{n}} minutes ago"
+done = "done"
+cancelled = "cancelled"
+failed = "failed"
+open = "in progress"
+not_restorable = "Cannot be shown again"
+busy = "A step is at work: cancel it before going back."
+nothing_before = "Nothing before."
+nothing_after = "Nothing after."
+
+[lexicon]
+# Each compared with the whole short utterance (the name and fillers off).
+back = ["back", "go back", "previous screen", "previous page", "back to the previous screen"]
+forward = ["forward", "go forward", "next screen", "next page"]
+list = ["show the history", "show history", "history", "what did i do", "what have i done"]
+to_files = ["back to the file", "back to the files", "go back to the file", "go back to the files", "back to the selection", "go back to the selection"]
+to_list = ["back to the list", "go back to the list"]
+to_editor = ["back to the editor", "go back to the editor"]

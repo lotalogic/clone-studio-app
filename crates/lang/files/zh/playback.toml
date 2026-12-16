@@ -1,0 +1,6 @@
+# Machine-written (zh): awaits review by a native speaker. 播放请求的声音时说的播放命令。
+
+[lexicon]
+stop = ["停", "停止", "停下", "别放了", "够了", "安静"]
+pause = ["暂停", "等一下"]
+resume = ["继续", "继续播放", "播放", "接着放"]

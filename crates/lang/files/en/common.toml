@@ -1,0 +1,40 @@
+# Words shared by every flow: lists, yes and no, cancel, back.
+
+[texts]
+# "A, B or C": {{items}} is every item but the last, joined by list_separator.
+or_list = "{{items}} or {{last}}"
+list_separator = ", "
+
+# The name of a language, by its code, as said in this language.
+[texts.language_names]
+fr = "French"
+en = "English"
+de = "German"
+es = "Spanish"
+it = "Italian"
+pt = "Portuguese"
+nl = "Dutch"
+zh = "Chinese"
+ja = "Japanese"
+ko = "Korean"
+ar = "Arabic"
+he = "Hebrew"
+
+# The same names inside a sentence ("in French"): French writes them in
+# lower case.
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "French"
+en = "English"
+de = "German"
+es = "Spanish"
+it = "Italian"
+pt = "Portuguese"
+nl = "Dutch"
+zh = "Chinese"
+ja = "Japanese"
+ko = "Korean"
+ar = "Arabic"
+he = "Hebrew"
+hi = "Hindi"

@@ -1,0 +1,102 @@
+# ZONOS3-Mini (Zyphra), run by its native ggml server (engine kind
+# zonos-server: crates/engine/src/zonos/). Data only: the kind is code
+# (the runtime, its process, the speaker embedding, the condition rows);
+# this entry describes the model. Facts moved here from registry.rs,
+# models.rs, facts.rs and zonos/mod.rs on 2026-11-27, unchanged.
+id = "zonos3-mini"
+engine = "zonos-server"
+name = "ZONOS3-Mini"
+description = "Zyphra's small voice cloning model, run by its native ggml server: it clones a voice from the audio alone (a speaker embedding, no transcript) and speaks a dozen languages; the default voice model of a first installation."
+upstream = [
+    "https://github.com/Zyphra/ZONOS3-Mini",
+    "https://huggingface.co/Zyphra/ZONOS3-Mini",
+]
+engine_tag = "zonos3-mini-2921b88"
+# float32 [192] speaker embedding, as written by spk-encoder-cli.
+profile_file = "voice.npy"
+# What the encoder expects and the server returns.
+sample_rate = 44100
+# About 1.6 GB: coexists with the local language model.
+residency = "light"
+default_voices = true
+spoken_names = ["zonos", "zonos mini", "zonos 3", "zonos 3 mini"]
+notes = [
+    "The native runtime (zonos3-server, spk-encoder-cli, the ggml libraries) is built by us per platform and shipped with the app; its size is the kind's estimate (zonos::RUNTIME_BYTES_ESTIMATE), added to the files below.",
+    "Requests use speaker_mode embedding, speaker_cfg_scale 2 and temperature 0.9, chosen by ear (2026-11-20).",
+    "The speaking rate measured on the reference is sent, clamped to 12.5 to 17.5 B/s (15.5 for short texts): see AGENTS.md, ZONOS3-Mini: the speaking rate is sent.",
+]
+
+[license]
+code = "MIT"
+code_url = "https://github.com/Zyphra/ZONOS3-Mini/blob/main/LICENSE"
+weights = "Apache-2.0"
+weights_url = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+commercial_use = true
+
+[capabilities]
+clones = true
+# Clones from a speaker embedding, which needs only the audio.
+needs_transcript = false
+reference_secs = [3.0, 20.0]
+languages = ["fr", "en", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "ar", "he"]
+streaming = false
+# The speaking-rate condition, scaled by the voice's speed tuning.
+speed = true
+style_controls = []
+watermark = false
+
+# The server's language code for each language (its text normalisation:
+# numbers, abbreviations; the accent comes from the embedding). From the
+# model's registry (model/src/zonos3/registries/languages.json, embedded in
+# zonos3-server, listed by /v2/capabilities as text_norm_languages),
+# checked against the installed runtime (build of 2026-11-17) on
+# 2026-11-25. One Portuguese (Brazilian), US English, Mandarin is cmn.
+[language_codes]
+fr = "fr_fr"
+en = "en_us"
+de = "de"
+es = "es"
+it = "it"
+pt = "pt_br"
+nl = "nl"
+zh = "cmn"
+ja = "ja"
+ko = "ko"
+ar = "ar"
+he = "he"
+
+# The default backbone, the waveform decoder the server requires next to
+# it, and the speaker encoder. Hashes from the Hugging Face tree API at the
+# pinned revision.
+[[files]]
+path = "gguf/backbone-ptq.gguf"
+repo = "Zyphra/ZONOS3-Mini"
+revision = "2921b8821772b0bd10a04456863d21abf9d2f283"
+size = 663150624
+sha256 = "66fceb6d73a8c30bde80249e4112bb308380ab7f3384fa11c8e4048115e4ceec"
+[[files]]
+path = "gguf/spk-encoder.gguf"
+repo = "Zyphra/ZONOS3-Mini"
+revision = "2921b8821772b0bd10a04456863d21abf9d2f283"
+size = 45385728
+sha256 = "9539f340b70be246005403b9c254732e180e85e0b3c57fb1973f0d6bc6c59bdc"
+[[files]]
+path = "gguf/zac-keep2.gguf"
+repo = "Zyphra/ZONOS3-Mini"
+revision = "2921b8821772b0bd10a04456863d21abf9d2f283"
+size = 452325440
+sha256 = "834e5b70b88294afc3c702a478487e0664dcc6b574c16fc6167d72444aabeafd"
+
+[memory]
+source = "measured"
+min_bytes = 1300000000
+max_bytes = 1800000000
+note = "zonos3-server's resident memory in the ZONOS3-Mini trial of 2026-11-20 on the M2 Pro (Metal), server running with a saved speaker embedding: 1.3 to 1.8 GB (about 1.6 GB in AGENTS.md)"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["metal", "vulkan"]
+cpu = false
+gpu_bytes = 1300000000
+note = "Run on Metal (the trial of 2026-11-20 on the M2 Pro) and on Vulkan (Windows, Radeon RX 5700 XT, 1.3 GB of dedicated video memory measured there beside the local language model); the processor alone was not measured."

@@ -1,0 +1,78 @@
+{
+  "rev": 13,
+  "root": {
+    "children": [
+      {
+        "id": "rule",
+        "props": {
+          "text": "Il est interdit de cloner la voix de quelqu’un sans son autorisation."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "act-keep-original",
+        "props": {
+          "help": "Gardé avec la voix, sur cet ordinateur seulement : elle pourra être refaite plus tard avec d’autres modèles. Décochez et l’enregistrement est supprimé une fois les voix créées.",
+          "kind": "toggle",
+          "label": "Garder l’enregistrement d’origine",
+          "value": true
+        },
+        "trusted": true,
+        "type": "input"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "cancelLabel": "Annuler",
+          "check": {
+            "label": "C’est ma propre voix, ou j’ai l’autorisation de la personne qui parle pour la cloner."
+          },
+          "confirmLabel": "Créer la voix",
+          "title": "« Ma voix » · Français · OmniVoice"
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Consentement"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Consentement",
+  "type": "scene"
+}

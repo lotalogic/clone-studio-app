@@ -1,0 +1,50 @@
+[texts]
+saved = "Opgeslagen."
+title = "Instellingen"
+say = "Kies een instelling."
+user_only = "Deze instelling vereist je klik."
+review = "Controleer de waarde en bevestig."
+confirm = "Bevestigen"
+advanced = "Geavanceerde opties"
+
+[texts.groups]
+assistant = "Assistent"
+voice = "Stem en audio"
+models = "Modellen"
+privacy = "Privacy en web"
+connections = "Verbindingen"
+advanced = "Geavanceerd"
+
+[lexicon]
+open = ["toon de instellingen", "toon de opties"]
+
+[lexicon.groups]
+assistant = ["Assistent"]
+voice = ["Stem en audio"]
+models = ["Modellen"]
+privacy = ["Privacy en web"]
+connections = ["Verbindingen"]
+advanced = ["Geavanceerd"]
+
+[texts.discord]
+portal = "Ik open het Discord-portaal om de toepassing Clone Studio te maken. Meld je zo nodig aan."
+terms = "Controleer de naam en de voorwaarden van Discord. Als je akkoord gaat, vink je het vakje aan op Discord en verstuur ik het formulier."
+owner = "Ik bevestig dat dit mijn Discord-account is en geef de bot toestemming om toegankelijke berichten te lezen. Alleen dit account mag antwoorden."
+invite = "De rechten zijn al geselecteerd. Kies je server, machtig de bot en klik op of zeg Doorgaan."
+room = "Kies een privékanaal. Alle leden kunnen de rapporten lezen."
+retry = "Controleer de machtiging en probeer opnieuw of kies handmatige invoer."
+authorize = "Bevestig het genereren van het token als Discord daarom vraagt. Ik vul het afgeschermde veld in."
+manual = "Handmatig invoeren"
+filled = "Het token staat in het afgeschermde veld en is nog niet opgeslagen. Klik op Doorgaan of zeg Doorgaan."
+save = "Dit token opslaan voor de Discord-bot van Clone Studio?"
+kept = "Het token is opgeslagen. Klik op Doorgaan of zeg Doorgaan."
+title = "Discord-bot instellen"
+next = "Doorgaan"
+token = "Open of maak een toepassing in het Discord Developer Portal. Schakel onder Bot de Message Content Intent in en sla op. Plak het token alleen in het afgeschermde veld en bevestig. Spreek het nooit uit. Ga verder als het al is opgeslagen."
+install = "Kies bij Installation voor Guild Install met bereik bot. Sta toe dat de bot het kanaal ziet, berichten stuurt, links insluit, openbare threads maakt en daarin schrijft. Voeg de bot met de installatielink toe aan je server."
+user = "Schakel in Discord onder Gebruikersinstellingen, Geavanceerd de ontwikkelaarsmodus in. Klik met rechts op je profiel, kopieer je gebruikers-ID, plak die hier en bevestig. Alleen dit account kan antwoorden."
+channel = "Kies een privétekstkanaal waar de bot toegang toe heeft. Alle leden kunnen de rapporten lezen. Klik met rechts op het kanaal, kopieer de kanaal-ID, plak die hier en bevestig."
+enable = "Schakel de bot in voor meldingen over ontwikkeltaken. Ga verder als hij al is ingeschakeld."
+test = "Klik op Testbericht verzenden en bevestig de verzending naar het gekozen kanaal."
+sent = "Discord heeft het testbericht geaccepteerd. Controleer het kanaal. Rapporten verschijnen daar of in threads."
+failed = "Verzenden mislukt. Ga terug, controleer het token, de kanaal-ID en de rechten van de bot en probeer opnieuw."

@@ -1,0 +1,18 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts.error]
+network = "공급업체 서버에 네트워크로 연결할 수 없어 설치 프로그램을 다운로드하지 못했습니다({{error}})."
+not_pinned = "거부됨: 설치 프로그램이 공급업체의 서버가 아닌 {{host}}에서 제공되었습니다."
+permission = "설치 프로그램에 프로그램을 설치할 위치(보통 ~/.local/bin)에 쓸 권한이 없습니다. 마지막 줄: {{tail}}"
+timeout = "설치가 15분 넘게 걸려 중지했습니다."
+cancelled = "설치를 취소했습니다."
+failed = "설치 프로그램이 실패했습니다(종료 코드 {{code}}). 마지막 줄: {{tail}}"
+by_signal = "신호에 의해"
+missing = "설치 프로그램은 끝났지만 {{program}}을(를) 있어야 할 위치에서 찾지 못했습니다."
+
+[texts]
+bad_path = "설정에 지정된 경로({{path}})를 사용할 수 없습니다. 어시스턴트 설정에서 고치거나 비우세요."
+installed = "{{name}}{{version}}이(가) 설치되었습니다({{path}})."
+installed_off_path = "{{name}}{{version}}이(가) {{path}}에 설치되었습니다. 이 폴더는 아직 터미널의 PATH에 없습니다. Clone Studio는 전체 경로를 사용합니다."
+old_copy_remove = "참고: 터미널은 여전히 이전 사본({{old}})을 실행합니다. 제거하려면: {{command}}"
+old_copy = "참고: 터미널은 여전히 이전 사본({{old}})을 실행하지만, Clone Studio는 새 사본을 사용합니다."

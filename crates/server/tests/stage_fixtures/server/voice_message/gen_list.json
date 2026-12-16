@@ -1,0 +1,161 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "act-gen",
+        "props": {
+          "density": "compact",
+          "empty": "Aucun audio généré pour l’instant.",
+          "items": [
+            {
+              "actions": [
+                {
+                  "icon": "play",
+                  "id": "listen",
+                  "label": "Écouter"
+                },
+                {
+                  "icon": "voice",
+                  "id": "send",
+                  "label": "Envoyer…",
+                  "tone": "primary"
+                },
+                {
+                  "icon": "download",
+                  "id": "export",
+                  "label": "Exporter"
+                },
+                {
+                  "icon": "trash",
+                  "id": "delete",
+                  "label": "Supprimer"
+                }
+              ],
+              "current": false,
+              "id": "g0",
+              "meta": "12 s · le 24/11/2025 · générée en 3,4 s",
+              "title": "Alice · Hello, I am on my way and should be there in ten minutes at…"
+            },
+            {
+              "actions": [
+                {
+                  "icon": "play",
+                  "id": "listen",
+                  "label": "Écouter"
+                },
+                {
+                  "icon": "voice",
+                  "id": "send",
+                  "label": "Envoyer…",
+                  "tone": "primary"
+                },
+                {
+                  "icon": "download",
+                  "id": "export",
+                  "label": "Exporter"
+                },
+                {
+                  "icon": "trash",
+                  "id": "delete",
+                  "label": "Supprimer"
+                }
+              ],
+              "current": false,
+              "id": "g1",
+              "meta": "23 s · le 24/11/2025",
+              "title": "John · Thanks for the call, see you tomorrow."
+            },
+            {
+              "actions": [
+                {
+                  "icon": "play",
+                  "id": "listen",
+                  "label": "Écouter"
+                },
+                {
+                  "icon": "voice",
+                  "id": "send",
+                  "label": "Envoyer…",
+                  "tone": "primary"
+                },
+                {
+                  "icon": "download",
+                  "id": "export",
+                  "label": "Exporter"
+                },
+                {
+                  "icon": "trash",
+                  "id": "delete",
+                  "label": "Supprimer"
+                }
+              ],
+              "current": false,
+              "id": "g2",
+              "meta": "7 s · le 24/11/2025",
+              "title": "John · Yes."
+            }
+          ],
+          "select": "multi"
+        },
+        "trusted": true,
+        "type": "list"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "check",
+              "id": "done",
+              "label": "Terminer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Audios générés"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

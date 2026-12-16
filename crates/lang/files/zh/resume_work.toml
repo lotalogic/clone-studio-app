@@ -1,0 +1,17 @@
+# 启动时提议继续 Clone Studio 关闭时正在进行的工作（`resume_work.rs`）。
+
+[texts]
+title = "继续吗？"
+say = "Clone Studio 在{{task}}时关闭了。要从中断的地方继续吗？"
+resume = "继续"
+discard = "不用了"
+choose = "继续，还是不用了？"
+some_task = "一项任务"
+
+[texts.task]
+isolate_voices = "分离视频中的人声"
+clone_voice = "克隆声音"
+
+[lexicon]
+resume = ["是", "继续", "好的", "接着做"]
+discard = ["不", "不用了", "算了"]

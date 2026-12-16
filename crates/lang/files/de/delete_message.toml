@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "Gesendete Nachricht löschen"
+reading = "Unterhaltung wird gelesen…"
+no_discussion = "In keinem Messenger ist eine Unterhaltung geöffnet. Öffne zuerst die Unterhaltung und frag dann noch einmal."
+unsupported = "Nachrichten auf {{site}} zu löschen wird nicht unterstützt: Es wurde dort nicht ausprobiert."
+no_sides = "Ich kann deine Nachrichten in dieser Unterhaltung nicht von denen der anderen unterscheiden, daher lösche ich nichts."
+none_voice = "Unter den letzten Nachrichten dieser Unterhaltung ist keine Sprachnachricht von dir."
+none_any = "Unter den letzten Nachrichten dieser Unterhaltung ist keine Nachricht von dir."
+confirm_say = "Ist das die Nachricht, die für alle gelöscht werden soll? Setze das Häkchen und bestätige; das lässt sich nicht rückgängig machen."
+confirm_title = "Diese Nachricht für alle löschen?"
+check = "Ich möchte diese Nachricht für alle in der Unterhaltung löschen. Das lässt sich nicht rückgängig machen."
+confirm = "Für alle löschen"
+keep = "Behalten"
+tick = "Setze das Häkchen, um das Löschen zu bestätigen."
+discussion = "Unterhaltung: {{name}} ({{site}})"
+kind_voice = "Deine Sprachnachricht"
+kind_voice_secs = "Deine Sprachnachricht, {{secs}} s"
+kind_text = "Deine Nachricht: {{text}}"
+shown_at = "Angezeigt um {{time}}"
+deleting = "Nachricht wird gelöscht…"
+deleted = "Die Nachricht ist für alle gelöscht."
+unverified = "Ich habe auf Löschen gedrückt, aber nicht gesehen, dass die Nachricht verschwunden ist. Prüfe die Unterhaltung."
+changed = "Die Unterhaltung hat sich geändert: Prüfe die Nachricht noch einmal, bevor du bestätigst."
+changed_none = "Die Unterhaltung hat sich geändert und es gibt keine Nachricht von dir mehr zum Löschen. Nichts wurde gelöscht."
+no_menu = "Ich konnte das Menü der Nachricht auf der Seite nicht öffnen. Nichts wurde gelöscht."
+no_item = "Das Menü der Nachricht hat keinen mir bekannten Löschen-Eintrag. Nichts wurde gelöscht."
+no_everyone = "Die Seite bietet nicht an, diese Nachricht für alle zu löschen, vielleicht weil sie zu alt ist. Nichts wurde gelöscht."
+failed = "Die Seite hat nicht geantwortet. Nichts wurde gelöscht."
+# {{id}}: the act's id, as #42.
+no_act = "Im Verlauf dieser Sitzung gibt es keine Aktion {{id}}."
+# {{id}}: the act's id, as #42.
+not_sent = "Aktion {{id}} ist keine Nachricht, die die App gesendet hat."
+other_discussion = "Diese Nachricht wurde in einer anderen Unterhaltung gesendet. Öffne sie zuerst und frag dann noch einmal."
+not_last = "Diese Nachricht ist hier nicht mehr deine letzte, daher lösche ich nichts."
+
+[lexicon]
+delete = ["lösche", "löschen", "lösch", "entferne", "entfernen"]
+last = ["letzte", "letzten", "neueste", "gerade gesendet"]
+sent = ["gesendet", "geschickt", "verschickt"]
+voice = ["sprachnachricht", "sprachmemo", "audionachricht"]
+message = ["nachricht", "textnachricht"]
+generated = ["generiert", "generierte", "generierten", "erzeugt", "erzeugte"]

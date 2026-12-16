@@ -1,0 +1,59 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+all_cancelled = "已全部取消。"
+
+[lexicon]
+fillers = ["请", "谢谢", "好", "好的", "嘿", "喂", "哦", "现在", "马上", "吧", "啊"]
+
+[lexicon.sleep]
+alone = ["去睡觉吧", "停止聆听", "暂停聆听", "别听了", "进入休眠"]
+named = ["暂停", "睡觉", "休眠", "睡吧", "休息一下", "安静一会儿"]
+
+[lexicon.wake]
+phrases = ["醒醒", "醒来", "你在吗", "在吗", "回来", "继续"]
+
+[lexicon.window]
+show = ["显示你自己", "打开你的窗口", "打开窗口", "显示你的窗口", "出来"]
+hide = ["隐藏", "隐藏你自己", "关闭你的窗口", "关闭窗口"]
+
+[lexicon.captions]
+show = ["显示文字", "显示对话文字", "显示字幕", "打开字幕", "显示你说的话"]
+hide = ["隐藏文字", "隐藏字幕", "关闭字幕"]
+
+[lexicon.page]
+close = ["关闭页面", "关闭这个页面", "关闭网页", "关闭网站", "离开页面", "回来", "回到助手"]
+cancel_all = ["全部取消", "取消全部", "全部停止", "全部关闭"]
+
+[lexicon.host]
+source_edit = ["你能修改", "你可以修改", "你能编辑", "你可以编辑"]
+source_objects = ["你的代码", "你的源代码", "你自己的代码", "clone studio 的源代码"]
+use_voice = ["使用声音", "用声音"]
+launch_preview = ["启动测试版本", "运行测试版"]
+speech_latency = ["你的语音延迟是多少", "语音延迟是多少"]
+configure = ["设置我的助手", "配置我的助手"]
+list_brains = ["你能用哪些模型", "显示模型", "列出模型", "显示可用的模型"]
+list_brains_of = ["显示 的模型", "列出 的模型", "显示 的智能模型"]
+current_brain = ["你用的是什么模型", "你在用哪个模型"]
+switch = ["切换到", "换成", "使用"]
+
+[lexicon.use_model]
+verbs = ["使用模型", "用模型", "使用", "用", "切换到模型", "切换到", "换回"]
+articles = ["模型"]
+after = ["模型"]
+
+[lexicon.voice_models]
+omnivoice = []
+zonos3_mini = []
+kokoro = []
+chatterbox = []
+qwen3_tts = ["通义"]
+
+[lexicon.voice_message]
+send = ["发", "发送", "发一条", "发个"]
+note = ["语音", "语音消息", "语音留言", "音频"]
+to = ["给"]
+stops = ["用", "和", "说", "内容是"]
+voice_of = ["用的声音"]
+say = ["跟她说", "跟他说", "告诉她", "告诉他", "说"]
+say_open = []

@@ -1,0 +1,64 @@
+{
+  "rev": 5,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Your question",
+              "value": ""
+            }
+          ],
+          "focus": 1,
+          "submitLabel": "Continue"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Cancel",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Ask Gemini (Google)"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Ask Gemini (Google)",
+  "type": "scene"
+}

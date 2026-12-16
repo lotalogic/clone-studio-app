@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["מחק", "מחק הכל", "התחל מחדש"]
+
+[patterns]
+replace = ["החלף ב {text}"]

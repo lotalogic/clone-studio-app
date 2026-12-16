@@ -1,0 +1,34 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+local_model = "ローカルモデル"
+locally = "ローカルの {{model}}"
+through = "{{provider}} 経由の {{model}}"
+switching_local = "{{who}}に切り替えます。次のリクエストはこのコンピュータ内にとどまります。"
+switching_hosted = "{{who}}に切り替えます。次のリクエストはそちらに送られます。"
+using = "{{who}}を使っています。"
+using_effort = "{{who}}を使っています。推論の強さは {{effort}} です。"
+none = "インテリジェンスが選ばれていません。"
+
+[lexicon]
+articles = []
+through = ["経由", "経由で"]
+
+[lexicon.providers]
+local = ["ローカル", "ローカルモデル", "このコンピュータ"]
+anthropic = ["クロード"]
+openai = ["チャットgpt"]
+google = ["ジェミニ", "グーグル"]
+custom = ["カスタム", "カスタムエンドポイント"]
+claude_cli = ["クロードコード"]
+codex_cli = ["コーデックス"]
+agy_cli = ["アンチグラビティ"]
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["最小の労力"]
+low = ["低い労力"]
+medium = ["中程度の労力"]
+high = ["高い労力"]
+xhigh = ["非常に高い労力"]
+max = ["最大の労力"]

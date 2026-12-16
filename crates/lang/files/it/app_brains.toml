@@ -1,0 +1,22 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts.remedy]
+api_key = "Aggiunga la chiave API nelle Impostazioni."
+model = "Scelga un modello nelle Impostazioni."
+base_url = "Inserisca l’URL dell’endpoint nelle Impostazioni."
+cli_not_logged_in = "Acceda al programma e verifichi la sua connessione nelle Impostazioni."
+cli_too_old = "Aggiorni il programma a riga di comando."
+cli_untested = "Installi la versione testata del programma."
+cli_not_found = "Installi il programma o ne scelga il percorso nelle Impostazioni."
+cli_unchecked = "Verifichi la connessione del programma nelle Impostazioni."
+runtime_unsupported = "Il motore locale non è disponibile su questo computer."
+runtime_missing = "Installi il motore locale nelle Impostazioni."
+local_model = "Installi il modello locale nelle Impostazioni."
+
+[texts]
+insufficient_memory = "Memoria insufficiente. Servono {{needed}}, disponibili {{free}}."
+program_not_at_path = "Eseguibile configurato non trovato: {{path}}"
+not_installed = "{{name}} non è installato."
+cli_not_a_brain_yet = "{{name}} è installato ({{version}}), ma Clone Studio non può ancora usarlo come intelligenza dell’assistente. Scegline un altro."
+cli_signed_in_not_a_brain_yet = "{{name}} ha effettuato l’accesso, ma Clone Studio non può ancora usarlo come intelligenza dell’assistente. Scegline un altro."
+cli_signed_out_not_a_brain_yet = "{{name}} è installato ma senza accesso effettuato, e Clone Studio non può ancora usarlo come intelligenza dell’assistente. Scegline un altro."

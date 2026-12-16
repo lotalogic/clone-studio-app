@@ -1,0 +1,7 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+preview = "Olá, esta é a minha voz."
+now_using = "Agora uso {{model}}, com a voz {{voice}}."
+install_first = "{{model}} precisa ser instalado primeiro: confirme o download na tela."
+already = "Já uso {{model}}."

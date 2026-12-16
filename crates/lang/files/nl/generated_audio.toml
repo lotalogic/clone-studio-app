@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "Gegenereerde audio"
+say = "Hier is uw gegenereerde audio. Welke?"
+empty = "Nog geen gegenereerde audio."
+listen = "Beluisteren"
+send = "Versturen…"
+export = "Exporteren"
+delete = "Verwijderen"
+done = "Klaar"
+play_label = "Beluisteren: {{voice}}, {{secs}} s"
+to_title = "Deze audio versturen"
+to_say = "Naar wie moet ik het sturen, en via welke berichtendienst?"
+to_label = "Ontvanger"
+site_label = "Berichtendienst"
+to_submit = "Doorgaan"
+delete_title = "Deze audio verwijderen?"
+delete_yes = "Verwijderen"
+delete_no = "Bewaren"
+deleted = "Audio verwijderd."
+exported = "Audio geëxporteerd."
+choose_first = "Kies eerst een audio."
+meta = "{{secs}} s · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "gemaakt in {{secs}} s"
+unknown = "Deze audio bestaat niet meer."
+
+[lexicon]
+show = ["toon de gegenereerde audio", "laat de gegenereerde audio zien"]
+
+[patterns]
+send = ["stuur {_} naar {name} via {site}", "stuur {_} naar {name}"]

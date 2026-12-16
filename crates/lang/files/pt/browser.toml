@@ -1,0 +1,67 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+no_back = "Não há pasta anterior."
+no_forward = "Não há pasta seguinte."
+cleared = "Seleção apagada."
+nothing_selected = "Ainda nada está selecionado."
+use_path = "Use um caminho absoluto ou um local conhecido."
+denied = "O Clone Studio não consegue ler esta pasta; escolha outra."
+denied_macos = "O Clone Studio não consegue ler esta pasta. O macOS pede a sua autorização na primeira vez (Ajustes do Sistema, Privacidade e Segurança, Arquivos e Pastas); escolha outra pasta ou autorize-a."
+not_found = "Esta pasta já não existe."
+not_a_folder = "Isto não é uma pasta."
+unreadable = "Não é possível ler esta pasta: {{error}}"
+display_only = "Apenas exibição."
+unplayable = "Este tipo de arquivo não pode ser lido."
+at_root = "na raiz"
+which = "Vejo {{count}}: {{list}}. Qual?"
+show_all = "Mostrando todos os arquivos."
+audio_only = "Só áudio e vídeo."
+by_date = "Mais recentes primeiro."
+by_name = "Por nome."
+
+[texts.places]
+home = "Início"
+desktop = "Mesa"
+documents = "Documentos"
+downloads = "Downloads"
+music = "Música"
+movies = "Filmes"
+videos = "Vídeos"
+
+[lexicon]
+that_one = ["esse", "essa", "este", "esta"]
+back = ["voltar", "volta", "pasta anterior", "a pasta anterior"]
+forward = ["avançar", "avança", "próxima pasta", "a pasta seguinte"]
+select_all = ["seleciona tudo", "selecionar tudo", "seleciona todos"]
+select_none = ["desmarca tudo", "limpa a seleção", "não selecione nada"]
+confirm = ["abre-os", "abre a seleção", "confirma", "é tudo", "pronto"]
+select_words = ["seleciona", "selecionar", "marca", "adiciona", "pega"]
+unselect_words = ["desmarca", "tira", "remove"]
+also = ["também"]
+and_words = ["e", "depois"]
+up = ["sobe", "suba", "subir", "sobe um nível", "pasta acima", "pasta pai", "volta uma pasta"]
+show_all = ["mostra tudo", "mostre tudo", "todos os arquivos", "mostra todos os arquivos"]
+audio_only = ["só áudio", "apenas áudio", "somente áudio"]
+by_date = ["por data", "ordenar por data", "mais recentes primeiro"]
+by_name = ["por nome", "ordenar por nome"]
+newest = ["o mais recente", "a mais recente", "mais recente", "o último", "a última"]
+dir_words = ["pasta", "diretório"]
+file_words = ["arquivo", "ficheiro", "gravação"]
+filler = [
+    "abre", "abra", "abrir", "vai", "vá", "para", "em", "no", "na", "o", "a", "os", "as", "um", "uma",
+    "escolhe", "escolha", "seleciona", "selecione", "usa", "use", "meu", "minha", "chamado",
+    "chamada", "por favor", "ok",
+]
+
+[lexicon.places]
+home = ["início", "pasta pessoal", "casa"]
+desktop = ["mesa", "área de trabalho", "ambiente de trabalho"]
+documents = ["documentos", "documento"]
+downloads = ["downloads", "transferências"]
+music = ["música", "músicas"]
+movies = ["vídeos", "filmes", "filme"]
+
+[texts.selected]
+one = "1 item selecionado."
+other = "{{n}} itens selecionados."

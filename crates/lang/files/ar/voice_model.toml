@@ -1,0 +1,7 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+preview = "مرحبًا، هذا صوتي."
+now_using = "أستخدم الآن {{model}}، بالصوت {{voice}}."
+install_first = "يجب تثبيت {{model}} أولًا: أكّد التنزيل على الشاشة."
+already = "أنا أستخدم {{model}} بالفعل."

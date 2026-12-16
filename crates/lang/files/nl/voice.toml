@@ -1,0 +1,40 @@
+# Machine-written (Dutch): awaits review by a native speaker. A button's
+# label is an infinitive ("Annuleren"), said as an imperative ("annuleer").
+
+[texts]
+background = "Op de achtergrond doorgaan"
+back = "Terug"
+cancel = "Annuleren"
+ok = "OK"
+
+[lexicon]
+background = ["op de achtergrond", "ga op de achtergrond door", "doe het op de achtergrond"]
+cancel = [
+    "annuleer", "annuleren", "annuleer maar", "laat maar", "laat maar zitten", "vergeet het",
+    "laat het", "stop ermee", "alles annuleren", "afbreken",
+]
+back = ["terug", "ga terug", "vorige", "vorige stap", "een stap terug"]
+record = ["ga", "begin", "start", "opnemen", "neem op", "start de opname", "beginnen", "daar gaan we"]
+polite = ["alsjeblieft", "alstublieft", "graag", "dank je", "dank je wel", "bedankt", "dankjewel"]
+choice_negations = ["niet", "nee", "geen", "annuleer", "behalve", "liever", "in plaats daarvan"]
+action_negations = ["niet", "geen", "nooit"]
+ordinal_articles = ["de", "het"]
+
+[lexicon.verbs]
+cancel = ["annuleren", "annuleer", "geannuleerd", "afbreken", "breek af"]
+back = ["terug", "ga terug", "teruggaan"]
+skip = ["overslaan", "sla over", "slaan over"]
+listen = ["luisteren", "luister", "beluisteren", "beluister", "speel af", "afspelen", "laat horen"]
+continue = ["doorgaan", "ga door", "verder", "volgende", "ga verder"]
+stop = ["stoppen", "stop", "stop ermee", "hou op"]
+retry = ["opnieuw proberen", "probeer opnieuw", "probeer het opnieuw", "nog eens proberen"]
+finish = ["afronden", "klaar", "ik ben klaar", "beëindigen", "afsluiten"]
+redo = ["opnieuw doen", "doe opnieuw", "overdoen", "doe het over"]
+choose = ["kiezen", "kies", "selecteer", "ik kies"]
+start = ["beginnen", "begin", "starten", "start"]
+keep = ["houden", "houd", "hou", "behouden"]
+test = ["testen", "test", "proberen", "probeer"]
+download = ["downloaden", "download", "download het"]
+install = ["installeren", "installeer"]
+record = ["opnemen", "neem op"]
+use = ["gebruiken", "gebruik", "neem"]

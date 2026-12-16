@@ -1,0 +1,18 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts.error]
+network = "No hay conexión de red con el servidor del proveedor: no se ha podido descargar el instalador ({{error}})."
+not_pinned = "Rechazado: el instalador venía de {{host}}, que no es del proveedor."
+permission = "El instalador no tiene permiso para escribir donde instala el programa (a menudo ~/.local/bin). Últimas líneas: {{tail}}"
+timeout = "La instalación ha tardado más de 15 minutos y se ha detenido."
+cancelled = "Instalación cancelada."
+failed = "El instalador ha fallado (salida {{code}}). Últimas líneas: {{tail}}"
+by_signal = "por una señal"
+missing = "El instalador ha terminado, pero {{program}} no está donde debería."
+
+[texts]
+bad_path = "La ruta indicada en Ajustes ({{path}}) no se puede usar: corríjala o bórrela en los ajustes del asistente."
+installed = "{{name}}{{version}} está instalado ({{path}})."
+installed_off_path = "{{name}}{{version}} está instalado en {{path}}. Esa carpeta todavía no está en el PATH de su terminal: Clone Studio usa la ruta completa."
+old_copy_remove = "Nota: su terminal seguirá ejecutando la copia antigua ({{old}}). Para eliminarla: {{command}}"
+old_copy = "Nota: su terminal seguirá ejecutando la copia antigua ({{old}}); Clone Studio usa la nueva."

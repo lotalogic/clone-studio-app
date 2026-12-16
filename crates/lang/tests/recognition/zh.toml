@@ -1,0 +1,116 @@
+# What Chinese recognises (machine-written; see crates/agent/tests/recognition.rs).
+# Transcripts as Qwen3-ASR / Whisper write them: no spaces, full-width punctuation.
+
+name_spellings = ["诺娃", "诺瓦"]
+
+gaps = [
+    "Word order: commands read as a prefix verb (use model X, switch to X, set the volume to N) do not read sentences with the verb last; they go to the model.",
+]
+
+[cancel]
+yes = ["取消。", "算了吧", "不要了", "取消吧！"]
+no = ["取消这个视频", "不要取消"]
+
+[back]
+yes = ["返回", "上一步", "回到上一步。"]
+no = ["返回家里"]
+
+[sleep]
+yes = ["停止聆听", "暂停聆听。"]
+no = ["诺娃，午休暂停多久比较好？"]
+
+[wake]
+yes = ["诺娃", "诺娃，醒醒。"]
+no = ["醒醒", "大家早上好"]
+
+[stop]
+yes = ["停！", "别说了", "闭嘴"]
+no = ["别说这个了，告诉我现在几点"]
+
+[ordinals]
+"2" = 2
+"第二个" = 2
+"最后一个" = 10
+
+
+[numbers]
+"二十一" = 21
+"九十七" = 97
+"十七" = 17
+"两" = 2
+
+[device_kind]
+input = ["the MacBook mic", "麦克风"]
+output = ["扬声器"]
+
+
+[cancel_all]
+yes = ["全部取消"]
+no = ["取消"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["对", "是的。", "没错"]
+no = ["不对"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["不对", "错了"]
+no = ["对"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["试听", "听一下"]
+no = ["别听"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["继续", "继续吧"]
+no = ["别继续"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["用YouTube视频", "从视频"]
+no = ["用麦克风"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["从音频文件"]
+no = ["朗读文本"]
+
+[[concept]]
+key = "slots.modes.script"
+mode = "has"
+yes = ["我想朗读文本"]
+no = ["自由说话"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["换一个", "另一个"]
+no = ["就这个"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["去掉最后2秒", "剪掉开头"]
+no = ["保留全部"]
+
+[[concept]]
+key = "edit_words.undo"
+mode = "has"
+yes = ["撤销上一次修改", "撤销"]
+no = ["保留全部"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["保留3到9秒"]
+no = ["去掉最后2秒"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "我叫张伟。"
+slot = "name"
+value = "张伟"

@@ -1,0 +1,9 @@
+# The audio editor's errors (crates/engine/src/edit.rs), as the model and
+# the window read them. English for every language, not translated.
+
+[texts]
+denoise_elsewhere = "denoising is done by the cleaner chain"
+# {{path}}: the path given.
+export_not_absolute = "the export path {{path}} is not absolute"
+export_no_folder = "the export path {{path}} has no folder"
+no_audio = "No audio was found in this file."

@@ -1,0 +1,5 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[lexicon]
+stop = ["para", "detente", "basta", "cállate", "silencio", "calla", "para ya", "cancela", "ya basta", "pare"]
+barge_in = ["espera", "espere", "un momento", "un segundo", "pausa", "perdona", "perdón"]

@@ -1,0 +1,66 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+no_back = "Nessuna cartella precedente."
+no_forward = "Nessuna cartella successiva."
+cleared = "Selezione cancellata."
+nothing_selected = "Non è ancora selezionato nulla."
+use_path = "Usi un percorso assoluto o un luogo noto."
+denied = "Clone Studio non può leggere questa cartella; ne scelga un’altra."
+denied_macos = "Clone Studio non può leggere questa cartella. macOS chiede il suo permesso la prima volta (Impostazioni di Sistema, Privacy e sicurezza, File e cartelle); scelga un’altra cartella o lo consenta."
+not_found = "Questa cartella non esiste più."
+not_a_folder = "Questa non è una cartella."
+unreadable = "Impossibile leggere questa cartella: {{error}}"
+display_only = "Solo visualizzazione."
+unplayable = "Questo tipo di file non si può leggere."
+at_root = "nella radice"
+which = "Ne vedo {{count}}: {{list}}. Quale?"
+show_all = "Mostro tutti i file."
+audio_only = "Solo audio e video."
+by_date = "Prima i più recenti."
+by_name = "Per nome."
+
+[texts.places]
+home = "Inizio"
+desktop = "Scrivania"
+documents = "Documenti"
+downloads = "Download"
+music = "Musica"
+movies = "Filmati"
+videos = "Video"
+
+[lexicon]
+that_one = ["quello", "quella", "questo", "questa"]
+back = ["indietro", "torna indietro", "cartella precedente", "la cartella precedente"]
+forward = ["avanti", "cartella successiva", "la cartella successiva", "vai avanti"]
+select_all = ["seleziona tutto", "selezionali tutti", "seleziona tutti"]
+select_none = ["deseleziona tutto", "cancella la selezione", "non selezionare niente"]
+confirm = ["aprili", "apri la selezione", "conferma", "è tutto", "fatto"]
+select_words = ["seleziona", "selezionare", "spunta", "aggiungi", "prendi"]
+unselect_words = ["deseleziona", "togli", "rimuovi"]
+also = ["anche", "pure"]
+and_words = ["e", "poi"]
+up = ["sali", "sali di un livello", "cartella superiore", "cartella madre", "su di un livello"]
+show_all = ["mostra tutto", "mostra tutti", "tutti i file", "mostra tutti i file"]
+audio_only = ["solo audio", "soltanto audio"]
+by_date = ["per data", "ordina per data", "prima i più recenti"]
+by_name = ["per nome", "ordina per nome"]
+newest = ["il più recente", "la più recente", "l'ultimo", "l'ultima", "più recente"]
+dir_words = ["cartella", "directory"]
+file_words = ["file", "registrazione"]
+filler = [
+    "apri", "vai", "a", "al", "alla", "in", "nella", "nel", "il", "la", "lo", "l", "un", "una",
+    "scegli", "seleziona", "usa", "mio", "mia", "chiamato", "chiamata", "per", "favore", "ok",
+]
+
+[lexicon.places]
+home = ["inizio", "home", "cartella personale"]
+desktop = ["scrivania", "desktop"]
+documents = ["documenti", "documento"]
+downloads = ["download", "scaricati"]
+music = ["musica"]
+movies = ["video", "filmati", "film"]
+
+[texts.selected]
+one = "1 elemento selezionato."
+other = "{{n}} elementi selezionati."

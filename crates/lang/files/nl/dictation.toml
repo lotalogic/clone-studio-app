@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["wis", "wis alles", "opnieuw beginnen"]
+
+[patterns]
+replace = ["vervang door {text}"]

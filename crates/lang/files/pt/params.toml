@@ -1,0 +1,28 @@
+# A pergunta que solicita um parâmetro de um fluxo pelo tipo.
+
+[texts.ask]
+site = "Por qual serviço de mensagens deve ser enviado?"
+recipient = "Para quem enviar? Diga ou escreva o nome da conversa."
+voice = "Com qual voz?"
+text = "O que a mensagem deve dizer? Diga ou escreva."
+send_form = "Enviar como mensagem de voz ou como documento?"
+value = "Qual valor? Diga ou escreva."
+brain = "Para qual IA devo perguntar?"
+question = "O que você quer perguntar? Diga ou escreva."
+project = "Qual deve ser o nome deste projeto? Diga ou escreva."
+voice_name = "Qual deve ser o nome desta voz? Diga ou escreva."
+
+[texts.field]
+recipient = "Nome da pessoa ou conversa"
+text = "A mensagem"
+question = "Sua pergunta"
+project = "Nome do projeto"
+voice_name = "Nome da voz"
+value = "A resposta"
+
+[texts.confirm]
+is_that_right = "“{{value}}”, está certo?"
+say_or_type_again = "Tudo bem. Diga ou escreva novamente."
+yes = "Sim"
+continue_label = "Continuar"
+no_change = "Não, alterar"

@@ -1,0 +1,262 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "act-stt",
+            "props": {
+              "empty": "Everything is installed.",
+              "items": [
+                {
+                  "current": true,
+                  "id": "qwen3-asr",
+                  "meta": "Apache-2.0 · 850 MB",
+                  "select": {
+                    "label": "Variant: Qwen3-ASR",
+                    "options": [
+                      {
+                        "id": "qwen3-asr-0.6b-q8_0",
+                        "label": "Qwen3-ASR 0.6B Q8_0 · 850 MB · in use"
+                      },
+                      {
+                        "id": "qwen3-asr-1.7b-q8_0",
+                        "label": "Qwen3-ASR 1.7B Q8_0 · 2.2 GB"
+                      }
+                    ],
+                    "value": "qwen3-asr-0.6b-q8_0"
+                  },
+                  "title": "Qwen3-ASR"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install Nemotron 3.5 ASR Streaming 0.6B Q8_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "nemotron",
+                  "meta": "OpenMDW-1.1 · 751 MB",
+                  "title": "Nemotron 3.5 ASR Streaming 0.6B Q8_0"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install Parakeet TDT 0.6B v3 Q8_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "parakeet",
+                  "meta": "CC-BY-4.0 · 740 MB",
+                  "select": {
+                    "label": "Variant: Parakeet TDT",
+                    "options": [
+                      {
+                        "id": "parakeet-tdt-0.6b-v3-q8_0",
+                        "label": "Parakeet TDT 0.6B v3 Q8_0 · 740 MB"
+                      },
+                      {
+                        "id": "parakeet-ultra-q8_0",
+                        "label": "Parakeet Ultra Q8_0 · 740 MB"
+                      }
+                    ],
+                    "value": "parakeet-tdt-0.6b-v3-q8_0"
+                  },
+                  "title": "Parakeet TDT"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install Whisper large-v3-turbo q5_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "whisper",
+                  "meta": "MIT · 574 MB",
+                  "select": {
+                    "label": "Variant: Whisper",
+                    "options": [
+                      {
+                        "id": "whisper-large-v3-turbo-q5_0",
+                        "label": "Whisper large-v3-turbo q5_0 · 574 MB"
+                      },
+                      {
+                        "id": "whisper-base",
+                        "label": "Whisper base · 148 MB"
+                      },
+                      {
+                        "id": "whisper-small-q5_1",
+                        "label": "Whisper small q5_1 · 190 MB"
+                      },
+                      {
+                        "id": "whisper-small",
+                        "label": "Whisper small · 488 MB"
+                      },
+                      {
+                        "id": "whisper-medium-q5_0",
+                        "label": "Whisper medium q5_0 · 539 MB"
+                      },
+                      {
+                        "id": "whisper-medium",
+                        "label": "Whisper medium · 1.5 GB"
+                      },
+                      {
+                        "id": "whisper-large-v3-turbo-q8_0",
+                        "label": "Whisper large-v3-turbo q8_0 · 874 MB"
+                      },
+                      {
+                        "id": "whisper-large-v3-turbo",
+                        "label": "Whisper large-v3-turbo · 1.6 GB"
+                      },
+                      {
+                        "id": "whisper-large-v3-q5_0",
+                        "label": "Whisper large-v3 q5_0 · 1.1 GB"
+                      },
+                      {
+                        "id": "whisper-large-v3",
+                        "label": "Whisper large-v3 · 3.1 GB"
+                      },
+                      {
+                        "id": "whisper-large-v3-french-distil-dec2-v0.2-q5_0",
+                        "label": "Whisper large-v3 French distil-dec2 v0.2 q5_0 · 538 MB"
+                      },
+                      {
+                        "id": "whisper-large-v3-french-distil-dec4-q5_0",
+                        "label": "Whisper large-v3 French distil-dec4 q5_0 · 574 MB"
+                      },
+                      {
+                        "id": "whisper-large-v3-french-distil-dec16-q5_0",
+                        "label": "Whisper large-v3 French distil-dec16 q5_0 · 791 MB"
+                      },
+                      {
+                        "id": "whisper-large-v3-french-q5_0",
+                        "label": "Whisper large-v3 French q5_0 · 1.1 GB"
+                      }
+                    ],
+                    "value": "whisper-large-v3-turbo-q5_0"
+                  },
+                  "title": "Whisper"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install Cohere Transcribe 2B (03-2026) Q8_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "cohere",
+                  "meta": "Apache-2.0 · 2.4 GB",
+                  "title": "Cohere Transcribe 2B (03-2026) Q8_0"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install IBM Granite Speech 4.1 2B Q8_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "granite",
+                  "meta": "Apache-2.0 · 2.6 GB",
+                  "title": "IBM Granite Speech 4.1 2B Q8_0"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install NVIDIA Canary-Qwen 2.5B Q8_0",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "canary-qwen",
+                  "meta": "CC-BY-4.0 · 2.8 GB",
+                  "title": "NVIDIA Canary-Qwen 2.5B Q8_0"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Install Voxtral Mini 3B 2507 Q4_K_M",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "voxtral",
+                  "meta": "Apache-2.0 · 3.0 GB",
+                  "subtitle": "Can reply to what was said instead of transcribing it (a short question or command): not suited to spoken commands.",
+                  "title": "Voxtral Mini 3B 2507 Q4_K_M"
+                }
+              ]
+            },
+            "trusted": true,
+            "type": "list"
+          }
+        ],
+        "id": "section-speech_to_text",
+        "props": {
+          "icon": "ear",
+          "look": "hud",
+          "meta": "1 installed · 22 to install",
+          "title": "Speech recognition"
+        },
+        "trusted": true,
+        "type": "card"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "mouth",
+              "id": "family-voice",
+              "label": "Speech synthesis"
+            },
+            {
+              "icon": "brain",
+              "id": "family-language",
+              "label": "Intelligence"
+            },
+            {
+              "icon": "sparkle",
+              "id": "family-cleaner",
+              "label": "Audio cleaning"
+            },
+            {
+              "icon": "wave",
+              "id": "family-voice_detector",
+              "label": "Voice detection"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Close"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "dismissible": true,
+      "title": "Speech recognition models"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

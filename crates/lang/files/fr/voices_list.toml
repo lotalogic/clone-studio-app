@@ -1,0 +1,35 @@
+# Les voix disponibles affichées sur la scène (voices_list) : regroupées par
+# nom (une section par nom puis sous-section par modèle) ou par modèle (voix
+# triées alphanumériquement).
+
+[texts]
+title = "Voix disponibles"
+say = "Voici vos voix disponibles."
+empty = "Aucune voix disponible."
+group_by_model = "Regrouper par modèle"
+group_by_name = "Regrouper par nom"
+close = "Fermer"
+active = "Active"
+not_installed = "modèle non installé"
+choose = "Choisissez une action ou fermez la liste."
+
+[lexicon]
+show = [
+    "montre", "montre moi", "montre nous", "affiche", "affiche moi", "liste",
+    "liste moi", "donne moi", "fais moi voir", "je veux voir", "je voudrais voir",
+    "quelles sont", "c'est quoi", "voir",
+]
+voices = [
+    "les voix disponibles", "voix disponibles", "les voix", "voix", "mes voix",
+    "toutes les voix", "toutes mes voix", "la liste des voix", "liste des voix",
+    "les voix que j'ai", "mes voix disponibles",
+]
+group_by_model = [
+    "regroupe par modèle", "regrouper par modèle", "par modèle", "trier par modèle",
+    "trie par modèle", "grouper par modèle", "groupe par modèle",
+]
+group_by_name = [
+    "regroupe par nom", "regrouper par nom", "par nom", "trier par nom",
+    "trie par nom", "grouper par nom", "groupe par nom",
+]
+close = ["ferme", "ferme la liste", "c'est bon", "c'est tout", "terminé"]

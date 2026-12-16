@@ -1,0 +1,14 @@
+# Asked once per language: speak it with a voice of that language?
+
+[texts]
+question = "Voulez-vous que je parle français avec une voix française, {{voice}} ?"
+use = "Oui, utiliser {{voice}}"
+keep = "Non, garder {{main}}"
+later = "Plus tard"
+listen = "Écouter"
+
+[lexicon]
+use = ["oui", "oui utilise-la", "d'accord", "utilise-la"]
+keep = ["non", "garde ta voix", "garde la tienne", "non merci"]
+later = ["plus tard", "pas maintenant"]
+listen = ["écouter", "écoute", "fais-moi écouter"]

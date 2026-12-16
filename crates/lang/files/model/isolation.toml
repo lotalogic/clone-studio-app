@@ -1,0 +1,13 @@
+# Voice isolation's errors as the model reads them (crates/server/src/isolation.rs,
+# src-tauri/src/isolation.rs). English for every language (rules for the
+# model, never shown to the user).
+
+[texts]
+gone = "This result is no longer stored."
+no_editing = "Editing isolated voices is not available here."
+sortformer = "Finds speech where two people talk at once, which is then left out of every voice; optional."
+not_cached = "This isolation is no longer cached; isolate the video again."
+no_such_voice = "There is no such voice."
+audio_gone = "The isolated audio is gone; isolate again."
+none_isolated = "No voices were isolated."
+no_stage = "The stage is not running."

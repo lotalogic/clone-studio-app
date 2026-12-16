@@ -1,0 +1,28 @@
+# Die Frage, die einen Workflow-Parameter je nach Typ abfragt.
+
+[texts.ask]
+site = "Über welchen Messaging-Dienst soll es gesendet werden?"
+recipient = "An wen soll es gehen? Sag oder tippe den Namen des Chats."
+voice = "Mit welcher Stimme?"
+text = "Was soll die Nachricht sagen? Sag es oder tippe es."
+send_form = "Als Sprachnachricht oder als Dokument senden?"
+value = "Welcher Wert? Sag ihn oder tippe ihn."
+brain = "Welche KI soll ich fragen?"
+question = "Was möchtest du fragen? Sag es oder tippe es."
+project = "Wie soll dieses Projekt heißen? Sag es oder tippe es."
+voice_name = "Wie soll diese Stimme heißen? Sag oder tippe es."
+
+[texts.field]
+recipient = "Name der Person oder des Chats"
+text = "Die Nachricht"
+question = "Deine Frage"
+project = "Projektname"
+voice_name = "Stimmenname"
+value = "Die Antwort"
+
+[texts.confirm]
+is_that_right = "„{{value}}“, stimmt das?"
+say_or_type_again = "In Ordnung. Sag oder tippe es erneut."
+yes = "Ja"
+continue_label = "Weiter"
+no_change = "Nein, ändern"

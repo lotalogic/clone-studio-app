@@ -1,0 +1,11 @@
+# Messaging navigation. Machine-translated; native review pending.
+[texts]
+title = "פתיחת שיחה"
+who = "איזו שיחה לפתוח?"
+opened = "השיחה עם {{name}} פתוחה."
+site_open = "{{site}} פתוח."
+no_site = "איזה אתר לפתוח?"
+
+[patterns]
+open = ["{_} פתח את הערוץ {person} ב {site}","{_} פתח את השיחה עם {person} ב {site}"]
+site = ["{_} פתח את {site}"]

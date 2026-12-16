@@ -1,0 +1,278 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "iso-honesty",
+        "props": {
+          "text": "La séparation est automatique : elle peut confondre des voix (cris, paroles qui se chevauchent). Vérifiez la transcription avant de cloner.",
+          "tone": "info"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "children": [
+          {
+            "id": "play-original",
+            "props": {
+              "clip": "isolation-original",
+              "durationSecs": 120.0,
+              "label": "Original",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          },
+          {
+            "id": "play-vocals",
+            "props": {
+              "clip": "isolation-vocals",
+              "durationSecs": 120.0,
+              "label": "Voix isolées",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          }
+        ],
+        "id": "iso-mix",
+        "props": {
+          "direction": "row",
+          "gap": "md"
+        },
+        "trusted": true,
+        "type": "stack"
+      },
+      {
+        "children": [
+          {
+            "id": "voice-1-facts",
+            "props": {
+              "text": "11 s de parole · voix grave · 0:53–0:56, 1:01–1:03"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "voice-1-ref",
+            "props": {
+              "size": "sm",
+              "text": "À cloner : 12,0 s (5,9 s de parole)",
+              "tone": "muted"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "voice-1-play",
+            "props": {
+              "clip": "isolation-reference-1",
+              "durationSecs": 12.0,
+              "label": "Écouter ce qui sera cloné",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          },
+          {
+            "id": "act-edit-1",
+            "props": {
+              "icon": "pencil",
+              "label": "Modifier",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          }
+        ],
+        "id": "voice-1",
+        "props": {
+          "title": "Voix 1"
+        },
+        "trusted": true,
+        "type": "card"
+      },
+      {
+        "children": [
+          {
+            "id": "voice-2-facts",
+            "props": {
+              "text": "12 s de parole · voix grave · 0:53–0:56, 1:01–1:03"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "voice-2-ref",
+            "props": {
+              "size": "sm",
+              "text": "À cloner : 10,0 s (9,8 s de parole) · original : 12,0 s",
+              "tone": "muted"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "voice-2-play",
+            "props": {
+              "clip": "isolation-reference-2",
+              "durationSecs": 10.0,
+              "label": "Écouter ce qui sera cloné",
+              "state": "idle"
+            },
+            "trusted": true,
+            "type": "player"
+          },
+          {
+            "id": "voice-2-range-1",
+            "props": {
+              "durationSecs": 10.0,
+              "end": 10.0,
+              "label": "Sélection",
+              "start": 0.0
+            },
+            "trusted": true,
+            "type": "range"
+          },
+          {
+            "children": [
+              {
+                "id": "act-keep-2",
+                "props": {
+                  "icon": "check",
+                  "label": "Garder la sélection",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "act-remove-2",
+                "props": {
+                  "icon": "scissors",
+                  "label": "Enlever la sélection",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "act-undo-2",
+                "props": {
+                  "icon": "close",
+                  "label": "Défaire",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "act-restore-2",
+                "props": {
+                  "icon": "wave",
+                  "label": "Rétablir l’original",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "voice-2-edit",
+            "props": {
+              "direction": "row",
+              "gap": "sm"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "voice-2",
+        "props": {
+          "title": "Voix 2 · modifiée"
+        },
+        "trusted": true,
+        "type": "card"
+      },
+      {
+        "id": "iso-discarded",
+        "props": {
+          "clamp": 1,
+          "size": "sm",
+          "text": "Mis de côté : 1 groupe(s), 10 s (cris, exclamations ou trop peu de paroles), pas proposés comme voix.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "voice",
+              "id": "clone-1",
+              "label": "Cloner la voix 1"
+            },
+            {
+              "icon": "voice",
+              "id": "clone-2",
+              "label": "Cloner la voix 2"
+            },
+            {
+              "id": "again",
+              "label": "Un autre passage"
+            },
+            {
+              "id": "done",
+              "label": "Terminer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Les voix de la vidéo"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

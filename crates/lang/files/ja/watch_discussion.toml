@@ -1,0 +1,119 @@
+# Machine-translated; needs native review.
+# Web上の会話を監視し、選んだ声で返信案を作成する (`watch_discussion.rs`, `reply_draft.rs`)。
+
+[texts]
+title = "会話を監視"
+site = "どのメッセージサービスを監視しますか？"
+who = "どの会話を監視しますか？"
+voice = "返信にどの声を使いますか？"
+voice_missing = "「{{name}}」という声はありません。下から選んでください。"
+voice_which_model = "「{{name}}」という声が複数あります。どれを使いますか？"
+voice_model_disabled = "別のモデル（この端末では {{model}} が必要）"
+voice_different_model = "この端末では2つの音声モデルを同時に読み込むメモリが不足しています。{{model}} の声を選んでください。"
+context_ask = "返信案を作る際に従う指示を話すか入力してください。"
+context_default = "会話の内容に沿って、私の代わりに自然に返信して。"
+context_label = "返信の指示"
+no_voice = "まだ声がありません。先に声をクローンまたは作成してください。"
+no_page = "ここではWebページを利用できません。"
+strip = "監視中：{{name}}"
+started = "この会話を監視しています。新しいメッセージが届くたびに返信案を作成します。"
+stopped = "会話の監視を停止しました。"
+stopped_navigated = "監視を停止しました：会話が開かれていません。"
+stopped_idle = "30分間新しいメッセージがなかったため、監視を停止しました。"
+
+[texts.reply]
+title = "{{name}} からの新しいメッセージ"
+received_text = "受信メッセージ"
+received_voice = "音声メッセージ（文字起こし）"
+received_voice_unreadable = "音声メッセージを受信（文字起こしできませんでした）"
+voice_line = "返信の声：{{voice}}"
+field_label = "返信案"
+send_voice = "音声メッセージとして送信"
+skip = "返信しない"
+stop_watching = "監視を停止"
+say_text = "{{name}} からの新しいメッセージ：「{{received}}」。返信案：「{{draft}}」。"
+say_voice = "{{name}} からの新しい音声メッセージ、文字起こし：「{{received}}」。返信案：「{{draft}}」。"
+say_text_no_draft = "{{name}} からの新しいメッセージ：「{{received}}」。返信を入力または音声入力してください。"
+say_voice_no_draft = "{{name}} からの新しい音声メッセージ、文字起こし：「{{received}}」。返信を入力または音声入力してください。"
+say_voice_unreadable = "{{name}} からの新しい音声メッセージですが、文字起こしできませんでした。返信を入力または音声入力してください。"
+draft_failed = "返信案を自動作成できませんでした。下で入力または音声入力してください。"
+empty_reply = "先に返信を話すか入力してください。"
+skipped = "返信は送信しませんでした。監視を続けます。"
+
+[texts.auto]
+enable_start = "自動で返信…"
+enable_from_draft = "これから自動で返信する"
+confirm_title = "自動返信を有効にする"
+confirm_say = "内容を確認し、チェックボックスをオンにして自動返信を有効にしてください。"
+confirm_check = "Clone Studioがこの制限内でこの会話に音声返信を自動送信することを理解しました"
+confirm_start = "自動返信を開始"
+tick = "チェックボックスをオンにして自動返信を有効にしてください。"
+fact_discussion = "会話：{{name}}（{{site}}）"
+fact_voice = "返信の声：{{voice}}"
+fact_context = "指示：{{context}}"
+fact_limits = "期間：{{mins}}分（最大4時間）・最大{{max}}件の返信（最大50件）"
+duration_label = "期間：{{mins}}分"
+duration_less = "−15分"
+duration_more = "+15分"
+replies_label = "最大返信数：{{max}}"
+replies_less = "−5"
+replies_more = "+5"
+strip = "自動返信：{{name}}、残り{{left}}件、{{until}}まで"
+stop_button = "停止"
+started = "この会話で自動返信を有効にしました。"
+replied = "{{name}}に返信しました：「{{preview}}」。"
+stopped = "自動返信を停止しました。"
+stopped_time = "自動返信を停止しました：時間制限に達しました。"
+stopped_count = "自動返信を停止しました：返信回数の上限に達しました。"
+stopped_navigated = "自動返信を停止しました：会話が開かれていません。"
+preselected = "自動返信がリクエストされました：指示を確認すると確認画面が開きます。チェックを入れて確定するまで自動送信されません。"
+draft_only = "下書きのみ作成"
+
+[lexicon]
+stop = [
+    "監視を停止",
+    "監視をやめて",
+    "監視を止めて",
+    "会話の監視を停止",
+    "見守りをやめて",
+]
+stop_auto = [
+    "自動返信を停止",
+    "自動返信を止めて",
+    "自動返信をやめて",
+    "自動返信をオフ",
+]
+person_before = [
+    "との会話",
+    "とのチャット",
+    "からのメッセージ",
+    "に返信",
+    "連絡先",
+]
+auto_reply = [
+    "代わりに返信",
+    "自動で返信",
+    "自動返信",
+    "私の声で自動返信",
+]
+
+[texts.paused]
+strip = "{{name}} を見守り中：マイク使用中は一時停止"
+resumed = "{{name}} の見守りを再開しました。一時停止中に届いたメッセージ：{{n}}。"
+set_aside = "{{name}} からの新しいメッセージ：保留リストに保存しました。"
+
+[texts.edit]
+button = "編集"
+title = "返信設定を編集"
+say = "指示を編集するか声を選んで保存してください。"
+change_voice = "声を変える"
+save = "保存"
+saved = "返信設定を更新しました。"
+inactive = "監視中のトークはありません。"
+
+[texts.phase]
+transcribing = "{{name}} · 音声メッセージを文字起こし中…"
+drafting = "{{name}} · 返信を作成中…"
+generating = "{{name}} · 音声を生成中…"
+sending = "{{name}} · 音声メッセージを送信中…"
+waiting = "{{name}} · まもなく送信…"

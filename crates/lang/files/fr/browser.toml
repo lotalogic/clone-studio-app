@@ -1,0 +1,70 @@
+# L'explorateur de fichiers d'une étape : ses raccourcis, ce qu'il dit, et
+# comment une commande dite nomme ce qui est à l'écran.
+
+[texts]
+no_back = "Pas de dossier précédent."
+no_forward = "Pas de dossier suivant."
+cleared = "Sélection effacée."
+nothing_selected = "Rien n’est encore sélectionné."
+use_path = "Indiquez un chemin absolu ou un dossier favori."
+denied = "Clone Studio n'a pas accès à ce dossier ; choisissez-en un autre."
+denied_macos = "Clone Studio n'a pas accès à ce dossier. macOS demande votre accord la première fois (Réglages Système, Confidentialité et sécurité, Fichiers et dossiers) ; choisissez un autre dossier ou autorisez-le."
+not_found = "Ce dossier n'existe plus."
+not_a_folder = "Ce n'est pas un dossier."
+unreadable = "Ce dossier ne peut pas être lu : {{error}}"
+display_only = "Affichage uniquement."
+unplayable = "Ce type de fichier ne peut pas être lu."
+at_root = "à la racine"
+which = "J'en vois {{count}} : {{list}}. Lequel ?"
+show_all = "Voici tous les fichiers."
+audio_only = "Seulement l'audio et la vidéo."
+by_date = "Les plus récents d'abord."
+by_name = "Par nom."
+
+[texts.places]
+home = "Dossier personnel"
+desktop = "Bureau"
+documents = "Documents"
+downloads = "Téléchargements"
+music = "Musique"
+movies = "Films"
+videos = "Vidéos"
+
+[lexicon]
+that_one = ["celui-là", "celle-là", "celui-ci", "celle-ci", "ça", "celui la", "celle la"]
+back = ["retour", "précédent", "dossier précédent", "le dossier précédent", "reviens en arrière", "en arrière", "reviens"]
+forward = ["suivant", "dossier suivant", "le dossier suivant", "avance", "en avant"]
+select_all = ["tout sélectionner", "sélectionne tout", "sélectionne-les tous", "sélectionne tous", "prends tout"]
+select_none = ["désélectionne tout", "tout désélectionner", "efface la sélection", "vide la sélection", "ne sélectionne rien"]
+confirm = ["ouvre-les", "ouvre la sélection", "valide", "valide la sélection", "c'est bon", "c'est tout", "j'ai fini"]
+select_words = ["sélectionne", "sélectionner", "sélectionnez", "coche", "cocher", "ajoute", "ajouter", "prends"]
+unselect_words = ["désélectionne", "désélectionner", "décoche", "décocher", "retire", "enlève"]
+also = ["aussi", "également", "en", "plus"]
+and_words = ["et", "puis"]
+up = ["remonte", "remonter", "monte", "dossier parent", "au-dessus", "niveau au-dessus"]
+show_all = ["affiche tout", "montre tout", "tous les fichiers", "affiche tous les fichiers"]
+audio_only = ["seulement l'audio", "que l'audio", "juste l'audio"]
+by_date = ["par date", "trie par date"]
+by_name = ["par nom", "trie par nom"]
+newest = ["le plus récent", "la plus récente", "plus récent", "le dernier enregistré"]
+dir_words = ["dossier", "répertoire"]
+file_words = ["fichier", "enregistrement"]
+filler = [
+    "ouvre", "ouvrir", "ouvrez", "va", "vas", "aller", "allez", "dans", "entre", "prends",
+    "prend", "prendre", "choisis", "choisir", "choisi", "sélectionne", "sélectionner", "utilise",
+    "le", "la", "les", "l", "un", "une", "du", "des", "de", "d", "sur", "celui", "celle",
+    "appelé", "appelée", "nommé", "nommée", "mon", "ma", "mes", "plaît", "s", "il", "te", "vous",
+    "euh", "heu", "alors", "bon", "et",
+]
+
+[lexicon.places]
+home = ["dossier personnel", "maison", "accueil", "ma maison"]
+desktop = ["bureau"]
+documents = ["documents", "document", "docs"]
+downloads = ["téléchargements", "téléchargement"]
+music = ["musique", "musiques"]
+movies = ["films", "film", "vidéos"]
+
+[texts.selected]
+one = "1 élément sélectionné."
+other = "{{n}} éléments sélectionnés."

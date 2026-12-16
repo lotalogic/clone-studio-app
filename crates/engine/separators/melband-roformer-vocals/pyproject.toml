@@ -1,0 +1,22 @@
+# Mel-Band RoFormer (vocals), the voice separator: the Python project of its
+# adapter. Embedded into the Rust binary (cs-engine `separate`) and installed
+# with `uv sync --frozen` into <root>/python-envs/melband-roformer-vocals/.
+# After any change here run `uv lock` in this directory so uv.lock stays in
+# sync.
+#
+# The network is lucidrains' BS-RoFormer (MIT) at 0.3.10: its
+# `MelBandRoformer` is the code Kimberley Jensen's checkpoint was trained
+# with (checked on 2026-11-25: the same module up to formatting, and the
+# fp32 checkpoint loads with strict=True). torch is OmniVoice's pin.
+[project]
+name = "clone-studio-separator-melband"
+version = "0.1.0"
+requires-python = ">=3.10, <3.14"
+dependencies = [
+    "BS-RoFormer==0.3.10",
+    "torch==2.8.0",
+    "numpy",
+]
+
+[tool.uv]
+package = false

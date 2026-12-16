@@ -1,0 +1,30 @@
+# A link already downloaded or processed: the one question asked before
+# downloading again, and the facts shown with it.
+
+[texts]
+# A day in these texts (chrono's format: %d day, %m month, %b short month
+# name, %Y year).
+date_format = "%b %-d, %Y"
+# {{date}}: the day, formatted above.
+on_date = "on {{date}}"
+earlier = "earlier"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "Reuse it"
+again = "Download again"
+# {{when}}: "on Nov 26, 2026".
+question = "Already downloaded {{when}}. Reuse it or download again?"
+audio_downloaded = " · audio downloaded {{when}}"
+voices_isolated_at = " · {{n}} voice(s) isolated {{when}}"
+excerpt_taken = " · excerpt taken {{when}}"
+gone = "What was downloaded {{when}} is gone: I am downloading it again."
+older = "An isolation made {{when}} with a previous version exists: I am redoing it with the current one."
+reused = "Audio already downloaded {{when}}: reused."
+
+[texts.question_voices]
+one = "Already downloaded {{when}}, with {{n}} voice isolated. Reuse that result or download again?"
+other = "Already downloaded {{when}}, with {{n}} voices isolated. Reuse that result or download again?"
+
+[lexicon]
+reuse = ["reuse", "resume", "same one", "use that one", "keep it"]
+again = ["again", "download again", "start over", "redo"]

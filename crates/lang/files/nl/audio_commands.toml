@@ -1,0 +1,20 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+list = [
+    "welke audio in en uitgangen zijn er", "welke audioapparaten zijn er",
+    "toon de audioapparaten", "geef de audioapparaten", "lijst de audioapparaten op",
+    "welke in en uitgangen zijn er",
+]
+which_input = [
+    "welke microfoon gebruik je", "welke micro gebruik je", "welke ingang gebruik je",
+    "welke microfoon gebruikt u",
+]
+which_output = [
+    "welke uitgang gebruik je", "via welke uitgang spreek je", "welke luidspreker gebruik je",
+    "welke speaker gebruik je", "welke uitgang gebruikt u",
+]
+show = ["toon de audioapparaten", "laat de audioapparaten zien", "laat me de audioapparaten zien"]
+switch = ["schakel over naar", "ga naar", "wissel naar", "gebruik", "ga terug naar", "terug naar", "zet op"]
+input_words = ["micro", "microfoon", "ingang"]
+output_words = ["uitgang", "luidsprekers", "luidspreker", "speakers", "speaker"]

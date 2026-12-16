@@ -1,0 +1,44 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+mine = "Eine Ihrer Stimmen"
+ready_made = "Fertige Stimme"
+female = " · weiblich"
+male = " · männlich"
+clone = "Eine neue Stimme mit diesem Modell klonen"
+title = "Eine Stimme für {{model}}"
+question = "Mit welcher Stimme soll ich mit {{model}} sprechen? Sagen Sie „hör dir die erste an“, um sie zu hören."
+no_voice = "Dieses Modell hat noch keine Stimme: Klonen Sie eine."
+listen = "{{voice}} anhören"
+cloning = "In Ordnung, klonen wir eine neue Stimme."
+choose = "Wählen Sie eine Stimme."
+later = "Später"
+add = "{{voice}} zu meinen Stimmen hinzufügen"
+added = "{{voice}} wurde zu Ihren Stimmen hinzugefügt."
+other_languages = "Stimmen der anderen Sprachen ({{n}})"
+installed_title = "{{model}} ist installiert"
+installed_question = "Hier sind seine Stimmen für Ihre Sprache. Mit welcher soll ich sprechen? Sagen Sie „hör dir die erste an“ oder „später“."
+licence = " · Lizenz {{licence}}"
+licence_unknown = " · Lizenz nicht angegeben"
+default_voice = " · seine Standardstimme"
+section.one = "{{language}} · 1 Stimme"
+section.other = "{{language}} · {{n}} Stimmen"
+use = "{{voice}} verwenden"
+stop = "{{voice}} stoppen"
+no_licence = "Lizenz nicht angegeben"
+female_tag = "W"
+male_tag = "M"
+default_tag = "Standard"
+loading = "{{model}} wird geladen… die erste Hörprobe dauert einige Sekunden"
+choose_short = "Wählen"
+not_in_use_yet = "{{model}} ist installiert, wird aber noch nicht verwendet: Der Assistent behält seine aktuelle Stimme, bis Sie unten eine auswählen."
+
+[lexicon]
+clone = ["klonen", "klone", "eine stimme klonen", "eine neue stimme klonen", "eine neue stimme"]
+articles = ["die", "eine", "der", "das"]
+female = ["weibliche stimme", "frau", "frauenstimme"]
+male = ["männliche stimme", "mann", "männerstimme"]
+voice_prefix = ["die stimme"]
+listen = ["hör dir", "hör", "spiel", "spiele"]
+this_one = ["die da", "diese", "diese stimme"]
+pick = ["wähle", "nimm", "ich nehme"]

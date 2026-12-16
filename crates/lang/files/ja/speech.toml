@@ -1,0 +1,8 @@
+# Machine-written (ja): awaits review by a native speaker.
+# What Whisper writes in Japanese on silence (outros of videos).
+
+[lexicon]
+credits = ["ご視聴ありがとうございました", "ご視聴ありがとうございます", "チャンネル登録", "字幕"]
+credit_marks = []
+weak = ["ありがとうございました", "ありがとうございます"]
+fillers = ["えー", "えっと", "あの", "うーん", "ええと", "あー"]

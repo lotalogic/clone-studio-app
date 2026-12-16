@@ -1,0 +1,11 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+clone_prefixes = ["kloon", "klon"]
+name_before = ["stem van", "noem het", "noem haar", "noem hem"]
+name_after = ["s stem"]
+not_names = [
+    "iemand", "dit", "dat", "deze", "die", "mijn", "haar", "zijn", "hun", "de", "het", "een",
+    "mij", "me",
+]
+in_language = ["in", "in het"]

@@ -1,0 +1,44 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+mine = "Una de sus voces"
+ready_made = "Voz lista para usar"
+female = " · femenina"
+male = " · masculina"
+clone = "Clonar una voz nueva con este modelo"
+title = "Una voz para {{model}}"
+question = "¿Con qué voz hablo en {{model}}? Diga «escucha la primera» para oírla."
+no_voice = "Este modelo todavía no tiene voz: clone una."
+listen = "Escuchar {{voice}}"
+cloning = "De acuerdo, clonemos una voz nueva."
+choose = "Elija una voz."
+later = "Más tarde"
+add = "Añadir {{voice}} a mis voces"
+added = "{{voice}} se añadió a sus voces."
+other_languages = "Voces de los otros idiomas ({{n}})"
+installed_title = "{{model}} está instalado"
+installed_question = "Estas son sus voces para su idioma. ¿Con cuál hablo? Diga «escucha la primera» para oírla, o «más tarde»."
+licence = " · licencia {{licence}}"
+licence_unknown = " · licencia no indicada"
+default_voice = " · su voz predeterminada"
+section.one = "{{language}} · 1 voz"
+section.other = "{{language}} · {{n}} voces"
+use = "Usar {{voice}}"
+stop = "Detener {{voice}}"
+no_licence = "licencia no indicada"
+female_tag = "M"
+male_tag = "H"
+default_tag = "predeterminada"
+loading = "Cargando {{model}}… la primera muestra tarda unos segundos"
+choose_short = "Elegir"
+not_in_use_yet = "{{model}} está instalado pero aún no se usa: el asistente mantiene su voz actual hasta que elija una abajo."
+
+[lexicon]
+clone = ["clonar", "clona una voz", "clona una voz nueva", "una voz nueva", "clonar una voz"]
+articles = ["el", "la", "un", "una"]
+female = ["voz femenina", "voz de mujer", "mujer"]
+male = ["voz masculina", "voz de hombre", "hombre"]
+voice_prefix = ["la voz", "voz"]
+listen = ["escucha", "escuchar", "pon", "reproduce"]
+this_one = ["esa", "esta", "esa misma", "esta misma"]
+pick = ["elige", "elijo", "toma", "coge", "quiero"]

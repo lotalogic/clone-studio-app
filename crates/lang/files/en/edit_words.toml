@@ -1,0 +1,65 @@
+# Spoken edits of a clip ("remove the last 2 seconds", "keep from 3 to 9
+# seconds", "undo"), and what the editor says back. Exact numbers only:
+# the amount said is the amount cut.
+
+[texts]
+# {{n}}: seconds with one decimal.
+secs_short = "{{n}} s"
+# {{clip}}: the clip's length (secs_short).
+empty = "Nothing would be left: the clip lasts {{clip}}."
+# {{at}}: the time said.
+past_end = "{{at}} is past the end: the clip lasts {{clip}}."
+bad_range = "The end must come after the start."
+no_amount = "Say how many seconds to cut, for example “remove the last 2 seconds”."
+nothing_to_undo = "There is nothing to undo."
+silent = "The clip is silent."
+same_as_source = "I never replace the original file: choose another name."
+gone = "This clip is gone."
+# {{min}}: the shortest excerpt that can be cloned, in seconds.
+too_short_to_clone = "This excerpt lasts {{clip}}: cloning a voice needs at least {{min}}. Say “undo” or choose a longer part."
+too_short_mark = "Too short to clone ({{clip}}: at least {{min}} needed)."
+
+# Seconds in a sentence; {{n}}: the number as said ("1.5").
+[texts.secs_words]
+one = "{{n}} second"
+other = "{{n}} seconds"
+
+[lexicon]
+cut = ["remove", "cut", "delete", "trim", "drop"]
+keep = ["keep"]
+# Any of these and it is not an edit ("don't cut").
+negations = ["not", "don", "dont", "never"]
+# The end of the clip.
+end = ["last", "end"]
+# Its beginning.
+start = ["first", "beginning", "start"]
+# "the last second" (an amount of one).
+last_one = ["last"]
+first_one = ["first"]
+second_word = ["second"]
+# The whole utterance undoes the last edit.
+undo = ["undo", "undo that", "undo it", "undo the last edit", "undo the last change"]
+# Undoes it wherever it is said.
+undo_anywhere = []
+restore = [
+    "restore the original", "revert to the original", "back to the original",
+    "go back to the original",
+]
+# "edit voice 2": opens that voice's editor.
+focus = ["edit", "change"]
+voice = ["voice"]
+# "voice number 2"
+number = ["number", "no"]
+# "from 3 to 9", "between 3 and 9"
+range_from = ["from", "between"]
+range_to = ["to", "and"]
+# "everything after 8 seconds"
+cut_from = ["after"]
+# "half a second", "a second": an article that counts as one.
+article = ["a", "an"]
+
+# Units, by what they are worth.
+[lexicon.units]
+seconds = ["s", "sec", "secs", "second", "seconds"]
+milliseconds = ["ms", "millisecond", "milliseconds"]
+minutes = ["min", "minute", "minutes"]

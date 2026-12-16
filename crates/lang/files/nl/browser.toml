@@ -1,0 +1,66 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+no_back = "Geen vorige map."
+no_forward = "Geen volgende map."
+cleared = "Selectie gewist."
+nothing_selected = "Er is nog niets geselecteerd."
+use_path = "Gebruik een absoluut pad of een bekende plek."
+denied = "Clone Studio kan deze map niet lezen; kies een andere."
+denied_macos = "Clone Studio kan deze map niet lezen. macOS vraagt de eerste keer om je toestemming (Systeeminstellingen, Privacy en beveiliging, Bestanden en mappen); kies een andere map of geef toegang."
+not_found = "Deze map bestaat niet meer."
+not_a_folder = "Dit is geen map."
+unreadable = "Deze map kan niet worden gelezen: {{error}}"
+display_only = "Alleen weergave."
+unplayable = "Dit soort bestand kan niet worden gelezen."
+at_root = "in de hoofdmap"
+which = "Ik zie er {{count}}: {{list}}. Welke?"
+show_all = "Alle bestanden worden getoond."
+audio_only = "Alleen audio en video."
+by_date = "Nieuwste eerst."
+by_name = "Op naam."
+
+[texts.places]
+home = "Thuismap"
+desktop = "Bureaublad"
+documents = "Documenten"
+downloads = "Downloads"
+music = "Muziek"
+movies = "Films"
+videos = "Video's"
+
+[lexicon]
+that_one = ["die", "deze"]
+back = ["terug", "ga terug", "vorige map", "de vorige map"]
+forward = ["vooruit", "ga vooruit", "volgende map", "de volgende map"]
+select_all = ["alles selecteren", "selecteer alles", "selecteer ze allemaal"]
+select_none = ["alles deselecteren", "wis de selectie", "niets selecteren"]
+confirm = ["open ze", "open de selectie", "bevestig", "dat is alles", "klaar"]
+select_words = ["selecteer", "selecteren", "vink", "voeg", "neem"]
+unselect_words = ["deselecteer", "verwijder", "haal"]
+also = ["ook", "aan", "toe"]
+and_words = ["en", "dan"]
+up = ["een niveau omhoog", "omhoog", "bovenliggende map", "ga omhoog", "naar boven"]
+show_all = ["toon alles", "alles tonen", "alle bestanden", "toon alle bestanden"]
+audio_only = ["alleen audio", "alleen geluid"]
+by_date = ["op datum", "sorteer op datum", "nieuwste eerst"]
+by_name = ["op naam", "sorteer op naam"]
+newest = ["de nieuwste", "het nieuwste", "de laatste", "nieuwste", "recentste", "de recentste"]
+dir_words = ["map", "folder"]
+file_words = ["bestand", "opname"]
+filler = [
+    "open", "ga", "naar", "in", "de", "het", "een", "kies", "neem", "selecteer", "gebruik", "mijn",
+    "genaamd", "met de naam", "alsjeblieft", "graag", "ok",
+]
+
+[lexicon.places]
+home = ["thuismap", "thuis", "home"]
+desktop = ["bureaublad", "desktop"]
+documents = ["documenten", "document"]
+downloads = ["downloads", "download"]
+music = ["muziek"]
+movies = ["films", "video's", "videos", "film"]
+
+[texts.selected]
+one = "1 item geselecteerd."
+other = "{{n}} items geselecteerd."

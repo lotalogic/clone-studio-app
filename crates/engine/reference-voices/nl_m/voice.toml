@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "nl_m"
+language = "nl"
+gender = "male"
+# What is said in the recording.
+text = "Tijdens zijn koningschap was Alexander bereid te betalen voor een herbouw, maar dit werd afgewezen. Na zijn dood werd de tempel in 323 voor Christus alsnog herbouwd."
+
+[audio]
+file = "voice.wav"
+sha256 = "673d9352203d4202515fecde1595c7c1646148963289c882128d816ee1bafb41"
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS nl_nl train clip 10035466137726558965.wav (row id 478, male; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz (member 10035466137726558965.wav; metadata in data/nl_nl/train.tsv)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10035466137726558965.wav. Changes: cut to a short clip and converted to 16-bit."
+sha256 = "0048f63b2e7591df5aff47097b5741d96ef6333fe89f6637c41a66211a2345c6"
+changes = "converted from 32-bit float to 16-bit PCM (16 kHz kept); 0.65 s to 8.60 s of the recording kept (7.95 s), the whole sentence kept, the silence before and after it trimmed"
+textSource = "the dataset's own transcription of this clip (raw transcription column of train.tsv), unchanged (its year is written in digits); speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06) heard the same sentence; not checked by ear"

@@ -1,0 +1,43 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+mine = "あなたのボイスの1つ"
+ready_made = "プリセットボイス"
+female = " · 女性"
+male = " · 男性"
+clone = "このモデルで新しいボイスをクローン"
+title = "{{model}} のボイス"
+question = "{{model}} ではどのボイスで話しましょうか？「1つ目を聞かせて」と言えば試聴できます。"
+no_voice = "このモデルにはまだボイスがありません：クローンしましょう。"
+listen = "{{voice}} を試聴"
+cloning = "わかりました、新しいボイスをクローンしましょう。"
+choose = "ボイスを選んでください。"
+later = "あとで"
+add = "{{voice}} をマイボイスに追加"
+added = "{{voice}} をマイボイスに追加しました。"
+other_languages = "ほかの言語の声（{{n}}）"
+installed_title = "{{model}} をインストールしました"
+installed_question = "あなたの言語の声です。どれで話しましょうか？「最初のを聞かせて」で試聴、または「あとで」と言ってください。"
+licence = " · ライセンス {{licence}}"
+licence_unknown = " · ライセンス記載なし"
+default_voice = " · 標準の声"
+section.other = "{{language}} · {{n}} 個の声"
+use = "{{voice}} を使う"
+stop = "{{voice}} を停止"
+no_licence = "ライセンス記載なし"
+female_tag = "女性"
+male_tag = "男性"
+default_tag = "標準"
+loading = "{{model}} を読み込み中… 最初の試聴には数秒かかります"
+choose_short = "選択"
+not_in_use_yet = "{{model}} はインストールされましたが、まだ使われていません。下で声を選ぶまで、アシスタントは今の声のままです。"
+
+[lexicon]
+clone = ["クローン", "ボイスをクローン", "新しいボイスをクローン", "新しいボイス"]
+articles = ["その", "この"]
+female = ["女性の声", "女性"]
+male = ["男性の声", "男性"]
+voice_prefix = ["ボイス"]
+listen = ["聞かせて", "試聴", "再生"]
+this_one = ["それ", "これ", "それで", "これで"]
+pick = ["選んで", "これにして"]

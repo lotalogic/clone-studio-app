@@ -1,0 +1,9 @@
+{
+  "count": 1,
+  "offer": {
+    "action": "voice-filter-off",
+    "nonce": "0123456789abcdef0123456789abcdef"
+  },
+  "reason": "other-voice",
+  "type": "ignored"
+}

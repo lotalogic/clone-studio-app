@@ -1,0 +1,53 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+input = "Ingresso"
+output = "Uscita"
+in_use = "{{kind}}: {{device}}."
+none = "{{kind}}: nessuno."
+unplugged = "Il dispositivo scelto è scollegato: viene usato quello del sistema."
+[texts.other_inputs]
+one = "Un altro ingresso disponibile."
+other = "Altri {{count}} ingressi disponibili."
+[texts.other_outputs]
+one = "Un’altra uscita disponibile."
+other = "Altre {{count}} uscite disponibili."
+
+[lexicon]
+filler = ["il", "lo", "la", "i", "gli", "le", "l", "un", "una", "mio", "mia", "tuo", "suo", "di", "del", "della", "dello", "su", "sul", "a", "al", "con", "questo", "questa", "quello", "quella"]
+generic = [
+    "micro", "microfono", "microfoni", "ingresso", "ingressi", "uscita", "uscite", "altoparlante",
+    "altoparlanti", "casse", "audio", "dispositivo", "suono", "integrato", "integrati", "interno",
+    "interni",
+]
+default = ["predefinito", "predefinita", "sistema"]
+previous = ["precedente", "vecchio", "vecchia", "prima"]
+back = ["torna", "tornare", "ritorna"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["micro", "microfono", "ingresso"]
+output_words = ["uscita", "altoparlanti", "altoparlante", "casse", "cassa"]
+
+[lexicon.headphones]
+said = ["cuffie", "auricolari", "cuffia"]
+names = ["cuffie", "auricolari"]
+[lexicon.screen]
+said = ["schermo", "monitor", "tv", "televisore"]
+names = []
+[lexicon.speakers]
+said = ["casse", "cassa"]
+names = ["altoparlanti", "altoparlante"]
+
+[texts.workflow]
+title = "Dispositivi audio"
+say = "Ecco i dispositivi audio."
+microphone = "Microfono"
+output = "Uscita"
+in_use = " · in uso"
+system_default = " · predefinito di sistema"
+test = "Prova l’uscita"
+done = "Fatto"
+unknown = "Dispositivo sconosciuto."
+choose = "Scelga un dispositivo."
+
+[lexicon.workflow]
+done = ["fatto", "chiudi", "basta così"]

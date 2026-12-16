@@ -1,0 +1,14 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+question = "¿Quiere que use una voz de este idioma, {{voice}}, cuando lo hable?"
+use = "Sí, usar {{voice}}"
+keep = "No, mantener {{main}}"
+later = "Más tarde"
+listen = "Escuchar"
+
+[lexicon]
+use = ["sí", "sí por favor", "úsala", "sí úsala", "vale"]
+keep = ["no", "mantén tu voz", "no gracias", "quédate con tu voz"]
+later = ["más tarde", "ahora no", "luego"]
+listen = ["escuchar", "escucha", "déjame oírla", "quiero oírla"]

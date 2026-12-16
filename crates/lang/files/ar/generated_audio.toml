@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "الصوتيات المولّدة"
+say = "هذه صوتياتك المولّدة. أيّها؟"
+empty = "لا توجد صوتيات مولّدة بعد."
+listen = "استمع"
+send = "إرسال…"
+export = "تصدير"
+delete = "حذف"
+done = "إنهاء"
+play_label = "استمع: {{voice}}، {{secs}} ث"
+to_title = "إرسال هذا الصوت"
+to_say = "إلى من أرسله، وعبر أي تطبيق مراسلة؟"
+to_label = "المستلم"
+site_label = "تطبيق المراسلة"
+to_submit = "متابعة"
+delete_title = "حذف هذا الصوت؟"
+delete_yes = "حذف"
+delete_no = "الإبقاء عليه"
+deleted = "حُذف الصوت."
+exported = "صُدّر الصوت."
+choose_first = "اختر صوتًا أولًا."
+meta = "{{secs}} ث · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "وُلِّد في {{secs}} ث"
+unknown = "لم يعد هذا الصوت موجودًا."
+
+[lexicon]
+show = ["اعرض الصوتيات المولدة"]
+
+[patterns]
+send = ["أرسل {_} إلى {name}"]

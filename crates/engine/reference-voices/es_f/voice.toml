@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "es_f"
+language = "es"
+gender = "female"
+# What is said in the recording.
+text = "Estudiando se aprende eso: que el hombre es el mismo en todas partes, y aparece y crece de la misma manera"
+
+[audio]
+file = "voice.wav"
+sha256 = "e3eeb136f24570ff77d451119812f6c98ff78d4cf7f3cc37a2c772df4a27f6a3"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS spanish reader 4747"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config spanish, split test, row 13; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 4747. Changes: cut to a short clip."
+sha256 = "6a4ad1663350d36e0d657dba0711849fc77efc994a9ebe92661d4802386fe245"
+changes = "0.00 s to 7.90 s of the recording kept (7.90 s), cut in a pause"
+textSource = "the dataset's own transcription of this row, cut after the last word heard in the clip by speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-06); not checked by ear"

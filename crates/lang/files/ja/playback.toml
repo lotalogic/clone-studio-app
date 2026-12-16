@@ -1,0 +1,6 @@
+# Machine-written (ja): awaits review by a native speaker. 依頼した音声の再生中に言う再生コマンド。
+
+[lexicon]
+stop = ["止めて", "停止", "ストップ", "やめて", "静かに"]
+pause = ["一時停止して", "ポーズ", "待って"]
+resume = ["再開", "続けて", "再生", "再開して"]

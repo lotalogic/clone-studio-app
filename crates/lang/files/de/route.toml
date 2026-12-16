@@ -1,0 +1,9 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clone = ["klone", "klonen", "klon"]
+send = ["sende", "senden", "schick", "schicke", "schicken", "teile"]
+play = ["spiel", "spiele", "abspielen", "hor", "hore"]
+edit = ["schneide", "bearbeite", "kurze"]
+transcribe = ["transkribiere", "transkribieren", "abschreiben"]
+install = ["installiere", "installieren"]

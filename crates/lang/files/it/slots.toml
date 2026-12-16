@@ -1,0 +1,54 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[lexicon]
+in_language = ["in"]
+name_markers = ["si chiama", "il suo nome è", "il nome è", "chiamala", "chiamalo", "nome", "chiamata", "chiamato"]
+fillers = [
+    "vorrei", "voglio", "la mia voce", "mia voce", "la voce", "parla", "per favore", "grazie",
+    "allora", "beh", "ehm", "e", "sì", "no", "voce", "lingua", "modello", "con", "usa", "in",
+    "il", "la", "lo", "un", "una", "ok", "va bene",
+]
+accept = ["sì", "ok", "va bene", "avanti", "prosegui", "continua", "successivo", "perfetto"]
+negations = ["non", "tranne", "senza"]
+common = [
+    "il", "la", "lo", "un", "una", "è", "sono", "che", "come", "perché", "chi", "io", "tu", "lei",
+    "questo", "quello", "mio", "mia", "suo", "di", "per", "su", "a", "con", "aiuto", "aspetta",
+    "assistente",
+]
+listen = ["ascolta", "fammi sentire", "ascoltare", "sentire", "riproduci", "una"]
+
+[lexicon.languages]
+fr = ["francese"]
+en = ["inglese"]
+de = ["tedesco"]
+es = ["spagnolo"]
+it = ["italiano"]
+pt = ["portoghese"]
+nl = ["olandese"]
+ja = ["giapponese"]
+zh = ["cinese"]
+ko = ["coreano"]
+ar = ["arabo"]
+he = ["ebraico"]
+
+[lexicon.modes]
+script = [
+    "leggere il testo proposto", "leggi il testo", "leggere il testo", "leggere un testo",
+    "leggendo il testo", "leggendo", "leggere", "testo",
+]
+free = ["parlare liberamente", "parlando liberamente", "liberamente", "libero"]
+video = ["da un video di youtube", "da un video", "un video di youtube", "un video", "youtube", "video"]
+designed = [
+    "scegli una voce pronta", "una voce pronta", "voce pronta", "voci pronte", "una voce predefinita",
+    "voce predefinita", "una voce sintetica", "voce sintetica", "sintetica", "galleria",
+]
+file = ["da un file audio", "da un file", "un file audio", "file audio", "un file", "file"]
+
+[lexicon.look]
+female = ["donna", "donne", "femminile", "ragazza", "signora"]
+male = ["uomo", "uomini", "maschile", "ragazzo", "signore"]
+young_adult = ["giovane", "più giovane"]
+middle_aged = ["di mezza età", "mezza età"]
+elderly = ["anziana", "anziano", "vecchia", "vecchio", "più anziana", "più anziano"]
+low = ["con una voce grave", "voce grave", "grave", "più grave", "bassa"]
+high = ["con una voce acuta", "voce acuta", "acuta", "più acuta", "alta"]

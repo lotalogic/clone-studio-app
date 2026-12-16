@@ -1,0 +1,16 @@
+# Asked once per language: speak it with a voice of that language?
+# {{voice}}: the proposed voice; {{main}}: the voice used now. The answers
+# are accepted in every language (the question is said in the one spoken).
+
+[texts]
+question = "Do you want me to use a voice of this language, {{voice}}, when I speak it?"
+use = "Yes, use {{voice}}"
+keep = "No, keep {{main}}"
+later = "Later"
+listen = "Listen"
+
+[lexicon]
+use = ["yes", "yes please", "use it"]
+keep = ["no", "keep your voice", "no thanks"]
+later = ["later", "not now"]
+listen = ["listen", "let me hear it"]

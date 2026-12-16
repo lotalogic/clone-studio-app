@@ -1,0 +1,27 @@
+# The words a website's controls are named with, as stems (a voice
+# message's send and discard buttons are found by them, whatever the
+# language of the site).
+
+[lexicon]
+# A recorder's pause or resume control (never pressed to send).
+pause = ["pause", "resume"]
+send = ["send"]
+discard = ["delete", "discard", "cancel"]
+# A control that downloads or saves.
+download = ["download", "save"]
+# A control that opens an item's options.
+options = ["option", "menu", "more", "actions"]
+# A page asking to sign in.
+sign_in = ["sign in", "log in", "login"]
+# A page asking to scan a code or link a device.
+qr = ["qr", "scan", "link a device", "link device", "linked devices"]
+# A notice's button that closes it without deciding anything.
+close = ["close", "not now", "later", "maybe later", "skip", "dismiss"]
+# A button that acknowledges (a second choice to close a notice).
+ack = ["continue", "ok", "okay", "got it", "done"]
+# Words of a notice the assistant must leave to the user (consent, payment, account).
+choice = ["cookie", "cookies", "consent", "tracking", "privacy", "personal data", "terms", "conditions", "policy", "accept", "agree", "notifications", "location", "camera", "microphone", "subscribe", "sign up", "upgrade", "premium", "payment", "download the app", "open the app", "use the app", "log out", "delete", "password"]
+# A consent banner.
+consent = ["cookie", "cookies", "consent", "tracking", "gdpr"]
+# A consent banner's refusing option, as a whole label.
+refuse = ["reject all", "reject", "decline", "decline all", "continue without accepting", "essential only", "necessary only", "only necessary", "only essential", "use necessary cookies only", "accept only essential cookies"]

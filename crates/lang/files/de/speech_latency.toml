@@ -1,0 +1,6 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+none = "In dieser Sitzung wurde noch keine Sprache erzeugt."
+generated = "Die letzte Erzeugung mit {{model}} dauerte {{ms}} Millisekunden. Ihre Wiedergabe wurde nicht gemessen. "
+played = "Beim letzten mit {{model}} abgespielten Ton vergingen {{ms}} Millisekunden vom Senden der Anfrage bis zur Audioausgabe, davon {{wait}} Millisekunden Warten auf die Wiedergabe."

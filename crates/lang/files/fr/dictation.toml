@@ -1,0 +1,5 @@
+[lexicon]
+clear = ["efface", "efface tout", "efface le texte", "recommence", "vide le champ"]
+
+[patterns]
+replace = ["remplace par {text}", "remplace le texte par {text}", "remplace tout par {text}"]

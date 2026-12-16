@@ -1,0 +1,89 @@
+{
+  "rev": 12,
+  "root": {
+    "children": [
+      {
+        "id": "hear",
+        "props": {
+          "clip": "reference",
+          "label": "Écouter"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "hint",
+        "props": {
+          "text": "Le clone est meilleur quand ce texte correspond mot pour mot à l’audio. Corrigez-le si nécessaire."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Ce qui est dit dans la sélection",
+              "value": "Bonjour, je teste ma voix pour Clone Studio."
+            }
+          ],
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Vérifiez ce qui est dit"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Vérifiez ce qui est dit",
+  "type": "scene"
+}

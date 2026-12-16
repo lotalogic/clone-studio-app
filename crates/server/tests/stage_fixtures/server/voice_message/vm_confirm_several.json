@@ -1,0 +1,146 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "vm-message",
+        "props": {
+          "clamp": 6,
+          "text": "One"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "vm-facts",
+        "props": {
+          "size": "sm",
+          "text": "Voix : Alice · 3 s · chat.example",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "vm-someone",
+        "props": {
+          "text": "Cette voix a été clonée à partir de la voix de quelqu’un d’autre : n’envoyez ce message qu’avec son accord.",
+          "tone": "info"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "vm-play-0",
+        "props": {
+          "clip": "generated-g-1",
+          "durationSecs": 3.0,
+          "label": "Écouter le message 1"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "vm-play-1",
+        "props": {
+          "clip": "generated-g-2",
+          "durationSecs": 4.0,
+          "label": "Écouter le message 2"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "vm-play-2",
+        "props": {
+          "clip": "generated-g-3",
+          "durationSecs": 5.0,
+          "label": "Écouter le message 3"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "act-change-site",
+        "props": {
+          "icon": "globe",
+          "label": "Changer de messagerie",
+          "tone": "secondary"
+        },
+        "trusted": true,
+        "type": "button"
+      },
+      {
+        "id": "vm-as-file",
+        "props": {
+          "text": "En fichier audio, il apparaîtra dans la discussion comme un fichier joint, pas comme un message vocal.",
+          "tone": "info"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "vm-generated",
+        "props": {
+          "text": "Le destinataire doit savoir qu’il s’agit d’une voix générée.",
+          "tone": "warning"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "altLabel": "Envoyer 3 fichiers audio",
+          "cancelLabel": "Annuler",
+          "check": {
+            "label": "J’ai vérifié le message, la voix et la discussion"
+          },
+          "confirmLabel": "Envoyer 3 messages vocaux",
+          "title": "Envoyer ce message vocal dans la discussion ouverte sur chat.example ?"
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Message vocal"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

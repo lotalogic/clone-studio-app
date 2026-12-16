@@ -1,0 +1,15 @@
+# Die eigenen Texte der Katalogeinträge, nach der Kennung des Eintrags.
+
+[texts.clone_summary]
+omnivoice = "Klont aus 3 bis 10 Sekunden Audio und deren Text, in vielen Sprachen; entwirft auch Stimmen."
+zonos3_mini = "Klont allein aus der Aufnahme, ohne Text; leicht (etwa 1,2 GB)."
+kokoro = "Nur fertige Stimmen: klont nicht."
+voxtral_tts = "Nur fertige Stimmen: klont nicht."
+chatterbox_mtl = "Klont aus 6 bis 10 Sekunden ohne Text, in 21 Sprachen."
+pocket_tts = "Klein, läuft auf dem Prozessor; klont aus einer kurzen Aufnahme, sobald seine geschützten Dateien installiert sind."
+breeze_tts_2 = "Klont aus einer Aufnahme und ihrem Text."
+magpie_tts_357m = "Nur fertige Stimmen: klont nicht."
+phonon_31m_en = "Nur fertige Stimmen: klont nicht."
+fish_audio_s2_pro = "Klont aus einer Aufnahme und ihrem Text, in vielen Sprachen; groß (6,3 GB)."
+voxcpm2 = "Klont allein aus der Aufnahme, ohne Text, in 30 Sprachen; etwa 3 GB."
+qwen3_tts_audiocpp = "Qwen3-TTS auf der Grafikkarte: klont aus einer Aufnahme und ihrem Text, in 10 Sprachen; etwa 2 GB."

@@ -1,0 +1,50 @@
+[texts]
+saved = "Salvo."
+title = "Definições"
+say = "Escolha uma definição."
+user_only = "Esta definição requer o seu clique."
+review = "Reveja o valor e confirme."
+confirm = "Confirmar"
+advanced = "Opções avançadas"
+
+[texts.groups]
+assistant = "Assistente"
+voice = "Voz e áudio"
+models = "Modelos"
+privacy = "Privacidade e web"
+connections = "Ligações"
+advanced = "Avançado"
+
+[lexicon]
+open = ["mostra as definições", "mostra as opções"]
+
+[lexicon.groups]
+assistant = ["Assistente"]
+voice = ["Voz e áudio"]
+models = ["Modelos"]
+privacy = ["Privacidade e web"]
+connections = ["Ligações"]
+advanced = ["Avançado"]
+
+[texts.discord]
+portal = "Vou abrir o portal do Discord para criar a aplicação Clone Studio. Inicie sessão se necessário."
+terms = "Verifique o nome e os termos do Discord. Se concordar, marque a caixa no Discord e enviarei o formulário."
+owner = "Confirmo que esta é minha conta do Discord e permito que o bot leia mensagens acessíveis. Só esta conta poderá responder."
+invite = "As permissões já estão selecionadas. Escolha o servidor, autorize o bot e clique ou diga Continuar."
+room = "Escolha um canal privado. Todos os membros poderão ler os relatórios."
+retry = "Verifique a autorização e tente novamente ou escolha a entrada manual."
+authorize = "Confirme a geração do token se o Discord pedir. Preencherei o campo oculto."
+manual = "Inserir manualmente"
+filled = "O token está no campo oculto e ainda não foi guardado. Clique ou diga Continuar."
+save = "Guardar este token para o bot do Discord do Clone Studio?"
+kept = "O token já está guardado. Clique ou diga Continuar."
+title = "Configurar o bot do Discord"
+next = "Continuar"
+token = "Abra ou crie uma aplicação no portal de programadores do Discord. Em Bot, ative Message Content Intent e guarde. Cole o token apenas no campo oculto e confirme. Nunca o dite. Se já estiver guardado, continue."
+install = "Em Installation, escolha Guild Install com o âmbito bot. Permita ver o canal, enviar mensagens, incorporar ligações, criar tópicos públicos e escrever neles. Adicione o bot ao servidor pela ligação de instalação."
+user = "No Discord, ative o modo de programador em Definições do utilizador, Avançadas. Clique com o botão direito no perfil, copie o seu ID de utilizador, cole aqui e confirme. Só esta conta poderá responder."
+channel = "Escolha um canal de texto privado acessível ao bot. Todos os membros poderão ler os relatórios. Clique com o botão direito no canal, copie o ID, cole aqui e confirme."
+enable = "Ative o bot para receber notificações das tarefas de desenvolvimento. Se já estiver ativo, continue."
+test = "Clique em Enviar mensagem de teste e confirme o envio para o canal escolhido."
+sent = "O Discord aceitou a mensagem de teste. Verifique o canal. Os relatórios aparecerão aí ou nos tópicos."
+failed = "Falha no envio. Volte atrás, verifique o token, o ID do canal e as permissões do bot e tente novamente."

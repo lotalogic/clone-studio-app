@@ -1,0 +1,31 @@
+# Short and medium answers of the kind the assistant says, several ending in a plosive or a short word (zonos_tail).
+Je m'en occupe tout de suite.
+Voilà, c'est fait.
+La voix est maintenant dans votre liste de voix.
+D'accord, je me mets en pause.
+Je suis là.
+Très bien, je change de voix.
+Je n'ai pas trouvé de voix portant ce nom.
+Le modèle est installé, vous pouvez l'utiliser dès maintenant.
+Bien sûr, je vous écoute.
+C'est noté.
+Je lance le téléchargement, cela prendra quelques minutes.
+Votre voix a bien été supprimée.
+Je ne peux pas faire ça sans votre accord.
+Il fait beau aujourd'hui à Paris.
+Pouvez-vous répéter, s'il vous plaît ?
+Je vais lire ce texte avec la voix de John.
+Le réglage a été enregistré.
+Merci, à bientôt !
+Je n'ai pas compris votre demande.
+La transcription est terminée, le texte est prêt.
+Ouvrez les réglages pour choisir un autre micro.
+Il reste encore trois étapes avant de cloner la voix.
+Je parle maintenant un peu plus vite.
+Cette voix parle français et anglais.
+Je ferme la fenêtre.
+Souhaitez-vous que je continue ?
+Le fichier est trop long, choisissez un extrait plus court.
+C'est parti.
+J'ai mis la génération dans la liste partagée.
+Bonne nuit, et à demain.

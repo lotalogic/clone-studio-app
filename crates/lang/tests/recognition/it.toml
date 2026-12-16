@@ -1,0 +1,104 @@
+# Ciò che l'italiano riconosce (vedi crates/agent/tests/recognition.rs).
+# Machine-written; awaits a native speaker.
+
+[cancel]
+yes = ["Annulla!", "lascia perdere", "Annulla, per favore", "annullalo", "lascia stare"]
+no = ["annulla il video", "non annullare", "annullamento dell'ordine"]
+
+[back]
+yes = ["indietro", "torna indietro", "passo precedente"]
+no = ["torna a casa"]
+
+[sleep]
+yes = ["Nova, pausa", "Nova, dormi", "smetti di ascoltare", "mettiti in pausa"]
+no = ["Nova, quanto dura la pausa pranzo?"]
+
+[wake]
+yes = ["Nova", "Nova, svegliati", "Nova, ci sei?"]
+no = ["svegliati", "buongiorno a tutti"]
+
+[stop]
+yes = ["Stop.", "basta", "zitto", "Fermati, per favore"]
+no = ["basta con le domande, dimmi che ore sono"]
+
+[ordinals]
+"il primo" = 1
+"la seconda" = 2
+"la terza" = 3
+"l'ultimo" = 10
+"2" = 2
+
+[numbers]
+"ventitré" = 23
+"trentuno" = 31
+"novantasette" = 97
+"diciassette" = 17
+
+[device_kind]
+input = ["il microfono del MacBook", "l'ingresso USB"]
+output = ["l'uscita HDMI", "gli altoparlanti", "le casse"]
+
+
+[cancel_all]
+yes = ["annulla tutto"]
+no = ["annulla"]
+
+[[concept]]
+key = "owner_voice.name_yes"
+yes = ["Sì.", "Sì, è giusto.", "esatto"]
+no = ["no", "sì ma no"]
+
+[[concept]]
+key = "owner_voice.name_no"
+yes = ["No.", "non è giusto"]
+no = ["sì"]
+
+[[concept]]
+key = "voice.verbs.listen"
+yes = ["ascolta", "ascolti"]
+no = ["non ascoltare"]
+
+[[concept]]
+key = "voice.verbs.continue"
+yes = ["continua", "avanti"]
+no = ["non continuare"]
+
+[[concept]]
+key = "slots.modes.video"
+mode = "has"
+yes = ["da un video di YouTube", "con un video"]
+no = ["con la mia voce"]
+
+[[concept]]
+key = "slots.modes.file"
+mode = "has"
+yes = ["da un file audio"]
+no = ["dal microfono"]
+
+[[concept]]
+key = "clone_voice.other_note_alone"
+yes = ["un altro", "un altro vocale"]
+no = ["un'altra cosa"]
+
+[[concept]]
+key = "edit_words.cut"
+mode = "has"
+yes = ["togli gli ultimi due secondi", "taglia l'inizio"]
+no = ["tieni tutto"]
+
+[[concept]]
+key = "edit_words.undo"
+yes = ["annulla modifica", "annulla l'ultima modifica"]
+no = ["non annullare niente"]
+
+[[concept]]
+key = "edit_words.keep"
+mode = "has"
+yes = ["tieni da 3 a 9 secondi"]
+no = ["togli la fine"]
+
+[[pattern]]
+key = "owner_voice.name"
+text = "Mi chiamo Chiara."
+slot = "name"
+value = "Chiara"

@@ -1,0 +1,22 @@
+# A reference recording shipped with the app (reference_voices.rs): a
+# cloning model's ready-made voice is cloned from it.
+id = "fr_f"
+language = "fr"
+gender = "female"
+# What is said in the recording.
+text = "Elle voyait l'avenir non pas avec terreur, c'eût été un sentiment vif, mais avec un dégoût bien rare à son âge."
+
+[audio]
+file = "voice.wav"
+sha256 = "367011e670894516bf169cbd464546bf007f761b3d23a8b4be9c6c6e858aab69"
+
+[source]
+dataset = "CML-TTS (OpenSLR 146), French selection in kyutai/tts-voices cml-tts/fr"
+speaker = "CML-TTS french reader 12080"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/cml-tts/fr/12080_11650_000047-0001.wav"
+licence = "CC-BY-4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12080. Clip selected by Kyutai (kyutai/tts-voices). Changes: none, the recording is used as it is."
+sha256 = "367011e670894516bf169cbd464546bf007f761b3d23a8b4be9c6c6e858aab69"
+changes = "none"
+textSource = "speech-to-text (Qwen3-ASR 0.6B through audio.cpp 0.9.7, 2026-12-04), which heard the words \"c'eût été\" wrongly: they were restored by hand from the sentence of the novel being read; not checked by ear"

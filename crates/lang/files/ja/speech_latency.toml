@@ -1,0 +1,6 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+none = "このセッションではまだ音声を生成していません。"
+generated = "{{model}} での前回の生成には {{ms}} ミリ秒かかりました。再生はまだ測定していません。"
+played = "{{model}} で最後に再生した音は、リクエストの送信から音声出力まで {{ms}} ミリ秒かかりました。そのうち再生のリクエスト待ちは {{wait}} ミリ秒です。"

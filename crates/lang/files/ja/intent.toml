@@ -1,0 +1,8 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[lexicon]
+clone_prefixes = ["クローン", "複製"]
+name_before = ["名前は", "という名前で", "と名付けて"]
+name_after = ["の声", "さんの声"]
+not_names = ["誰か", "これ", "それ", "私の", "彼女の", "彼の", "彼らの", "私", "whatsapp", "youtube", "telegram", "messenger", "line"]
+in_language = []

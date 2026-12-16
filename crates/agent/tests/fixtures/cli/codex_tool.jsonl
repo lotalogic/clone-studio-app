@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a1fb34-0000-7000-8000-000000000001"}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_0","type":"mcp_tool_call","server":"clone-studio","tool":"list_voices","arguments":{},"result":null,"error":null,"status":"in_progress"}}
+{"fake": "mcp", "tool": "list_voices", "args": {}}
+{"type":"item.completed","item":{"id":"item_0","type":"mcp_tool_call","server":"clone-studio","tool":"list_voices","arguments":{},"result":{"content":[{"type":"text","text":"2 voice(s)."},{"type":"text","text":"{\"voices\":[{\"id\":\"demo-fr\",\"is_default\":true,\"language\":\"fr\",\"model\":\"omnivoice\",\"model_installed\":true,\"name\":\"Démo\"},{\"id\":\"demo-en\",\"is_default\":false,\"language\":\"en\",\"model\":\"zonos3-mini\",\"model_installed\":true,\"name\":\"Demo\"}]}"}],"structured_content":{"voices":[{"id":"demo-fr","is_default":true,"language":"fr","model":"omnivoice","model_installed":true,"name":"Démo"},{"id":"demo-en","is_default":false,"language":"en","model":"zonos3-mini","model_installed":true,"name":"Demo"}]}},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"Tu as deux voix. Démo et Demo."}}
+{"type":"turn.completed","usage":{"input_tokens":2400,"cached_input_tokens":2000,"cache_write_input_tokens":0,"output_tokens":24,"reasoning_output_tokens":6}}

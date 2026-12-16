@@ -1,0 +1,6 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "これはプリセットボイス（Kokoro）です。フランス語のボイスは1つだけです。ボイスをクローンする（ZONOS3-Mini または OmniVoice）か、OmniVoice のプリセットボイスのギャラリーから増やせます。"
+zonos_note = "これは ZONOS3-Mini のデフォルトボイスです：言語ごとに女性と男性のボイスが1つずつあります。ボイスをクローンすると増やせます。"
+presets_note = "{{model}} のあなたの言語向けの既成の声です。このモデルで声をクローンすることもできます。"

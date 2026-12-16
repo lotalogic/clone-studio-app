@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-de-m"
+name = "Männliche Stimme (Deutsch)"
+language = "de"
+gender = "male"
+candidate = "de_m_cml_1054"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "0704ccb82293be3a850738e64cafb658b3ef0956249e07148c1e29b45ff7e854"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 13.37
+fmaxHz = 10811.0
+loudnessLufs = -24.69
+
+[source]
+dataset = "CML-TTS (OpenSLR 146) via Hugging Face ylacombe/cml-tts"
+speaker = "CML-TTS german reader 1054"
+url = "https://huggingface.co/datasets/ylacombe/cml-tts (revision 48aedd7a8ea08efc75cae3e81fbefa9720df0812, config german, split test, row 398; fetched through datasets-server.huggingface.co rows API)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 1054. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "5dede29740871bbc82c010cdb552664ce86d310d9f1d54f7173dd1f02844153b"

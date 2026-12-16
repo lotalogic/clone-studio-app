@@ -1,0 +1,77 @@
+{
+  "rev": 4,
+  "root": {
+    "children": [
+      {
+        "id": "sign-in-screen",
+        "props": {
+          "close": "Close the terminal",
+          "cursor": {
+            "col": 0,
+            "row": 2
+          },
+          "interactive": true,
+          "label": "Codex",
+          "lines": [
+            "Choose how you want to use Zed-screen-words",
+            "",
+            "> 1. Sign in with the first-option-words",
+            "  2. Sign in with the second-option-words",
+            "",
+            "Press enter to continue"
+          ],
+          "link": [],
+          "linkLabel": "Open the sign-in page",
+          "styles": [
+            [
+              {
+                "bold": true,
+                "fg": 14,
+                "len": 6
+              }
+            ],
+            [],
+            [
+              {
+                "fg": "#0ac85a",
+                "len": 5
+              }
+            ],
+            [],
+            [],
+            [
+              {
+                "dim": true,
+                "len": 23
+              }
+            ]
+          ]
+        },
+        "trusted": true,
+        "type": "terminal"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "id": "check",
+              "label": "Done, check"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Sign in to Codex"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Sign in to Codex",
+  "type": "scene"
+}

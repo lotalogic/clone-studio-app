@@ -1,0 +1,55 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[lexicon]
+in_language = ["en"]
+name_markers = ["se llama", "su nombre es", "el nombre es", "llámala", "llámalo", "nombre", "llamada", "llamado"]
+fillers = [
+    "quiero", "quisiera", "me gustaría", "mi propia voz", "mi voz", "la voz", "habla", "por favor",
+    "gracias", "pues", "bueno", "eh", "y", "sí", "no", "voz", "idioma", "modelo", "con", "usa",
+    "en", "el", "la", "un", "una", "vale", "de acuerdo",
+]
+accept = ["sí", "vale", "de acuerdo", "siguiente", "adelante", "está bien", "continuar", "continúa", "sigue"]
+negations = ["no", "excepto", "sin"]
+common = [
+    "el", "la", "los", "las", "un", "una", "es", "son", "qué", "cómo", "por qué", "quién", "yo",
+    "tú", "usted", "esto", "eso", "mi", "su", "de", "para", "en", "a", "con", "estar", "para",
+    "ayuda", "espera", "asistente",
+]
+listen = ["escucha", "déjame oír", "escuchar", "oír", "pon", "una"]
+
+[lexicon.languages]
+fr = ["francés"]
+en = ["inglés"]
+de = ["alemán"]
+es = ["español", "castellano"]
+it = ["italiano"]
+pt = ["portugués"]
+nl = ["neerlandés", "holandés"]
+ja = ["japonés"]
+zh = ["chino", "mandarín"]
+ko = ["coreano"]
+ar = ["árabe"]
+he = ["hebreo"]
+
+[lexicon.modes]
+script = [
+    "leer el texto propuesto", "leer el texto", "leer un texto", "leyendo el texto",
+    "leyendo", "leer", "texto",
+]
+free = ["hablar libremente", "hablando libremente", "libremente", "libre"]
+video = ["de un vídeo de youtube", "desde un vídeo", "un vídeo de youtube", "un vídeo", "youtube", "vídeo", "video"]
+designed = [
+    "elegir una voz lista", "una voz lista para usar", "voz lista para usar", "voces listas",
+    "voz lista", "una voz predefinida", "voz predefinida", "una voz sintética", "voz sintética",
+    "sintética", "galería",
+]
+file = ["desde un archivo de audio", "desde un archivo", "un archivo de audio", "archivo de audio", "un archivo", "archivo", "fichero"]
+
+[lexicon.look]
+female = ["mujer", "mujeres", "femenina", "chica", "señora"]
+male = ["hombre", "hombres", "masculina", "chico", "señor"]
+young_adult = ["joven", "más joven"]
+middle_aged = ["de mediana edad", "mediana edad"]
+elderly = ["mayor", "anciana", "anciano", "vieja", "viejo", "más mayor"]
+low = ["con voz grave", "voz grave", "grave", "más grave", "baja"]
+high = ["con voz aguda", "voz aguda", "aguda", "más aguda", "alta"]

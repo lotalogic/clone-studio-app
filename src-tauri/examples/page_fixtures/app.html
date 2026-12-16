@@ -1,0 +1,49 @@
+<!doctype html><meta charset=utf-8><title>Chats</title>
+<!-- A logged-in two-pane messaging app: a virtualised list of chats (19
+     rendered of 158), a conversation pane; at /notice a "what's new" layer
+     is appended to the end of the body after a moment (no ARIA). -->
+<style>
+body{margin:0;font:14px sans-serif}
+#app{position:fixed;inset:0;display:flex}
+#side{width:340px;overflow:auto;border-right:1px solid #ccc}
+#conv{flex:1;padding:12px}
+[role=row]{padding:8px;border-bottom:1px solid #eee;cursor:pointer}
+</style>
+<div id=app>
+  <div id=side>
+    <header><h1>Chats</h1><button>New chat</button></header>
+    <div role=grid aria-label="Chat list" aria-rowcount=158 id=grid></div>
+  </div>
+  <main id=conv><p>Select a chat to start messaging.</p></main>
+</div>
+<script>
+const names = ['Alice Taylor', 'Paul Martin', 'Alice Miller', 'Hélène Faure', 'Famille', 'Bureau',
+  'Marc Petit', 'Julie Moreau', 'Club de foot', 'Sophie Laurent', 'Luc Garnier', 'Emma Roux',
+  'Hugo Fournier', 'Léa Girard', 'Nathan Bonnet', 'Chloé Dupuis', 'Louis Lambert', 'Inès Fontaine', 'Tom Rousseau'];
+const grid = document.getElementById('grid');
+names.forEach((n, i) => {
+  grid.insertAdjacentHTML('beforeend', `<div role=row aria-rowindex=${i + 1}><div role=gridcell tabindex=0 data-name="${n}">${n}<br><small>Dernier message ${i}</small></div></div>`);
+});
+grid.addEventListener('click', (e) => {
+  const cell = e.target.closest('[role=gridcell]');
+  if (!cell) return;
+  const n = cell.dataset.name;
+  grid.querySelectorAll('[aria-selected]').forEach((r) => r.removeAttribute('aria-selected'));
+  cell.parentElement.setAttribute('aria-selected', 'true');
+  // Drawn after a moment, like a real app.
+  setTimeout(() => {
+    const note = (len, t) => `<div role=row><div style="display:flex;gap:6px"><button aria-label="Play voice message">▶</button>
+      <div role=slider aria-label="Voice message" aria-valuetext="0:00/${len}" style="width:120px;height:6px;background:#ccc"></div><span>${t}</span></div></div>`;
+    document.getElementById('conv').innerHTML = `<header><h2>${n}</h2></header>
+      <div role=application aria-label="Messages"><div role=row><div>Salut !</div></div>${note('0:31', '14:02')}${note('0:02', '14:05')}${note('0:12', '14:09')}</div>
+      <button aria-label="Ouvrir les options du message de ${n}">⌄</button>
+      <footer><div contenteditable=true role=textbox aria-label="Écrire un message"></div><button aria-label="Message vocal">🎤</button></footer>
+      <button id=removable>Remove me</button>`;
+  }, 400);
+});
+// At load (a hidden test window throttles timers).
+if (location.pathname === '/notice') addEventListener('load', () => {
+  document.body.insertAdjacentHTML('beforeend', `<div style="position:fixed;inset:0;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;z-index:10">
+    <div style="background:#fff;padding:24px;width:360px"><h2>What's new</h2><p>Chats now load faster.</p><button onclick="this.closest('div[style]').parentElement.remove()">Continue</button></div></div>`);
+});
+</script>

@@ -1,0 +1,44 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+mine = "אחד הקולות שלכם"
+ready_made = "קול מוכן"
+female = " · נשי"
+male = " · גברי"
+clone = "לשבט קול חדש עם המודל הזה"
+title = "קול עבור {{model}}"
+question = "באיזה קול לדבר עם {{model}}? אפשר לומר “תשמיע את הראשון” כדי לשמוע אותו."
+no_voice = "למודל הזה עדיין אין קול: יש לשבט אחד."
+listen = "להאזין ל-{{voice}}"
+cloning = "בסדר, נשבט קול חדש."
+choose = "יש לבחור קול."
+later = "אחר כך"
+add = "הוספת {{voice}} לקולות שלי"
+added = "{{voice}} נוסף לקולות שלכם."
+other_languages = "קולות בשפות האחרות ({{n}})"
+installed_title = "{{model}} הותקן"
+installed_question = "אלה הקולות שלו לשפה שלכם. באיזה לדבר? אמרו \"השמע את הראשון\" או \"אחר כך\"."
+licence = " · רישיון {{licence}}"
+licence_unknown = " · הרישיון לא צוין"
+default_voice = " · הקול המוגדר כברירת מחדל"
+section.one = "{{language}} · קול אחד"
+section.other = "{{language}} · {{n}} קולות"
+use = "שימוש ב-{{voice}}"
+stop = "עצירת {{voice}}"
+no_licence = "הרישיון לא צוין"
+female_tag = "נ"
+male_tag = "ז"
+default_tag = "ברירת מחדל"
+loading = "טוען את {{model}}… ההאזנה הראשונה נמשכת כמה שניות"
+choose_short = "בחירה"
+not_in_use_yet = "{{model}} הותקן אך עדיין אינו בשימוש: העוזר שומר על קולו הנוכחי עד שתבחרו קול למטה."
+
+[lexicon]
+clone = ["לשבט", "תשבט", "תשבט קול", "תשבט קול חדש", "קול חדש"]
+articles = []
+female = ["קול נשי", "קול של אישה", "אישה"]
+male = ["קול גברי", "קול של גבר", "גבר"]
+voice_prefix = ["הקול", "קול"]
+listen = ["תשמיע את", "תשמיעי את", "תשמיע", "תשמיעי", "להאזין ל"]
+this_one = ["הזה", "הזאת", "זה", "זאת"]
+pick = ["תבחר", "תבחרי", "בחר", "קח", "קחי"]

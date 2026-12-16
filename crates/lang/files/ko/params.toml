@@ -1,0 +1,28 @@
+# 유형별로 워크플로 매개변수를 묻는 질문.
+
+[texts.ask]
+site = "어느 메신저로 보낼까요?"
+recipient = "누구에게 보낼까요? 대화 이름을 말하거나 입력하세요."
+voice = "어떤 목소리로 할까요?"
+text = "메시지에 무엇을 담을까요? 말하거나 입력하세요."
+send_form = "음성 메시지로 보낼까요, 문서로 보낼까요?"
+value = "어떤 값으로 할까요? 말하거나 입력하세요."
+brain = "어느 AI에게 물어볼까요?"
+question = "무엇을 물어볼까요? 말하거나 입력하세요."
+project = "이 프로젝트의 이름을 무엇으로 할까요? 말하거나 입력하세요."
+voice_name = "이 목소리의 이름을 무엇으로 할까요? 말하거나 입력해 주세요."
+
+[texts.field]
+recipient = "상대방 또는 대화 이름"
+text = "메시지"
+question = "질문"
+project = "프로젝트 이름"
+voice_name = "목소리 이름"
+value = "답변"
+
+[texts.confirm]
+is_that_right = "“{{value}}”, 맞나요?"
+say_or_type_again = "알겠습니다. 다시 말하거나 입력하세요."
+yes = "예"
+continue_label = "계속"
+no_change = "아니요, 수정할게요"

@@ -1,0 +1,22 @@
+# Le filtre de la voix du propriétaire, tel que l'app en parle.
+
+[texts]
+clone_of_owner = "Le filtre de voix est désactivé : l’assistant parle avec votre propre voix. Choisissez une autre voix d’assistant pour le réactiver."
+filter_off_done = "Filtre de voix désactivé. Réactivez-le dans les réglages."
+# Un ordre dit pour activer ou désactiver le filtre.
+filter_on_done = "Filtre de voix activé : j’utilise l’empreinte vocale que vous avez déjà enregistrée."
+filter_on_already = "Le filtre de voix est déjà activé, avec votre empreinte vocale."
+filter_on_awaiting_model = "Votre empreinte vocale est conservée ; le filtre s’activera une fois le modèle de reconnaissance du locuteur installé."
+filter_on_no_print = "Vous n’avez pas encore d’empreinte vocale : enregistrons-la, et le filtre s’activera."
+filter_on_reenrol = "Votre empreinte vocale a été faite avec un autre modèle de reconnaissance du locuteur et ses enregistrements ont disparu : enregistrons-la de nouveau."
+filter_on_failed = "Le filtre de voix n’a pas pu être modifié. Passez par les réglages."
+filter_off_spoken = "Filtre de voix désactivé : j’écoute tout le monde. Votre empreinte vocale est conservée."
+filter_off_already = "Le filtre de voix est déjà désactivé."
+filter_off_click = "Je ne suis pas assez sûr que ce soit vous pour désactiver le filtre à la voix : cliquez sur « Désactiver le filtre de voix » à l’écran, ou passez par les réglages."
+
+[lexicon]
+filter_said = [
+    "filtre", "filtres", "filtrer", "filtrage", "filtre de voix", "ma voix",
+    "que moi", "que ma voix", "tout le monde", "n'importe qui", "toutes les voix",
+    "les autres voix", "autres voix",
+]

@@ -1,0 +1,35 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+or_list = "{{items}} oder {{last}}"
+list_separator = ", "
+
+[texts.language_names]
+fr = "Französisch"
+en = "Englisch"
+de = "Deutsch"
+es = "Spanisch"
+it = "Italienisch"
+pt = "Portugiesisch"
+nl = "Niederländisch"
+zh = "Chinesisch"
+ja = "Japanisch"
+ko = "Koreanisch"
+ar = "Arabisch"
+he = "Hebräisch"
+hi = "Hindi"
+
+[texts.language_names_mid]
+fr = "Französisch"
+en = "Englisch"
+de = "Deutsch"
+es = "Spanisch"
+it = "Italienisch"
+pt = "Portugiesisch"
+nl = "Niederländisch"
+zh = "Chinesisch"
+ja = "Japanisch"
+ko = "Koreanisch"
+ar = "Arabisch"
+he = "Hebräisch"
+hi = "Hindi"

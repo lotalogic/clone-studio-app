@@ -1,0 +1,26 @@
+{
+  "rev": 3,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "cancellable": true,
+          "detail": "Installed 39 packages in 258ms",
+          "install": "mel-roformer",
+          "label": "Installation des dépendances…"
+        },
+        "trusted": true,
+        "type": "progress"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Installation de Mel-Band RoFormer"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Installation de Mel-Band RoFormer",
+  "type": "scene"
+}

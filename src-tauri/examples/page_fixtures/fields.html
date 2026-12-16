@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><title>Fields</title>
+<script>window.__model = {plain: '', controlled: '', editor: ''};</script>
+<main>
+<label>Plain <input aria-label=Plain id=plain oninput="__model.plain = this.value"></label>
+<!-- Controlled: the value is the page's state; a value set without an
+     input event is put back (as React does). -->
+<label>Controlled <input aria-label=Controlled id=controlled></label>
+<!-- An editor that ignores input events and inserts on beforeinput itself
+     (as Lexical does). -->
+<div contenteditable=true role=textbox aria-label=Editor id=editor style="border:1px solid #888;min-height:2em"></div>
+<label>Password <input type=password aria-label=Password autocomplete=current-password></label>
+</main>
+<script>
+const c = document.getElementById('controlled');
+c.addEventListener('input', () => { __model.controlled = c.value; });
+setInterval(() => { if (c.value !== __model.controlled) c.value = __model.controlled; }, 50);
+const ed = document.getElementById('editor');
+ed.addEventListener('beforeinput', (e) => {
+  e.preventDefault();
+  if (e.inputType === 'insertText' || e.inputType === 'insertReplacementText') {
+    __model.editor += e.data || (e.dataTransfer && e.dataTransfer.getData('text/plain')) || '';
+    ed.textContent = __model.editor;
+  }
+});
+</script>

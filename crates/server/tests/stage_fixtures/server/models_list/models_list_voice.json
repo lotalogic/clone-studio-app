@@ -1,0 +1,302 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "installed-title",
+            "props": {
+              "size": "sm",
+              "text": "Installés"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "act-installed",
+            "props": {
+              "empty": "Aucun n’est installé.",
+              "items": [
+                {
+                  "actions": [
+                    {
+                      "icon": "check",
+                      "id": "use",
+                      "label": "Utiliser ZONOS3-Mini",
+                      "tone": "secondary"
+                    }
+                  ],
+                  "id": "0",
+                  "meta": "clone des voix · Apache-2.0 · 1,2 Go",
+                  "title": "ZONOS3-Mini"
+                }
+              ]
+            },
+            "trusted": true,
+            "type": "list"
+          },
+          {
+            "id": "available-title",
+            "props": {
+              "size": "sm",
+              "text": "À installer · 12 modèles"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "general-title",
+            "props": {
+              "size": "sm",
+              "text": "Généralistes et multilingues · 10 modèles",
+              "tone": "muted"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "act-available-general",
+            "props": {
+              "empty": "Tout est installé.",
+              "items": [
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer OmniVoice",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "0",
+                  "meta": "clone des voix · CC-BY-NC-4.0 · 3,3 Go",
+                  "title": "OmniVoice"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Chatterbox Multilingual",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "1",
+                  "meta": "clone des voix · MIT · 1,1 Go",
+                  "title": "Chatterbox Multilingual"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer quand même (trop lourd pour cet ordinateur)",
+                      "tone": "secondary"
+                    }
+                  ],
+                  "id": "2",
+                  "meta": "voix toutes prêtes · CC-BY-NC-4.0 · 4,7 Go · trop lourd pour cet ordinateur",
+                  "subtitle": "Trop lourd pour cet ordinateur : il faut environ 9,9 Go, 5,3 Go disponibles (16,0 Go en tout).",
+                  "title": "Voxtral TTS"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Ming 3.0 TTS 0.5B",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "3",
+                  "meta": "clone des voix · MIT · 1,7 Go",
+                  "title": "Ming 3.0 TTS 0.5B"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Fish Audio S2 Pro",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "4",
+                  "meta": "clone des voix · LicenseRef-Fish-Audio-Research · 6,3 Go",
+                  "title": "Fish Audio S2 Pro"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Magpie TTS Multilingual 357M",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "5",
+                  "meta": "voix toutes prêtes · NVIDIA Open Model License · 1,6 Go",
+                  "title": "Magpie TTS Multilingual 357M"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer VoxCPM2",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "6",
+                  "meta": "clone des voix · Apache-2.0 · 3,0 Go",
+                  "title": "VoxCPM2"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Qwen3-TTS 0.6B (audio.cpp)",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "7",
+                  "meta": "clone des voix · Apache-2.0 · 2,0 Go",
+                  "title": "Qwen3-TTS 0.6B (audio.cpp)"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Kokoro",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "8",
+                  "meta": "voix toutes prêtes · Apache-2.0 · 354 Mo",
+                  "title": "Kokoro"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Pocket TTS",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "9",
+                  "meta": "clone des voix · CC-BY-4.0 · 2,7 Go",
+                  "title": "Pocket TTS"
+                }
+              ]
+            },
+            "trusted": true,
+            "type": "list"
+          },
+          {
+            "id": "other-title",
+            "props": {
+              "size": "sm",
+              "text": "Langue français non prise en charge · 2 modèles",
+              "tone": "muted"
+            },
+            "trusted": true,
+            "type": "text"
+          },
+          {
+            "id": "act-available-other",
+            "props": {
+              "empty": "Tout est installé.",
+              "items": [
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Breeze TTS 2",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "10",
+                  "meta": "clone des voix · LicenseRef-BreezeBlue-Research-NC-1.1 · 3,8 Go",
+                  "title": "Breeze TTS 2"
+                },
+                {
+                  "actions": [
+                    {
+                      "icon": "download",
+                      "id": "install",
+                      "label": "Installer Phonon 31M (English)",
+                      "tone": "primary"
+                    }
+                  ],
+                  "id": "11",
+                  "meta": "voix toutes prêtes · Apache-2.0 · 85 Mo",
+                  "title": "Phonon 31M (English)"
+                }
+              ]
+            },
+            "trusted": true,
+            "type": "list"
+          }
+        ],
+        "id": "section-voice",
+        "props": {
+          "icon": "mouth",
+          "look": "hud",
+          "meta": "1 installé · 12 à installer",
+          "title": "Synthèse vocale"
+        },
+        "trusted": true,
+        "type": "card"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "ear",
+              "id": "family-speech_to_text",
+              "label": "Reconnaissance vocale"
+            },
+            {
+              "icon": "brain",
+              "id": "family-language",
+              "label": "Intelligence"
+            },
+            {
+              "icon": "sparkle",
+              "id": "family-cleaner",
+              "label": "Nettoyage audio"
+            },
+            {
+              "icon": "wave",
+              "id": "family-voice_detector",
+              "label": "Détection de la voix"
+            },
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "dismissible": true,
+      "title": "Modèles de voix"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

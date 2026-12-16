@@ -1,0 +1,17 @@
+# La question posée quand une demande peut viser plusieurs sortes de choses
+# (« affiche la liste des IA ») : une ligne par sorte, selon la capacité et
+# ses arguments (`which_kind.rs`).
+
+[texts]
+title = "Lesquels ?"
+say = "Plusieurs sortes correspondent. Lesquelles voulez-vous ?"
+close = "Fermer"
+
+[texts.capability]
+choose_brain = "Les modèles d’intelligence de l’assistant (modèles de langage)"
+models_list = "Tous les modèles"
+models_list_voice = "Les modèles de voix"
+models_list_speech_to_text = "Les modèles de reconnaissance vocale"
+models_list_language = "Les modèles de langage locaux"
+models_list_cleaner = "Les modèles de nettoyage audio"
+models_list_voice_detector = "Les modèles de détection de la voix"

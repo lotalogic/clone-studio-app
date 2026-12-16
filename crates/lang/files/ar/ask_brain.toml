@@ -1,0 +1,25 @@
+# Machine-written (ar): awaits review by a native speaker.
+
+[texts]
+title = "اسأل ذكاءً اصطناعيًا آخر"
+title_provider = "اسأل {{provider}}"
+asking = "أسأل {{provider}} الآن."
+here_is = "هذه إجابة {{provider}}."
+follow_up = "اطرح سؤالًا آخر"
+close = "إغلاق"
+follow_up_label = "سؤالك التالي"
+not_one_off = "غير متاح لسؤال واحد: هذا البرنامج يعمل كمساعد فقط."
+failed = "تعذّر على {{provider}} الإجابة: {{cause}}"
+not_ready = "{{provider}} غير مُعدّ بعد: {{why}}"
+cancelled = "توقف. لم يُجَب عن السؤال."
+too_long = "السؤال طويل جدًا. اختصره ثم أرسله مرة أخرى."
+earlier_dropped = "حُذفت أولى الرسائل لإبقاء هذه المحادثة قصيرة."
+cut = "(قُطعت الإجابة هنا: إنها أطول من أن تُعرض كاملة.)"
+
+[lexicon]
+ask = ["اسأل", "إسأل", "اسألي", "اطلب من"]
+connector = ["أن", "عن", "ان"]
+addressed = []
+ask_end = []
+follow_up = ["سؤال آخر", "السؤال التالي", "اسأل مرة أخرى"]
+close = ["أغلق", "إغلاق", "انتهيت", "هذا كل شيء"]

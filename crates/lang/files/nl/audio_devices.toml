@@ -1,0 +1,56 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+input = "Ingang"
+output = "Uitgang"
+in_use = "{{kind}}: {{device}}."
+none = "{{kind}}: geen."
+unplugged = "Het gekozen apparaat is niet aangesloten: dat van het systeem wordt gebruikt."
+[texts.other_inputs]
+one = "{{count}} andere ingang beschikbaar."
+other = "{{count}} andere ingangen beschikbaar."
+[texts.other_outputs]
+one = "{{count}} andere uitgang beschikbaar."
+other = "{{count}} andere uitgangen beschikbaar."
+
+[lexicon]
+filler = [
+    "de", "het", "een", "mijn", "je", "jouw", "van", "op", "naar", "met", "deze", "dit", "die",
+    "dat", "aan", "bij",
+]
+generic = [
+    "micro", "microfoon", "microfoons", "ingang", "ingangen", "uitgang", "uitgangen",
+    "luidspreker", "luidsprekers", "speaker", "speakers", "audio", "apparaat", "geluid",
+    "ingebouwd", "ingebouwde", "intern", "interne",
+]
+default = ["standaard", "systeem", "standaardapparaat"]
+previous = ["vorige", "oude", "eerdere", "ervoor", "daarvoor"]
+back = ["terug", "ga"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["micro", "microfoon", "ingang"]
+output_words = ["uitgang", "luidsprekers", "luidspreker", "speakers", "boxen"]
+
+[lexicon.headphones]
+said = ["koptelefoon", "hoofdtelefoon", "oortjes", "oordopjes", "headset"]
+names = ["koptelefoon", "hoofdtelefoon"]
+[lexicon.screen]
+said = ["scherm", "beeldscherm", "monitor", "tv", "televisie"]
+names = ["scherm"]
+[lexicon.speakers]
+said = ["boxen", "speakers"]
+names = ["luidsprekers", "luidspreker"]
+
+[texts.workflow]
+title = "Audioapparaten"
+say = "Hier zijn de audioapparaten."
+microphone = "Microfoon"
+output = "Uitgang"
+in_use = " · in gebruik"
+system_default = " · systeemstandaard"
+test = "De uitgang testen"
+done = "Klaar"
+unknown = "Onbekend apparaat."
+choose = "Kies een apparaat."
+
+[lexicon.workflow]
+done = ["klaar", "sluiten", "sluit"]

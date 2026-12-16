@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-fr-f"
+name = "Voix féminine (français)"
+language = "fr"
+gender = "female"
+candidate = "fr_f_cml_12080"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "2d920c07755f4dfe4d433d241d34af24ef25fc997ada022504432280aec23a3e"
+
+# Measured on the reference as the app does at clone time.
+[conditions]
+speakingRate = 14.872
+fmaxHz = 12000.0
+loudnessLufs = -23.16
+
+[source]
+dataset = "CML-TTS (OpenSLR 146), French selection in kyutai/tts-voices cml-tts/fr"
+speaker = "CML-TTS french reader 12080"
+url = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/cml-tts/fr/12080_11650_000047-0001.wav"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12080. Changes: speaker embedding computed for ZONOS3-Mini. Clip selected by Kyutai (kyutai/tts-voices)."
+referenceSha256 = "367011e670894516bf169cbd464546bf007f761b3d23a8b4be9c6c6e858aab69"

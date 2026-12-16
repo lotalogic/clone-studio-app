@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["清除", "全部清除", "重新开始"]
+
+[patterns]
+replace = ["替换为 {text}"]

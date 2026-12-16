@@ -1,0 +1,92 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "vm-facts",
+        "props": {
+          "size": "sm",
+          "text": "Voix : Alice · chat.example",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "vm-someone",
+        "props": {
+          "text": "Cette voix a été clonée à partir de la voix de quelqu’un d’autre : n’envoyez ce message qu’avec son accord.",
+          "tone": "info"
+        },
+        "trusted": true,
+        "type": "notice"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Le message",
+              "value": ""
+            }
+          ],
+          "focus": 1,
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Message vocal"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

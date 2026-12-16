@@ -1,0 +1,25 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+date_format = "%-d de %b de %Y"
+on_date = "el {{date}}"
+earlier = "antes"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "Reutilizarlo"
+again = "Descargar de nuevo"
+question = "Ya descargado {{when}}. ¿Reutilizarlo o descargarlo de nuevo?"
+audio_downloaded = " · audio descargado {{when}}"
+voices_isolated_at = " · {{n}} voz/voces aisladas {{when}}"
+excerpt_taken = " · fragmento tomado {{when}}"
+gone = "Lo que se descargó {{when}} ya no está: lo descargo de nuevo."
+older = "Existe un aislamiento hecho {{when}} con una versión anterior: lo rehago con la actual."
+reused = "Audio ya descargado {{when}}: reutilizado."
+
+[texts.question_voices]
+one = "Ya descargado {{when}}, con {{n}} voz aislada. ¿Reutilizar ese resultado o descargar de nuevo?"
+other = "Ya descargado {{when}}, con {{n}} voces aisladas. ¿Reutilizar ese resultado o descargar de nuevo?"
+
+[lexicon]
+reuse = ["reutilizar", "reutilízalo", "retoma", "el mismo", "usa ese", "quédate con ese", "reutilizarlo"]
+again = ["de nuevo", "otra vez", "descarga de nuevo", "vuelve a descargar", "empieza de nuevo", "rehazlo"]

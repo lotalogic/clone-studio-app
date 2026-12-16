@@ -1,0 +1,27 @@
+# A ZONOS3-Mini default voice shipped with the app (see ../ATTRIBUTION.md).
+id = "default-ja-f"
+name = "女性の声（日本語）"
+language = "ja"
+gender = "female"
+candidate = "ja_f_fl_10137455"
+
+[embedding]
+file = "voice.npy"
+dim = 192
+dtype = "float32"
+sha256 = "074455ef31426f90935f60cfa83630f68cc516bd8a565dadd7f84b2ba1b4da9b"
+
+# Measured on the reference as the app does at clone time; no speaking rate:
+# the reference's language is written without spaces (see RESULTS.md, 2026-11-25).
+[conditions]
+fmaxHz = 7820.0
+loudnessLufs = -25.74
+
+[source]
+dataset = "FLEURS (google/fleurs on Hugging Face)"
+speaker = "FLEURS ja_jp train clip 10137455817059523569.wav (row id 117, female; FLEURS gives no speaker ids)"
+url = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz (member 10137455817059523569.wav; metadata in data/ja_jp/train.tsv)"
+licence = "CC BY 4.0"
+licenceUrl = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10137455817059523569.wav. Changes: speaker embedding computed for ZONOS3-Mini."
+referenceSha256 = "d924626a9eb8fe484e6ab3c397b4c0c561366beda4ba22aa20f29ef92f97bfd1"

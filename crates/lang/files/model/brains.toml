@@ -1,0 +1,31 @@
+# list_brains as the model reads it (crates/server/src/brains.rs), and what
+# the brains' host answers where a feature is missing.
+# English for every language (rules for the model, never shown to the user).
+
+[texts.summary]
+# {{name}}: the brain in use.
+now = "Now: {{name}}"
+# {{name}}: the model's name; {{id}}: its id.
+model_named = ", model {{name}} ({{id}})"
+model = ", model {{id}}"
+# {{effort}}: the effort level.
+effort = ", effort {{effort}}"
+# {{state}}: why it is not ready.
+not_ready_now = " (not ready: {{state}})"
+none_other = "No other brain is set up."
+# {{names}}: the brains, comma-separated.
+also_ready = "Also ready: {{names}}."
+# {{brains}}: "name (state)", comma-separated.
+not_ready = "Not ready: {{brains}}."
+# {{provider}}: the provider; {{model}}: " model" or nothing.
+pending = "From the next request: {{provider}}{{model}}."
+
+[texts.host]
+no_install = "Installing programs is not available here."
+no_terminal = "No terminal can be opened here."
+no_browser = "No browser can be opened here."
+
+# Choosing a brain (src-tauri/src/brains.rs).
+[texts.choose]
+listed_model = "Choose a listed model."
+no_such_effort = "This model does not take that effort."

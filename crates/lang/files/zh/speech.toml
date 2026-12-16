@@ -1,0 +1,8 @@
+# Machine-written (zh): awaits review by a native speaker.
+# What Whisper writes in Chinese on silence (subtitle credits of videos).
+
+[lexicon]
+credits = ["请不吝点赞", "字幕由", "谢谢观看", "感谢观看", "感谢您的观看", "明镜与点点栏目"]
+credit_marks = []
+weak = ["谢谢", "谢谢大家"]
+fillers = ["嗯", "呃", "啊", "额"]

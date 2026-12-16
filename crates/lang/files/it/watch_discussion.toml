@@ -1,0 +1,127 @@
+# Sorvegliare una conversazione web e preparare risposte con la voce scelta
+# (`watch_discussion.rs`, `reply_draft.rs`).
+
+[texts]
+title = "Sorveglia una conversazione"
+site = "Quale servizio di messaggistica devo sorvegliare?"
+who = "Quale conversazione devo sorvegliare?"
+voice = "Quale voce devo usare per le risposte?"
+voice_missing = "Non esiste alcuna voce chiamata «{{name}}». Scegline una qui sotto."
+voice_which_model = "Hai più voci chiamate {{name}}. Quale?"
+voice_model_disabled = "Modello diverso ({{model}} richiesto su questo computer)"
+voice_different_model = "Questo computer non ha abbastanza memoria per caricare due modelli vocali contemporaneamente. Scegli una voce {{model}}."
+context_ask = "Quali istruzioni devo seguire per preparare le risposte? Dille o scrivile."
+context_default = "Rispondi in modo naturale al mio posto, in base alla conversazione."
+context_label = "Istruzioni di risposta"
+no_voice = "Non hai ancora una voce. Clonane o creane una prima."
+no_page = "Le pagine web non sono disponibili qui."
+strip = "In sorveglianza: {{name}}"
+started = "Sto sorvegliando questa conversazione. Preparerò una risposta a ogni nuovo messaggio."
+stopped = "Sorveglianza della conversazione interrotta."
+stopped_navigated = "Sorveglianza interrotta: la conversazione non è più aperta."
+stopped_idle = "Sorveglianza interrotta dopo 30 minuti senza nuovi messaggi."
+
+[texts.reply]
+title = "Nuovo messaggio da {{name}}"
+received_text = "Messaggio ricevuto"
+received_voice = "Messaggio vocale (trascritto)"
+received_voice_unreadable = "Messaggio vocale ricevuto (impossibile da trascrivere)"
+voice_line = "Voce di risposta: {{voice}}"
+field_label = "Risposta suggerita"
+send_voice = "Invia come messaggio vocale"
+skip = "Non rispondere"
+stop_watching = "Smetti di sorvegliare"
+say_text = "Nuovo messaggio da {{name}}: «{{received}}». Risposta suggerita: «{{draft}}»."
+say_voice = "Nuovo messaggio vocale da {{name}}, trascritto: «{{received}}». Risposta suggerita: «{{draft}}»."
+say_text_no_draft = "Nuovo messaggio da {{name}}: «{{received}}». Scrivi o detta la tua risposta."
+say_voice_no_draft = "Nuovo messaggio vocale da {{name}}, trascritto: «{{received}}». Scrivi o detta la tua risposta."
+say_voice_unreadable = "Nuovo messaggio vocale da {{name}}, impossibile da trascrivere. Scrivi o detta la tua risposta."
+draft_failed = "Impossibile preparare automaticamente una risposta. Scrivi o detta la tua risposta qui sotto."
+empty_reply = "Di' o scrivi prima una risposta."
+skipped = "Nessuna risposta inviata. Continuo a sorvegliare."
+
+[texts.auto]
+enable_start = "Rispondi automaticamente…"
+enable_from_draft = "Rispondi automaticamente da ora in poi"
+confirm_title = "Attiva risposte automatiche"
+confirm_say = "Controlla i dettagli e spunta la casella per attivare le risposte automatiche."
+confirm_check = "Comprendo che Clone Studio invierà automaticamente risposte vocali in questa conversazione entro questi limiti"
+confirm_start = "Avvia risposte automatiche"
+tick = "Spunta la casella per attivare le risposte automatiche."
+fact_discussion = "Conversazione: {{name}} ({{site}})"
+fact_voice = "Voce di risposta: {{voice}}"
+fact_context = "Istruzioni: {{context}}"
+fact_limits = "Durata: {{mins}} min (max 4 h) · Al massimo {{max}} risposte (max 50)"
+duration_label = "Durata: {{mins}} min"
+duration_less = "−15 min"
+duration_more = "+15 min"
+replies_label = "Risposte max: {{max}}"
+replies_less = "−5"
+replies_more = "+5"
+strip = "Risposte automatiche: {{name}}, {{left}} rimaste, fino alle {{until}}"
+stop_button = "Ferma"
+started = "Risposte automatiche attivate per questa conversazione."
+replied = "Risposto a {{name}}: «{{preview}}»."
+stopped = "Risposte automatiche interrotte."
+stopped_time = "Risposte automatiche interrotte: limite di tempo raggiunto."
+stopped_count = "Risposte automatiche interrotte: limite di risposte raggiunto."
+stopped_navigated = "Risposte automatiche interrotte: la conversazione non è più aperta."
+preselected = "Risposte automatiche richieste: confermando le istruzioni si aprirà la schermata di conferma. Nulla viene inviato automaticamente finché non spunti la casella e confermi."
+draft_only = "Prepara solo bozze"
+
+[lexicon]
+stop = [
+    "smetti di sorvegliare",
+    "interrompi sorveglianza",
+    "interrompi la sorveglianza",
+    "ferma la sorveglianza",
+    "non sorvegliare più",
+    "smetti di sorvegliare la conversazione",
+]
+stop_auto = [
+    "ferma le risposte automatiche",
+    "interrompi le risposte automatiche",
+    "disattiva le risposte automatiche",
+    "smetti di rispondere automaticamente",
+]
+person_before = [
+    "conversazione con",
+    "chat con",
+    "messaggio da",
+    "messaggi da",
+    "rispondi a",
+    "rispondere a",
+    "contatto",
+]
+auto_reply = [
+    "parla al mio posto",
+    "rispondi al mio posto",
+    "rispondi al posto mio",
+    "rispondere al posto mio",
+    "rispondi per me",
+    "rispondere per me",
+    "rispondi automaticamente",
+    "risposte automatiche",
+    "rispondi con la mia voce automaticamente",
+]
+
+[texts.paused]
+strip = "Sorveglianza di {{name}}: in pausa mentre il microfono è in uso"
+resumed = "Sorveglio di nuovo {{name}}. Messaggi ricevuti durante la pausa: {{n}}."
+set_aside = "Nuovo messaggio da {{name}}: tenuto nella lista in attesa."
+
+[texts.edit]
+button = "Modifica"
+title = "Modifica risposte"
+say = "Modifica le istruzioni o cambia la voce, poi salva."
+change_voice = "Cambia voce"
+save = "Salva"
+saved = "Impostazioni di risposta aggiornate."
+inactive = "Nessun monitoraggio attivo."
+
+[texts.phase]
+transcribing = "{{name}} · Trascrizione del vocale…"
+drafting = "{{name}} · Scrittura della risposta…"
+generating = "{{name}} · Generazione della voce…"
+sending = "{{name}} · Invio del vocale…"
+waiting = "{{name}} · Invio tra pochi secondi…"

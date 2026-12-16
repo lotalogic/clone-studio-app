@@ -1,0 +1,87 @@
+{
+  "rev": 20,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "help": "The recommended model answers quickly, at low effort. Slower models answer later.",
+              "id": "model",
+              "kind": "radio",
+              "label": "Model",
+              "options": [
+                {
+                  "badge": "Recommended for conversation",
+                  "id": "haiku",
+                  "label": "Claude Haiku 5.5"
+                },
+                {
+                  "id": "sonnet",
+                  "label": "Claude Sonnet 5.5"
+                },
+                {
+                  "id": "opus",
+                  "label": "Claude Opus 5.5"
+                }
+              ],
+              "value": "haiku"
+            },
+            {
+              "by": {
+                "haiku": {
+                  "options": [
+                    "low",
+                    "high"
+                  ],
+                  "value": "low"
+                },
+                "opus": {
+                  "options": [
+                    "low",
+                    "high"
+                  ]
+                },
+                "sonnet": {
+                  "options": [
+                    "low",
+                    "high"
+                  ]
+                }
+              },
+              "follows": "model",
+              "id": "effort",
+              "kind": "steps",
+              "label": "Reasoning effort",
+              "options": [
+                {
+                  "description": "Little reasoning: fast answers.",
+                  "id": "low",
+                  "label": "Low"
+                },
+                {
+                  "description": "More reasoning: slower answers.",
+                  "id": "high",
+                  "label": "High"
+                }
+              ],
+              "value": "low"
+            }
+          ],
+          "submitLabel": "Continue"
+        },
+        "trusted": true,
+        "type": "form"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Claude Code model"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Claude Code model",
+  "type": "scene"
+}

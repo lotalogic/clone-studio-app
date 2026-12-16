@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><title>Link a device</title>
+<!-- A QR linking page, drawn after load like a single-page app. -->
+<body><div id=root>Loading…</div>
+<script>
+setTimeout(() => {
+  document.getElementById('root').innerHTML = `
+    <main style="display:flex;gap:40px;padding:40px">
+      <div><h1>Steps to log in</h1><ol><li>Open the app on your phone</li><li>Tap Linked devices</li><li>Point your phone at this screen to scan the QR code</li></ol>
+      <a href="#">Log in with phone number instead</a></div>
+      <div><canvas id=qr width=264 height=264 style="width:264px;height:264px"></canvas></div>
+    </main>`;
+  const c = document.getElementById('qr').getContext('2d');
+  for (let i = 0; i < 33; i++) for (let j = 0; j < 33; j++) if ((i * 7 + j * 13) % 3 === 0) c.fillRect(i * 8, j * 8, 8, 8);
+}, 700);
+</script>

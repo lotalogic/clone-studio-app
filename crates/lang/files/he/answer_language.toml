@@ -1,0 +1,5 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+# The script tells Hebrew apart: no marker words needed.
+
+[lexicon]
+markers = []

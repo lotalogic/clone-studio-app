@@ -1,0 +1,7 @@
+{
+  "id": "host-presence",
+  "name": "press",
+  "rev": 4,
+  "type": "event",
+  "value": "stop"
+}

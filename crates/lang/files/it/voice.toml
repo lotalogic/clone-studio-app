@@ -1,0 +1,36 @@
+# Machine-written (Italian); awaits a native speaker.
+
+[texts]
+background = "Continua in background"
+back = "Indietro"
+cancel = "Annulla"
+ok = "OK"
+
+[lexicon]
+background = ["in background", "continua in background", "in sottofondo", "continua in sottofondo"]
+cancel = ["annulla", "annullare", "annulla tutto", "lascia perdere", "lascia stare", "lasciamo perdere", "dimenticalo", "annullalo"]
+back = ["indietro", "torna indietro", "tornare indietro", "precedente", "passo precedente", "torna"]
+record = ["registra", "registrare", "comincia", "cominciare", "inizia", "vai", "via", "avanti"]
+polite = ["per favore", "per piacere", "grazie", "grazie mille"]
+choice_negations = ["non", "senza", "tranne", "eccetto", "piuttosto", "annulla"]
+action_negations = ["non", "mai"]
+ordinal_articles = ["il", "la", "lo", "l"]
+
+[lexicon.verbs]
+cancel = ["annullare", "annulla", "annulli", "annullate", "annullato", "annullalo", "annulla tutto"]
+back = ["indietro", "torna", "tornare", "torna indietro", "torniamo"]
+skip = ["saltare", "salta", "salti", "passa", "saltala", "andiamo avanti"]
+listen = ["ascoltare", "ascolta", "ascolti", "fammi sentire", "fammelo sentire", "riproduci", "voglio ascoltare"]
+continue = ["continuare", "continua", "continui", "avanti", "andiamo avanti", "procedi"]
+stop = ["fermare", "ferma", "fermati", "stop"]
+retry = ["riprovare", "riprova", "riprovi", "prova di nuovo", "di nuovo"]
+finish = ["terminare", "termina", "fatto", "ho finito", "finito", "finisci", "concludi"]
+redo = ["rifare", "rifai", "rifallo", "ripeti"]
+choose = ["scegliere", "scegli", "scelga", "scelgo"]
+start = ["cominciare", "comincia", "cominci", "iniziare", "inizia", "inizi"]
+keep = ["tenere", "tieni", "tenga", "conservare", "conserva"]
+test = ["provare", "prova", "provi", "testare"]
+download = ["scaricare", "scarica", "scarichi"]
+install = ["installare", "installa", "installi"]
+record = ["registrare", "registra", "registri"]
+use = ["usare", "usa", "usi", "utilizzare", "utilizza"]

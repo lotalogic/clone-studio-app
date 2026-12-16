@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><title>Le Journal</title>
+<!-- No wall, no dialog: a sticky header with "Se connecter", a newsletter
+     field, a chat bubble in a corner (non-modal). -->
+<header style="position:fixed;top:0;left:0;right:0;height:56px;background:#eee;z-index:5">
+<nav><a href="#">Rubriques</a></nav><button>Se connecter</button></header>
+<main style="margin-top:70px"><h1>Les titres du jour</h1><ul id=list></ul>
+<aside><label>Newsletter <input type=email autocomplete=email></label><button>S'abonner</button></aside></main>
+<div role=dialog aria-label="Chat with us" style="position:fixed;right:16px;bottom:16px;width:220px;height:90px;background:#ddf;z-index:6">
+<p>Une question ?</p><button>Discuter</button></div>
+<script>
+const ul = document.getElementById('list');
+for (let i = 1; i <= 24; i++) ul.insertAdjacentHTML('beforeend', `<li><a href="#a${i}">Article numéro ${i} du jour</a></li>`);
+</script>

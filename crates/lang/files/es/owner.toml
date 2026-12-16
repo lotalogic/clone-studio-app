@@ -1,0 +1,5 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+clone_of_owner = "El filtro de voz está desactivado: el asistente habla con su propia voz. Elija otra voz para el asistente para volver a activarlo."
+filter_off_done = "Filtro de voz desactivado. Vuelva a activarlo en los ajustes."

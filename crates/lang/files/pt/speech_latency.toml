@@ -1,0 +1,6 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+none = "Ainda não foi gerada nenhuma fala nesta sessão."
+generated = "A última geração com {{model}} levou {{ms}} milissegundos. A reprodução não foi medida. "
+played = "Para o último som reproduzido com {{model}}, foram {{ms}} milissegundos entre o envio do pedido e a saída do áudio, incluindo {{wait}} milissegundos à espera de pedir a reprodução."

@@ -1,0 +1,35 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+or_list = "{{items}} أو {{last}}"
+list_separator = "، "
+
+[texts.language_names]
+fr = "الفرنسية"
+en = "الإنجليزية"
+de = "الألمانية"
+es = "الإسبانية"
+it = "الإيطالية"
+pt = "البرتغالية"
+nl = "الهولندية"
+zh = "الصينية"
+ja = "اليابانية"
+ko = "الكورية"
+ar = "العربية"
+he = "العبرية"
+hi = "الهندية"
+
+[texts.language_names_mid]
+fr = "الفرنسية"
+en = "الإنجليزية"
+de = "الألمانية"
+es = "الإسبانية"
+it = "الإيطالية"
+pt = "البرتغالية"
+nl = "الهولندية"
+zh = "الصينية"
+ja = "اليابانية"
+ko = "الكورية"
+ar = "العربية"
+he = "العبرية"
+hi = "الهندية"

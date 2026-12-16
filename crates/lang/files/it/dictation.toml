@@ -1,0 +1,7 @@
+# Machine-written: awaits review by a native speaker.
+
+[lexicon]
+clear = ["cancella", "cancella tutto", "ricomincia"]
+
+[patterns]
+replace = ["sostituisci con {text}"]

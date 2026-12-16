@@ -1,0 +1,108 @@
+{
+  "cards": [
+    {
+      "children": [
+        {
+          "id": "host-card-1-facts",
+          "props": {
+            "text": "Langue : fr · Modèle : OmniVoice · Enregistrement : 8.4 s. Écoutez-le avant de répondre."
+          },
+          "trusted": true,
+          "type": "text"
+        },
+        {
+          "id": "host-card-1-listen",
+          "props": {
+            "icon": "play",
+            "label": "Écouter",
+            "tone": "secondary"
+          },
+          "trusted": true,
+          "type": "button"
+        },
+        {
+          "id": "host-card-1-confirm",
+          "props": {
+            "cancelLabel": "Refuser",
+            "check": {
+              "label": "C’est ma propre voix, ou la personne qui parle dans cet enregistrement m’a donné l’autorisation de cloner sa voix."
+            },
+            "confirmLabel": "Approuver et cloner",
+            "danger": false,
+            "title": "Votre réponse"
+          },
+          "trusted": true,
+          "type": "confirm"
+        }
+      ],
+      "id": "host-card-1",
+      "props": {
+        "title": "Un agent demande de cloner une voix : « Maman »",
+        "tone": "warning"
+      },
+      "trusted": true,
+      "type": "card"
+    },
+    {
+      "children": [
+        {
+          "id": "host-card-2-facts",
+          "props": {
+            "text": "L’assistant a demandé de supprimer ces voix. Sa propre voix n’est jamais supprimée. Les audios déjà générés sont conservés. C’est définitif. « Voix 2 », « Voix 3 »"
+          },
+          "trusted": true,
+          "type": "text"
+        },
+        {
+          "id": "host-card-2-confirm",
+          "props": {
+            "cancelLabel": "Les garder",
+            "confirmLabel": "Supprimer les 2 voix",
+            "danger": true,
+            "title": "Votre réponse"
+          },
+          "trusted": true,
+          "type": "confirm"
+        }
+      ],
+      "id": "host-card-2",
+      "props": {
+        "title": "Supprimer 2 voix ?",
+        "tone": "danger"
+      },
+      "trusted": true,
+      "type": "card"
+    },
+    {
+      "children": [
+        {
+          "id": "host-card-3-facts",
+          "props": {
+            "text": "Un modèle de voix (synthèse vocale), licence Apache-2.0, téléchargé sur cet ordinateur. Après l’installation, vous pourrez choisir de l’utiliser."
+          },
+          "trusted": true,
+          "type": "text"
+        },
+        {
+          "id": "host-card-3-confirm",
+          "props": {
+            "cancelLabel": "Pas maintenant",
+            "confirmLabel": "Accepter la licence Apache-2.0 et télécharger (1.2 GB)",
+            "danger": false,
+            "title": "Votre réponse"
+          },
+          "trusted": true,
+          "type": "confirm"
+        }
+      ],
+      "id": "host-card-3",
+      "props": {
+        "title": "Installer ZONOS3-Mini ?",
+        "tone": "warning"
+      },
+      "trusted": true,
+      "type": "card"
+    }
+  ],
+  "type": "cards"
+}

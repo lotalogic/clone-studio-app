@@ -1,0 +1,8 @@
+# Frequent small words of this language (see en/answer_language.toml).
+
+[lexicon]
+markers = [
+    "der", "die", "das", "und", "ist", "ich", "sie", "nicht", "ein", "eine", "zu", "mit",
+    "auf", "für", "es", "den", "dem", "sind", "wir", "du", "ihr", "ja", "hier", "noch", "auch",
+    "wie", "was", "kann", "habe", "bitte",
+]

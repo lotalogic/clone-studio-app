@@ -1,0 +1,25 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+title = "履歴"
+prompt = "これまでの操作です。どれかに戻りますか？"
+close = "閉じる"
+empty = "まだありません。"
+just_now = "たった今"
+minutes_ago.other = "{{n}} 分前"
+done = "完了"
+cancelled = "キャンセル"
+failed = "失敗"
+open = "進行中"
+not_restorable = "もう一度表示できません"
+busy = "処理中のステップがあります：戻る前にキャンセルしてください。"
+nothing_before = "これより前はありません。"
+nothing_after = "これより後はありません。"
+
+[lexicon]
+back = ["戻る", "前の画面", "前のページ"]
+forward = ["進む", "次の画面", "次のページ"]
+list = ["履歴を見せて", "履歴", "何をしたっけ"]
+to_files = ["ファイルに戻る", "選択に戻る"]
+to_list = ["リストに戻る"]
+to_editor = ["エディターに戻る"]

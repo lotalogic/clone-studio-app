@@ -1,0 +1,7 @@
+# A folder shown on the stage (the browse_directory workflow).
+
+[texts]
+title = "Folder browser"
+say = "Here is the folder browser."
+close = "Close"
+choose = "Choose an action."

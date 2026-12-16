@@ -1,0 +1,62 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+no_back = "前のフォルダはありません。"
+no_forward = "次のフォルダはありません。"
+cleared = "選択を解除しました。"
+nothing_selected = "まだ何も選択されていません。"
+use_path = "絶対パスか既知の場所を使ってください。"
+denied = "Clone Studio はこのフォルダを読めません。別のフォルダを選んでください。"
+denied_macos = "Clone Studio はこのフォルダを読めません。初回は macOS が許可を求めます（システム設定、プライバシーとセキュリティ、ファイルとフォルダ）。別のフォルダを選ぶか、許可してください。"
+not_found = "このフォルダはもうありません。"
+not_a_folder = "これはフォルダではありません。"
+unreadable = "このフォルダを読めません：{{error}}"
+display_only = "表示のみ。"
+unplayable = "この種類のファイルは読めません。"
+at_root = "ルート"
+which = "{{count}} 件あります：{{list}}。どれですか？"
+show_all = "すべてのファイルを表示します。"
+audio_only = "音声と動画のみ。"
+by_date = "新しい順。"
+by_name = "名前順。"
+
+[texts.places]
+home = "ホーム"
+desktop = "デスクトップ"
+documents = "書類"
+downloads = "ダウンロード"
+music = "ミュージック"
+movies = "ムービー"
+videos = "ビデオ"
+
+[lexicon]
+that_one = ["それ", "これ"]
+back = ["戻る", "前のフォルダ"]
+forward = ["進む", "次のフォルダ"]
+select_all = ["すべて選択", "全部選択"]
+select_none = ["選択解除", "すべて選択解除"]
+confirm = ["開いて", "選択したものを開いて", "確定", "以上"]
+select_words = ["選択", "選んで", "追加"]
+unselect_words = ["解除", "外して"]
+also = ["も"]
+and_words = ["と"]
+up = ["上へ", "一つ上", "親フォルダ", "上の階層"]
+show_all = ["全部表示", "すべて表示", "すべてのファイル"]
+audio_only = ["音声のみ", "音声だけ"]
+by_date = ["日付順", "日付で並べて", "新しい順"]
+by_name = ["名前順", "名前で並べて"]
+newest = ["最新", "一番新しい", "最新のもの"]
+dir_words = ["フォルダ", "ディレクトリ"]
+file_words = ["ファイル", "録音"]
+filler = ["開いて", "開く", "に", "へ", "の", "を", "選んで", "使って", "私の", "という", "お願いします"]
+
+[lexicon.places]
+home = ["ホーム"]
+desktop = ["デスクトップ"]
+documents = ["書類", "ドキュメント"]
+downloads = ["ダウンロード"]
+music = ["ミュージック", "音楽"]
+movies = ["ムービー", "動画", "映画"]
+
+[texts.selected]
+other = "{{n}} 件を選択しました。"

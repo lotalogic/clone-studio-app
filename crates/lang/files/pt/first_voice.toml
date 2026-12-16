@@ -1,0 +1,6 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+kokoro_note = "Estas são vozes prontas (Kokoro). Há apenas uma voz em português; outras vêm clonando uma voz (ZONOS3-Mini ou OmniVoice) ou da galeria de vozes prontas do OmniVoice."
+zonos_note = "Estas são as vozes padrão do ZONOS3-Mini: uma voz feminina e uma masculina por idioma. Outras vêm clonando uma voz."
+presets_note = "Estas são as vozes prontas de {{model}} para a sua língua. Também pode clonar uma voz com ele."

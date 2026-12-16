@@ -1,0 +1,17 @@
+[env]
+# transcribe.cpp's ggml CPU backend (speech-to-text, Silero VAD), built by
+# transcribe-cpp-sys. With its default GGML_NATIVE=ON, MSVC's feature check
+# only compiles test programs, so it enables AVX-512 on any machine: the
+# Windows build crashed with an illegal instruction at the first
+# transcription on an i7-10700K (AVX2, no AVX-512), 2026-11-26. OFF builds
+# the portable x86-64 floor ggml defaults to then (SSE4.2, AVX, AVX2, FMA,
+# F16C, BMI2), which also keeps a binary runnable on another machine than
+# the one that built it. macOS already builds with it OFF (transcribe-cpp-sys
+# pins it); on Linux it replaces `-march=native` by the same floor. A value
+# set in the environment wins (`force = false`). The floor is named
+# explicitly: ggml's defaults for those options are read once into the
+# CMake cache, so a build directory first configured another way would keep
+# them off (seen: the SSE-only floor, several times slower). They concern
+# x86 only (ignored on ARM); on an x86-64 Mac they raise transcribe-cpp-sys's
+# AVX floor to AVX2.
+TRANSCRIBE_CMAKE_ARGS = { value = "-DGGML_NATIVE=OFF -DGGML_SSE42=ON -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON -DGGML_AVX512=OFF", force = false }

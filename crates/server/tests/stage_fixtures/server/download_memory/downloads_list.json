@@ -1,0 +1,78 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "downloads",
+        "props": {
+          "empty": "Rien n’est gardé pour l’instant.",
+          "items": [
+            {
+              "id": "d0",
+              "meta": "le 24/11/2025 · 300 Mo",
+              "subtitle": "Audio d’une vidéo · 3 voix isolée(s)",
+              "title": "Iron Man (2008) – scène"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "list"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Déjà téléchargé"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

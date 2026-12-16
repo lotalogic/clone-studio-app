@@ -1,0 +1,81 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+quoted = "“{{name}}”"
+your_answer = "התשובה שלכם"
+listen = "להאזין"
+read_card = "לקרוא את כרטיס המודל ואת הרישיון"
+
+[texts.clone]
+by_assistant = "העוזר מבקש"
+by_agent = "סוכן מבקש"
+title = "{{who}} לשבט קול: “{{name}}”"
+facts = "שפה: {{language}} · מודל: {{model}} · הקלטה: {{secs}} שנ׳. יש להאזין לה לפני שעונים."
+consent = "זה הקול שלי, או שהאדם שמדבר בהקלטה הזאת נתן לי רשות לשבט את קולו."
+confirm = "לאשר ולשבט"
+cancel = "לדחות"
+
+[texts.deletion]
+title.one = "למחוק קול אחד?"
+title.two = "למחוק שני קולות?"
+title.other = "למחוק {{n}} קולות?"
+facts = "העוזר ביקש למחוק את הקולות האלה. הקול שלו עצמו לעולם לא נמחק. שמע שכבר הופק נשמר. אי אפשר לבטל את הפעולה."
+confirm.one = "למחוק את הקול"
+confirm.two = "למחוק שני קולות"
+confirm.other = "למחוק {{n}} קולות"
+cancel = "להשאיר אותם"
+
+[texts.install]
+kind_voice = "מודל קול (טקסט לדיבור)"
+kind_speech_to_text = "מודל דיבור לטקסט"
+installed_speech_to_text = "המודל הזה יתמלל את ההכתבות הבאות שלכם."
+installed_voice = "זה יהיה מודל ברירת המחדל לקולות חדשים."
+facts = "{{kind}}, רישיון {{licence}}, יורד אל המחשב הזה."
+after = "אחרי ההתקנה אפשר לבחור אם להשתמש בו."
+title = "להתקין את {{name}}?"
+title_use = "להשתמש ב-{{name}}?"
+confirm = "לקבל את {{licence}} ולהוריד ({{size}})"
+licence_check = "אני מקבל את רישיון {{licence}}"
+licence_click = "כדי להוריד אותו, סמנו את התיבה כדי לקבל את הרישיון שלו, ואז לחצו."
+confirm_use = "להשתמש בו"
+cancel = "לא עכשיו"
+gate = "תנאי היוצר (באנגלית): {{terms}}"
+gate_page = "קבצי השיבוט מוגנים: אשרו את התנאים בחשבון Hugging Face שלכם ב-{{url}}."
+presets_only = "ללא אסימון Hugging Face מותקנים רק הקולות המוכנים; הוסיפו אסימון בהגדרות והתקינו מחדש כדי לשבט."
+with_cloning = "אסימון ה-Hugging Face שלכם משמש לקבצי השיבוט המוגנים."
+languages = "שפות: {{list}}."
+confirm_presets_only = "להתקין רק את הקולות המוכנים ({{size}})"
+also_cloning = "להתקין גם את השיבוט (נדרש אסימון)"
+runtime = "נדרש מנוע {{runtime}} ‏({{size}}), שיותקן ממש לפניו."
+
+[texts.removal]
+facts = "העוזר ביקש להסיר את מודל הקול הזה: הקבצים שלו וסביבת ה-Python שלו ({{size}}) נמחקים מהמחשב הזה."
+voices_stay = "הקולות האלה נשארים, אבל לא יוכלו לדבר עד שיותקן שוב: {{list}}."
+title = "להסיר את {{name}}?"
+confirm = "להסיר את המודל"
+cancel = "להשאיר אותו"
+
+[texts.entry]
+title = "להוסיף את {{name}} לקטלוג המודלים?"
+unverified = "נוצר על ידי העוזר, לא נבדק על ידי Clone Studio."
+facts = "מודל קול שמופעל על ידי המתאם {{adapter}} של Clone Studio. מקור: {{sources}}. רישיון המשקלים (נקרא מכרטיס המודל): {{licence}}; קוד: {{code}}. הורדה: {{size}}. שפות: {{languages}}."
+claimed = "העוזר ציין את הרישיון {{claimed}}; כרטיס המודל אומר אחרת."
+non_commercial = "רישיון זה אינו מתיר שימוש מסחרי."
+after = "שום דבר לא יורד עכשיו: לאחר ההוספה תוצע ההתקנה."
+confirm = "הוספה לקטלוג"
+cancel = "סירוב"
+
+[texts.stay]
+title = "להישאר מחוברים ל-{{host}} במחשב הזה?"
+later = "בפעם הבאה לא תצטרכו להתחבר שוב."
+reload = "הדף ייטען מחדש: התחברו אחר כך פעם אחת נוספת."
+kept = "נשמר רק במחשב הזה: העוגיות והנתונים של האתר, במקום נפרד. אפשר לשכוח אותם בהגדרות או בסרגל הדף."
+confirm = "כן, להישאר מחובר"
+cancel = "לא הפעם"
+never = "אף פעם לאתר הזה"
+
+[texts.pending]
+badge = "ממתין ({{n}})"
+heading = "ממתין לתשובתך"
+show = "הצג"
+dismiss = "התעלם"

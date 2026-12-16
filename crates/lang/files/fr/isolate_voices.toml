@@ -1,0 +1,123 @@
+# Isoler les voix d'une vidéo (isolate_voices) : le lien, les modèles à
+# télécharger, le calcul, les voix trouvées et leurs modifications.
+
+[texts]
+background_strip = "En arrière-plan : {{label}}"
+background_going = "D’accord, l’isolation continue en arrière-plan. Je vous préviens quand elle est prête."
+background_failed = "L’isolation en arrière-plan n’a pas abouti : {{error}}"
+listen = "Écouter"
+edit = "Modifier"
+listen_what_cloned = "Écouter ce qui sera cloné"
+selection = "Sélection"
+keep_selection = "Garder la sélection"
+remove_selection = "Enlever la sélection"
+undo = "Défaire"
+restore_original = "Rétablir l’original"
+there_no_such_voice = "Cette voix n’existe pas."
+which_voice_say_example = "Quelle voix ? Dites par exemple « enlève les 2 dernières secondes de la voix 2 »."
+which_voice_would_like = "Quelle voix voulez-vous écouter ?"
+drag_handles_choose_selection = "Faites glisser les poignées pour choisir la sélection, ou dites par exemple « garde de 3 à 9 secondes »."
+how_many_seconds_say = "Combien de secondes ? Dites par exemple « enlève les 2 dernières secondes », ou choisissez la sélection."
+getting_ready = "Préparation…"
+another_part = "Un autre passage"
+done = "Terminer"
+voices_video = "Les voix de la vidéo"
+separation_automatic_may_confuse = "La séparation est automatique : elle peut confondre des voix (cris, paroles qui se chevauchent). Vérifiez la transcription avant de cloner."
+original = "Original"
+isolated_voices = "Voix isolées"
+youtube_link = "Lien vidéo ou audio"
+start_optional = "Début (facultatif)"
+default_two_minutes_from = "Par défaut : deux minutes à partir du t= du lien."
+end_optional = "Fin (facultatif)"
+isolate_voices_video = "Isoler les voix d’une vidéo"
+give_me_youtube_link = "Donnez-moi le lien de la vidéo ou de l’audio : collez-le avec le bouton Coller, tapez-le ou dites-le."
+isolate_voices = "Isoler les voix"
+already_done = "Déjà fait"
+long_part = "Un long passage"
+continue = "Continuer"
+choose_shorter_part = "Choisir un passage plus court"
+go_without = "Continuer sans"
+not_now = "Pas maintenant"
+model_download = "Un modèle à télécharger"
+preparing = "Préparation…"
+isolating_voices = "Isolation des voix"
+am_isolating_voices_takes = "J’isole les voix. Cela prend un moment ; vous pouvez annuler."
+no_voice = "Aucune voix"
+found_no_clear_enough = "Je n’ai trouvé aucune voix assez nette dans ce passage : seulement des cris ou trop peu de paroles. Voulez-vous essayer un autre passage ?"
+start_not_time_example = "Le début n’est pas un temps (par exemple 0:47)."
+end_not_time_example = "La fin n’est pas un temps (par exemple 2:47)."
+result_gone_am_isolating = "Ce résultat n’est plus là : je refais l’isolation."
+all_right_another_time = "D’accord, ce sera pour plus tard."
+done_said = "C’est noté."
+answer_does_not_fit = "Cette réponse ne convient pas ici."
+isolation_cancelled = "Isolation annulée."
+isolation_has_already_started = "L’isolation est déjà lancée."
+downloading_audio = "Téléchargement de l’audio"
+separating_voices_from_music = "Séparation des voix et de la musique"
+finding_speech = "Détection de la parole"
+telling_voices_apart = "Reconnaissance des voix"
+transcribing = "Transcription"
+gigabytes = "{{n}} Go"
+megabytes = "{{n}} Mo"
+voice_n = "Voix {{n}}"
+voice_edited = "Voix {{n}} · modifiée"
+to_clone = "À cloner : {{length}} ({{speech}} de parole)"
+original_length = " · original : {{length}}"
+edit_done = "C’est fait : {{length}}."
+edit_undone = "Modification annulée : {{length}}."
+edit_restored = "L’original est rétabli : {{length}}."
+clone_voice = "Cloner la voix {{n}}"
+pitch_low = " · voix grave"
+pitch_high = " · voix aiguë"
+pitch_medium = " · voix médium"
+voice_line = "{{secs}} s de parole{{pitch}} · {{ranges}}{{more}}"
+set_aside = "Mis de côté : {{groups}} groupe(s), {{secs}} s (cris, exclamations ou trop peu de paroles), pas proposés comme voix."
+long_ask = "Ce passage dure {{length}}. L’isolation prendra environ {{minutes}} minutes. On continue ?"
+estimate = "{{start}} → {{end}} · environ {{minutes}} min de calcul sur cet ordinateur."
+optional_ask = "{{model}} aide à repérer les paroles qui se chevauchent ({{size}}). Ce n’est pas obligatoire."
+required_ask = "Il me faut d’abord {{model}} ({{size}})."
+offer_facts = "{{model}} · {{size}} · licence {{licence}}. Il fonctionne sur cet ordinateur ; rien n’est envoyé."
+installing = "Installation de {{model}}"
+preparing_voice = "D’accord, je prépare la voix {{n}}."
+download_failed = "{{model}} n’a pas pu être téléchargé : {{error}}"
+previous_kept = "{{error}} Le résultat précédent est gardé."
+time_left = "{{what}}… environ {{left}} restantes"
+minutes_short = "{{n}} min"
+seconds_short = "{{n}} s"
+what_overlap = "Facultatif : repère les paroles qui se chevauchent, qui sont alors laissées de côté."
+what_separator = "Sépare les voix de la musique et des bruitages."
+what_speaker = "Reconnaît les voix pour les distinguer (le même modèle que le filtre « ma voix »)."
+failed_title = "L’isolation n’a pas fonctionné"
+failed_memory_say = "Il n’y a pas assez de mémoire libre pour séparer les voix."
+retry = "Réessayer"
+try_anyway = "Essayer quand même…"
+choose_excerpt_instead = "Choisir plutôt un extrait (début et fin)"
+choose_excerpt_said = "D’accord : choisissez le début et la fin de l’extrait."
+anyway_title = "Séparer les voix quand même ?"
+anyway_say = "L’ordinateur peut devenir très lent pendant ce temps, et cela peut échouer. Cochez la case, puis appuyez sur Essayer quand même."
+anyway_confirm_title = "La séparation demande plus de mémoire qu’il n’en reste de libre."
+anyway_check = "Je comprends que cela peut être très lent ou échouer"
+anyway_confirm = "Essayer quand même"
+anyway_back = "Retour"
+
+# {{n}}: the number of voices found.
+[texts.found_voices]
+one = "J’ai trouvé une voix. Voulez-vous l’écouter ou la cloner ?"
+other = "J’ai trouvé {{n}} voix. Laquelle voulez-vous cloner ?"
+
+# Words read in code on the result step (numbers and ordinals come from
+# language.toml).
+[lexicon]
+clone_this = ["clone-la", "clone la", "clone cette voix", "clone celle-là", "clone celle-ci", "cloner cette voix", "je clone celle-là"]
+listen_alone = ["écoute", "écouter", "écoutez", "réécoute", "fais écouter", "fais-moi écouter", "joue", "rejoue"]
+listen_words = ["écoute", "écouter", "écoutons", "fais", "joue", "jouer", "rejoue"]
+negations = ["pas", "non"]
+another_part = ["autre passage", "recommence"]
+done = ["termine", "terminer", "fini"]
+continue = ["oui", "continue", "vas-y"]
+shorten = ["non", "plus court"]
+try_again = ["oui", "autre"]
+retry = ["réessaie", "réessayer", "réessayez", "encore", "recommence"]
+anyway = ["quand même", "essaie quand même"]
+excerpt = ["extrait", "un extrait", "choisir un extrait"]
+none_done = ["non", "termine"]

@@ -1,0 +1,56 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[lexicon]
+in_language = ["auf", "in"]
+name_markers = ["ihr name ist", "der name ist", "nenn sie", "nenne sie", "namens", "genannt", "heißt", "name"]
+fillers = [
+    "ich möchte", "ich will", "ich hätte gern", "meine eigene stimme", "meine stimme", "die stimme",
+    "sie spricht", "bitte", "danke", "also", "äh", "ähm", "na ja", "und", "ja", "nein", "stimme",
+    "sprache", "modell", "mit", "benutze", "nimm", "auf", "in", "die", "der", "das", "eine", "ein",
+    "ok", "okay",
+]
+accept = ["ja", "ok", "okay", "weiter", "passt", "das passt", "gut", "in ordnung"]
+negations = ["nicht", "außer", "ohne", "kein", "keine"]
+common = [
+    "der", "die", "das", "ein", "eine", "ist", "sind", "was", "wie", "warum", "wer", "ich", "du",
+    "sie", "es", "dies", "diese", "mein", "dein", "tu", "mach", "kann", "kannst", "zu", "von",
+    "für", "auf", "bei", "sein", "war", "stopp", "hilfe", "warte", "assistent",
+]
+listen = ["hör dir", "lass mich hören", "anhören", "hören", "spiel", "spiele", "eine"]
+
+[lexicon.languages]
+fr = ["französisch"]
+en = ["englisch"]
+de = ["deutsch"]
+es = ["spanisch"]
+it = ["italienisch"]
+pt = ["portugiesisch"]
+nl = ["niederländisch", "holländisch"]
+ja = ["japanisch"]
+zh = ["chinesisch"]
+ko = ["koreanisch"]
+ar = ["arabisch"]
+he = ["hebräisch"]
+
+[lexicon.modes]
+script = [
+    "den vorgeschlagenen text lesen", "den text lesen", "einen text lesen", "durch vorlesen",
+    "vorlesen", "lesen", "text",
+]
+free = ["frei sprechen", "frei", "einfach sprechen"]
+video = ["aus einem youtube video", "aus einem video", "ein youtube video", "ein video", "youtube", "video"]
+designed = [
+    "eine fertige stimme wählen", "eine fertige stimme", "fertige stimme", "fertige stimmen",
+    "fertig", "eine vorlage", "vorlage", "eine standardstimme", "standardstimme",
+    "eine synthetische stimme", "synthetische stimme", "synthetisch", "galerie",
+]
+file = ["aus einer audiodatei", "aus einer datei", "eine audiodatei", "audiodatei", "eine datei", "datei"]
+
+[lexicon.look]
+female = ["frau", "frauen", "weiblich", "weibliche", "mädchen", "dame"]
+male = ["mann", "männer", "männlich", "männliche", "typ"]
+young_adult = ["jung", "junge", "jünger", "jüngere"]
+middle_aged = ["mittleren alters", "mittelalt"]
+elderly = ["älter", "ältere", "alt", "alte", "senior"]
+low = ["mit tiefer stimme", "tiefe stimme", "tief", "tiefe", "tiefer"]
+high = ["mit hoher stimme", "hohe stimme", "hoch", "hohe", "höher"]

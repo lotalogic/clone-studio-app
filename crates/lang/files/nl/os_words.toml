@@ -1,0 +1,9 @@
+# The operating system's own names in a button (machine-written: see
+# en/os_words.toml).
+
+[texts]
+open_finder = "Openen in Finder"
+open_explorer = "Openen in Verkenner"
+open_file_manager = "Openen in bestandsbeheer"
+browse_finder = "Bladeren met de Finder"
+browse_files = "Bestanden doorbladeren"

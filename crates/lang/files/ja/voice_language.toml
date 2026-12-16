@@ -1,0 +1,14 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts]
+question = "この言語を話すとき、この言語のボイス {{voice}} を使いましょうか？"
+use = "はい、{{voice}} を使う"
+keep = "いいえ、{{main}} のまま"
+later = "あとで"
+listen = "試聴"
+
+[lexicon]
+use = ["はい", "お願いします", "使って", "うん", "それで"]
+keep = ["いいえ", "いらない", "今の声のまま", "結構です"]
+later = ["あとで", "今はいい", "後にして"]
+listen = ["試聴", "聞かせて", "聞きたい"]

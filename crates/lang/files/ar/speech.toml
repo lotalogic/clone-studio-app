@@ -1,0 +1,8 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+# What Whisper is known to write on silence in Arabic.
+
+[lexicon]
+credits = ["ترجمة نانسي قنقر", "اشتركوا في القناة", "شكرا للمشاهدة"]
+credit_marks = []
+weak = ["شكرا", "شكرا لكم", "شكرا جزيلا"]
+fillers = ["اه", "آه", "امم", "ممم", "هممم"]

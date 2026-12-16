@@ -1,0 +1,325 @@
+# Chatterbox Multilingual v3 (Resemble AI), run by chatterbox-server (engine
+# kind chatterbox-server: crates/engine/src/chatterbox/), the resident
+# server of our ggml port. Data only: the kind is code (the runtime, its
+# process, the requests); this entry describes the model. The two files are
+# our GGUF conversion of upstream's checkpoint (ResembleAI/chatterbox at
+# 5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18), quantised to Q4_0; revision,
+# sizes and LFS hashes read from the Hugging Face API on 2026-12-03.
+# The runtime and the default voices are the fork's release v0.1.0 (commit
+# 355eadfecde99410418e454d15c53d6bb64ded15); the runtime's archives are
+# pinned by the kind (chatterbox::RELEASE), the voices' below.
+id = "chatterbox-mtl"
+engine = "chatterbox-server"
+name = "Chatterbox Multilingual"
+description = "Resemble AI's multilingual voice cloning model (v3, about 0.5B parameters), run by a native ggml server: it clones a voice from 6 to 10 seconds of audio without a transcript and speaks 21 languages."
+upstream = [
+    "https://github.com/resemble-ai/chatterbox",
+    "https://huggingface.co/ResembleAI/chatterbox",
+    "https://github.com/vricosti/chatterbox.cpp",
+    "https://github.com/vricosti/chatterbox.cpp/releases/tag/v0.1.0",
+    "https://huggingface.co/vricosti/chatterbox-multilingual-gguf",
+]
+engine_tag = "chatterbox-mtl-v3-gguf-39f292d"
+# The five conditioning tensors behind a small header, as written by the
+# server's POST /v1/voices (`voice_file`).
+profile_file = "voice.cbv"
+sample_rate = 24000
+# About 4 GB of video memory on a GPU: never next to the local language
+# model, whose layers want the same memory.
+residency = "like-omnivoice"
+spoken_names = ["chatterbox", "chatter box", "chatterbox multilingual"]
+# Offered by the first-run wizard again: its runtime is downloaded by the
+# app where an archive is published, and it has credited voices to start with.
+first_run = true
+notes = [
+    "The native runtime (chatterbox-server, its libraries, the Japanese dictionary and the licences) is the archive of github.com/vricosti/chatterbox.cpp's release v0.1.0 for the platform, pinned by size and SHA-256 (chatterbox::RELEASE): Windows x64 on Vulkan, macOS on Apple Silicon on Metal, macOS on Intel on the processor only (macOS 13.3 or later; signed ad hoc, not notarised). Its download is added to the files below. No Linux archive is published: a development build directory is needed there (CLONE_STUDIO_CHATTERBOX_BUILD).",
+    "Measured on 2026-12-03 on Windows (i7-10700K, Radeon RX 5700 XT, Vulkan): models loaded in about 0.6 s; 7.4 s of speech in 11.9 s with a cloned voice, 2.0 s in 1.2 s with the built-in one; on the CPU 6.7 s of speech in 38 s. Nothing was heard by a person; a speech-to-text model read an English and a French sentence back, one French word wrong in one of them.",
+    "With a cloned voice the length of the speech varies with the sampler's seed (one short sentence came out between 0.8 and 9.9 s over six seeds, the same through upstream's command-line tool): the port's behaviour, not checked against the original PyTorch model.",
+    "The C++ tokenizer handles 21 of the model's 23 languages (the list of mtl_tokenizer::supported_languages at the release's commit): Hebrew and Russian are refused and not offered.",
+    "Chinese is rewritten as Cangjie codes like the reference, without its word segmentation (pkuseg): the spaces the reference puts between words are missing (the release's notes).",
+    "Japanese kanji are read through chatterbox-ja.dict (16.7 MB, built from IPAdic), installed beside the server; without the file (a development build that has none) Japanese is accepted in kana only, which the server reports as japanese_kanji in /v1/capabilities (the release's notes).",
+    "The fork's own checks, from its release notes, not repeated here: the tokenizer gives the reference's tokens on 6,973 cases (Hindi, Chinese, Japanese in kana, nine other languages); the Japanese readings equal MeCab with IPAdic's on 26 sentences and 4,996 of 5,000 random lines; on 2026-12-05 on a Mac with an M2 Pro the arm64 build spoke Japanese, Chinese, Hindi and French on Metal and the x64 build Japanese under Rosetta, nobody listening.",
+    "A voice profile (voice.cbv) keeps its format across the runtimes: the file's magic (CBXVOICE1) and layout are the same at the release's commit as in the build of 2026-12-03, so voices cloned with that build still speak.",
+    "No watermark: the port does not apply Resemble AI's Perth watermark, which the original Python package adds to every output.",
+    "A reference of 5 s or less is refused (undersized conditioning); the reference should be in the language it will speak, or the output inherits its accent (model card).",
+    "Voices cloned with the former Python version of this entry (profile voice.pt) cannot speak with this one: clone them again.",
+]
+
+[license]
+code = "MIT"
+code_url = "https://github.com/vricosti/chatterbox.cpp/blob/main/LICENSE"
+weights = "MIT"
+weights_url = "https://huggingface.co/vricosti/chatterbox-multilingual-gguf"
+commercial_use = true
+notice = "Chatterbox is Copyright (c) 2025 Resemble AI (MIT). This native version adds no watermark to what it generates."
+
+[capabilities]
+clones = true
+needs_transcript = false
+reference_secs = [6.0, 10.0]
+languages = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "sv", "sw", "tr", "zh"]
+streaming = false
+speed = false
+style_controls = ["exaggeration", "cfg_weight", "temperature"]
+watermark = false
+
+# The default voices: the fork's release asset, 20 profiles computed ahead
+# by the release's own server from free recordings (the ones the ZONOS3-Mini
+# default voices were computed from), a woman and a man for ten languages.
+# No audio is in it. Size and SHA-256 read from the release's API on
+# 2026-12-05 and equal to the downloaded file's. Each preset below repeats
+# its line of the archive's manifest.json (a test compares them with the
+# copy in crates/engine/tests/fixtures/): file, size, SHA-256, and the
+# recording's licence (as an SPDX id), credit and address.
+[voice_pack]
+url = "https://github.com/vricosti/chatterbox.cpp/releases/download/v0.1.0/chatterbox-cpp-default-voices-v0.1.0.zip"
+size = 2756882
+sha256 = "966b517179e0e6bb0cc246fd4a6db32706d3523b95fddcf2e948d702fb4ca05b"
+attribution = "ATTRIBUTION.md"
+note = "Computed on the processor by chatterbox-server v0.1.0 with the Q4_0 files this entry pins (vricosti/chatterbox-multilingual-gguf at 39f292db4f3c6295e0cdd41afe14cc227b8baae3), from recordings under CC BY 4.0 or CC0 1.0, each checked against its recorded SHA-256 (the release's notes). Each voice spoke one sentence in its language; nobody listened. Four references are shorter than the 10 s the server recommends (7.8 to 9.3 s: the English, Dutch and Chinese men, the French woman)."
+
+[[presets]]
+id = "default-fr-f"
+name = "Voix féminine (français)"
+language = "fr"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12080. Changes: voice profile computed for Chatterbox. Clip selected by Kyutai (kyutai/tts-voices)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/cml-tts/fr/12080_11650_000047-0001.wav"
+profile = { file = "default-fr-f.cbv", size = 142215, sha256 = "31eeaa81f3010c60e50295763b5c7ec80f03c7e3c0ddf233d2d337d9c1fa85b7" }
+[[presets]]
+id = "default-fr-m"
+name = "Voix masculine (français)"
+language = "fr"
+gender = "male"
+licence = "CC0-1.0"
+credit = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/2181.wav"
+profile = { file = "default-fr-m.cbv", size = 163467, sha256 = "cb036f372abe26e97274f3aedbe890c3d9973d06618cc18b3a4a26a2a15ed92a" }
+[[presets]]
+id = "default-en-f"
+name = "Female voice (English)"
+language = "en"
+gender = "female"
+licence = "CC0-1.0"
+credit = "Voice from the Unmute Voice Donation Project by Kyutai (CC0; attribution not required, given as courtesy)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-donations/Blake.wav"
+profile = { file = "default-en-f.cbv", size = 163467, sha256 = "6b165c0a89142089efb49d4fb78d7cfa2f5a3e20a435081b2f1a2c4f6749f064" }
+[[presets]]
+id = "default-en-m"
+name = "Male voice (English)"
+language = "en"
+gender = "male"
+licence = "CC0-1.0"
+credit = "Voice from a public-domain LibriVox recording by reader Stuart Bell, selected in Voice-Zero (github.com/OwenTyme/voice-zero) and kyutai/tts-voices (CC0)."
+source = "https://huggingface.co/kyutai/tts-voices/resolve/323332d33f997de8394f24a193e1a76df720e01a/voice-zero/stuart_bell.wav"
+profile = { file = "default-en-m.cbv", size = 138355, sha256 = "0d44ea912d27e279397d6e1db7e33f1d678d001edfdaf90ce147eb09931964d9" }
+[[presets]]
+id = "default-de-f"
+name = "Weibliche Stimme (Deutsch)"
+language = "de"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8223. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-de-f.cbv", size = 163467, sha256 = "546dec16b0e11989a9c0de5b09c64a5a82151512d2eaab010933c0f205d04c67" }
+[[presets]]
+id = "default-de-m"
+name = "Männliche Stimme (Deutsch)"
+language = "de"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 1054. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-de-m.cbv", size = 163467, sha256 = "6ad36b113a32c55d1277680e7a9e3fe972edc73b705b010d0e6b8b768fa54299" }
+[[presets]]
+id = "default-es-f"
+name = "Voz femenina (español)"
+language = "es"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 4747. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-es-f.cbv", size = 163467, sha256 = "588ecf2156958c241e4f0ba1d94610114b62f1b61b34a5f5f04f3fa6a01f13e2" }
+[[presets]]
+id = "default-es-m"
+name = "Voz masculina (español)"
+language = "es"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 3468. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-es-m.cbv", size = 163467, sha256 = "150604055a52c4611b30f55e340cbad56a51bc424869dc3e327ebe12e586188c" }
+[[presets]]
+id = "default-it-f"
+name = "Voce femminile (italiano)"
+language = "it"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 7458. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-it-f.cbv", size = 163467, sha256 = "a687551549edb224a9600aa561182089a95676b96cc4062fb609d6e9c3a24f85" }
+[[presets]]
+id = "default-it-m"
+name = "Voce maschile (italiano)"
+language = "it"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 8582. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-it-m.cbv", size = 163467, sha256 = "80e5f8a8689f62b7c84124b68162b9e7539dbf709a2076292b5a65ea83ba92a9" }
+[[presets]]
+id = "default-pt-f"
+name = "Voz feminina (português)"
+language = "pt"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 11247. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-pt-f.cbv", size = 163467, sha256 = "065f3bd4d32482efc1d2382c7d30b7616f52b58dbbbe57488c28a68cc134c704" }
+[[presets]]
+id = "default-pt-m"
+name = "Voz masculina (português)"
+language = "pt"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a recording in the CML-TTS dataset (Oliveira, Casanova, Candido Junior, Soares, Galvão Filho, \"CML-TTS: A Multilingual Dataset for Speech Synthesis in Low-Resource Languages\", TSD 2023), CC BY 4.0, itself from a public-domain LibriVox recording; reader id 12670. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/ylacombe/cml-tts"
+profile = { file = "default-pt-m.cbv", size = 163467, sha256 = "8e39b355f2621e09abc5ceadf91fe6606c96971b73bdff6309ce6d8760a0ef14" }
+[[presets]]
+id = "default-nl-f"
+name = "Vrouwelijke stem (Nederlands)"
+language = "nl"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10001762917384736681.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz"
+profile = { file = "default-nl-f.cbv", size = 163467, sha256 = "dc3fca79630cc4e2d41c551a20f01559b2884ef2aa49fc8ce53bb659b7123713" }
+[[presets]]
+id = "default-nl-m"
+name = "Mannelijke stem (Nederlands)"
+language = "nl"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Dutch recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip nl_nl/train/10035466137726558965.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/nl_nl/audio/train.tar.gz"
+profile = { file = "default-nl-m.cbv", size = 152199, sha256 = "b517a142ff6dfe1f188722cd73778b7458f1f62232aa13ac424ea49190fe5e6f" }
+[[presets]]
+id = "default-zh-f"
+name = "女声（中文）"
+language = "zh"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10118314636464153280.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz"
+profile = { file = "default-zh-f.cbv", size = 163467, sha256 = "c0cdbe7f1b7b0c9ef86f7f92dcdf4928741000cc33a3d33d074c9d472f12a6cc" }
+[[presets]]
+id = "default-zh-m"
+name = "男声（中文）"
+language = "zh"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Mandarin Chinese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip cmn_hans_cn/train/10009480476880474721.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/train.tar.gz"
+profile = { file = "default-zh-m.cbv", size = 128047, sha256 = "06992d7022b25fbf8a798078ce83349a11c3ca79a2d4362d3739453b9495232b" }
+[[presets]]
+id = "default-ja-f"
+name = "女性の声（日本語）"
+language = "ja"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10137455817059523569.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz"
+profile = { file = "default-ja-f.cbv", size = 163467, sha256 = "078ec6584aada183e70a6ac0736cbd55c781e479acabb3be85acb10e86a86032" }
+[[presets]]
+id = "default-ja-m"
+name = "男性の声（日本語）"
+language = "ja"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Japanese recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ja_jp/train/10061082085012994791.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ja_jp/audio/train.tar.gz"
+profile = { file = "default-ja-m.cbv", size = 163467, sha256 = "94b59a2620a52872f075fb9cb8e9af796882ab280d0787f339c9c1b043086db9" }
+[[presets]]
+id = "default-ko-f"
+name = "여성 음성 (한국어)"
+language = "ko"
+gender = "female"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10030969438461356594.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz"
+profile = { file = "default-ko-f.cbv", size = 163467, sha256 = "7906b14a3ec99d3cad72d9ab8a55376fa0dc1fa51425e52aab9d1d7c48e6dbc7" }
+[[presets]]
+id = "default-ko-m"
+name = "남성 음성 (한국어)"
+language = "ko"
+gender = "male"
+licence = "CC-BY-4.0"
+credit = "Voice derived from a Korean recording in the FLEURS dataset (Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, \"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech\", arXiv:2205.12446, 2022), Google, CC BY 4.0; clip ko_kr/train/10169671885861298393.wav. Changes: voice profile computed for Chatterbox."
+source = "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ko_kr/audio/train.tar.gz"
+profile = { file = "default-ko-m.cbv", size = 163467, sha256 = "f4a76f5e5d0032c265d9fbe33007a57eb057fbfc98f82498e34c7739dfc9b5dc" }
+# Upstream's own voice, kept after the credited ones and never preselected:
+# its provenance is not documented, which its licence field says.
+[[presets]]
+id = "default"
+name = "Default voice"
+language = "en"
+licence = "unknown"
+note = "upstream's built-in voice (conds.pt, embedded in the model files); whose voice it is is not documented; it can speak every language of the model, with an accent"
+
+# The server's two model files, in the order the kind reads them: T3 (text
+# to speech tokens, with the tokenizer and the built-in voice), then S3Gen
+# (speech tokens to audio, with the voice encoders used to clone).
+[[files]]
+path = "chatterbox-t3-mtl-q4_0.gguf"
+repo = "vricosti/chatterbox-multilingual-gguf"
+revision = "39f292db4f3c6295e0cdd41afe14cc227b8baae3"
+size = 344985408
+sha256 = "d886fba27183c3000becb096b1a16526fafb67fe7abd541d7901040931524d16"
+[[files]]
+path = "chatterbox-s3gen-mtl-q4_0.gguf"
+repo = "vricosti/chatterbox-multilingual-gguf"
+revision = "39f292db4f3c6295e0cdd41afe14cc227b8baae3"
+size = 788379872
+sha256 = "b46b18adb0dc69be107c7e5a8c2a4b331e7e28193babd4167c803032a211de58"
+
+[memory]
+source = "measured"
+min_bytes = 1100000000
+max_bytes = 2300000000
+note = "working set of chatterbox-server on 2026-12-03 on Windows x64 (i7-10700K, Radeon RX 5700 XT), both Q4_0 files loaded, one clone and one sentence: on the CPU 1.07 GB loaded, 2.27 GB peak; on Vulkan 0.84 GB loaded, 1.36 GB peak, plus about 3.96 GB of dedicated video memory"
+
+# What the user may set (`model_params`): two fields of the server's
+# generate request, upstream's defaults at 0.5. Narrow ranges around them;
+# not verified by a trial.
+[[parameters]]
+key = "exaggeration"
+labels = { en = "Expressiveness", fr = "Expressivité", de = "Ausdrucksstärke", es = "Expresividad", it = "Espressività", pt = "Expressividade", nl = "Expressiviteit", zh = "表现力", ja = "表現の強さ", ko = "표현력", ar = "التعبيرية", he = "הבעה" }
+help = "How emphatic the speech is: 0.5 is upstream's default; higher is more dramatic and may sound less natural. Not verified."
+type = "number"
+min = 0.3
+max = 0.8
+step = 0.05
+default = 0.5
+affectsOutput = true
+verified = false
+
+[[parameters]]
+key = "cfg_weight"
+labels = { en = "Adherence to the voice", fr = "Fidélité à la voix", de = "Treue zur Stimme", es = "Fidelidad a la voz", it = "Fedeltà alla voce", pt = "Fidelidade à voz", nl = "Trouw aan de stem", zh = "贴近原声的程度", ja = "声への忠実さ", ko = "목소리 충실도", ar = "الالتزام بالصوت", he = "נאמנות לקול" }
+help = "How closely the speech follows the cloned voice and its pace: 0.5 is upstream's default; lower is slower and looser. Not verified."
+type = "number"
+min = 0.3
+max = 0.7
+step = 0.05
+default = 0.5
+affectsOutput = true
+verified = false
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan", "metal"]
+cpu = true
+gpu_bytes = 3960000000
+note = "Measured on 2026-12-03 on Windows x64 (i7-10700K, Radeon RX 5700 XT): on Vulkan about 3.96 GB of dedicated video memory; on the processor alone 6.7 s of speech in 38 s. Metal: not run by us; the fork's release notes say its arm64 build spoke four languages on Metal on a Mac with an M2 Pro on 2026-12-05 (no figure)."

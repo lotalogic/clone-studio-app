@@ -1,0 +1,110 @@
+{
+  "rev": 6,
+  "root": {
+    "children": [
+      {
+        "id": "install-method",
+        "props": {
+          "text": "Method: Official install script"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "install-download-label",
+        "props": {
+          "text": "Downloaded first, from the official site (HTTPS):"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "install-download",
+        "props": {
+          "mono": true,
+          "text": "https://chatgpt.com/codex/install.sh"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "install-command-label",
+        "props": {
+          "text": "Then run:"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "install-command",
+        "props": {
+          "mono": true,
+          "text": "CODEX_NON_INTERACTIVE=1 /bin/sh install.sh"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "install-notes",
+        "props": {
+          "text": "No sudo, for your account only. Documentation: https://github.com/openai/codex#installation",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "cancelLabel": "No, I will do it myself",
+          "check": {
+            "label": "I have read the command above: Clone Studio may download and run this official installer."
+          },
+          "confirmLabel": "Yes, install",
+          "title": "Would you like Clone Studio to download and install Codex?"
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Install Codex"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Install Codex",
+  "type": "scene"
+}

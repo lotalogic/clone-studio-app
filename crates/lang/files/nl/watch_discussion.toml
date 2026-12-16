@@ -1,0 +1,125 @@
+# Een webgesprek volgen en antwoorden opstellen met de gekozen stem
+# (`watch_discussion.rs`, `reply_draft.rs`).
+
+[texts]
+title = "Gesprek volgen"
+site = "Welke berichtendienst moet ik volgen?"
+who = "Welk gesprek moet ik volgen?"
+voice = "Welke stem moet ik gebruiken voor antwoorden?"
+voice_missing = "Er is geen stem met de naam “{{name}}”. Kies er hieronder een."
+voice_which_model = "Je hebt meerdere stemmen met de naam {{name}}. Welke?"
+voice_model_disabled = "Ander model ({{model}} vereist op dit apparaat)"
+voice_different_model = "Dit apparaat heeft niet genoeg geheugen om twee stemmodellen tegelijk te laden. Kies een {{model}}-stem."
+context_ask = "Welke instructies moet ik volgen om antwoorden op te stellen? Spreek of typ ze."
+context_default = "Antwoord natuurlijk in mijn plaats, op basis van het gesprek."
+context_label = "Antwoordinstructies"
+no_voice = "Je hebt nog geen stem. Kloon of maak er eerst een."
+no_page = "Webpagina's zijn hier niet beschikbaar."
+strip = "Volgen: {{name}}"
+started = "Ik volg dit gesprek. Zodra er een nieuw bericht binnenkomt, stel ik een antwoord op."
+stopped = "Gestopt met het volgen van het gesprek."
+stopped_navigated = "Volgen gestopt: het gesprek is niet meer geopend."
+stopped_idle = "Volgen gestopt na 30 minuten zonder nieuw bericht."
+
+[texts.reply]
+title = "Nieuw bericht van {{name}}"
+received_text = "Ontvangen bericht"
+received_voice = "Spraakbericht (getranscribeerd)"
+received_voice_unreadable = "Spraakbericht ontvangen (kon niet worden getranscribeerd)"
+voice_line = "Antwoordstem: {{voice}}"
+field_label = "Voorgesteld antwoord"
+send_voice = "Verzenden als spraakbericht"
+skip = "Niet antwoorden"
+stop_watching = "Stoppen met volgen"
+say_text = "Nieuw bericht van {{name}}: “{{received}}”. Voorgesteld antwoord: “{{draft}}”."
+say_voice = "Nieuw spraakbericht van {{name}}, getranscribeerd: “{{received}}”. Voorgesteld antwoord: “{{draft}}”."
+say_text_no_draft = "Nieuw bericht van {{name}}: “{{received}}”. Typ of dicteer je antwoord."
+say_voice_no_draft = "Nieuw spraakbericht van {{name}}, getranscribeerd: “{{received}}”. Typ of dicteer je antwoord."
+say_voice_unreadable = "Nieuw spraakbericht van {{name}}, kon niet worden getranscribeerd. Typ of dicteer je antwoord."
+draft_failed = "Er kon niet automatisch een antwoord worden opgesteld. Typ of dicteer hieronder je antwoord."
+empty_reply = "Spreek of typ eerst een antwoord."
+skipped = "Geen antwoord verzonden. Ik blijf volgen."
+
+[texts.auto]
+enable_start = "Automatisch antwoorden…"
+enable_from_draft = "Vanaf nu automatisch antwoorden"
+confirm_title = "Automatische antwoorden inschakelen"
+confirm_say = "Controleer de gegevens en vink het vakje aan om automatische antwoorden in te schakelen."
+confirm_check = "Ik begrijp dat Clone Studio binnen deze grenzen automatisch spraakantwoorden verstuurt in dit gesprek"
+confirm_start = "Automatische antwoorden starten"
+tick = "Vink het vakje aan om automatische antwoorden in te schakelen."
+fact_discussion = "Gesprek: {{name}} ({{site}})"
+fact_voice = "Antwoordstem: {{voice}}"
+fact_context = "Instructies: {{context}}"
+fact_limits = "Duur: {{mins}} min (max. 4 uur) · Hoogstens {{max}} antwoorden (max. 50)"
+duration_label = "Duur: {{mins}} min"
+duration_less = "−15 min"
+duration_more = "+15 min"
+replies_label = "Max. antwoorden: {{max}}"
+replies_less = "−5"
+replies_more = "+5"
+strip = "Automatische antwoorden: {{name}}, nog {{left}}, tot {{until}}"
+stop_button = "Stoppen"
+started = "Automatische antwoorden ingeschakeld voor dit gesprek."
+replied = "Geantwoord aan {{name}}: “{{preview}}”."
+stopped = "Automatische antwoorden gestopt."
+stopped_time = "Automatische antwoorden gestopt: tijdslimiet bereikt."
+stopped_count = "Automatische antwoorden gestopt: antwoordlimiet bereikt."
+stopped_navigated = "Automatische antwoorden gestopt: het gesprek is niet meer geopend."
+preselected = "Automatische antwoorden aangevraagd: het bevestigen van de instructies opent het bevestigingsscherm. Er wordt niets automatisch verzonden totdat je het vakje aanvinkt en bevestigt."
+draft_only = "Alleen concepten opstellen"
+
+[lexicon]
+stop = [
+    "stop met volgen",
+    "stoppen met volgen",
+    "stop het volgen",
+    "niet meer volgen",
+    "stop met het volgen van het gesprek",
+]
+stop_auto = [
+    "stop de automatische antwoorden",
+    "stop automatische antwoorden",
+    "schakel automatische antwoorden uit",
+    "stop met automatisch antwoorden",
+]
+person_before = [
+    "gesprek met",
+    "chat met",
+    "bericht van",
+    "berichten van",
+    "antwoord aan",
+    "reageer op",
+    "contact",
+]
+auto_reply = [
+    "praat voor mij",
+    "antwoord voor mij",
+    "antwoord voor mij",
+    "antwoorden voor mij",
+    "antwoord automatisch",
+    "automatisch antwoorden",
+    "automatische antwoorden",
+    "antwoord automatisch met mijn stem",
+]
+
+[texts.paused]
+strip = "{{name}} volgen: gepauzeerd zolang de microfoon in gebruik is"
+resumed = "Ik volg {{name}} weer. Berichten ontvangen tijdens de pauze: {{n}}."
+set_aside = "Nieuw bericht van {{name}}: bewaard in de wachtlijst."
+
+[texts.edit]
+button = "Bewerken"
+title = "Antwoorden bewerken"
+say = "Pas de instructies aan of kies een andere stem en sla op."
+change_voice = "Stem wijzigen"
+save = "Opslaan"
+saved = "Antwoordinstellingen bijgewerkt."
+inactive = "Er is geen bewaking actief."
+
+[texts.phase]
+transcribing = "{{name}} · Spraakbericht transcriberen…"
+drafting = "{{name}} · Antwoord opstellen…"
+generating = "{{name}} · Stem genereren…"
+sending = "{{name}} · Spraakbericht verzenden…"
+waiting = "{{name}} · Verzenden over enkele seconden…"

@@ -1,0 +1,88 @@
+# Gradium Phonon 31M (English), run by audiocpp_server (engine kind
+# audiocpp-server: crates/engine/src/audiocpp/). Data only. The files are
+# Gradium's own package for audio.cpp, Q8_0; revision, sizes and LFS hashes
+# read from the Hugging Face API on 2026-12-04, and the files downloaded and
+# hashed that day.
+id = "phonon-31m-en"
+engine = "audiocpp-server"
+name = "Phonon 31M (English)"
+description = "Gradium's very small English speech model (31M parameters, a descendant of Kyutai's Pocket TTS): it speaks with one ready-made voice, faster than real time on the processor; it does not clone voices."
+upstream = [
+    "https://huggingface.co/gradium/phonon-31m-en",
+    "https://huggingface.co/gradium/phonon-31m-en-audiocpp",
+    "https://github.com/0xShug0/audio.cpp",
+]
+engine_tag = "phonon-31m-en-q8_0-audiocpp-0.9.7"
+profile_file = "voice.preset"
+sample_rate = 24000
+# 85 MB of weights: beside the local language model.
+residency = "light"
+# Offered by the first-run wizard among its other models, in English.
+first_run_others = true
+spoken_names = ["phonon", "fonon", "gradium phonon"]
+notes = [
+    "The runtime is audio.cpp's own release archive for the platform (audiocpp::ASSETS), downloaded at install; its size is added to the files below.",
+    "Tried on 2026-12-04 on Windows (i7-10700K, Radeon RX 5700 XT) with audiocpp_cli and audiocpp_server 0.9.7: one English sentence on the processor (8 threads) and on Vulkan, read back word for word by a speech-to-text model (Qwen3-ASR 0.6B). One-shot runs, model load included: 3.4 to 3.6 s of speech in 0.7 s on the processor, 3.5 s in 2.8 s on Vulkan.",
+    "The voice is the file default-voice.safetensors, which the model reads beside its GGUF; the server takes it as the voice named default (checked that day). Upstream gives it no name and no gender.",
+    "Gradium publishes about a hundred more voices for it (gradium/phonon-voices, Apache-2.0), read from an embeddings folder beside the model. Two of them were tried and spoke (a woman and a man); they are not shipped: a companion file here comes from the model's own repository.",
+    "The released checkpoint has no codec encoder, so it cannot clone a voice (audio.cpp's model page). audio.cpp does not normalise numbers and symbols for it: they are best written out in words.",
+    "Gradium's card of this package still said its audio.cpp family was not merged; the 0.9.7 release has it, marked experimental.",
+    "Not heard by anyone.",
+]
+
+[engine_options]
+family = "gradium_phonon"
+task = "tts"
+
+[license]
+code = "Apache-2.0"
+code_url = "https://github.com/0xShug0/audio.cpp/blob/main/LICENSE"
+weights = "Apache-2.0"
+weights_url = "https://huggingface.co/gradium/phonon-31m-en"
+commercial_use = true
+notice = "Phonon is released by Gradium under Apache-2.0 (weights, tokenizer and voices). It builds on Pocket TTS and the Mimi codec, developed by Kyutai."
+
+[capabilities]
+clones = false
+needs_transcript = false
+languages = ["en"]
+streaming = false
+speed = false
+style_controls = []
+watermark = false
+
+[[presets]]
+id = "default"
+name = "Default voice"
+language = "en"
+language_default = true
+licence = "Apache-2.0"
+credit = "Gradium"
+note = "the package's one voice (default-voice.safetensors); upstream states no name and no gender"
+
+# The model first, then the voice it reads beside it.
+[[files]]
+path = "phonon-31m-en-q8_0.gguf"
+repo = "gradium/phonon-31m-en-audiocpp"
+revision = "2431a0781d54814ea1ddb067849a8c6f24f4aaae"
+size = 85204768
+sha256 = "0545ad0c500015477b4fbef004810d8d1ba6aca5ccc7cbcde1dc9c7ba9556b05"
+[[files]]
+path = "default-voice.safetensors"
+repo = "gradium/phonon-31m-en-audiocpp"
+revision = "2431a0781d54814ea1ddb067849a8c6f24f4aaae"
+size = 256136
+sha256 = "f739e8c4c76ee7f92e7c94a82002748c8cd22e99582ac49f7b9b94cd63786e18"
+
+[memory]
+source = "measured"
+min_bytes = 1584000000
+max_bytes = 2425000000
+note = "peak committed memory reported by audiocpp_cli 0.9.7 (metrics.memory.peak_footprint_mb) on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT), one sentence: 1.58 GB on Vulkan, 2.43 GB on the processor with 8 threads (committed, not resident: far above the 85 MB file)"
+
+# What it runs on (`hardware::support`): the backends it was run on, with
+# where each fact comes from.
+[hardware]
+gpu = ["vulkan"]
+cpu = true
+note = "Run on 2026-12-04 on Windows x64 (i7-10700K, Radeon RX 5700 XT) on the processor alone (about five times faster than real time) and on Vulkan (slower than the processor for a model this small). audio.cpp's page reports the 31M checked on the processor and on Metal, which this project did not run."

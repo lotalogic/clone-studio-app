@@ -1,0 +1,61 @@
+# Les entrées et sorties audio : leur résumé dit à voix haute, et comment un
+# appareil est nommé à l'oral (« les AirPods », « le micro du MacBook »).
+
+[texts]
+input = "Entrée"
+output = "Sortie"
+in_use = "{{kind}} : {{device}}."
+none = "{{kind}} : aucune."
+unplugged = "L’appareil choisi est débranché : celui du système est utilisé."
+[texts.other_inputs]
+one = "Une autre entrée disponible."
+other = "{{count}} autres entrées disponibles."
+[texts.other_outputs]
+one = "Une autre sortie disponible."
+other = "{{count}} autres sorties disponibles."
+
+[lexicon]
+filler = [
+    "le", "la", "les", "l", "un", "une", "du", "de", "des", "d", "mon", "ma", "mes", "ton",
+    "ta", "sur", "au", "aux", "à", "en", "avec", "celui", "celle", "son", "sa", "ses", "ce",
+    "cet", "cette",
+]
+generic = [
+    "micro", "micros", "microphone", "microphones", "entrée", "entrées", "sortie", "sorties",
+    "haut", "parleur", "parleurs", "hautparleur", "hautparleurs", "audio", "périphérique",
+    "son", "interne", "internes", "intégré", "intégrés",
+]
+# « par défaut »
+default = ["défaut", "système", "par"]
+previous = ["ancien", "ancienne", "précédent", "précédente", "avant"]
+back = ["reviens", "retour"]
+# Le côté « mains libres » d’un casque, tel que Windows l’écrit (en anglais).
+hands_free = ["hands free", "handsfree"]
+input_words = ["micro", "microphone", "entrée"]
+output_words = ["sortie", "parleurs", "parleur", "enceintes", "enceinte"]
+
+[lexicon.headphones]
+said = ["casque", "écouteurs", "écouteur"]
+names = ["casque", "écouteurs"]
+[lexicon.screen]
+said = ["écran", "moniteur", "télé"]
+names = []
+# Windows : « Haut-parleurs », qui ne dit que la liste (voir generic).
+[lexicon.speakers]
+said = ["enceintes", "enceinte", "baffles"]
+names = ["parleurs", "parleur", "enceintes"]
+
+[texts.workflow]
+title = "Périphériques audio"
+say = "Voilà les périphériques audio."
+microphone = "Micro"
+output = "Sortie"
+in_use = " · utilisé"
+system_default = " · par défaut du système"
+test = "Tester la sortie"
+done = "Terminé"
+unknown = "Appareil inconnu."
+choose = "Choisissez un appareil."
+
+[lexicon.workflow]
+done = ["terminé", "c'est bon", "ferme"]

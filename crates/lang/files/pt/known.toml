@@ -1,0 +1,25 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+date_format = "%-d/%m/%Y"
+on_date = "em {{date}}"
+earlier = "antes"
+gigabytes = "GB"
+megabytes = "MB"
+reuse = "Reutilizar"
+again = "Baixar de novo"
+question = "Já baixado {{when}}. Reutilizar ou baixar de novo?"
+audio_downloaded = " · áudio baixado {{when}}"
+voices_isolated_at = " · {{n}} voz(es) isolada(s) {{when}}"
+excerpt_taken = " · trecho tirado {{when}}"
+gone = "O que foi baixado {{when}} já não existe: estou baixando de novo."
+older = "Existe um isolamento feito {{when}} com uma versão anterior: estou refazendo com a atual."
+reused = "Áudio já baixado {{when}}: reutilizado."
+
+[texts.question_voices]
+one = "Já baixado {{when}}, com {{n}} voz isolada. Reutilizar esse resultado ou baixar de novo?"
+other = "Já baixado {{when}}, com {{n}} vozes isoladas. Reutilizar esse resultado ou baixar de novo?"
+
+[lexicon]
+reuse = ["reutilizar", "reutiliza", "reutilize", "retomar", "retoma", "o mesmo", "usa esse", "use esse", "fica com esse", "guarda"]
+again = ["de novo", "outra vez", "baixar de novo", "baixa de novo", "recomeçar", "recomeça", "refazer", "refaz"]

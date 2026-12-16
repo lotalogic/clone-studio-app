@@ -1,0 +1,6 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "Dit zijn kant-en-klare stemmen (Kokoro). Er is maar één Franse stem; meer krijg je door een stem te klonen (ZONOS3-Mini of OmniVoice) of uit de galerij met kant-en-klare stemmen van OmniVoice."
+zonos_note = "Dit zijn de standaardstemmen van ZONOS3-Mini: een vrouwen- en een mannenstem per taal. Meer krijg je door een stem te klonen."
+presets_note = "Dit zijn de kant-en-klare stemmen van {{model}} voor uw taal. U kunt er ook een stem mee klonen."

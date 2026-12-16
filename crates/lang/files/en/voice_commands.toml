@@ -1,0 +1,152 @@
+# Commands decided in code, never by the language model: sleep and wake by
+# the assistant's name, the window, the captions, the page, the host's own
+# questions, "use model X" and voice messages. Each list is compared with
+# the whole short utterance (the name and the fillers off its ends), unless
+# its comment says otherwise.
+
+# Said after "annule tout" (two words).
+[texts]
+nothing_to_close = "There is nothing to close."
+all_cancelled = "All cancelled."
+active_voice_using = "Using voice {{name}}."
+active_voice_not_found = "There is no cloned voice named {{name}}."
+active_voice_cleared = "Active voice cleared."
+
+[lexicon]
+# Polite or calling words around a command, taken off either end.
+fillers = ["please", "thanks", "thank you", "ok", "okay", "hey", "hi", "oh", "now", "right now"]
+
+[lexicon.sleep]
+# Unambiguous on their own: no name needed while awake.
+alone = ["go to sleep", "stop listening", "pause listening"]
+# Need the name: alone they are too common.
+named = ["pause", "sleep", "sleep mode", "take a break", "be quiet for a while"]
+
+[lexicon.wake]
+# Always with the name; the bare name wakes too.
+phrases = ["wake up", "are you there", "you there", "come back", "resume"]
+
+[lexicon.window]
+show = ["show yourself", "open your window", "open the window", "show your window"]
+hide = ["hide", "hide yourself", "close your window", "close the window"]
+
+[lexicon.captions]
+show = [
+    "show the text", "show text", "show the text of the conversation",
+    "show the conversation text", "show the captions", "show captions", "turn on captions",
+    "turn on the captions", "show what you say",
+]
+hide = [
+    "hide the text", "hide text", "hide the captions", "hide captions", "turn off captions",
+    "turn off the captions",
+]
+
+[lexicon.page]
+# The web page shown in place of the assistant view goes away.
+close = [
+    "close the page", "close this page", "close the web page", "close the site",
+    "leave the page", "come back", "go back to the assistant", "back to the assistant",
+]
+# Everything stops: the workflow, the clone task, a waiting request, the page.
+cancel_all = ["cancel everything", "cancel it all", "cancel all", "stop everything", "stop it all", "close everything", "close it all"]
+
+# Questions and requests the host answers itself.
+# Orders said in one breath ("cancel, close the page"): the words that join
+# them.
+[lexicon.compound]
+join = ["and", "then", "and then", "also"]
+
+[lexicon.host]
+# "Can you edit …": followed by one of source_objects, a capability
+# question; followed by anything else, a request for the coding assistant.
+source_edit = ["can you edit", "can you modify", "can you change"]
+source_objects = [
+    "your code", "your source code", "your own code", "your own source code",
+    "clone studio source code",
+]
+# Followed by a voice's name: speak with that voice.
+use_voice = ["use the voice"]
+launch_preview = ["launch the test version", "build and launch the preview"]
+speech_latency = ["what is your speech latency", "what was the speech latency"]
+configure = ["set up my assistant", "configure my assistant"]
+list_brains = [
+    "which models can you use", "show models", "show the models", "list brains", "list intelligence models", "show intelligence models", "show the intelligence models",
+    "show available models",
+]
+# The list of one provider's models: the request without the provider's
+# name (its names are `brains.toml`'s), whatever the provider.
+list_brains_of = ["show me the models of", "show the models of", "show me the intelligence models of", "show the intelligence models of", "list the models of", "show me 's models", "show me 's intelligence models", "show 's models", "show 's intelligence models", "show me the models", "show the models", "show models", "show me the intelligence models", "show the intelligence models", "which models does have", "what models does have"]
+current_brain = ["what model are you using", "which model are you using"]
+# Followed by a brain's name: switch to it.
+switch = ["switch to", "use"]
+
+# "Use model X".
+[lexicon.use_model]
+# What comes before the model's name.
+verbs = [
+    "use the model", "use model", "use", "switch to the model", "switch to model", "switch to",
+    "go back to",
+]
+# Before the name, dropped.
+articles = ["the model", "the"]
+# After the name, dropped.
+after = ["model"]
+
+# The voice models a spoken "use model X" may name: the ways speech to text
+# writes their names (the same in every language).
+[lexicon.voice_models]
+omnivoice = ["omnivoice", "omni voice", "omni voix", "omnivoix"]
+zonos3_mini = [
+    "zonos", "zonos3", "zonos 3", "zonos3 mini", "zonos 3 mini", "zonos trois", "zonos mini",
+]
+kokoro = ["kokoro", "cocoro", "coco ro"]
+chatterbox = ["chatterbox", "chatter box", "chatterbox multilingual"]
+qwen3_tts = [
+    "qwen", "qwen3", "qwen 3", "qwen tts", "qwen3 tts", "qwen 3 tts", "kwen", "kouen", "couenne",
+]
+
+# "Send her a voice message saying hi".
+[lexicon.voice_message]
+# Records the user's own voice as the note ("record a voice message").
+record = ["record", "records"]
+send = ["send", "sends", "sent"]
+# The voice note, within four words of the verb (or after the recipient).
+note = ["audio", "voice message", "voice note", "voice memo", "audio message"]
+# A plain message, said with a named voice ("send a message to Alice with
+# the voice of Bob"): a voice message too.
+message = ["message"]
+# Right after the note: the recipient follows.
+to = ["to"]
+# Where the recipient's name (or a voice's) ends.
+stops = ["with", "and", "for", "that", "saying", "in", "using", "on", "via", "tell", "say", "please"]
+# Followed by the name of the voice to speak with.
+voice_of = ["the voice of", "the cloned voice of", "voice of"]
+# After the name of the voice ("Alice's voice": "s" once folded).
+voice_possessive = ["s voice", "s cloned voice", "s own voice"]
+# The recipient's own voice ("with her voice").
+their_voice = ["her voice", "his voice", "their voice", "her own voice", "his own voice", "their own voice"]
+# Articles between a recipient and the note ("send Alice a voice message").
+article = ["a", "an", "the", "this", "that"]
+# What introduces the words to say, as written (with its own words around).
+say = ["and tell her", "and tell him", "and tell them", "and say", "saying", "that says"]
+# The same, which may also end the text or touch what follows.
+say_open = []
+
+# "I want to use the voice of John": selects a cloned voice as the active voice.
+[lexicon.active_voice]
+use_prefix = [
+    "i want to use the voice of", "i want to use the cloned voice of", "i want to use the voice",
+    "i would like to use the voice of", "i'd like to use the voice of",
+    "use the voice of", "use the cloned voice of", "use the voice",
+    "switch to the voice of", "select the voice of", "select the cloned voice of",
+]
+use_possessive_prefix = ["i want to use", "i would like to use", "i'd like to use", "use", "switch to", "select"]
+use_possessive_suffix = ["s voice", "s cloned voice"]
+clear = [
+    "stop using this voice", "stop using that voice", "stop using the active voice",
+    "clear the active voice", "clear active voice", "reset the active voice", "reset active voice",
+    "back to normal voice", "use the normal voice",
+]
+clear_prefix = [
+    "stop using the voice of", "stop using the cloned voice of", "stop using the voice",
+]

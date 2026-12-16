@@ -1,0 +1,6 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "אלה קולות מוכנים (Kokoro). אין ביניהם קול בעברית; אפשר לקבל עוד בשיבוט קול (ZONOS3-Mini או OmniVoice) או מגלריית הקולות המוכנים של OmniVoice."
+zonos_note = "אלה קולות ברירת המחדל של ZONOS3-Mini: קול נשי וקול גברי לכל שפה. אפשר לקבל עוד בשיבוט קול."
+presets_note = "אלה הקולות המוכנים של {{model}} לשפה שלכם. אפשר גם לשבט איתו קול."

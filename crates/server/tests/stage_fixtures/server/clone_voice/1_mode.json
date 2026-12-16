@@ -1,0 +1,108 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "wf-known",
+        "props": {
+          "text": "Compris : Français · OmniVoice",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "Un court texte écrit pour faire ressortir votre accent.",
+              "icon": "book",
+              "id": "script",
+              "label": "Lire le texte proposé"
+            },
+            {
+              "description": "Dites ce que vous voulez, la reconnaissance vocale le retranscrit.",
+              "icon": "mic",
+              "id": "free",
+              "label": "Parler librement"
+            },
+            {
+              "description": "Choisissez un moment où la personne parle. Pas besoin de micro.",
+              "icon": "video",
+              "id": "video",
+              "label": "Depuis un lien vidéo ou audio"
+            },
+            {
+              "description": "Un fichier déjà sur cet ordinateur : un enregistrement ou une vidéo.",
+              "icon": "file",
+              "id": "file",
+              "label": "Depuis un fichier audio"
+            },
+            {
+              "description": "Une voix synthétique, sans enregistrement : elle n’imite personne.",
+              "icon": "sparkle",
+              "id": "designed",
+              "label": "Choisir une voix toute prête"
+            },
+            {
+              "description": "Un message vocal reçu là-bas : l’app ouvre la discussion et vous laisse en choisir un.",
+              "icon": "globe",
+              "id": "site-whatsapp",
+              "label": "Depuis WhatsApp"
+            },
+            {
+              "description": "Un message vocal reçu là-bas : l’app ouvre la discussion et vous laisse en choisir un.",
+              "icon": "globe",
+              "id": "site-discord",
+              "label": "Depuis Discord"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Nouvelle voix"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Nouvelle voix",
+  "type": "scene"
+}

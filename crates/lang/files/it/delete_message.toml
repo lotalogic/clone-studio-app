@@ -1,0 +1,44 @@
+# Delete a sent message. Machine-translated; native review pending.
+
+[texts]
+title = "Elimina un messaggio inviato"
+reading = "Lettura della chat…"
+no_discussion = "Nessuna chat è aperta su una app di messaggistica. Apri prima la chat, poi chiedi di nuovo."
+unsupported = "Eliminare un messaggio su {{site}} non è supportato: non è stato provato lì."
+no_sides = "Non riesco a distinguere i tuoi messaggi da quelli degli altri in questa chat, quindi non elimino nulla."
+none_voice = "Non c'è nessun tuo messaggio vocale tra gli ultimi messaggi di questa chat."
+none_any = "Non c'è nessun tuo messaggio tra gli ultimi messaggi di questa chat."
+confirm_say = "È questo il messaggio da eliminare per tutti? Spunta la casella e conferma; non si può annullare."
+confirm_title = "Eliminare questo messaggio per tutti?"
+check = "Voglio eliminare questo messaggio per tutti i partecipanti della chat. Non si può annullare."
+confirm = "Elimina per tutti"
+keep = "Tienilo"
+tick = "Spunta la casella per confermare l'eliminazione."
+discussion = "Chat: {{name}} ({{site}})"
+kind_voice = "Il tuo messaggio vocale"
+kind_voice_secs = "Il tuo messaggio vocale, {{secs}} s"
+kind_text = "Il tuo messaggio: {{text}}"
+shown_at = "Mostrato alle {{time}}"
+deleting = "Eliminazione del messaggio…"
+deleted = "Il messaggio è stato eliminato per tutti."
+unverified = "Ho premuto elimina, ma non ho visto sparire il messaggio. Controlla la chat."
+changed = "La chat è cambiata: ricontrolla il messaggio prima di confermare."
+changed_none = "La chat è cambiata e non resta nessun tuo messaggio da eliminare. Non è stato eliminato nulla."
+no_menu = "Non sono riuscito ad aprire il menu del messaggio sulla pagina. Non è stato eliminato nulla."
+no_item = "Il menu del messaggio non ha una voce di eliminazione che conosco. Non è stato eliminato nulla."
+no_everyone = "Il sito non offre di eliminare questo messaggio per tutti, forse perché è troppo vecchio. Non è stato eliminato nulla."
+failed = "La pagina non ha risposto. Non è stato eliminato nulla."
+# {{id}}: the act's id, as #42.
+no_act = "Non c’è nessuna azione {{id}} nella cronologia di questa sessione."
+# {{id}}: the act's id, as #42.
+not_sent = "L’azione {{id}} non è un messaggio inviato dall’app."
+other_discussion = "Quel messaggio è stato inviato in un’altra chat. Aprila prima, poi chiedi di nuovo."
+not_last = "Quel messaggio non è più il tuo ultimo qui, quindi non elimino nulla."
+
+[lexicon]
+delete = ["elimina", "eliminare", "cancella", "cancellare", "rimuovi", "rimuovere"]
+last = ["ultimo", "ultima", "più recente", "ho appena inviato"]
+sent = ["inviato", "inviata", "ho inviato", "che ho inviato"]
+voice = ["vocale", "messaggio vocale", "nota vocale", "messaggio audio"]
+message = ["messaggio", "sms"]
+generated = ["generato", "generata", "generati", "generate"]

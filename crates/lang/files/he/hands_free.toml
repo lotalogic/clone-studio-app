@@ -1,0 +1,5 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[lexicon]
+stop = ["עצור", "עצרי", "תעצור", "תעצרי", "די", "מספיק", "שקט", "תשתוק", "תשתקי", "בטל"]
+barge_in = ["רגע", "חכה", "חכי", "שנייה"]

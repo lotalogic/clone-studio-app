@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "resources": {
+      "resources/zonos3-mini/x86_64-pc-windows-msvc/": "zonos3-mini/",
+      "resources/transcribe-libs/": "."
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "English",
+          "French",
+          "German",
+          "Spanish",
+          "Italian",
+          "Portuguese",
+          "Dutch",
+          "SimpChinese",
+          "Japanese",
+          "Korean",
+          "Arabic",
+          "Hebrew"
+        ],
+        "displayLanguageSelector": false,
+        "installerHooks": "./windows/installer-hooks.nsh"
+      }
+    },
+    "targets": [
+      "nsis"
+    ]
+  }
+}

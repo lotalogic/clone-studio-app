@@ -1,0 +1,87 @@
+{
+  "rev": 20,
+  "root": {
+    "children": [
+      {
+        "id": "answer",
+        "props": {
+          "fields": [
+            {
+              "help": "Le modèle recommandé répond vite, avec un effort faible. Les modèles plus lents répondent plus tard.",
+              "id": "model",
+              "kind": "radio",
+              "label": "Modèle",
+              "options": [
+                {
+                  "badge": "Recommandé pour la conversation",
+                  "id": "haiku",
+                  "label": "Claude Haiku 5.5"
+                },
+                {
+                  "id": "sonnet",
+                  "label": "Claude Sonnet 5.5"
+                },
+                {
+                  "id": "opus",
+                  "label": "Claude Opus 5.5"
+                }
+              ],
+              "value": "haiku"
+            },
+            {
+              "by": {
+                "haiku": {
+                  "options": [
+                    "low",
+                    "high"
+                  ],
+                  "value": "low"
+                },
+                "opus": {
+                  "options": [
+                    "low",
+                    "high"
+                  ]
+                },
+                "sonnet": {
+                  "options": [
+                    "low",
+                    "high"
+                  ]
+                }
+              },
+              "follows": "model",
+              "id": "effort",
+              "kind": "steps",
+              "label": "Effort de raisonnement",
+              "options": [
+                {
+                  "description": "Peu de raisonnement : des réponses rapides.",
+                  "id": "low",
+                  "label": "Faible"
+                },
+                {
+                  "description": "Plus de raisonnement : des réponses plus lentes.",
+                  "id": "high",
+                  "label": "Élevé"
+                }
+              ],
+              "value": "low"
+            }
+          ],
+          "submitLabel": "Continuer"
+        },
+        "trusted": true,
+        "type": "form"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Modèle de Claude Code"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Modèle de Claude Code",
+  "type": "scene"
+}

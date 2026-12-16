@@ -1,0 +1,28 @@
+# La question qui demande un paramètre d'un workflow, selon son type.
+
+[texts.ask]
+site = "Par quelle messagerie l’envoyer ?"
+recipient = "À qui l’envoyer ? Dites ou tapez le nom de la discussion."
+voice = "Avec quelle voix ?"
+text = "Que doit dire le message ? Dites-le ou écrivez-le."
+send_form = "L’envoyer comme message vocal ou comme document ?"
+value = "Quelle valeur ? Dites-la ou tapez-la."
+brain = "À quelle IA dois-je le demander ?"
+question = "Que voulez-vous demander ? Dites-le ou écrivez-le."
+project = "Comment voulez-vous appeler ce projet ? Dites-le ou écrivez-le."
+voice_name = "Comment voulez-vous appeler cette voix ? Dites-le ou tapez-le."
+
+[texts.field]
+recipient = "Nom de la personne ou de la discussion"
+text = "Le message"
+question = "Votre question"
+project = "Nom du projet"
+voice_name = "Nom de la voix"
+value = "La réponse"
+
+[texts.confirm]
+is_that_right = "« {{value}} », c’est bien ça ?"
+say_or_type_again = "D’accord. Dites-le ou écrivez-le à nouveau."
+yes = "Oui"
+continue_label = "Continuer"
+no_change = "Non, le corriger"

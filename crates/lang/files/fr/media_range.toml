@@ -1,0 +1,43 @@
+# Ce qui ne va pas dans un passage d'un fichier ou d'une vidéo choisi par l'utilisateur.
+
+[texts]
+not_positive = "Le début et la fin de la sélection doivent être des temps positifs."
+length = "La sélection dure {{secs}} s ; choisissez entre {{min}} et {{max}} secondes."
+ends_after_file = "La sélection se termine à {{end}}, mais le fichier dure {{length}}."
+ends_after_video = "La sélection se termine à {{end}}, mais la vidéo dure {{length}}."
+too_little_file = "Seulement {{secs}} s de son entre {{start}} et {{end}} ; choisissez un passage à l’intérieur du fichier."
+too_little_video = "Seulement {{secs}} s de son entre {{start}} et {{end}} ; choisissez un passage à l’intérieur de la vidéo."
+no_audio = "Aucun son entre {{start}} et {{end}}."
+listen_too_long = "Choisissez au plus {{max}} secondes à écouter."
+
+# Ce qui ne va pas avec un lien vidéo ou audio (MediaProblem de cs-engine).
+# {{length}}, {{max}} : durées comme 1:05.
+link_not_a_link = "Ce n’est pas un lien vers une vidéo ou un audio. Collez l’adresse https de la page qui le diffuse."
+link_not_public = "Ce lien mène à cet ordinateur ou au réseau local : Clone Studio ne télécharge que depuis des sites publics."
+link_playlist = "Ce lien est une playlist ou une chaîne : collez le lien d’une seule vidéo ou d’un seul audio."
+link_live = "Les directs ne peuvent pas être utilisés. Réessayez une fois le direct terminé."
+link_login = "Cette vidéo demande un compte connecté, et Clone Studio n’utilise pas vos comptes. Choisissez une vidéo publique, ou téléchargez l’audio vous-même et utilisez-le comme fichier."
+link_unsupported = "Aucune vidéo ni aucun audio n’a été trouvé à ce lien."
+link_unavailable = "Cette vidéo ne peut pas être téléchargée : elle est peut-être privée, supprimée ou bloquée dans votre pays."
+link_too_long = "Cette vidéo dure {{length}} ; les vidéos de {{max}} au plus peuvent être utilisées."
+link_network = "Le site n’a pas pu être joint. Vérifiez votre connexion internet et réessayez."
+link_no_audio = "L’audio de cette vidéo n’est pas dans un format que Clone Studio sait lire."
+link_tool = "Le téléchargement n’a pas fonctionné. Réessayez dans un instant."
+
+# Un échec du travail du moteur (cs-engine WorkProblem). {{needed}},
+# {{available}} : gigaoctets avec une décimale.
+work_separator_memory = "Pas assez de mémoire libre pour séparer les voix : il faut environ {{needed}} Go et {{available}} Go sont libres. Fermez d’autres applications, puis réessayez."
+work_model_memory = "Pas assez de mémoire libre pour charger le modèle maintenant. Fermez d’autres applications, puis réessayez."
+work_separator_missing = "Le séparateur de voix n’est pas installé."
+work_speaker_missing = "Le modèle de reconnaissance des voix (CAM++) n’est pas installé."
+work_no_speech = "Aucune parole n’a été trouvée dans ce passage de la vidéo."
+work_no_voices = "Aucune voix n’a pu être distinguée dans ce passage de la vidéo."
+work_cancelled = "Annulé."
+work_network = "Un téléchargement a échoué. Vérifiez votre connexion Internet et réessayez."
+work_disk = "Un fichier de Clone Studio n’a pas pu être lu ou écrit. Vérifiez l’espace libre sur le disque."
+work_decode = "L’audio n’a pas pu être lu."
+work_transcription = "Le modèle de reconnaissance vocale a échoué. Réessayez, ou choisissez-en un autre dans Modèles."
+work_process = "L’outil vocal s’est arrêté de façon inattendue. Réessayez."
+work_file_missing = "Le fichier est introuvable : il a peut-être été déplacé, renommé ou supprimé."
+work_file_unsupported = "L’audio de ce fichier n’est pas dans un format que Clone Studio sait lire."
+work_file_too_big = "Ce fichier est trop long ou trop volumineux pour être utilisé."

@@ -1,0 +1,96 @@
+{
+  "rev": 12,
+  "root": {
+    "children": [
+      {
+        "id": "hear-cleaned",
+        "props": {
+          "clip": "reference-cleaned",
+          "label": "Écouter la version nettoyée"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "hear-original",
+        "props": {
+          "clip": "reference-original",
+          "label": "Écouter l’originale"
+        },
+        "trusted": true,
+        "type": "player"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "· DeepFilterNet 3, en 1.4 s",
+              "icon": "sparkle",
+              "id": "cleaned",
+              "label": "Nettoyée"
+            },
+            {
+              "description": "telle qu’importée",
+              "icon": "wave",
+              "id": "original",
+              "label": "Originale"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Quelle version faut-il cloner ?"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Quelle version faut-il cloner ?",
+  "type": "scene"
+}

@@ -1,0 +1,26 @@
+# Een genoemde AI iets vragen (ask_brain): het brein blijft, het antwoord
+# verschijnt op het podium als een chatpagina.
+
+[texts]
+title = "Een andere AI vragen"
+title_provider = "{{provider}} vragen"
+asking = "Ik vraag het aan {{provider}}."
+here_is = "Hier is het antwoord van {{provider}}."
+follow_up = "Vervolgvraag stellen"
+close = "Sluiten"
+follow_up_label = "Uw volgende vraag"
+not_one_off = "Niet beschikbaar voor een losse vraag: dit programma werkt alleen als assistent."
+failed = "{{provider}} kon niet antwoorden: {{cause}}"
+not_ready = "{{provider}} is nog niet ingesteld: {{why}}"
+cancelled = "Gestopt. De vraag is niet beantwoord."
+too_long = "De vraag is te lang. Maak haar korter en stuur haar opnieuw."
+earlier_dropped = "De eerste berichten zijn weggelaten om dit gesprek kort te houden."
+cut = "(Het antwoord is hier afgekapt: het is te lang om helemaal te tonen.)"
+
+[lexicon]
+ask = ["vraag", "vraag aan", "vraag het aan", "stel de vraag aan"]
+connector = ["om", "naar", "over"]
+addressed = []
+ask_end = []
+follow_up = ["vervolgvraag", "nog een vraag", "andere vraag"]
+close = ["sluiten", "sluit", "klaar", "dat is alles"]

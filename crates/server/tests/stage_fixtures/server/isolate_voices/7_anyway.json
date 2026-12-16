@@ -1,0 +1,67 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "iso-anyway-why",
+        "props": {
+          "text": "Pas assez de mémoire libre pour séparer les voix : il faut environ 3,8 Go et 2,3 Go sont libres. Fermez d’autres applications, puis réessayez."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "cancelLabel": "Retour",
+          "check": {
+            "label": "Je comprends que cela peut être très lent ou échouer"
+          },
+          "confirmLabel": "Essayer quand même",
+          "title": "La séparation demande plus de mémoire qu’il n’en reste de libre."
+        },
+        "trusted": true,
+        "type": "confirm"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Séparer les voix quand même ?"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

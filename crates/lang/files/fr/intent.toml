@@ -1,0 +1,16 @@
+# Une demande de clonage lue dans les mots de l'utilisateur (« clone la voix
+# d'Alice avec OmniVoice »), gardée jusqu'au début du clonage.
+
+[lexicon]
+clone_prefixes = ["clon"]
+name_before = [
+    "voix de", "voix d", "voix du", "appelle la", "appelle le", "nomme la", "nomme le",
+    "appelons la", "appelons le",
+]
+name_after = []
+not_names = [
+    "quelqu", "quelquun", "cette", "cet", "ce", "la", "le", "les", "l", "mon", "ma", "mes", "son",
+    "sa", "ses", "ton", "ta", "tes", "notre", "votre", "leur", "une", "un", "des", "du", "celle",
+    "celui", "moi", "toi", "lui", "elle",
+]
+in_language = ["en"]

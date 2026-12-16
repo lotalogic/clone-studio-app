@@ -1,0 +1,21 @@
+[package]
+name = "cs-lang"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
+description = "Clone Studio languages: the words the app shows, says and recognises, one folder of files per language (no word of a human language in code)"
+
+[dependencies]
+log = "0.4"
+# The language files (files/<code>/*.toml).
+toml = "0.8"
+
+[build-dependencies]
+# Reads the English files to generate the typed keys (texts, concepts, patterns).
+toml = "0.8"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true

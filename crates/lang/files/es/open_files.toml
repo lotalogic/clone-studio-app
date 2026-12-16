@@ -1,0 +1,74 @@
+# El selector de archivos (flujo open_files).
+
+[texts]
+listen_all = "Escuchar seguidos"
+forgotten = "Selección olvidada."
+pick_title = "Elegir archivos"
+pick_say = "Elija uno o varios archivos o carpetas y pulse Abrir."
+pick_one_say = "Elija un archivo."
+pick_folders_title = "Elegir carpetas"
+pick_folders_say = "Elija una o varias carpetas."
+what_file = "¿Qué quiere hacer con este archivo?"
+what_folder = "¿Qué quiere hacer con esta carpeta?"
+listen = "Escuchar"
+send = "Enviar como mensaje de voz…"
+send_too_many = "{{max}} archivos como máximo por envío."
+clone = "Clonar esta voz"
+edit = "Editar"
+transcribe = "Transcribir"
+open_folder = "Ver el contenido"
+change = "Cambiar la selección"
+close = "Cerrar"
+kind_audio = "Audio"
+kind_video = "Vídeo"
+kind_image = "Imagen"
+kind_text = "Texto"
+kind_folder = "Carpeta"
+kind_other = "Archivo"
+to_title = "Enviar como mensaje de voz"
+to_say = "¿A quién se lo envío?"
+to_label = "Destinatario"
+not_here = "Elija una de las acciones mostradas."
+transcribed_by = "Transcrito por {{model}} ({{language}})"
+here_transcript = "Aquí está la transcripción."
+
+[texts.what_several]
+one = "¿Qué quiere hacer con este elemento?"
+other = "¿Qué quiere hacer con estos {{n}} elementos?"
+
+[texts.picked_title]
+one = "Elemento seleccionado"
+other = "{{n}} elementos seleccionados"
+
+[texts.folder_count]
+one = "1 elemento"
+other = "{{n}} elementos"
+
+[texts.more_items]
+one = "… y 1 más"
+other = "… y {{n}} más"
+
+[lexicon]
+listen_all = ["escúchalos todos", "escuchar seguidos"]
+show_selection = ["este archivo", "el archivo seleccionado", "muestra la selección", "vuelve al archivo", "vuelve a la selección"]
+open = ["abre un archivo", "elige un archivo", "muestra mis archivos"]
+open_verbs = ["abre", "abrir", "muestra", "mostrar", "elige", "elegir", "selecciona"]
+file_words = ["archivo", "archivos"]
+folder_words = ["carpeta", "carpetas", "directorio"]
+open_not = ["no", "finder", "cierra"]
+open_folders = ["abre una carpeta"]
+forget = ["olvida la selección", "borra la selección"]
+this_words = ["este", "esta", "estos", "estas"]
+# Words that point only as a pronoun (also articles): at the end of the request, or before a verb or one of after_pronoun.
+this_pronouns = ["lo", "la"]
+listen = ["escuchar", "escúchalo", "reproduce"]
+send = ["enviar", "envíalo"]
+clone = ["clonar", "clona esta voz"]
+edit = ["editar", "edítalo"]
+transcribe = ["transcribir", "transcríbelo"]
+open_folder = ["ábrela", "ver el contenido"]
+change = ["cambiar la selección", "otro archivo"]
+close = ["cerrar", "listo"]
+
+[patterns]
+recipient = ["{name} por {site}", "{name} en {site}"]

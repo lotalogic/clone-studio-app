@@ -1,0 +1,62 @@
+# German and Spanish: no lexicon of the app was written for these phrasings;
+# they show whether the interpreter generalises without patterns.
+
+[[case]]
+id = "de-01"
+context = "idle_de"
+utterance = "ich möchte eine Stimme klonen"
+expect = { kind = "start", workflow = "clone_voice" }
+
+[[case]]
+id = "de-02"
+context = "idle_de"
+utterance = "zeig mir die Spracherkennungsmodelle"
+expect = { kind = "start", workflow = "models_list", args = { family = "speech_to_text" } }
+
+[[case]]
+id = "de-03"
+context = "idle_de"
+utterance = "wie spät ist es?"
+expect = { kind = "chat" }
+
+[[case]]
+id = "de-04"
+context = "idle_de"
+utterance = "schick Alice eine Sprachnachricht mit der Stimme von Bob"
+expect = { kind = "start", workflow = "send_voice_message", args = { to = "Alice", voice = "Bob" } }
+
+[[case]]
+id = "de-05"
+context = "idle_de"
+utterance = "mach leiser"
+expect = { kind = "command", name = "volume_down" }
+
+[[case]]
+id = "es-01"
+context = "idle_es"
+utterance = "quiero clonar una voz"
+expect = { kind = "start", workflow = "clone_voice" }
+
+[[case]]
+id = "es-02"
+context = "idle_es"
+utterance = "muéstrame los modelos de voz"
+expect = { kind = "start", workflow = "models_list", args = { family = "voice" } }
+
+[[case]]
+id = "es-03"
+context = "idle_es"
+utterance = "baja el volumen"
+expect = { kind = "command", name = "volume_down" }
+
+[[case]]
+id = "es-04"
+context = "idle_es"
+utterance = "cuéntame un chiste"
+expect = { kind = "chat" }
+
+[[case]]
+id = "es-05"
+context = "idle_es"
+utterance = "abre mis archivos"
+expect = { kind = "start", workflow = "open_files" }

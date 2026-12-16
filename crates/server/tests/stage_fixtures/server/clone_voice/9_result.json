@@ -1,0 +1,77 @@
+{
+  "rev": 16,
+  "root": {
+    "children": [
+      {
+        "id": "made-0",
+        "props": {
+          "size": "sm",
+          "text": "Créée en 2,5 s.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "play",
+              "id": "listen",
+              "label": "Réécouter"
+            },
+            {
+              "icon": "check",
+              "id": "finish",
+              "label": "Terminer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "« Ma voix » est prête"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "« Ma voix » est prête",
+  "type": "scene"
+}

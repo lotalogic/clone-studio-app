@@ -1,0 +1,31 @@
+# Le volume de la sortie du système demandé à voix haute.
+
+[lexicon]
+show = [
+    "quel est le volume", "quel est le volume actuel", "à combien est le volume",
+    "affiche le volume", "montre le volume", "affiche le curseur de volume",
+    "montre le curseur de volume", "à combien est le son",
+]
+preambles = [
+    "je voudrais", "j'aimerais", "je veux", "est-ce que tu peux", "pourrais-tu", "peux-tu",
+    "tu peux",
+]
+# La dictée écrit souvent l'infinitif et l'impératif l'un pour l'autre.
+verbs = [
+    "modifie", "modifier", "change", "changer", "ajuste", "ajuster", "augmente", "augmenter",
+    "monte", "monter", "baisse", "baisser", "diminue", "diminuer", "règle", "régler", "passe",
+    "passer", "mets", "mettre",
+]
+objects = ["le volume du système", "le volume sonore", "le volume du son", "le volume", "le son"]
+to = ["à"]
+# Whisper écrit « mets » « mais ».
+homophones = ["mais le volume à", "mais le son à"]
+set_phrases = []
+set_to = []
+direct = ["augmente à", "baisse à"]
+follow_up = ["mets-le à", "mais le à", "mets-le", "mais le", "à"]
+percent = ["pour cent", "pour cents", "pour 100", "pourcent", "pourcents"]
+
+pronoun = ["mets-le", "mais le"]
+correction = ["non j'ai dit", "j'ai dit", "je voulais dire", "non"]
+correction_split = ["non"]

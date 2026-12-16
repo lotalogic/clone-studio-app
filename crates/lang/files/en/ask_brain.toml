@@ -1,0 +1,37 @@
+# Asking one named AI a question (ask_brain): the brain is not switched, its
+# answer is shown on the stage as a chat page.
+
+[texts]
+# The step that asks which AI to ask.
+title = "Ask another AI"
+# {{provider}}: the AI's name ("ChatGPT (OpenAI)").
+title_provider = "Ask {{provider}}"
+asking = "I'm asking {{provider}}."
+# Said (not read in full) when the answer is shown.
+here_is = "Here is {{provider}}'s answer."
+follow_up = "Ask a follow-up"
+close = "Close"
+follow_up_label = "Your follow-up question"
+# A brain that runs only as the assistant (a vendor's command-line agent).
+not_one_off = "Not available for a one-off question: this program runs only as the assistant."
+# {{cause}}: why, from the app's error lines.
+failed = "{{provider}} could not answer: {{cause}}"
+not_ready = "{{provider}} is not set up yet: {{why}}"
+cancelled = "Stopped. The question was not answered."
+too_long = "The question is too long. Shorten it, then send it again."
+# The thread is bounded: the oldest exchanges leave the page.
+earlier_dropped = "The earliest exchanges were left out to keep this conversation short."
+# Appended to an answer cut at the page's limit.
+cut = "(The answer was cut here: it is too long to show in full.)"
+
+[lexicon]
+# Before the AI's name: "ask ChatGPT to ...".
+ask = ["ask", "go ask", "put the question to", "query"]
+# Between the AI's name and the question ("to", "for").
+connector = ["to", "for", "about"]
+# After the AI's name in languages that put the verb last (none in English).
+addressed = []
+# The verb at the end of such a request (none in English).
+ask_end = []
+follow_up = ["follow up", "another question", "ask again", "ask a follow up"]
+close = ["close", "close it", "done", "that's all", "finished"]

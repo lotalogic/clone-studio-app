@@ -1,0 +1,33 @@
+# Machine-written: awaits review by a native speaker.
+
+[texts]
+title = "생성한 오디오"
+say = "생성한 오디오입니다. 어떤 것을 할까요?"
+empty = "아직 생성한 오디오가 없습니다."
+listen = "듣기"
+send = "보내기…"
+export = "내보내기"
+delete = "삭제"
+done = "완료"
+play_label = "듣기: {{voice}}, {{secs}}초"
+to_title = "이 오디오 보내기"
+to_say = "누구에게, 어떤 메신저로 보낼까요?"
+to_label = "받는 사람"
+site_label = "메신저"
+to_submit = "계속"
+delete_title = "이 오디오를 삭제할까요?"
+delete_yes = "삭제"
+delete_no = "보관"
+deleted = "오디오를 삭제했습니다."
+exported = "오디오를 내보냈습니다."
+choose_first = "먼저 오디오를 선택하세요."
+meta = "{{secs}}초 · {{date}}"
+# How long making it took, after its length and date.
+generated_in = "{{secs}}초 만에 생성"
+unknown = "이 오디오는 더 이상 없습니다."
+
+[lexicon]
+show = ["생성한 오디오 보여줘", "생성한 오디오 목록"]
+
+[patterns]
+send = ["{name}에게 보내줘"]

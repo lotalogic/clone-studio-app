@@ -1,0 +1,22 @@
+# Machine-written (German): awaits review by a native speaker.
+
+[texts]
+open = "Öffnen"
+again = "Erneut herunterladen"
+again_title = "Erneuter Download"
+downloading = "Wird heruntergeladen…"
+known_title = "Bereits heruntergeladen"
+known_question = "Bereits {{when}} in {{folder}} heruntergeladen: öffnen oder erneut herunterladen?"
+wrong_answer = "Diese Antwort passt hier nicht."
+file_from_page = "Datei von einer Webseite"
+video_audio = "Ton eines Videos"
+voices_isolated = " · {{n}} Stimme(n) getrennt"
+excerpts = " · {{n}} Ausschnitt(e)"
+nothing_kept = "Noch nichts aufbewahrt."
+kept = "Das habe ich aufbewahrt."
+close = "Schließen"
+close_the_list = "Die Liste schließen."
+
+[lexicon]
+open = ["öffnen", "öffne es", "öffne sie", "zeig es", "zeig sie"]
+close = ["schließen", "schließ", "fertig"]

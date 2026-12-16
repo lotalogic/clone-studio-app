@@ -1,0 +1,92 @@
+{
+  "rev": 8,
+  "root": {
+    "children": [
+      {
+        "id": "what",
+        "props": {
+          "text": "Ce qui est gardé : vos phrases enregistrées et une empreinte de votre voix (des nombres), dans le dossier de l’application, sur cet ordinateur. Rien n’est envoyé, à aucun assistant ni service. Vous pouvez tout supprimer à tout moment : Assistant → Réglages → Ma voix → Supprimer, ou en me le demandant."
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "limit",
+        "props": {
+          "text": "C’est un filtre, pas un verrou : un enregistrement de votre voix passerait, et une voix très proche aussi parfois.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "mic",
+              "id": "start",
+              "label": "Commencer"
+            },
+            {
+              "id": "later",
+              "label": "Plus tard"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Retour",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              },
+              {
+                "id": "cancel",
+                "props": {
+                  "icon": "close",
+                  "label": "Annuler",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "N’écouter que vous"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "N’écouter que vous",
+  "type": "scene"
+}

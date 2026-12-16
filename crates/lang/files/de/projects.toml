@@ -1,0 +1,48 @@
+# Projekte (`cs_server::projects`, der Workflow `new_project`).
+
+[texts]
+title = "Projekt"
+ask_name = "Wie soll dieses Projekt heißen? Sag es oder tippe es."
+name_field = "Projektname"
+ask_goal = "Was soll dieses Projekt erreichen? Sag es oder tippe es."
+goal_field = "Das Ziel"
+ask_brain = "Welches Modell möchtest du für dieses Projekt verwenden? Das Modell deines Assistenten bleibt unverändert."
+voice_hint = "Sag: „starte ein Projekt“ oder „setze das Projekt … fort“"
+in_use = "in Gebrauch"
+ready = "bereit"
+quota_left = "{{pct}} % Kontingent übrig"
+quota_low_warning = "Wenig verbleibendes Kontingent für {{provider}} ({{pct}} % übrig). Erwäge einen Wechsel zu einem anderen Anbieter."
+quota_low_generic = "Das verbleibende Kontingent für {{provider}} ist niedrig. Erwäge einen Wechsel zu einem anderen Anbieter."
+quota_window_five_hour = "5 Std."
+quota_window_weekly = "Woche"
+no_worker = "Dieser Anbieter hat keinen kompatiblen Programmieragenten für Projekte."
+created = "Projekt „{{title}}“ mit {{brain}} erstellt."
+resumed = "Zurück zum Projekt „{{title}}“ mit {{brain}}."
+dictate = "Diktiere, was getan werden soll."
+developer_on = "Das Projekt verwendet eine eigene Sitzung. Diktiere die Aufgabe für den Programmieragenten."
+choose_repository = "Wähle in Projekte das Repository aus, das diesem Projekt zugeordnet werden soll. Danach kannst du dort eine Programmieraufgabe starten."
+not_app = "Um eine Programmieraufgabe zu starten, öffne Projekte und wähle das Repository des Projekts."
+open_projects = "Projekte öffnen"
+close = "Schließen"
+no_brain = "Keine KI ist bereit. Richte zuerst eine in den Assistent-Einstellungen ein."
+watch_offer = "Dieses Projekt betrifft {{site}}. Eine Unterhaltung auf {{site}} überwachen oder stattdessen eine KI wählen?"
+watch_start = "Unterhaltung auf {{site}} überwachen"
+watch_brain = "Stattdessen eine KI wählen"
+
+[lexicon]
+new_project = [
+    "starte ein neues projekt", "beginne ein neues projekt", "erstelle ein neues projekt",
+    "starte ein projekt", "beginne ein projekt", "erstelle ein projekt",
+    "ein neues projekt", "neues projekt",
+]
+goal_lead = ["ich möchte dass du", "ich will dass du", "das ziel ist", "damit du", "um"]
+work_on = [
+    "ich möchte an", "ich will an", "lass uns an", "arbeiten an", "zurück zum projekt",
+    "setze das projekt fort", "nimm das projekt", "setze",
+]
+name_lead = ["das projekt", "projekt", "das", "der", "die"]
+# After the name, ignored ("ich möchte an Clone Studio arbeiten").
+name_end = ["projekt fort", "projekt", "arbeiten", "weiterarbeiten", "wieder auf", "fort"]
+app = ["clone studio", "clonestudio", "deinem code", "deinen code", "deinem eigenen code"]
+watch_yes = ["ja", "überwachen", "unterhaltung überwachen", "chat überwachen", "los"]
+watch_brain_choice = ["ki", "gehirn", "intelligenz", "ki wählen", "nein"]

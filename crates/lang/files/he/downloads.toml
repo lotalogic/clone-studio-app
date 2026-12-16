@@ -1,0 +1,22 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+
+[texts]
+open = "לפתוח"
+again = "להוריד שוב"
+again_title = "הורדה מחדש"
+downloading = "מוריד…"
+known_title = "כבר הורד"
+known_question = "כבר הורד {{when}} אל {{folder}}: לפתוח אותו או להוריד שוב?"
+wrong_answer = "התשובה הזאת לא מתאימה כאן."
+file_from_page = "קובץ מדף אינטרנט"
+video_audio = "השמע של סרטון"
+voices_isolated = " · {{n}} קולות בודדו"
+excerpts = " · {{n}} קטעים"
+nothing_kept = "עדיין לא נשמר כלום."
+kept = "הנה מה שנשמר."
+close = "לסגור"
+close_the_list = "לסגור את הרשימה."
+
+[lexicon]
+open = ["לפתוח", "תפתח", "תפתחי", "פתח", "תפתח אותו", "תראה אותו"]
+close = ["לסגור", "סגור", "תסגור", "תסגרי", "סיימתי", "סיום"]

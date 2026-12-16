@@ -1,0 +1,6 @@
+# La marque à côté de l'élément utilisé dans chaque liste.
+
+[texts]
+in_use = "En cours d’utilisation"
+assistant = "Voix de l’assistant"
+default = "Par défaut"

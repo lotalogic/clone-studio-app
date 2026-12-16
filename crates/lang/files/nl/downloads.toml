@@ -1,0 +1,22 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[texts]
+open = "Openen"
+again = "Opnieuw downloaden"
+again_title = "Opnieuw downloaden"
+downloading = "Bezig met downloaden…"
+known_title = "Al gedownload"
+known_question = "Al gedownload {{when}} in {{folder}}: openen of opnieuw downloaden?"
+wrong_answer = "Dat antwoord past hier niet."
+file_from_page = "Bestand van een webpagina"
+video_audio = "Geluid van een video"
+voices_isolated = " · {{n}} stem(men) gescheiden"
+excerpts = " · {{n}} fragment(en)"
+nothing_kept = "Er is nog niets bewaard."
+kept = "Dit heb ik bewaard."
+close = "Sluiten"
+close_the_list = "De lijst sluiten."
+
+[lexicon]
+open = ["openen", "open het", "toon het", "laat zien"]
+close = ["sluiten", "sluit", "klaar"]

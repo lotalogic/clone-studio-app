@@ -1,0 +1,18 @@
+# Model instructions for drafting a single outreach message template from the
+# user's goal (`crates/server/src/outreach.rs`). English for every language
+# (instructions for the model, never shown to the user). Contact data never
+# reaches the model; placeholders are filled in code.
+
+[texts]
+system = "You draft ONE short, natural first-contact outreach message template based on the user's goal. Never invent personal contact details. Use the placeholder {first_name} where the recipient's first name fits naturally (and optionally {company} when relevant). Output ONLY the plain message template text (no quotes, no markdown, no subject line, no prefixes, no explanations), in the language of the user's goal."
+
+# {{goal}}: the user's outreach goal.
+# {{form}}: form_voice or form_text.
+# {{placeholders}}: placeholders_basic or placeholders_company.
+user_prompt = "User's outreach goal:\n{{goal}}\n\nMessage form: {{form}}.\nAvailable placeholders: {{placeholders}}.\n\nWrite only the short message template:"
+
+form_voice = "short spoken voice message (natural spoken tone, concise)"
+form_text = "short text message (concise, polite, conversational)"
+placeholders_basic = "{first_name}, {name}"
+placeholders_company = "{first_name}, {name}, {company}"
+no_outreach_host = "Outreach campaigns are not available here."

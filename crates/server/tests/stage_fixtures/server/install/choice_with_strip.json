@@ -1,0 +1,144 @@
+[
+  {
+    "rev": 1,
+    "root": {
+      "children": [
+        {
+          "id": "wf-known",
+          "props": {
+            "text": "Compris : Lire le texte proposé · « Ana » · Français",
+            "tone": "muted"
+          },
+          "trusted": true,
+          "type": "text"
+        },
+        {
+          "id": "models-lead",
+          "props": {
+            "size": "sm",
+            "text": "Cochez un modèle ou plusieurs : une voix est créée avec chacun, à partir du même enregistrement.",
+            "tone": "muted"
+          },
+          "trusted": true,
+          "type": "text"
+        },
+        {
+          "id": "act-install-pocket-tts",
+          "props": {
+            "icon": "download",
+            "label": "Installer le clonage de Pocket TTS (384 Mo)",
+            "tone": "secondary"
+          },
+          "trusted": true,
+          "type": "button"
+        },
+        {
+          "id": "answer",
+          "props": {
+            "layout": "cards",
+            "multi": true,
+            "options": [
+              {
+                "description": "Modèle actuel · Clone à partir de 3 à 10 secondes et de leur texte, dans de nombreuses langues ; crée aussi des voix. Usage non commercial uniquement.",
+                "icon": "model",
+                "id": "omnivoice",
+                "label": "OmniVoice"
+              },
+              {
+                "description": "Clone à partir de l’enregistrement seul, sans texte ; léger (environ 1,2 Go).",
+                "icon": "model",
+                "id": "zonos3-mini",
+                "label": "ZONOS3-Mini"
+              },
+              {
+                "description": "Petit, tourne sur le processeur ; clone à partir d’un court enregistrement une fois ses fichiers protégés installés.",
+                "disabled": true,
+                "icon": "model",
+                "id": "pocket-tts",
+                "label": "Pocket TTS",
+                "reason": "Installé pour ses voix toutes prêtes seulement : le clonage demande ses fichiers protégés (ajoutez un jeton Hugging Face dans les Réglages, puis réinstallez-le)"
+              }
+            ],
+            "value": [
+              "omnivoice"
+            ]
+          },
+          "trusted": true,
+          "type": "choice"
+        },
+        {
+          "id": "act-models-go",
+          "props": {
+            "disabled": false,
+            "icon": "check",
+            "label": "Créer la voix",
+            "tone": "primary"
+          },
+          "trusted": true,
+          "type": "button"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "id": "back",
+                  "props": {
+                    "label": "Retour",
+                    "tone": "secondary"
+                  },
+                  "trusted": true,
+                  "type": "button"
+                },
+                {
+                  "id": "cancel",
+                  "props": {
+                    "icon": "close",
+                    "label": "Annuler",
+                    "tone": "secondary"
+                  },
+                  "trusted": true,
+                  "type": "button"
+                }
+              ],
+              "id": "wf-nav-2nd",
+              "props": {
+                "direction": "row",
+                "gap": "md"
+              },
+              "trusted": true,
+              "type": "stack"
+            }
+          ],
+          "id": "wf-nav",
+          "props": {
+            "align": "between",
+            "direction": "row"
+          },
+          "trusted": true,
+          "type": "stack"
+        }
+      ],
+      "id": "wf",
+      "props": {
+        "title": "Quel modèle doit créer la voix ?"
+      },
+      "trusted": true,
+      "type": "card"
+    },
+    "title": "Quel modèle doit créer la voix ?",
+    "type": "scene"
+  },
+  {
+    "status": {
+      "detail": "model.safetensors",
+      "downloadedBytes": 96000000,
+      "model": "pocket-tts",
+      "name": "Pocket TTS",
+      "phase": "downloading",
+      "revision": 2,
+      "totalBytes": 384000000
+    },
+    "type": "installation"
+  }
+]

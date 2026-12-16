@@ -1,0 +1,10 @@
+# Les applications ou fenêtres ouvertes, pour en mettre une au premier plan.
+
+[texts]
+previous = "Précédent"
+next = "Suivant"
+done = "Terminer"
+windows = "Fenêtres"
+applications = "Applications"
+empty = "La liste est vide."
+which = "Quelle application veux-tu mettre au premier plan ?"

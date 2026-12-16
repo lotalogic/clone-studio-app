@@ -1,0 +1,15 @@
+# Machine-written (Dutch): awaits review by a native speaker. Asked once
+# per language: speak it with a voice of that language?
+
+[texts]
+question = "Wilt u dat ik Nederlands spreek met een Nederlandse stem, {{voice}}?"
+use = "Ja, {{voice}} gebruiken"
+keep = "Nee, {{main}} houden"
+later = "Later"
+listen = "Luisteren"
+
+[lexicon]
+use = ["ja", "ja graag", "gebruik die"]
+keep = ["nee", "houd je stem", "nee bedankt"]
+later = ["later", "niet nu"]
+listen = ["luisteren", "laat horen", "laat me horen"]

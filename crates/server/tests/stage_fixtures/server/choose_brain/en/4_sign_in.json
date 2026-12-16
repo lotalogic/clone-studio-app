@@ -1,0 +1,84 @@
+{
+  "rev": 16,
+  "root": {
+    "children": [
+      {
+        "id": "sign-in-command",
+        "props": {
+          "copy": true,
+          "mono": true,
+          "text": "codex login"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "sign-in-note",
+        "props": {
+          "text": "Sign-in happens in the vendor's program and your browser: Clone Studio never sees your credentials.",
+          "tone": "muted"
+        },
+        "trusted": true,
+        "type": "text"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "cards",
+          "options": [
+            {
+              "description": "codex login",
+              "id": "open-terminal",
+              "label": "Open a terminal"
+            },
+            {
+              "id": "check",
+              "label": "Done, check"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "back",
+                "props": {
+                  "label": "Back",
+                  "tone": "secondary"
+                },
+                "trusted": true,
+                "type": "button"
+              }
+            ],
+            "id": "wf-nav-2nd",
+            "props": {
+              "direction": "row",
+              "gap": "md"
+            },
+            "trusted": true,
+            "type": "stack"
+          }
+        ],
+        "id": "wf-nav",
+        "props": {
+          "align": "between",
+          "direction": "row"
+        },
+        "trusted": true,
+        "type": "stack"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Sign in to Codex"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "Sign in to Codex",
+  "type": "scene"
+}

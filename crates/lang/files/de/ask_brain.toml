@@ -1,0 +1,26 @@
+# Eine genannte KI etwas fragen (ask_brain): das Gehirn bleibt, die Antwort
+# erscheint auf der Bühne wie eine Chatseite.
+
+[texts]
+title = "Eine andere KI fragen"
+title_provider = "{{provider}} fragen"
+asking = "Ich frage {{provider}}."
+here_is = "Hier ist die Antwort von {{provider}}."
+follow_up = "Nachfrage stellen"
+close = "Schließen"
+follow_up_label = "Ihre nächste Frage"
+not_one_off = "Für eine einzelne Frage nicht verfügbar: Dieses Programm läuft nur als Assistent."
+failed = "{{provider}} konnte nicht antworten: {{cause}}"
+not_ready = "{{provider}} ist noch nicht eingerichtet: {{why}}"
+cancelled = "Abgebrochen. Die Frage wurde nicht beantwortet."
+too_long = "Die Frage ist zu lang. Kürzen Sie sie und senden Sie sie erneut."
+earlier_dropped = "Die ersten Beiträge wurden weggelassen, damit dieses Gespräch kurz bleibt."
+cut = "(Die Antwort wurde hier gekürzt: Sie ist zu lang, um ganz angezeigt zu werden.)"
+
+[lexicon]
+ask = ["frag", "frage", "fragen sie", "frag mal", "stell die frage an"]
+connector = ["nach", "ob", "zu", "um"]
+addressed = []
+ask_end = []
+follow_up = ["nachfrage", "noch eine frage", "weitere frage", "nachfragen"]
+close = ["schließen", "schließ", "fertig", "das ist alles"]

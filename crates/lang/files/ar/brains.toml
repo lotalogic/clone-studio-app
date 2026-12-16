@@ -1,0 +1,34 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts]
+local_model = "النموذج المحلي"
+locally = "{{model}} محليًا"
+through = "{{model}} عبر {{provider}}"
+switching_local = "أنتقل إلى {{who}}؛ تبقى طلباتك القادمة على هذا الحاسوب."
+switching_hosted = "أنتقل إلى {{who}}؛ تُرسل طلباتك القادمة إليه."
+using = "أستخدم {{who}}."
+using_effort = "أستخدم {{who}}، بمستوى جهد {{effort}}."
+none = "لم يُختر أي ذكاء."
+
+[lexicon]
+articles = []
+through = ["عبر", "بواسطة", "من خلال"]
+
+[lexicon.providers]
+local = ["محلي", "النموذج المحلي", "نموذج محلي", "هذا الحاسوب"]
+anthropic = ["كلود"]
+openai = ["شات جي بي تي", "تشات جي بي تي"]
+google = ["جيميني", "جوجل"]
+custom = ["مخصص", "نقطة نهاية مخصصة"]
+claude_cli = ["كلود كود"]
+codex_cli = ["كودكس"]
+agy_cli = ["أنتيغرافيتي"]
+opencode_cli = []
+
+[lexicon.efforts]
+minimal = ["جهد أدنى"]
+low = ["جهد منخفض"]
+medium = ["جهد متوسط"]
+high = ["جهد عال", "جهد عالي"]
+xhigh = ["جهد عال جدا", "جهد عالي جدا"]
+max = ["جهد أقصى"]

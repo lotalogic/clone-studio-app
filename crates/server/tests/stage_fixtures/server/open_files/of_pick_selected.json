@@ -1,0 +1,173 @@
+{
+  "rev": 1,
+  "root": {
+    "children": [
+      {
+        "id": "files",
+        "props": {
+          "canBack": false,
+          "canForward": true,
+          "canUp": true,
+          "crumbs": [
+            {
+              "id": "c3-0",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-1",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-2",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-3",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-4",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-5",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-6",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-7",
+              "label": "tmp"
+            },
+            {
+              "id": "c3-8",
+              "label": "root"
+            }
+          ],
+          "entries": [
+            {
+              "id": "e3-0",
+              "kind": "dir",
+              "modified": 1764000000,
+              "name": "Docs",
+              "selected": true
+            },
+            {
+              "id": "e3-1",
+              "kind": "dir",
+              "modified": 1764000000,
+              "name": "Music"
+            },
+            {
+              "duration": 42.0,
+              "id": "e3-2",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "note.ogg",
+              "selected": true,
+              "size": 1
+            },
+            {
+              "duration": 42.0,
+              "id": "e3-3",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "other.ogg",
+              "size": 1
+            },
+            {
+              "id": "e3-4",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "picture.png",
+              "selected": true,
+              "size": 33
+            },
+            {
+              "id": "e3-5",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "readme.txt",
+              "selected": true,
+              "size": 47
+            },
+            {
+              "duration": 42.0,
+              "id": "e3-6",
+              "kind": "file",
+              "modified": 1764000000,
+              "name": "voice.wav",
+              "size": 128044
+            }
+          ],
+          "focus": "e3-0",
+          "folder": "d0",
+          "hidden": 0,
+          "multiple": true,
+          "nativeLabel": "Ouvrir dans le Finder",
+          "page": 0,
+          "pages": 1,
+          "pick": "any",
+          "places": [],
+          "selection": [
+            {
+              "id": "s5-0",
+              "kind": "file",
+              "name": "Interview.m4a"
+            },
+            {
+              "id": "s5-1",
+              "kind": "file",
+              "name": "note.ogg"
+            },
+            {
+              "id": "s5-2",
+              "kind": "file",
+              "name": "picture.png"
+            },
+            {
+              "id": "s5-3",
+              "kind": "file",
+              "name": "readme.txt"
+            },
+            {
+              "id": "s5-4",
+              "kind": "dir",
+              "name": "Docs"
+            }
+          ],
+          "showAll": true,
+          "sort": "name",
+          "total": 7
+        },
+        "trusted": true,
+        "type": "files"
+      },
+      {
+        "id": "answer",
+        "props": {
+          "layout": "chips",
+          "options": [
+            {
+              "icon": "close",
+              "id": "close",
+              "label": "Fermer"
+            }
+          ]
+        },
+        "trusted": true,
+        "type": "choice"
+      }
+    ],
+    "id": "wf",
+    "props": {
+      "title": "Choisir des fichiers"
+    },
+    "trusted": true,
+    "type": "card"
+  },
+  "title": "t",
+  "type": "scene"
+}

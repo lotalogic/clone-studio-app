@@ -1,0 +1,8 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[lexicon]
+clone_prefixes = ["克隆", "复制"]
+name_before = ["的声音叫", "叫它", "叫她", "叫他", "命名为", "名字叫"]
+name_after = ["的声音"]
+not_names = ["某人", "这个", "那个", "我的", "她的", "他的", "他们的", "我", "whatsapp", "youtube", "telegram", "messenger", "微信"]
+in_language = ["用"]

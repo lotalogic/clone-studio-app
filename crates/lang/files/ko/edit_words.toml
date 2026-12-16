@@ -1,0 +1,42 @@
+# 기계 번역: 원어민의 검토를 기다리고 있습니다. (Machine-written: awaits a native speaker.)
+
+[texts]
+secs_short = "{{n}}초"
+empty = "아무것도 남지 않습니다. 클립 길이는 {{clip}}입니다."
+past_end = "{{at}}은(는) 끝을 넘어섭니다. 클립 길이는 {{clip}}입니다."
+bad_range = "끝은 시작보다 뒤여야 합니다."
+no_amount = "몇 초를 자를지 말해 주세요. 예: “마지막 2초 잘라 줘”."
+nothing_to_undo = "되돌릴 것이 없습니다."
+silent = "클립에 소리가 없습니다."
+same_as_source = "원본 파일은 절대 덮어쓰지 않습니다. 다른 이름을 선택하세요."
+gone = "이 클립은 없어졌습니다."
+too_short_to_clone = "이 발췌는 {{clip}}입니다. 목소리를 복제하려면 최소 {{min}}이(가) 필요합니다. “되돌려”라고 말하거나 더 긴 부분을 선택하세요."
+too_short_mark = "복제하기엔 너무 짧습니다({{clip}}: 최소 {{min}} 필요)."
+
+[texts.secs_words]
+other = "{{n}}초"
+
+[lexicon]
+cut = ["잘라", "잘라 줘", "자르기", "삭제해", "지워", "빼", "없애"]
+keep = ["남겨", "남겨 줘", "유지해", "살려"]
+negations = ["안", "마", "말고", "않아", "절대"]
+end = ["마지막", "끝"]
+start = ["처음", "앞", "시작"]
+last_one = ["마지막"]
+first_one = ["처음"]
+second_word = []
+undo = ["되돌려", "되돌려 줘", "실행 취소", "방금 거 취소", "마지막 수정 취소", "원래대로"]
+undo_anywhere = ["실행 취소"]
+restore = ["원본으로 되돌려", "원본으로 돌려 줘", "원본 복원", "원래 파일로"]
+focus = ["편집", "수정", "바꿔"]
+voice = ["목소리"]
+number = ["번", "번호"]
+range_from = ["부터", "에서"]
+range_to = ["까지"]
+cut_from = ["이후", "뒤"]
+article = []
+
+[lexicon.units]
+seconds = ["초", "s", "sec"]
+milliseconds = ["밀리초", "ms"]
+minutes = ["분", "min"]

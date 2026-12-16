@@ -1,0 +1,32 @@
+# One name made with several models (one voice per model): the name is the
+# voice, its model added after it only when the user said the model.
+
+[[case]]
+id = "fr-name-01"
+context = "whatsapp_chat_two_alices"
+utterance = "envoie-lui un vocal avec la voix d'Alice"
+expect = { kind = "start", workflow = "send_voice_message", args = { voice = "Alice" } }
+
+[[case]]
+id = "fr-name-02"
+context = "whatsapp_chat_two_alices"
+utterance = "envoie-lui un vocal avec la voix d'Alice omni voice"
+expect = { kind = "start", workflow = "send_voice_message", args = { voice = "Alice OmniVoice" } }
+
+[[case]]
+id = "fr-name-03"
+context = "idle_two_alices"
+utterance = "clone la voix d'Alice"
+expect = { kind = "start", workflow = "clone_voice", args = { name = "Alice" } }
+
+[[case]]
+id = "en-name-01"
+context = "whatsapp_chat_two_alices"
+utterance = "send them a voice message with Alice's voice"
+expect = { kind = "start", workflow = "send_voice_message", args = { voice = "Alice" } }
+
+[[case]]
+id = "en-name-02"
+context = "whatsapp_chat_two_alices"
+utterance = "send them a voice message with the voice of Alice zonos"
+expect = { kind = "start", workflow = "send_voice_message", args = { voice = "Alice ZONOS3-Mini" } }

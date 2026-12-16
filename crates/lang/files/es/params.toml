@@ -1,0 +1,28 @@
+# La pregunta que solicita un parámetro de un flujo según su tipo.
+
+[texts.ask]
+site = "¿Por qué servicio de mensajería debe enviarse?"
+recipient = "¿A quién debe ir? Di o escribe el nombre de la conversación."
+voice = "¿Con qué voz?"
+text = "¿Qué debe decir el mensaje? Dilo o escríbelo."
+send_form = "¿Enviarlo como mensaje de voz o como documento?"
+value = "¿Qué valor? Dilo o escríbelo."
+brain = "¿A qué IA debo preguntárselo?"
+question = "¿Qué quieres preguntar? Dilo o escríbelo."
+project = "¿Cómo debe llamarse este proyecto? Dilo o escríbelo."
+voice_name = "¿Cómo debería llamarse esta voz? Dilo o escríbelo."
+
+[texts.field]
+recipient = "Nombre de la persona o conversación"
+text = "El mensaje"
+question = "Tu pregunta"
+project = "Nombre del proyecto"
+voice_name = "Nombre de la voz"
+value = "La respuesta"
+
+[texts.confirm]
+is_that_right = "«{{value}}», ¿es correcto?"
+say_or_type_again = "De acuerdo. Dilo o escríbelo de nuevo."
+yes = "Sí"
+continue_label = "Continuar"
+no_change = "No, cambiarlo"

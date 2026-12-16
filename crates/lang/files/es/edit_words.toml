@@ -1,0 +1,46 @@
+# Machine-written (Spanish); awaits a native speaker.
+
+[texts]
+secs_short = "{{n}} s"
+empty = "No quedaría nada: el fragmento dura {{clip}}."
+past_end = "{{at}} está después del final: el fragmento dura {{clip}}."
+bad_range = "El final debe ir después del inicio."
+no_amount = "Diga cuántos segundos quiere cortar, por ejemplo «quita los últimos 2 segundos»."
+nothing_to_undo = "No hay nada que deshacer."
+silent = "El fragmento está en silencio."
+same_as_source = "Nunca sustituyo el archivo original: elija otro nombre."
+gone = "Este fragmento ya no existe."
+too_short_to_clone = "Este fragmento dura {{clip}}: para clonar una voz hace falta al menos {{min}}. Diga «deshacer» o elija una parte más larga."
+too_short_mark = "Demasiado corto para clonar ({{clip}}: hace falta al menos {{min}})."
+
+[texts.secs_words]
+one = "{{n}} segundo"
+other = "{{n}} segundos"
+
+[lexicon]
+cut = ["quita", "quitar", "corta", "cortar", "elimina", "eliminar", "borra", "borrar", "recorta", "recortar", "suprime"]
+keep = ["conserva", "conservar", "mantén", "mantener", "deja", "guarda", "quédate con"]
+negations = ["no", "nunca"]
+end = ["último", "últimos", "última", "últimas", "final", "fin"]
+start = ["primero", "primeros", "primera", "primeras", "principio", "inicio", "comienzo"]
+last_one = ["último", "última"]
+first_one = ["primero", "primer", "primera"]
+second_word = ["segundo"]
+undo = ["deshacer", "deshaz", "deshazlo", "deshaz eso", "deshaz el último cambio", "deshaz la última modificación", "anula el último cambio"]
+undo_anywhere = []
+restore = [
+    "restaura el original", "vuelve al original", "volver al original", "recupera el original",
+    "restablece el original",
+]
+focus = ["edita", "editar", "modifica", "modificar", "cambia"]
+voice = ["voz"]
+number = ["número", "num"]
+range_from = ["de", "desde", "entre"]
+range_to = ["a", "hasta", "y"]
+cut_from = ["después de", "a partir de"]
+article = ["un", "una", "medio"]
+
+[lexicon.units]
+seconds = ["s", "seg", "segundo", "segundos"]
+milliseconds = ["ms", "milisegundo", "milisegundos"]
+minutes = ["min", "minuto", "minutos"]

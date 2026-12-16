@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a1fb34-0000-7000-8000-000000000002"}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_0","type":"mcp_tool_call","server":"clone-studio","tool":"request_voice_deletion","arguments":{"voice_ids":["demo-en"]},"result":null,"error":null,"status":"in_progress"}}
+{"fake": "mcp", "tool": "request_voice_deletion", "args": {"voice_ids": ["demo-en"]}}
+{"type":"item.completed","item":{"id":"item_0","type":"mcp_tool_call","server":"clone-studio","tool":"request_voice_deletion","arguments":{"voice_ids":["demo-en"]},"result":{"content":[{"type":"text","text":"pending"}]},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"Confirmez la suppression dans la fenêtre."}}
+{"type":"turn.completed","usage":{"input_tokens":10,"output_tokens":5}}

@@ -1,0 +1,49 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+input = "Entrada"
+output = "Saída"
+in_use = "{{kind}}: {{device}}."
+none = "{{kind}}: nenhuma."
+unplugged = "O dispositivo escolhido está desconectado: é usado o do sistema."
+[texts.other_inputs]
+one = "Mais uma entrada disponível."
+other = "{{count}} outras entradas disponíveis."
+[texts.other_outputs]
+one = "Mais uma saída disponível."
+other = "{{count}} outras saídas disponíveis."
+
+[lexicon]
+filler = ["o", "a", "os", "as", "um", "uma", "meu", "minha", "seu", "sua", "do", "da", "de", "dos", "das", "no", "na", "em", "para", "com", "este", "esta", "esse", "essa"]
+generic = ["microfone", "microfones", "micro", "entrada", "entradas", "saída", "saídas", "alto", "falante", "falantes", "alto-falante", "alto-falantes", "colunas", "áudio", "dispositivo", "som", "interno", "internos", "integrado", "integrados"]
+default = ["padrão", "sistema", "predefinido"]
+previous = ["anterior", "antigo", "antiga", "antes"]
+back = ["volta", "volte", "voltar"]
+hands_free = ["hands free", "handsfree"]
+input_words = ["microfone", "micro", "entrada"]
+output_words = ["saída", "falante", "falantes", "colunas", "caixas", "caixa"]
+
+[lexicon.headphones]
+said = ["fones", "fone", "fones de ouvido", "auscultadores", "headset"]
+names = []
+[lexicon.screen]
+said = ["tela", "ecrã", "monitor", "televisão", "tv"]
+names = []
+[lexicon.speakers]
+said = ["caixas", "caixa"]
+names = ["falantes", "falante"]
+
+[texts.workflow]
+title = "Dispositivos de áudio"
+say = "Aqui estão os dispositivos de áudio."
+microphone = "Microfone"
+output = "Saída"
+in_use = " · em uso"
+system_default = " · padrão do sistema"
+test = "Testar a saída"
+done = "Concluído"
+unknown = "Dispositivo desconhecido."
+choose = "Escolha um dispositivo."
+
+[lexicon.workflow]
+done = ["pronto", "concluído", "fechar", "fecha"]

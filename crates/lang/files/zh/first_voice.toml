@@ -1,0 +1,6 @@
+# Machine-written (zh): awaits review by a native speaker.
+
+[texts]
+kokoro_note = "这些是预设声音（Kokoro）。法语声音只有一个；更多声音可以通过克隆获得（ZONOS3-Mini 或 OmniVoice），或来自 OmniVoice 的预设声音库。"
+zonos_note = "这些是 ZONOS3-Mini 的默认声音：每种语言一个女声和一个男声。更多声音可以通过克隆获得。"
+presets_note = "这些是 {{model}} 为您的语言提供的现成声音。您也可以用它克隆声音。"

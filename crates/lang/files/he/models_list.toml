@@ -1,0 +1,37 @@
+# Machine-written (Hebrew): awaits review by a native speaker.
+# The models list (models_list): its sections and their filters. Its other
+# texts are not translated yet: English is used for them.
+
+[texts]
+section_voice = "סינתזת דיבור"
+section_speech_to_text = "זיהוי דיבור"
+section_language = "בינה"
+section_cleaner = "ניקוי שמע"
+section_voice_detector = "זיהוי קול"
+count_installed.one = "1 מותקן"
+count_installed.two = "2 מותקנים"
+count_installed.other = "{{n}} מותקנים"
+count_available.one = "1 להתקנה"
+count_available.two = "2 להתקנה"
+count_available.other = "{{n}} להתקנה"
+count_ready.one = "מודל בינה אחד"
+count_ready.two = "שני מודלי בינה"
+count_ready.other = "{{n}} מודלי בינה"
+brains_title = "מודלי הבינה של העוזר"
+local_installed = "מודלים מקומיים מותקנים"
+nothing_installed_local = "לא מותקן מודל מקומי."
+stt_family_whisper = "Whisper"
+stt_family_parakeet = "Parakeet TDT"
+stt_family_qwen3_asr = "Qwen3-ASR"
+stt_family_voxtral = "Voxtral"
+stt_family_nemotron = "Nemotron"
+stt_family_cohere = "Cohere Transcribe"
+stt_family_granite = "IBM Granite Speech"
+stt_family_canary_qwen = "NVIDIA Canary-Qwen"
+variant_of = "גרסה: {{family}}"
+variant_installed = "מותקן"
+
+[lexicon]
+show = ["הצג", "תראה לי", "הצג רק", "תראה לי רק", "הראה רק"]
+language = ["llm", "llms", "מודלי שפה", "מודלי השפה"]
+brain = ["מוח", "המוח", "מוחות", "המוחות", "בינה", "הבינה", "מודלי בינה", "מודלי הבינה"]

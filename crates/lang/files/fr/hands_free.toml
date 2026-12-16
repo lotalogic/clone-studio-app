@@ -1,0 +1,5 @@
+# L'écoute mains libres : les mots qui ne font qu'arrêter l'assistant.
+
+[lexicon]
+stop = ["stop", "arrête", "arrête-toi", "tais-toi", "annule", "chut", "silence", "ça suffit"]
+barge_in = ["attends", "attendez", "une seconde", "un instant", "deux secondes", "une minute", "pause", "excuse-moi", "arrêtez", "stoppe"]

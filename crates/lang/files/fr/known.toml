@@ -1,0 +1,32 @@
+# Un lien déjà téléchargé ou traité : la seule question posée avant de
+# télécharger de nouveau, et ce qui est montré avec elle.
+
+[texts]
+date_format = "%d/%m/%Y"
+on_date = "le {{date}}"
+earlier = "plus tôt"
+gigabytes = "Go"
+megabytes = "Mo"
+reuse = "Reprendre"
+again = "Télécharger de nouveau"
+question = "Déjà téléchargé {{when}}. Reprendre ce résultat ou télécharger de nouveau ?"
+audio_downloaded = " · audio téléchargé {{when}}"
+voices_isolated_at = " · {{n}} voix isolée(s) {{when}}"
+excerpt_taken = " · extrait pris {{when}}"
+gone = "Ce qui avait été téléchargé {{when}} n’est plus là : je le télécharge de nouveau."
+older = "Une isolation faite {{when}} avec une version précédente existe : je la refais avec la version actuelle."
+reused = "Audio déjà téléchargé {{when}} : réutilisé."
+
+[texts.question_voices]
+one = "Déjà téléchargé {{when}} et {{n}} voix isolée. Reprendre ce résultat ou télécharger de nouveau ?"
+other = "Déjà téléchargé {{when}} et {{n}} voix isolées. Reprendre ce résultat ou télécharger de nouveau ?"
+
+[lexicon]
+reuse = [
+    "reprends", "reprend", "reprendre ce résultat", "le même", "la même", "utilise celui-là",
+    "utilise celle-là", "celui-là", "garde-le",
+]
+again = [
+    "recommence", "retélécharge", "retélécharger", "re télécharge", "télécharge-le de nouveau",
+    "de nouveau", "refais", "encore une fois",
+]

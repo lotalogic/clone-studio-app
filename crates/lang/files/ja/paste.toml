@@ -1,0 +1,63 @@
+# Machine-written (ja): awaits review by a native speaker.
+
+[texts.kind]
+url = "リンク"
+youtube = "YouTube のリンク"
+urls = "{{n}} 件のリンク"
+audio_path = "音声または動画ファイルのパス"
+json = "JSON"
+code = "コード（{{language}}）"
+email = "メール"
+prose = "テキスト"
+plain = "短いテキスト"
+
+[texts.actions]
+open_video = "動画を開く"
+clone_video = "この動画からボイスをクローン"
+open_page = "ページを開く"
+summarise_page = "ページを要約"
+open_first = "最初のリンクを開く"
+summarise_pages = "ページを要約"
+clone_file = "このファイルからボイスをクローン"
+explain = "説明"
+summarise = "要約"
+reply = "返信の下書き"
+translate = "翻訳"
+read_aloud = "読み上げ"
+generate_audio = "ボイスで音声を生成"
+describe_image = "画像を説明"
+extract_text = "テキストを抽出"
+send = "送信"
+dont_send = "送信しない"
+switch_brain = "別のモデルを選ぶ"
+close = "閉じる"
+
+[texts]
+characters = "{{n}} 文字"
+lines = "{{n}} 行"
+cut = "省略（全 {{n}}）"
+megabytes = "{{n}} MB"
+kilobytes = "{{n}} kB"
+pasted_image = "貼り付けた画像"
+pasted_text = "貼り付けたテキスト"
+rest_not_shown = "\n…（残りは表示していません。アシスタントは全文を受け取っています）"
+image_alt = "貼り付けた画像"
+sent_to = "{{to}} に送信"
+secret = "秘密の情報のようです：アシスタントに送りますか？"
+not_sent = "送信していません：この画面にだけ残ります。"
+cannot_see = "現在のモデルは画像を見られません。分析するには、見られるモデル（Claude、ChatGPT…）を選んでください。"
+analysing = "分析中…"
+what_to_do = "これをどうしましょうか？"
+title = "貼り付け"
+shown = "（貼り付け）"
+step_on_screen = "画面にステップが表示されています：別のものを貼り付ける前に、完了するかキャンセルしてください。"
+say_secret = "秘密の情報のようです：私に送りますか？"
+say_cannot_see = "現在のモデルでは画像が見えません。別のモデルを選びますか？"
+busy = "アシスタントは処理中です：少し待ってからもう一度お試しください。"
+# Given to the brain: English for the model.
+chose = "(On the pasted content, the user chose: \"{{label}}\".)"
+question_example = "これをどうしましょうか？"
+
+[lexicon]
+email_headers = ["差出人:", "宛先:", "件名:", "差出人：", "宛先：", "件名："]
+email_words = ["様", "お世話になっております", "よろしくお願いいたします", "敬具"]

@@ -1,0 +1,11 @@
+# Install and removal requests: refusals the assistant reads (and the
+# window shows as errors). English for every language.
+
+[texts]
+install_waiting = "A model install request is already waiting for the user's answer."
+not_waiting = "This request is no longer waiting."
+install_gone = "this install request is no longer waiting"
+removal_waiting = "A model removal request is already waiting for the user's answer."
+removal_gone = "this removal request is no longer waiting"
+entry_waiting = "A catalogue entry proposal is already waiting for the user's answer."
+entry_gone = "this catalogue entry proposal is no longer waiting"

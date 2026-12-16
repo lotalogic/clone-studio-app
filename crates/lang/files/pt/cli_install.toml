@@ -1,0 +1,18 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts.error]
+network = "Sem ligação de rede ao servidor do fornecedor: não foi possível baixar o instalador ({{error}})."
+not_pinned = "Recusado: o instalador foi servido por {{host}}, que não é do fornecedor."
+permission = "O instalador não tem permissão para escrever onde instala o programa (muitas vezes ~/.local/bin). Últimas linhas: {{tail}}"
+timeout = "A instalação demorou mais de 15 minutos e foi interrompida."
+cancelled = "Instalação cancelada."
+failed = "O instalador falhou (saída {{code}}). Últimas linhas: {{tail}}"
+by_signal = "por um sinal"
+missing = "O instalador terminou, mas {{program}} não foi encontrado onde deveria estar."
+
+[texts]
+bad_path = "O caminho definido nas Definições ({{path}}) não pode ser usado: corrija-o ou apague-o nas definições do assistente."
+installed = "{{name}}{{version}} está instalado ({{path}})."
+installed_off_path = "{{name}}{{version}} está instalado em {{path}}. Essa pasta ainda não está no PATH do seu terminal: o Clone Studio usa o caminho completo."
+old_copy_remove = "Nota: o seu terminal ainda vai executar a cópia antiga ({{old}}). Para removê-la: {{command}}"
+old_copy = "Nota: o seu terminal ainda vai executar a cópia antiga ({{old}}); o Clone Studio usa a nova."

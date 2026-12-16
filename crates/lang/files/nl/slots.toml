@@ -1,0 +1,56 @@
+# Machine-written (Dutch): awaits review by a native speaker.
+
+[lexicon]
+in_language = ["in het", "in"]
+name_markers = ["haar naam is", "de naam is", "noem het", "noem haar", "genaamd", "heet", "naam"]
+fillers = [
+    "ik wil graag", "ik wil", "ik zou graag", "mijn eigen stem", "mijn stem", "de stem", "ze spreekt",
+    "alsjeblieft", "graag", "bedankt", "dus", "eh", "uh", "nou", "en", "ja", "nee", "stem", "taal",
+    "model", "met", "gebruik", "in", "het", "de", "een", "ok", "oké",
+]
+accept = ["ja", "ok", "oké", "volgende", "ga door", "dat is goed", "doorgaan", "prima"]
+negations = ["niet", "behalve", "zonder", "geen"]
+common = [
+    "de", "het", "een", "is", "zijn", "wat", "hoe", "waarom", "wie", "ik", "jij", "je", "het",
+    "dit", "dat", "mijn", "jouw", "doe", "kan", "kun", "naar", "van", "voor", "op", "bij", "was",
+    "stop", "help", "wacht", "assistent",
+]
+listen = ["luister naar", "laat me horen", "luister", "horen", "speel", "een"]
+
+[lexicon.languages]
+fr = ["frans"]
+en = ["engels"]
+de = ["duits"]
+es = ["spaans"]
+it = ["italiaans"]
+pt = ["portugees"]
+nl = ["nederlands", "hollands", "vlaams"]
+ja = ["japans"]
+zh = ["chinees"]
+ko = ["koreaans"]
+ar = ["arabisch"]
+he = ["hebreeuws"]
+
+[lexicon.modes]
+script = [
+    "de voorgestelde tekst lezen", "de tekst lezen", "een tekst lezen", "door voor te lezen",
+    "voorlezen", "lezen", "tekst",
+]
+free = ["vrij spreken", "vrij praten", "vrij"]
+video = ["uit een youtube video", "uit een video", "een youtube video", "een video", "youtube", "video"]
+designed = [
+    "een kant-en-klare stem kiezen", "een kant-en-klare stem", "kant-en-klare stem",
+    "kant-en-klare stemmen", "kant-en-klaar", "een voorinstelling", "voorinstelling",
+    "een standaardstem", "standaardstem", "een synthetische stem", "synthetische stem",
+    "synthetisch", "galerij",
+]
+file = ["uit een audiobestand", "uit een bestand", "een audiobestand", "audiobestand", "een bestand", "bestand"]
+
+[lexicon.look]
+female = ["vrouw", "vrouwen", "vrouwelijk", "vrouwelijke", "meisje", "dame"]
+male = ["man", "mannen", "mannelijk", "mannelijke", "jongen", "kerel"]
+young_adult = ["jong", "jonge", "jonger"]
+middle_aged = ["van middelbare leeftijd", "middelbare leeftijd"]
+elderly = ["ouder", "oudere", "oud", "oude", "bejaard"]
+low = ["met een lage stem", "lage stem", "laag", "lage", "lager", "diep", "diepe"]
+high = ["met een hoge stem", "hoge stem", "hoog", "hoge", "hoger"]

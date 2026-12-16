@@ -1,0 +1,10 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+continue = "Continuar"
+one_moment = "Um momento…"
+cancelled = "Cancelado."
+under_way = "Está em curso. Aviso assim que terminar."
+ends_by_itself = "Isto não pode ser interrompido; terminará por si só."
+context = "Um fluxo está em curso: {{name}} (id {{id}}). Etapa exibida: {{step}}. Valores: {{values}}. A aplicação diz ela mesma em voz alta a pergunta da etapa exibida: não a repita, não pergunte mais nada sobre o fluxo e não escreva nada além de uma frase muito curta se o usuário lhe pediu outra coisa. Se o usuário der valores (modo, nome, idioma, modelo…), em qualquer ordem e seja qual for a etapa exibida, chame workflow_answer com values (não é preciso o id da etapa); para responder à etapa exibida, answer. Nunca reinicie o fluxo (workflow_start o encontra se estiver em curso) e só o cancele se o usuário pedir. Nunca faça você mesmo, com outras ferramentas, o que as etapas fazem."
+context_files = "Esta etapa mostra as pastas e os arquivos do usuário; os nomes não lhe são dados, e a aplicação entende ela mesma os nomes ditos. Se o usuário falar de um arquivo ou de uma pasta, diga-lhe apenas que não entendeu e que ele pode dizer o nome tal como aparece, ou clicar nele."

@@ -1,0 +1,66 @@
+# Escrito por um programa (tradução automática): aguarda a revisão de um falante nativo.
+
+[texts]
+unavailable = "O editor de áudio não está disponível aqui."
+files_title = "Os meus arquivos"
+files_say = "Aqui estão os seus arquivos. Escolha um arquivo de áudio ou vídeo para editar."
+close = "Fechar"
+transcribe = "Transcrever"
+clone = "Clonar esta voz"
+export = "Salvar como…"
+other_file = "Outro arquivo"
+editor_say = "Aqui está o arquivo. Diga o que cortar, ou ouça-o."
+editor_title = "Editor de áudio"
+video_sound_only = " · vídeo (só o som)"
+opened_part = "Este arquivo é longo: o editor abriu os primeiros {{minutes}} minutos."
+facts = "Duração: {{length}} · nível {{db}} dB"
+edited = " · editado (original: {{length}})"
+listen = "Ouvir"
+selection = "Seleção"
+keep = "Manter a seleção"
+remove = "Remover a seleção"
+normalise = "Normalizar o volume"
+denoise = "Reduzir o ruído"
+undo = "Desfazer"
+restore = "Restaurar o original"
+transcribed_by = "Transcrito por {{model}} ({{language}})"
+saved_as = "Salvo: {{name}}"
+done = "Feito: {{length}}."
+here_transcript = "Aqui está a transcrição."
+edited_name = "{{stem}} (editado).wav"
+saved = "Salvo."
+preparing_clone = "Muito bem, estou preparando a clonagem."
+too_long_to_clone = "Este trecho dura {{length}}: clonar uma voz aceita {{max}} no máximo. Mantenha uma parte mais curta, por exemplo “mantém de 0 a 15 segundos”."
+no_selection = "Arraste as alças para escolher a seleção, ou diga por exemplo “mantém de 3 a 9 segundos”."
+how_much = "Quantos segundos? Diga por exemplo “tira os últimos 2 segundos”, ou escolha a seleção."
+no_cleaner = "Nenhum limpador de áudio está instalado (Modelos, Limpeza do áudio)."
+undone = "Edição desfeita: {{length}}."
+restored = "O original voltou: {{length}}."
+no_isolation = "Ainda não é possível isolar as vozes de um arquivo: só as de um vídeo do YouTube."
+closed = "Fechado."
+choose_action = "Escolha uma ação."
+not_here = "Essa resposta não serve aqui."
+
+[lexicon]
+open = [
+    "mostra um navegador de arquivos", "mostra o navegador de arquivos", "abre um navegador de arquivos",
+    "abre o navegador de arquivos", "mostra os meus arquivos", "mostra meus arquivos",
+    "abre os meus arquivos", "abre meus arquivos", "abre o editor de áudio",
+]
+open_verbs = ["mostra", "mostre", "abre", "abra", "exibe", "exiba"]
+browser = ["navegador de arquivos", "explorador de arquivos", "meus arquivos", "os meus arquivos", "editor de áudio"]
+browser_word = ["navegador", "explorador"]
+files_word = ["arquivos", "ficheiros"]
+open_not = ["não", "finder", "fecha", "fechar"]
+listen = ["ouvir", "ouve", "ouça", "escuta", "escute", "toca", "toque", "reproduz"]
+stop = ["para", "pare", "pausa", "pausar", "parar"]
+normalise = ["normaliza", "normalize", "normalizar", "normaliza o volume", "normalizar o volume"]
+denoise = ["reduz o ruído", "reduzir o ruído", "tira o ruído", "remove o ruído", "remove o ruído de fundo", "limpa o áudio", "limpar o áudio"]
+save = ["salvar como", "salva", "salve", "guarda", "exporta", "exportar"]
+transcribe = ["transcreve", "transcreva", "transcrever"]
+isolate = ["isola", "isolar", "separa", "separar"]
+voices = ["vozes", "voz"]
+clone = ["clona", "clone", "clonar", "clona esta voz", "clonar a voz"]
+other_file = ["outro arquivo"]
+close_files = ["fechar", "fecha"]
+close_editor = ["fechar", "fecha", "fecha isso"]

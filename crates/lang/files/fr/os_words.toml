@@ -1,0 +1,10 @@
+# Les noms propres au système dans un bouton : le Finder de macOS,
+# l’Explorateur de fichiers de Windows, le gestionnaire de fichiers d’un
+# bureau Linux.
+
+[texts]
+open_finder = "Ouvrir dans le Finder"
+open_explorer = "Ouvrir dans l’Explorateur de fichiers"
+open_file_manager = "Ouvrir dans le gestionnaire de fichiers"
+browse_finder = "Parcourir avec le Finder"
+browse_files = "Parcourir les fichiers"

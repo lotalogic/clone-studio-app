@@ -1,0 +1,22 @@
+# Machine-written (Arabic): awaits review by a native speaker.
+
+[texts.remedy]
+api_key = "أضف مفتاح API في الإعدادات."
+model = "اختر نموذجًا في الإعدادات."
+base_url = "أدخل عنوان نقطة النهاية في الإعدادات."
+cli_not_logged_in = "سجّل الدخول إلى البرنامج وتحقق من اتصاله في الإعدادات."
+cli_too_old = "حدّث برنامج سطر الأوامر."
+cli_untested = "ثبّت الإصدار المُختبر من البرنامج."
+cli_not_found = "ثبّت البرنامج أو اختر مساره في الإعدادات."
+cli_unchecked = "تحقق من اتصال البرنامج في الإعدادات."
+runtime_unsupported = "بيئة التشغيل المحلية غير متاحة على هذا الحاسوب."
+runtime_missing = "ثبّت بيئة التشغيل المحلية في الإعدادات."
+local_model = "ثبّت النموذج المحلي في الإعدادات."
+
+[texts]
+insufficient_memory = "الذاكرة غير كافية. يحتاج إلى {{needed}}، والمتاح {{free}}."
+program_not_at_path = "لم يُعثر على الملف التنفيذي المضبوط: {{path}}"
+not_installed = "{{name}} غير مثبّت."
+cli_not_a_brain_yet = "{{name}} مثبّت ({{version}})، لكن Clone Studio لا يستطيع بعد استخدامه ذكاءً للمساعد. اختر غيره."
+cli_signed_in_not_a_brain_yet = "تم تسجيل الدخول إلى {{name}}، لكن Clone Studio لا يستطيع بعد استخدامه ذكاءً للمساعد. اختر غيره."
+cli_signed_out_not_a_brain_yet = "{{name}} مثبّت لكن لم يُسجَّل الدخول إليه، و Clone Studio لا يستطيع بعد استخدامه ذكاءً للمساعد. اختر غيره."

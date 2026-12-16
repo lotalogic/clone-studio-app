@@ -1,0 +1,63 @@
+[workspace]
+resolver = "3"
+members = ["src-tauri", "crates/audio", "crates/engine", "crates/server", "crates/agent", "crates/lang"]
+
+# Large futures and stack frames: a tokio worker overflowed its 2 MiB stack
+# in a debug build (2026-11-25) because futures held big buffers across
+# `.await` and every caller copied them. Thresholds in clippy.toml.
+[workspace.lints.clippy]
+large_futures = "warn"
+large_stack_frames = "warn"
+large_stack_arrays = "warn"
+
+# https://tauri.app/concept/size/#cargo-configuration
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
+
+# The echo canceller runs on every 10 ms of microphone audio; unoptimised it
+# is ~20x slower, which makes the tests that run it crawl.
+# Every model file is hashed against its pinned SHA-256 (after a download,
+# and before a local copy is linked): unoptimised, gigabytes take minutes.
+[profile.dev.package.sha2]
+opt-level = 3
+
+[profile.dev.package.sonora]
+opt-level = 3
+[profile.dev.package.sonora-aec3]
+opt-level = 3
+[profile.dev.package.sonora-common-audio]
+opt-level = 3
+[profile.dev.package.sonora-fft]
+opt-level = 3
+[profile.dev.package.sonora-simd]
+opt-level = 3
+
+# The speaker model (CAM++) runs on tract in the hands-free path and on
+# hundreds of windows when voices are isolated; unoptimised, one 3 s
+# embedding takes seconds instead of about 0.1 s. DeepFilterNet 3 gains too.
+[profile.dev.package.tract-core]
+opt-level = 3
+[profile.dev.package.tract-linalg]
+opt-level = 3
+[profile.dev.package.tract-data]
+opt-level = 3
+[profile.dev.package.tract-hir]
+opt-level = 3
+[profile.dev.package.tract-onnx]
+opt-level = 3
+[profile.dev.package.tract-onnx-opl]
+opt-level = 3
+[profile.dev.package.tract-nnef]
+opt-level = 3
+[profile.dev.package.tract-pulse]
+opt-level = 3
+[profile.dev.package.tract-pulse-opl]
+opt-level = 3
+[profile.dev.package.ndarray]
+opt-level = 3
+[profile.dev.package.prost]
+opt-level = 3

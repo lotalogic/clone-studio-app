@@ -1,0 +1,192 @@
+# Glossary (용어): voice 목소리 · voice model 음성 모델 · clone 복제 ·
+# speech to text 음성 인식 · voice print 음성 지문 · stage 무대(표시 화면) ·
+# brain (language model) 두뇌 · ready-made voice 기본 제공 목소리 ·
+# take 녹음 · excerpt 발췌 · settings 설정 · install 설치 · Listen 들어 보기.
+# Polite register (해요체/합니다체) for what the assistant says; the
+# lexicon also accepts the familiar forms (반말) people use with assistants.
+# Assistant language: Korean. Machine-written: to be reviewed by a native
+# speaker (the phrases are spoken aloud). Same keys as en.toml.
+code = "ko"
+name = "한국어"
+english_name = "Korean"
+machine_written = true
+date_format = "%m월 %d일"
+
+[prompt]
+answer = "The user speaks Korean: answer in Korean (polite form), unless they address you in another language, and write numbers, dates and times as they are said in Korean."
+
+[examples]
+voice_change = "\"목소리 바꿔 줘\", \"X의 목소리로 말해 줘\", \"X 목소리로 해 줘\""
+this_video_voice = "\"이 영상의 목소리\""
+authorisation_question = "\"이분의 목소리를 복제해도 된다는 허락을 받으셨나요?\""
+isolate = "\"이 영상의 목소리를 분리해 줘\", \"음악은 빼고 목소리만 남겨 줘\", \"조종사 목소리를 복제해 줘\""
+delete_all = "\"목소리를 모두 지워 줘\""
+speed = "\"내 목소리 X가 너무 느려\", \"조금 더 빠르게\", \"원래 속도로 돌려 줘\""
+speed_a_bit = "\"조금\""
+speed_much = "\"많이\""
+speed_normal = "\"보통\""
+is_that_better = "\"이게 더 나은가요?\""
+models_which = "\"어떤 음성 모델이 있고, 어떤 걸 설치할 수 있어?\""
+models_in_use = "\"지금 어떤 걸 쓰고 있어?\""
+install_kokoro = "\"Kokoro 설치해 줘\""
+where_installed = "\"…은 어디에 설치돼 있어?\", \"라이선스는?\", \"크기는?\""
+load_chatterbox = "\"Chatterbox 불러와 줘\""
+remove_qwen = "\"Qwen 지워 줘\""
+switch_model = "\"목소리 X로 Kokoro로 바꿔 줘\" 또는 \"내 목소리 John로 Qwen 써 줘\""
+show_something = "\"내 목소리들 보여 줘\", \"나와 봐\""
+window = "\"나와 봐\", \"숨어\""
+scene_question = "어떤 목소리요?"
+scene_item = "내 목소리"
+clone_with_values = "\"내 목소리 복제해 줘, 이름은 John, 한국어로\""
+captions_on = "\"텍스트 보여 줘\", \"대화 텍스트 보여 줘\", \"네가 하는 말 보여 줘\", \"자막 켜 줘\""
+captions_off = "\"텍스트 숨겨 줘\", \"자막 꺼 줘\""
+history = "\"기록 보여 줘\", \"우리가 한 말 다시 보여 줘\""
+display_ack = "\"모델 목록입니다.\""
+read_them = "\"읽어 줘\""
+open_page = "\"naver.com 열어 줘\", \"서울 위키백과 페이지 보여 줘\", \"… 검색해서 페이지 보여 줘\""
+cookie_options = "\"모두 허용\", \"모두 거부\""
+close_page = "\"페이지 닫아 줘\", \"돌아와\""
+
+[phrases]
+greeting = "안녕하세요! 무엇을 도와드릴까요?"
+sleep = "알겠습니다, 잠시 쉴게요."
+wake = "네, 여기 있어요."
+or = "아니면"
+
+[phrases.error]
+blocked = "답할 수 없어요: {{cause}} 설정에서 고쳐야 해요."
+blocked_cli = "답할 수 없어요: {{cause}}"
+still_blocked = "아직 답할 수 없어요: {{cause}}"
+busy = "지금 서비스가 붐벼요. 잠시 후에 다시 해 주세요."
+unreachable = "서비스에 연결할 수 없어요. 잠시 후에 다시 해 주세요."
+other = "오류 때문에 답하지 못했어요."
+
+[phrases.cause]
+quota_exceeded = "서비스 계정에 남은 크레딧이 없어요."
+auth = "서비스가 접근 키를 거부했어요."
+permission_denied = "이 계정은 이 모델을 쓸 수 없어요."
+model_not_found = "선택한 모델을 쓸 수 없어요."
+unsupported_effort = "모델이 선택한 추론 수준을 받지 않아요."
+insufficient_memory = "로컬 모델에 필요한 여유 메모리가 부족해요."
+local_model = "로컬 모델이 준비되지 않았어요."
+cli_not_found = "명령줄 프로그램을 찾을 수 없어요."
+cli_not_logged_in = "명령줄 프로그램에 로그인되어 있지 않아요."
+cli_too_old = "명령줄 프로그램이 너무 오래됐어요."
+cli_untested = "이 버전의 명령줄 프로그램은 테스트되지 않았어요."
+no_model = "준비된 언어 모델이 없어요."
+
+[phrases.cli]
+not_logged_in = "{{program}} 명령이 로그인되어 있지 않아요. 터미널에서 한 번 실행해 로그인해 주세요."
+not_found = "이 컴퓨터에 {{program}} 명령이 없어요. 설치하거나 설정에 경로를 입력해 주세요."
+too_old = "{{program}} 명령이 너무 오래됐어요. 터미널에서 업데이트해 주세요."
+untested = "이 버전의 {{program}} 명령은 Clone Studio에서 테스트되지 않았어요. 터미널에서 테스트된 버전을 설치하세요."
+quota_exceeded = "{{program}} 구독 사용 한도에 도달했어요. 한도가 초기화되면 다시 해 주세요."
+
+[phrases.turn]
+step_limit = "적당한 단계 안에 이 요청을 끝내지 못했어요."
+malformed = "이 요청에 도구를 제대로 쓰지 못했어요."
+refused = "이 요청은 도와드릴 수 없어요."
+
+[phrases.quota]
+until = "{{date}} {{time}}까지 한도에 도달했어요. 다른 인텔리전스로 바꾸거나 다시 시도할 수 있어요."
+reached = "한도에 도달했어요. 다른 인텔리전스로 바꾸거나 다시 시도할 수 있어요."
+
+[phrases.device]
+no_previous = "이전 장치가 없어요. 시작한 뒤로 바꾼 적이 없어요."
+already = "이미 {{device}}를 쓰고 있어요."
+open_failed = "{{device}}를 열 수 없었어요({{error}}). {{previous}}를 계속 쓸게요."
+hear_me = "{{device}}로 제 말이 들리세요?"
+record_with = "{{device}}로 녹음할게요."
+listening_on = "이제 {{device}}로 듣고 있어요. 확인하게 뭐라도 말해 주세요."
+now_using = "이제 {{device}}를 쓰고 있어요."
+heard_nothing = "{{device}}에서 아무것도 들리지 않았어요. {{previous}}로 돌아갈게요."
+listening_with = "{{device}}로 듣고 있어요."
+speaking_on = "{{device}}로 말하고 있어요."
+which = "어느 거요: {{choices}}?"
+default = "기본 장치"
+previous = "이전 장치"
+
+[phrases.volume]
+unavailable = "시스템 음량을 쓸 수 없어요. {{error}}"
+level = "음량은 {{percent}}퍼센트예요."
+ask = "몇 퍼센트로 할까요? 영에서 백 사이로 말해 주세요."
+
+[phrases.voice]
+several = "이 이름의 목소리가 여러 개 있어요. 설정에서 목소리를 골라 주세요."
+using = "{{voice}} 목소리를 쓸게요."
+
+[phrases.brains]
+enable_stage = "모델을 보여 주려면 무대를 켜 주세요."
+
+[phrases.developer]
+active = "네. 개발자 모드가 켜져 있어요. 저장소에서 Clone Studio 코드를 바로 고칠 수 있어요. 무엇을 바꿀까요?"
+choose_repository = "네, 개발자 모드에서 할 수 있어요. Codex는 이미 켜져 있어요. 어시스턴트 설정에서 개발자 모드를 열고 Clone Studio 저장소를 고른 뒤, 무엇을 바꿀지 말해 주세요."
+choose_codex = "네, Codex로 할 수 있어요. 저장소는 이미 골라져 있어요. 수정을 요청하려면 어시스턴트 설정에서 Codex를 선택해 주세요."
+set_up = "네, 개발자 모드의 Codex로 할 수 있어요. 어시스턴트 설정에서 Codex를 선택한 뒤, 개발자 모드에서 Clone Studio 저장소를 골라 주세요."
+preview = "테스트 버전 빌드를 시작할게요."
+
+[phrases.owner]
+unsure = "당신인지 확실하지 않습니다. 조금 더 긴 문장으로 말씀해 주세요."
+
+# 단어 비교: 대소문자, 악센트, 문장 부호는 무시됩니다. Korean words carry
+# their particles: they are stripped when comparing ("마이크를" is "마이크").
+[matching]
+prefixes = []
+suffixes = [
+    "을", "를", "이", "가", "은", "는", "로", "으로", "에", "에서", "에게", "한테", "도", "요",
+    "의", "와", "과", "랑", "이랑", "만", "해", "해요", "할게", "하자", "해줘",
+]
+
+# Numbers: digits always work. 일 (1), 이 (2) and 네 (4) are left out:
+# alone they are mostly "work", "this" and "yes".
+# Numbers: digits always work. Sino-Korean and native words; a number
+# written in one word ("이십일", "스물하나") is read only as listed here.
+[numbers]
+decimal = "."
+group = ","
+and = []
+half = ["반"]
+last = ["마지막", "마지막 거", "맨 끝"]
+
+[numbers.words]
+0 = ["영", "공"]
+1 = ["하나", "한"]
+2 = ["둘", "두"]
+3 = ["삼", "셋", "세"]
+4 = ["사", "넷"]
+5 = ["오", "다섯"]
+6 = ["육", "여섯"]
+7 = ["칠", "일곱"]
+8 = ["팔", "여덟"]
+9 = ["구", "아홉"]
+10 = ["십", "열"]
+11 = ["십일", "열하나", "열한"]
+12 = ["십이", "열둘", "열두"]
+13 = ["십삼", "열셋", "열세"]
+14 = ["십사", "열넷", "열네"]
+15 = ["십오", "열다섯"]
+16 = ["십육", "열여섯"]
+17 = ["십칠", "열일곱"]
+18 = ["십팔", "열여덟"]
+19 = ["십구", "열아홉"]
+20 = ["이십", "스물", "스무"]
+30 = ["삼십", "서른"]
+40 = ["사십", "마흔"]
+50 = ["오십", "쉰"]
+60 = ["육십", "예순"]
+70 = ["칠십", "일흔"]
+80 = ["팔십", "여든"]
+90 = ["구십", "아흔"]
+100 = ["백"]
+
+[numbers.ordinals]
+1 = ["첫 번째", "첫번째", "첫째", "1번째"]
+2 = ["두 번째", "두번째", "둘째", "2번째"]
+3 = ["세 번째", "세번째", "셋째", "3번째"]
+4 = ["네 번째", "네번째", "넷째", "4번째"]
+5 = ["다섯 번째", "다섯번째", "다섯째", "5번째"]
+6 = ["여섯 번째", "여섯번째", "여섯째", "6번째"]
+7 = ["일곱 번째", "일곱번째", "일곱째", "7번째"]
+8 = ["여덟 번째", "여덟번째", "여덟째", "8번째"]
+9 = ["아홉 번째", "아홉번째", "아홉째", "9번째"]
+10 = ["열 번째", "열번째", "열째", "10번째"]

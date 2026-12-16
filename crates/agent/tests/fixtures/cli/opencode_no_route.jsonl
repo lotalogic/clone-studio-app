@@ -1,0 +1,2 @@
+{"type":"error","timestamp":1797012551899,"sessionID":"ses_0a1b2c3d4e5fAbCdEfGhIjKl01","error":{"type":"provider.no-route","message":"Model unavailable: opencode/model-a"}}
+{"fake": "exit", "code": 1}
