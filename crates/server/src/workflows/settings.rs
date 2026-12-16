@@ -269,7 +269,13 @@ impl Workflow for Settings {
             },
         );
         step.notice = self.notice.clone();
+        step.notice_done =
+            self.notice.as_deref() == Some(tr!(self.lang, settings_stage::SAVED).as_str());
         if let Some(i) = focused {
+            // One setting, applied as it changes: OK closes, Cancel stays;
+            // there is no step to go back to.
+            step.can_back = false;
+            step.can_finish = true;
             // The section's advanced settings stay hidden, but for the one
             // asked.
             let mut shown = self.doc.sections[i].clone();
@@ -321,6 +327,10 @@ impl Workflow for Settings {
                 self.advanced = false;
                 self.focus = None;
                 self.notice = None;
+            }
+            // OK: what was changed is already saved; the view closes.
+            Input::Action(a) if a == super::DONE_ACTION => {
+                return Ok(Next::Done(json!({"status": "done"})));
             }
             Input::Action(a) if a == "advanced" => self.advanced = !self.advanced,
             Input::Action(a) if a == "decline" => self.pending = None,
@@ -473,6 +483,12 @@ mod tests {
         assert!(scene.find("act-advanced").is_none());
         let status = wf.status().await.unwrap();
         assert_eq!(status["step"]["expects"]["options"], json!([]));
+        // Applied as it changes: OK and Cancel, no Back, no Continue.
+        assert!(scene.find("wf-done").is_some(), "{text}");
+        assert!(scene.find("back").is_none(), "{text}");
+        click(&stage, "wf-done", EventName::Press, json!(null)).await;
+        tokio::time::sleep(std::time::Duration::from_millis(50)).await;
+        assert!(wf.status().await.is_none());
     }
     #[tokio::test]
     async fn settings_drafts_prefill_without_applying_and_focus_reveals_advanced() {

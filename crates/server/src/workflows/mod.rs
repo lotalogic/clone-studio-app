@@ -492,6 +492,9 @@ pub struct Step {
     /// to it, such as a confirmation of what was typed or said).
     pub after: Vec<Node>,
     pub notice: Option<String>,
+    /// The notice confirms what was done ("saved"), shown as a success
+    /// rather than a warning.
+    pub notice_done: bool,
     pub expects: Expect,
     pub can_back: bool,
     /// The generic Cancel is shown (false: the step offers its own way out).
@@ -597,6 +600,7 @@ impl Step {
             body: Vec::new(),
             after: Vec::new(),
             notice: None,
+            notice_done: false,
             expects,
             can_back: true,
             can_cancel: true,
@@ -1527,7 +1531,14 @@ pub fn render(step: &Step, lang: cs_lang::Lang) -> Node {
     if let Some(n) = &step.notice {
         card = card.child(
             Node::trusted("wf-notice", "notice")
-                .prop("tone", "warning")
+                .prop(
+                    "tone",
+                    if step.notice_done {
+                        "success"
+                    } else {
+                        "warning"
+                    },
+                )
                 .prop("text", n.clone()),
         );
     }

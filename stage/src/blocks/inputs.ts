@@ -702,8 +702,10 @@ export function settings(node: SettingsNode, ctx: BlockContext): Block<SettingsN
     }
     if (row.field) {
       row.append(row.field.el);
-      if (editable() && (current.props?.focus === e.key || ['string', 'string-list', 'secret'].includes(d.type))) {
-        const save = h('button', {type: 'button', class: 'btn tone-secondary'}, stringsFor(document.documentElement.lang).settingsUi.confirm);
+      // Only a draft (text, list, secret) needs a button: a toggle, a slider
+      // or a choice is saved as it changes.
+      if (editable() && ['string', 'string-list', 'secret'].includes(d.type)) {
+        const save = h('button', {type: 'button', class: 'btn tone-secondary'}, stringsFor(document.documentElement.lang).settingsUi.save);
         save.addEventListener('click', () => {
           const value = row.field?.value;
           send(e.key, d.type === 'secret' && value === '' ? null : d.type === 'string-list' ? String(value).split(',').map((v) => v.trim()).filter(Boolean) : value);

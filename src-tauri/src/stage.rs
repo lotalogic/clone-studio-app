@@ -821,6 +821,7 @@ pub fn refresh_presence(app: &AppHandle) {
             asleep,
             hf,
             crate::press::request_of(&a),
+            crate::press::others_talking(app),
         )),
         activity,
     );

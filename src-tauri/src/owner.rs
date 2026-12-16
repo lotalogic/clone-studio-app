@@ -99,6 +99,10 @@ pub struct Owner {
     loud: Mutex<LoudEcho>,
     /// Owner-like speech over loud playback refused only by the loud rule.
     loud_refusals: AtomicU32,
+    /// When speech was last dropped as another person's (not an unsure
+    /// owner): a press while such speech goes on pauses rather than
+    /// finishes, since what is heard is not the user's request.
+    other_voice_at: Mutex<Option<Duration>>,
     clock: Instant,
 }
 
@@ -117,6 +121,7 @@ impl Default for Owner {
             checking: AtomicBool::new(false),
             loud: Mutex::new(LoudEcho::default()),
             loud_refusals: AtomicU32::new(0),
+            other_voice_at: Mutex::new(None),
             clock: Instant::now(),
         }
     }
@@ -138,6 +143,11 @@ pub struct Active {
 impl Owner {
     fn now(&self) -> Duration {
         self.clock.elapsed()
+    }
+
+    /// Another person's speech was dropped within `within`.
+    pub fn other_voice_within(&self, within: Duration) -> bool {
+        lock(&self.other_voice_at).is_some_and(|at| self.now().saturating_sub(at) <= within)
     }
 
     /// The gate was on at the last look (cheap, for the listener thread).
@@ -494,6 +504,9 @@ pub fn admit(
     let out = lock(&o.hold).on_admission(admission);
     apply_hold(app, out);
     if let Admission::Reject { unsure } = admission {
+        if !unsure {
+            *lock(&o.other_voice_at) = Some(o.now());
+        }
         ignored(app);
         // Two drops for who spoke within a minute: the line offers to turn
         // the filter off (a click only, at most once a minute).

@@ -58,13 +58,17 @@ pub enum Request {
 /// says) is stopped; otherwise a blocked assistant tries again, an asleep
 /// one wakes up, what the user is saying (speech heard now, or a request
 /// held for more) is finished and answered now, and listening is paused if
-/// it is on, resumed if it is off.
+/// it is on, resumed if it is off. Speech heard while the voice filter
+/// has just dropped another person's (`others`: a television, people
+/// talking nearby) is not the user's request: with nothing of theirs
+/// pending, the press pauses listening rather than finishing it.
 pub fn press_action(
     phase: Phase,
     blocked: bool,
     asleep: bool,
     hf: HfState,
     request: Request,
+    others: bool,
 ) -> PressAction {
     if phase != Phase::Idle && request != Request::Gathering {
         PressAction::Stop
@@ -72,7 +76,7 @@ pub fn press_action(
         PressAction::Retry
     } else if asleep {
         PressAction::Wake
-    } else if hf == HfState::Hearing || request != Request::None {
+    } else if request != Request::None || (hf == HfState::Hearing && !others) {
         PressAction::Finish
     } else if hf != HfState::Off {
         PressAction::Pause
@@ -92,6 +96,16 @@ pub fn request_of(a: &assistant::Assistant) -> Request {
     }
 }
 
+/// How recent a drop of another person's speech must be for the speech
+/// heard now to count as theirs.
+const OTHERS_TALKING: std::time::Duration = std::time::Duration::from_secs(20);
+
+/// Another person's speech was dropped by the voice filter just now.
+pub fn others_talking(app: &AppHandle) -> bool {
+    app.try_state::<crate::owner::Owner>()
+        .is_some_and(|o| o.other_voice_within(OTHERS_TALKING))
+}
+
 /// The inputs of the rule, as the app has them now.
 pub fn current(app: &AppHandle) -> Option<PressAction> {
     let a = app.try_state::<assistant::Assistant>()?;
@@ -109,6 +123,7 @@ pub fn current(app: &AppHandle) -> Option<PressAction> {
         asleep || a.is_asleep(),
         hf,
         request_of(&a),
+        others_talking(app),
     ))
 }
 
@@ -201,59 +216,90 @@ mod tests {
             P::Speaking,
         ] {
             assert_eq!(
-                press_action(phase, true, true, H::Waiting, R::None),
-                A::Stop
-            );
-            assert_eq!(press_action(phase, false, false, H::Off, R::None), A::Stop);
-            assert_eq!(
-                press_action(phase, false, false, H::Hearing, R::None),
+                press_action(phase, true, true, H::Waiting, R::None, false),
                 A::Stop
             );
             assert_eq!(
-                press_action(phase, false, false, H::Hearing, R::Pending),
+                press_action(phase, false, false, H::Off, R::None, false),
+                A::Stop
+            );
+            assert_eq!(
+                press_action(phase, false, false, H::Hearing, R::None, false),
+                A::Stop
+            );
+            assert_eq!(
+                press_action(phase, false, false, H::Hearing, R::Pending, false),
                 A::Stop
             );
         }
         assert_eq!(
-            press_action(P::Idle, true, true, H::Sleeping, R::None),
+            press_action(P::Idle, true, true, H::Sleeping, R::None, false),
             A::Retry
         );
         assert_eq!(
-            press_action(P::Idle, false, true, H::Sleeping, R::None),
+            press_action(P::Idle, false, true, H::Sleeping, R::None, false),
             A::Wake
+        );
+        // Another person talking (just dropped by the filter), nothing of
+        // the user's pending: the press pauses.
+        assert_eq!(
+            press_action(P::Idle, false, false, H::Hearing, R::None, true),
+            A::Pause
+        );
+        // Something of the user's waits: it is still finished.
+        assert_eq!(
+            press_action(P::Idle, false, false, H::Hearing, R::Pending, true),
+            A::Finish
         );
         // The user speaking: finish and answer now.
         assert_eq!(
-            press_action(P::Idle, false, false, H::Hearing, R::None),
+            press_action(P::Idle, false, false, H::Hearing, R::None, false),
             A::Finish
         );
         // A request held for more speech (its turn shows transcribing),
         // with or without speech heard now: finish too, not stop.
         for hf in [H::Waiting, H::Hearing] {
             assert_eq!(
-                press_action(P::Transcribing, false, false, hf, R::Gathering),
+                press_action(P::Transcribing, false, false, hf, R::Gathering, false),
                 A::Finish
             );
             assert_eq!(
-                press_action(P::Idle, false, false, hf, R::Pending),
+                press_action(P::Idle, false, false, hf, R::Pending, false),
                 A::Finish
             );
         }
         // Blocked and asleep come first, even with a request held.
         assert_eq!(
-            press_action(P::Transcribing, true, false, H::Waiting, R::Gathering),
+            press_action(
+                P::Transcribing,
+                true,
+                false,
+                H::Waiting,
+                R::Gathering,
+                false
+            ),
             A::Retry
         );
         assert_eq!(
-            press_action(P::Transcribing, false, true, H::Sleeping, R::Gathering),
+            press_action(
+                P::Transcribing,
+                false,
+                true,
+                H::Sleeping,
+                R::Gathering,
+                false
+            ),
             A::Wake
         );
         // Listening, nobody speaking, nothing waiting: pause.
         for hf in [H::Starting, H::Waiting, H::Busy, H::Paused] {
-            assert_eq!(press_action(P::Idle, false, false, hf, R::None), A::Pause);
+            assert_eq!(
+                press_action(P::Idle, false, false, hf, R::None, false),
+                A::Pause
+            );
         }
         assert_eq!(
-            press_action(P::Idle, false, false, H::Off, R::None),
+            press_action(P::Idle, false, false, H::Off, R::None, false),
             A::Resume
         );
     }
