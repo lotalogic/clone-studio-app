@@ -684,7 +684,7 @@ fn english_language_name(code: &str) -> &'static str {
 }
 
 /// What a kept site session is (the privacy text the settings show).
-const WEB_SESSIONS_HELP: &str = "Off by default: every site opens in a private view and forgets you when the page closes. For a site you choose (\u{201c}Stay signed in\u{201d} in the page's bar), Clone Studio keeps its session on this computer: its cookies and site storage, in a store of its own that no other site and not the app see, and its encryption key in the app's data folder. Anyone using this Mac session and Clone Studio can then open that site signed in. Forget one in the page's bar on that site, or all of them here.";
+const WEB_SESSIONS_HELP: &str = "Clone Studio automatically keeps your WhatsApp session on this computer. Other sites open privately by default. For a site you choose (\u{201c}Stay signed in\u{201d} in the page's bar), Clone Studio keeps its session on this computer: its cookies and site storage, in a store of its own that no other site and not the app see, and its encryption key in the app's data folder. Anyone using this Mac session and Clone Studio can then open that site signed in. Forget one in the page's bar on that site, or all of them here.";
 
 /// Fields of the settings file that are not user settings: bookkeeping
 /// (the last voice Generate used, the file version) and per-provider slots
@@ -2076,7 +2076,7 @@ pub fn defs() -> Vec<Def> {
             Who::User,
             |s, _| {
                 let list = if s.web_sessions.is_empty() {
-                    "None: every site opens without a kept session.".to_string()
+                    "No sessions saved.".to_string()
                 } else {
                     s.web_sessions
                         .iter()

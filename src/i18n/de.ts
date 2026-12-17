@@ -2095,7 +2095,7 @@ export const de: Strings = {
     webSessionsForgetTitle: 'Alle Website-Sitzungen vergessen?',
     webSessionsForgetBody: 'Jede behaltene Website-Sitzung wird von diesem Computer gelöscht (Cookies, Website-Daten und ihr Schlüssel): Sie melden sich auf diesen Websites erneut an.',
     webSessionsForgetConfirm: 'Vergessen',
-    webSessionsHelp: 'Standardmäßig aus: Jede Website öffnet sich privat und vergisst Sie beim Schließen. Für eine Website Ihrer Wahl („Angemeldet bleiben“ in der Leiste der Seite) behält Clone Studio die Sitzung auf diesem Computer: Cookies und Website-Daten in einem eigenen Speicher, den keine andere Website und nicht die App sieht, und ihren Schlüssel im Datenordner der App. Wer diese Mac-Sitzung und Clone Studio nutzt, kann die Website dann angemeldet öffnen. Vergessen Sie eine in der Leiste dieser Website oder alle hier.',
+    webSessionsHelp: 'Clone Studio speichert Ihre WhatsApp-Sitzung automatisch auf diesem Computer. Andere Websites öffnen sich standardmäßig privat. Für eine Website Ihrer Wahl („Angemeldet bleiben“ in der Leiste der Seite) behält Clone Studio die Sitzung auf diesem Computer: Cookies und Website-Daten in einem eigenen Speicher, den keine andere Website und nicht die App sieht, und ihren Schlüssel im Datenordner der App. Wer diese Mac-Sitzung und Clone Studio nutzt, kann die Website dann angemeldet öffnen. Vergessen Sie eine in der Leiste dieser Website oder alle hier.',
     downloadsClearTitle: 'Download-Speicher leeren?',
     downloadsClearBody: 'Das heruntergeladene Audio der Videos und ihre isolierten Stimmen werden gelöscht, die Erinnerung an Web-Downloads wird vergessen. In Ihren Ordnern gespeicherte Dateien und bereits geklonte Stimmen bleiben.',
     downloadsClearConfirm: 'Leeren',

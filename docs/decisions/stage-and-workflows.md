@@ -198,3 +198,9 @@ On macOS, headless Chrome measured zero horizontal and vertical offset from
 the frame center and confirmed removal on the French provider fixture.
 The UI and stage builds, stage checks and translation checks passed.
 The native wizard and live provider sign-in were not tested.
+
+## 2026-12-17 — Replaying setup with web sessions
+
+Add `--session=keep` to `--first-run=keep` to test setup repeatedly without pairing a messaging account again. Keep the dedicated test profile’s web session keys, store identifiers and per-site refusals. Recreate other settings and replay the wizard as usual. The option alone has no effect, and a full reset still clears sessions.
+
+Tests on macOS covered both argument orders, repeated resets, isolation from the normal profile and clearing sessions again without the option. Other operating systems were not tested.

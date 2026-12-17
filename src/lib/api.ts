@@ -4548,7 +4548,7 @@ export type PageView =
       stageFirst: boolean;
       /** Something on the stage waits for the user (shown in front unless the user came back to the page). */
       stepWaiting: boolean;
-      /** This site's signed-in session: kept (the user chose), off (private, the default), unavailable (this system cannot). */
+      /** This site's signed-in session: kept (persistent per site), off (private), unavailable (this system cannot). */
       session: 'kept' | 'off' | 'unavailable';
       /** Every tab, in the strip's order (the shown one among them). */
       tabs: PageTab[];

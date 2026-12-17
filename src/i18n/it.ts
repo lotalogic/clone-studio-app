@@ -2071,7 +2071,7 @@ export const it: Strings = {
     webSessionsForgetTitle: 'Dimenticare tutte le sessioni dei siti?',
     webSessionsForgetBody: 'Ogni sessione conservata viene cancellata da questo computer (cookie, dati del sito e la sua chiave): dovrai accedere di nuovo a quei siti.',
     webSessionsForgetConfirm: 'Dimenticale',
-    webSessionsHelp: 'Disattivato per impostazione predefinita: ogni sito si apre in una vista privata e ti dimentica alla chiusura. Per un sito che scegli («Resta connesso» nella barra della pagina), Clone Studio conserva la sessione su questo computer: cookie e dati del sito, in uno spazio proprio che nessun altro sito né l’app vedono, e la sua chiave nella cartella dati dell’app. Chi usa questa sessione del Mac e Clone Studio può aprire quel sito già connesso. Dimenticane una nella barra di quel sito, o tutte qui.',
+    webSessionsHelp: 'Clone Studio salva automaticamente la sessione di WhatsApp su questo computer. Gli altri siti si aprono in modalità privata per impostazione predefinita. Per un sito che scegli («Resta connesso» nella barra della pagina), Clone Studio conserva la sessione su questo computer: cookie e dati del sito, in uno spazio proprio che nessun altro sito né l’app vedono, e la sua chiave nella cartella dati dell’app. Chi usa questa sessione del Mac e Clone Studio può aprire quel sito già connesso. Dimenticane una nella barra di quel sito, o tutte qui.',
     downloadsClearTitle: 'Svuotare la memoria dei download?',
     downloadsClearBody: 'L’audio scaricato dei video e le loro voci isolate vengono eliminati, e il ricordo dei download web viene dimenticato. I file salvati nelle tue cartelle e le voci già clonate restano.',
     downloadsClearConfirm: 'Svuota',

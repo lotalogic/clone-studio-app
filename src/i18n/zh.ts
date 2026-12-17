@@ -1816,7 +1816,7 @@ export const zh: Strings = {
     webSessionsForgetTitle: '忘记所有网站会话？',
     webSessionsForgetBody: '所有保留的网站会话都将从此电脑删除（Cookie、网站数据及其密钥）：您需要在这些网站重新登录。',
     webSessionsForgetConfirm: '忘记',
-    webSessionsHelp: '默认关闭：每个网站都在私密视图中打开，关闭页面即忘记您。对于您选择的网站（页面栏中的“保持登录”），Clone Studio 会在此电脑上保留其会话：Cookie 和网站数据位于独立存储中，其他网站和应用都看不到，其加密密钥位于应用的数据文件夹。使用此 Mac 会话和 Clone Studio 的任何人都可以登录状态打开该网站。可在该网站的页面栏中忘记单个会话，或在此忘记全部。',
+    webSessionsHelp: 'Clone Studio 会在此电脑上自动保留 WhatsApp 会话。其他网站默认以私密模式打开。对于您选择的网站（页面栏中的“保持登录”），Clone Studio 会在此电脑上保留其会话：Cookie 和网站数据位于独立存储中，其他网站和应用都看不到，其加密密钥位于应用的数据文件夹。使用此 Mac 会话和 Clone Studio 的任何人都可以登录状态打开该网站。可在该网站的页面栏中忘记单个会话，或在此忘记全部。',
     downloadsClearTitle: '清空下载记忆？',
     downloadsClearBody: '将删除已下载的视频音频及其分离出的声音，并忘记网页下载的记录。保存在你文件夹中的文件和已经克隆的声音会保留。',
     downloadsClearConfirm: '清空',

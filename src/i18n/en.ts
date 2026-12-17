@@ -2086,7 +2086,7 @@ export const en = {
     webSessionsForgetTitle: 'Forget all site sessions?',
     webSessionsForgetBody: 'Every kept site session is deleted from this computer (cookies, site storage and its key): you will sign in again on those sites.',
     webSessionsForgetConfirm: 'Forget them',
-    webSessionsHelp: 'Off by default: every site opens in a private view and forgets you when the page closes. For a site you choose (“Stay signed in” in the page\'s bar), Clone Studio keeps its session on this computer: its cookies and site storage, in a store of its own that no other site and not the app see, and its encryption key in the app\'s data folder. Anyone using this Mac session and Clone Studio can then open that site signed in. Forget one in the page\'s bar on that site, or all of them here.',
+    webSessionsHelp: 'Clone Studio automatically keeps your WhatsApp session on this computer. Other sites open privately by default. For a site you choose (“Stay signed in” in the page\'s bar), Clone Studio keeps its session on this computer: its cookies and site storage, in a store of its own that no other site and not the app see, and its encryption key in the app\'s data folder. Anyone using this Mac session and Clone Studio can then open that site signed in. Forget one in the page\'s bar on that site, or all of them here.',
     downloadsClearTitle: 'Empty the download memory?',
     downloadsClearBody: 'The downloaded audio of videos and their isolated voices are deleted, and the memory of web downloads is forgotten. Files saved in your folders and voices already cloned stay.',
     downloadsClearConfirm: 'Empty it',

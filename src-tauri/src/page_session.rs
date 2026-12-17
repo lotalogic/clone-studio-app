@@ -46,6 +46,27 @@ pub struct Kept {
     pub never: Vec<String>,
 }
 
+impl Kept {
+    /// An explicit forget must also prevent automatic re-enrolment.
+    pub(crate) fn take_forgotten(&mut self, host: Option<&str>) -> Vec<WebSession> {
+        let gone: Vec<WebSession> = self
+            .sessions
+            .iter()
+            .filter(|w| host.is_none_or(|x| w.host == x))
+            .cloned()
+            .collect();
+        self.sessions.retain(|w| !gone.iter().any(|g| g.id == w.id));
+        for session in &gone {
+            if cs_server::messaging_sites::keeps_session_by_default(&session.host)
+                && !self.never.contains(&session.host)
+            {
+                self.never.push(session.host.clone());
+            }
+        }
+        gone
+    }
+}
+
 /// What the sequence needs of the app.
 #[async_trait]
 pub trait SessionHost: Send + Sync {
@@ -145,16 +166,10 @@ pub async fn keep(h: &dyn SessionHost, host: &str) -> Result<(), String> {
 /// uses one made again private first) each store and its key. How many.
 pub async fn forget(h: &dyn SessionHost, host: Option<&str>) -> Result<usize, String> {
     let mut k = h.kept().await;
-    let gone: Vec<WebSession> = k
-        .sessions
-        .iter()
-        .filter(|w| host.is_none_or(|x| w.host == x))
-        .cloned()
-        .collect();
+    let gone = k.take_forgotten(host);
     if gone.is_empty() {
         return Ok(0);
     }
-    k.sessions.retain(|w| !gone.iter().any(|g| g.id == w.id));
     h.save(k).await?;
     if h.using()
         .iter()

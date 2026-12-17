@@ -66,7 +66,8 @@ emptied at each such launch, and says so on every screen. Downloads are real.
 
 ```sh
 npm run tauri dev -- --features metal -- -- --first-run        # from scratch
-npm run tauri dev -- --features metal -- -- --first-run=keep   # resume the previous test installation
+npm run tauri dev -- --features metal -- -- --first-run=keep   # reset the wizard and keep downloads
+npm run tauri dev -- --features metal -- -- --first-run=keep --session=keep  # also keep test web sessions
 CLONE_STUDIO_FIRST_RUN=1 npm run tauri dev -- --features metal # the same through the environment
 open -a "Clone Studio" --args --first-run                      # an installed app (macOS)
 ``` `npm run i18n:check` checks

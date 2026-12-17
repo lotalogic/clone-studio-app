@@ -1893,7 +1893,7 @@ export const ko: Strings = {
     webSessionsForgetTitle: '모든 사이트 세션을 지울까요?',
     webSessionsForgetBody: '보관된 모든 사이트 세션이 이 컴퓨터에서 삭제됩니다(쿠키, 사이트 데이터와 그 키): 해당 사이트에 다시 로그인해야 합니다.',
     webSessionsForgetConfirm: '지우기',
-    webSessionsHelp: '기본값은 꺼짐: 모든 사이트는 비공개 보기로 열리고 페이지를 닫으면 잊습니다. 선택한 사이트(페이지 막대의 “로그인 유지”)에 대해서는 Clone Studio가 이 컴퓨터에 세션을 보관합니다: 쿠키와 사이트 데이터는 다른 사이트나 앱이 볼 수 없는 별도 저장소에, 암호화 키는 앱의 데이터 폴더에. 이 Mac 세션과 Clone Studio를 쓰는 누구나 그 사이트를 로그인된 상태로 열 수 있습니다. 그 사이트의 페이지 막대에서 하나씩, 또는 여기서 모두 지우세요.',
+    webSessionsHelp: 'Clone Studio는 이 컴퓨터에 WhatsApp 세션을 자동으로 저장합니다. 다른 사이트는 기본적으로 비공개로 열립니다. 선택한 사이트(페이지 막대의 “로그인 유지”)에 대해서는 Clone Studio가 이 컴퓨터에 세션을 보관합니다: 쿠키와 사이트 데이터는 다른 사이트나 앱이 볼 수 없는 별도 저장소에, 암호화 키는 앱의 데이터 폴더에. 이 Mac 세션과 Clone Studio를 쓰는 누구나 그 사이트를 로그인된 상태로 열 수 있습니다. 그 사이트의 페이지 막대에서 하나씩, 또는 여기서 모두 지우세요.',
     downloadsClearTitle: '다운로드 기억을 비울까요?',
     downloadsClearBody: '다운로드한 동영상 오디오와 분리한 목소리를 삭제하고, 웹 다운로드 기록을 잊습니다. 폴더에 저장한 파일과 이미 만든 목소리는 남습니다.',
     downloadsClearConfirm: '비우기',

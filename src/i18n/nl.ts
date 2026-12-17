@@ -2068,7 +2068,7 @@ export const nl: Strings = {
     webSessionsForgetTitle: 'Alle sitesessies vergeten?',
     webSessionsForgetBody: 'Elke bewaarde sitesessie wordt van deze computer verwijderd (cookies, sitegegevens en de sleutel): u logt opnieuw in op die sites.',
     webSessionsForgetConfirm: 'Vergeten',
-    webSessionsHelp: 'Standaard uit: elke site opent privé en vergeet u bij het sluiten. Voor een site die u kiest („Ingelogd blijven” in de balk van de pagina) bewaart Clone Studio de sessie op deze computer: cookies en sitegegevens in een eigen opslag die geen andere site en niet de app ziet, en de sleutel in de gegevensmap van de app. Wie deze Mac-sessie en Clone Studio gebruikt, kan die site dan ingelogd openen. Vergeet er één in de balk van die site, of alle hier.',
+    webSessionsHelp: 'Clone Studio bewaart je WhatsApp-sessie automatisch op deze computer. Andere sites openen standaard privé. Voor een site die u kiest („Ingelogd blijven” in de balk van de pagina) bewaart Clone Studio de sessie op deze computer: cookies en sitegegevens in een eigen opslag die geen andere site en niet de app ziet, en de sleutel in de gegevensmap van de app. Wie deze Mac-sessie en Clone Studio gebruikt, kan die site dan ingelogd openen. Vergeet er één in de balk van die site, of alle hier.',
     downloadsClearTitle: 'Downloadgeheugen leegmaken?',
     downloadsClearBody: 'De gedownloade audio van video’s en hun geïsoleerde stemmen worden verwijderd, en de herinnering aan webdownloads wordt vergeten. Bestanden in je mappen en al gekloonde stemmen blijven.',
     downloadsClearConfirm: 'Leegmaken',

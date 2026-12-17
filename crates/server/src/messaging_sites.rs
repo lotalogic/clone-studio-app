@@ -179,6 +179,8 @@ struct Raw {
     name: String,
     hosts: Vec<String>,
     open: String,
+    #[serde(default)]
+    keep_session: bool,
     said: Vec<String>,
     #[serde(default)]
     said_in: BTreeMap<String, Vec<String>>,
@@ -203,6 +205,7 @@ pub struct Site {
     pub hosts: Vec<String>,
     /// Where it opens.
     pub open: String,
+    keep_session: bool,
     /// How it is said (normalised), any language, then per language.
     said: Vec<String>,
     said_in: BTreeMap<String, Vec<String>>,
@@ -362,6 +365,7 @@ pub fn parse(text: &str) -> Result<Site, String> {
         name: r.name.trim().to_string(),
         hosts: r.hosts,
         open: r.open,
+        keep_session: r.keep_session,
         said,
         said_in: r
             .said_in
@@ -449,6 +453,22 @@ pub fn all() -> Vec<Site> {
         }
     }
     out
+}
+
+/// Only shipped canonical hosts can opt into persistent storage by default.
+/// User descriptors can change navigation but cannot extend this permission.
+pub fn keeps_session_by_default(host: &str) -> bool {
+    static HOSTS: std::sync::OnceLock<Vec<String>> = std::sync::OnceLock::new();
+    HOSTS
+        .get_or_init(|| {
+            shipped()
+                .into_iter()
+                .filter(|s| s.keep_session)
+                .map(|s| s.host().to_owned())
+                .collect()
+        })
+        .iter()
+        .any(|h| h == host)
 }
 
 /// The site whose page is at `host`.

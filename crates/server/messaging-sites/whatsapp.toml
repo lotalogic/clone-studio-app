@@ -1,5 +1,6 @@
 id = "whatsapp"
 name = "WhatsApp"
+keep_session = true
 hosts = ["web.whatsapp.com"]
 open = "https://web.whatsapp.com/"
 said = ["whatsapp", "what's app", "whats app", "whatsap", "watsapp"]

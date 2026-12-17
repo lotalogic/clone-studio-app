@@ -122,3 +122,9 @@ persistence in a running Tauri app, or WebKit on macOS.
 ### Page frames are numbered; a late older one is dropped (2026-12-10)
 
 The user's report on Windows: back to the page from a workflow, the page's bar showed and the page stayed black. *The log*: the tab placed twice, then sent off screen, all in the same second, and never placed again. When the stage and the page swap, the panel that leaves sends "hide the page" (`setPageFrame(null)`) and the one that comes sends its frame; Tauri runs async commands concurrently, so the hide could be handled last, and the window, having sent its frame already, never sent it again. *The rule*: `api.ts` numbers every frame (from the clock, so a reloaded window's frames still come after the earlier ones) and `set_page_frame` checks and stores the number with the frame under one lock (`accept_frame`); an older frame is dropped. A call without a number (the page self-test) is always taken. Measured: the unit test `an_older_frame_arriving_late_is_dropped`; the window's frame, read in the running app while the page was black, was the right one (212, 197, 1328 x 811) and no dialog was open. Not verified: the fix in the running app (the race was not reproduced on purpose); a system clock set back between two runs of the window.
+
+## 2026-12-17 — WhatsApp Web sessions
+
+On systems supporting isolated persistent stores, open HTTPS web.whatsapp.com on the default port in its own saved store from the first navigation. Switching stores after the QR code appeared forced a reload and invalidated the code. Only a built-in descriptor can enable this default. Respect an explicit refusal or a forgotten session. Other sites still start private unless saved.
+
+On macOS, page tests covered the default and opt-outs. The native WebKit probe verified local storage, IndexedDB and key reuse across reopening, isolation and removal. Live WhatsApp pairing and other operating systems were not tested.

@@ -38,9 +38,8 @@
 //!   capability names that origin (`webview/mod.rs`, `on_message`); ours
 //!   name none (a test reads them). On top of that the invoke handler
 //!   refuses any webview but `main` ([`only_main`]).
-//! - **Its own store**: incognito (macOS `nonPersistentDataStore`, WebView2
-//!   InPrivate): no cookie or storage shared with the app's webview, nothing
-//!   kept once the page is closed.
+//! - **Its own store**: private or a separate persistent profile per kept
+//!   site. No cookie or storage is shared with the app's webview.
 //! - **No device**: every permission request is denied (microphone, camera;
 //!   wry grants media capture by default on macOS). The one exception is
 //!   not a device: the voice message's virtual microphone ([`MIC_SCRIPT`],
@@ -164,7 +163,7 @@ pub enum PageViewDto {
         /// Something on the stage waits for the user (with `stage_first`
         /// false: the user came back to the page; the bar offers the step).
         step_waiting: bool,
-        /// This site's session: `kept` (the user chose to stay signed in),
+        /// This site's session: `kept` (a dedicated persistent store),
         /// `off` (private, the default), `unavailable` (this system cannot
         /// keep one apart: macOS before 14, Windows, Linux).
         session: &'static str,
@@ -1322,6 +1321,20 @@ async fn open_with(
         log::info!("page: opened {site} in the browser");
         return Ok(PageOpened::new(url.to_string(), site, "browser"));
     }
+    // Choose the store before loading the page. A different store would
+    // invalidate a QR code already displayed in a private view.
+    let keep_default = sessions_supported()
+        && !lock(&v.stay_later).contains(&site)
+        && wants_default_session(&url, &s.web_sessions_never);
+    if keep_default && !s.web_sessions.iter().any(|w| w.host == site) {
+        let id = cs_server::token::random_hex(16).map_err(|e| ApiError::failed(e.to_string()))?;
+        let state = app.state::<AppState>();
+        commands::update_settings(&state, |settings| {
+            add_default_session(settings, &site, id);
+        })
+        .await
+        .map_err(|e| ApiError::failed(e.to_string()))?;
+    }
     let (actor, task) = (actor(), task_now());
     let opener = match (opener, task) {
         // A task's page returns to the user when the task ends.
@@ -1397,11 +1410,15 @@ async fn open_with(
     if actor == Actor::Front {
         v.stage_chosen.store(false, Ordering::SeqCst);
     }
-    if go {
-        let _g = v.view.lock().await;
-        native::navigate(app, id, &url);
+    if go && keep_default && v.tab_of(id, |t| t.store.as_deref() != Some(&site)) == Some(true) {
+        recreate(app, id, &url).await;
+    } else {
+        if go {
+            let _g = v.view.lock().await;
+            native::navigate(app, id, &url);
+        }
+        relayout(app).await;
     }
-    relayout(app).await;
     changed(app);
     if actor == Actor::Front {
         // The Conversation tab, in front: it reports where the page goes.
@@ -1973,13 +1990,33 @@ fn saved_note(path: &str) -> String {
 
 // ---------------------------------------------------------------- kept sessions
 
-// Every site opens in a private (incognito) view by default. A site the
-// user chooses ("Stay signed in" in the bar) gets a persistent WebKit
+// Except for shipped opt-ins, sites start private. A kept site gets a persistent WebKit
 // store of its own, by an identifier kept in the settings (random, per
 // data root, so first-run mode never reuses the real profile's stores),
 // and a stable WebCrypto key under the app data directory. A top-level
 // navigation to another site recreates the view in that site's store, or
 // private: a kept store is never carried to another site.
+
+fn wants_default_session(url: &Url, never: &[String]) -> bool {
+    url.scheme() == "https"
+        && url.port().is_none()
+        && url.host_str().is_some_and(|host| {
+            cs_server::messaging_sites::keeps_session_by_default(host)
+                && !never.iter().any(|h| h == host)
+        })
+}
+
+// Recheck under the settings lock so concurrent opens share one store.
+fn add_default_session(settings: &mut Settings, host: &str, id: String) {
+    if !settings.web_sessions_never.iter().any(|h| h == host)
+        && !settings.web_sessions.iter().any(|w| w.host == host)
+    {
+        settings.web_sessions.push(crate::settings::WebSession {
+            host: host.to_string(),
+            id,
+        });
+    }
+}
 
 /// Separate persistent stores need macOS 14 (`dataStoreForIdentifier:`);
 /// without it wry would fall back to the default store, shared with the
@@ -5066,6 +5103,39 @@ mod tests {
         lock(&v.tabs).release(t.key);
         let none = TASK_TAB.scope(t, async { host(&v) }).await;
         assert_eq!(none, None);
+    }
+
+    #[test]
+    fn whatsapp_starts_in_one_kept_store_unless_declined() {
+        let host = "web.whatsapp.com";
+        let url = Url::parse("https://web.whatsapp.com/").unwrap();
+        let mut settings = Settings::default();
+        assert!(wants_default_session(&url, &[]));
+        for other in [
+            "http://web.whatsapp.com/",
+            "https://web.whatsapp.com:8443/",
+            "https://web.whatsapp.com.example.org/",
+            "https://discord.com/",
+        ] {
+            assert!(!wants_default_session(&Url::parse(other).unwrap(), &[]));
+        }
+        add_default_session(&mut settings, host, "a".repeat(32));
+        add_default_session(&mut settings, host, "b".repeat(32));
+        assert_eq!(settings.web_sessions.len(), 1);
+        assert_eq!(settings.web_sessions[0].id, "a".repeat(32));
+        let mut kept = crate::page_session::Kept {
+            sessions: settings.web_sessions,
+            never: Vec::new(),
+        };
+        let mut all = kept.clone();
+        assert_eq!(kept.take_forgotten(Some(host)).len(), 1);
+        assert_eq!(all.take_forgotten(None).len(), 1);
+        assert_eq!(kept, all);
+        settings.web_sessions = kept.sessions;
+        settings.web_sessions_never = kept.never;
+        assert!(!wants_default_session(&url, &settings.web_sessions_never));
+        add_default_session(&mut settings, host, "c".repeat(32));
+        assert!(settings.web_sessions.is_empty());
     }
 
     /// "Stay signed in?" is asked at a sign-in, once per site: not for a

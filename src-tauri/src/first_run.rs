@@ -47,7 +47,8 @@
 //!   value, the voices, the owner's print, page sessions, guides and
 //!   downloaded media go, so the first run is shown again from its wizard
 //!   (`Root::replay`) as on a new installation, without downloading
-//!   gigabytes again.
+//!   gigabytes again. Add `--session=keep` to retain the test profile's
+//!   web sessions and per-site opt-outs across that reset.
 //! - `--first-run=<absolute dir>` (or `CLONE_STUDIO_DATA_DIR=<dir>`): that
 //!   directory, created if needed, never emptied; refused when it is the
 //!   real data directory, inside it, or one of its parents.
@@ -74,8 +75,10 @@ pub enum Mode {
     /// The dedicated directory, emptied first, forcing fresh network downloads
     /// (`--first-run=download` / `CLONE_STUDIO_FIRST_RUN=download`).
     FreshDownload,
-    /// The dedicated directory, as the last run left it.
+    /// Reset the test profile, retaining downloads.
     Keep,
+    /// Also preserve isolated web stores and their identifiers.
+    KeepSessions,
     /// A directory the user named: used, never emptied.
     Dir(PathBuf),
 }
@@ -88,7 +91,21 @@ impl Mode {
         first_run_var: Option<String>,
         data_dir_var: Option<String>,
     ) -> Self {
-        for a in args.into_iter().skip(1) {
+        let args: Vec<_> = args.into_iter().skip(1).collect();
+        let mode = Self::parse_mode(&args, first_run_var, data_dir_var);
+        if mode == Self::Keep && args.iter().any(|a| a == "--session=keep") {
+            Self::KeepSessions
+        } else {
+            mode
+        }
+    }
+
+    fn parse_mode(
+        args: &[String],
+        first_run_var: Option<String>,
+        data_dir_var: Option<String>,
+    ) -> Self {
+        for a in args {
             if a == "--first-run" {
                 return Self::Fresh;
             }
@@ -175,9 +192,9 @@ pub fn resolve(real: &Path, mode: &Mode) -> io::Result<Root> {
             let wiped = wipe(&d, real)?;
             (d, wiped, false)
         }
-        Mode::Keep => {
+        Mode::Keep | Mode::KeepSessions => {
             let d = dedicated(real);
-            let wiped = reset_keeping_downloads(&d, real)?;
+            let wiped = reset_keeping_downloads(&d, real, *mode == Mode::KeepSessions)?;
             (d, wiped, true)
         }
         Mode::Dir(d) => {
@@ -204,13 +221,13 @@ pub fn resolve(real: &Path, mode: &Mode) -> io::Result<Root> {
         }
     };
     std::fs::create_dir_all(&dir)?;
-    prepare(&dir)?;
+    prepare(&dir, false)?;
     Ok(Root {
         dir,
         first_run: true,
         wiped,
         seed_models_dir: reuse_models.then(|| real.join("models")),
-        replay: *mode == Mode::Keep,
+        replay: matches!(mode, Mode::Keep | Mode::KeepSessions),
     })
 }
 
@@ -274,14 +291,38 @@ pub const KEPT_ON_RESET: &[&str] = &[
 /// listed go; a link at the top (a heavy folder linked elsewhere) is never
 /// followed: only the link is removed if it is not kept. Same guards as
 /// [`wipe`]. Returns whether something was removed.
-pub fn reset_keeping_downloads(dir: &Path, real: &Path) -> io::Result<bool> {
+fn reset_keeping_downloads(dir: &Path, real: &Path, keep_sessions: bool) -> io::Result<bool> {
     if !check_dedicated(dir, real)? {
         return Ok(false);
     }
-    let mut removed = false;
+    if keep_sessions {
+        // Never carry links to another profile through a reset. Validate
+        // before replacing settings or deleting any test data.
+        for (name, folder) in [(crate::settings::FILE_NAME, false), ("web-sessions", true)] {
+            let path = dir.join(name);
+            match std::fs::symlink_metadata(&path) {
+                Err(e) if e.kind() == io::ErrorKind::NotFound => continue,
+                Err(e) => return Err(e),
+                Ok(m) if !is_junction(&path) && (if folder { m.is_dir() } else { m.is_file() }) => {
+                    ()
+                }
+                Ok(_) => {
+                    return Err(io::Error::new(
+                        io::ErrorKind::InvalidInput,
+                        "invalid test session storage",
+                    ));
+                }
+            }
+        }
+        prepare(dir, true)?;
+    }
+    let mut removed = keep_sessions;
     for entry in std::fs::read_dir(dir)? {
         let entry = entry?;
         let name = entry.file_name();
+        if keep_sessions && (name == "web-sessions" || name == crate::settings::FILE_NAME) {
+            continue;
+        }
         if name.to_str().is_some_and(|n| KEPT_ON_RESET.contains(&n)) {
             continue;
         }
@@ -358,21 +399,33 @@ fn check_dedicated(dir: &Path, real: &Path) -> io::Result<bool> {
 /// and the local API (written once in its settings file), so that it never
 /// takes the ports of a normal instance running beside it. Everything else
 /// is a new installation's default.
-fn prepare(dir: &Path) -> io::Result<()> {
+fn prepare(dir: &Path, keep_sessions: bool) -> io::Result<()> {
     let path = dir.join(crate::settings::FILE_NAME);
-    if path.try_exists()? {
-        return Ok(());
-    }
+    let saved = if path.try_exists()? {
+        if !keep_sessions {
+            return Ok(());
+        }
+        // A corrupt file must not silently orphan existing session keys.
+        Some(serde_json::from_slice::<crate::settings::Settings>(
+            &std::fs::read(&path)?,
+        )?)
+    } else {
+        None
+    };
     let free = || -> io::Result<u16> {
         Ok(std::net::TcpListener::bind(("127.0.0.1", 0))?
             .local_addr()?
             .port())
     };
-    let s = crate::settings::Settings {
+    let mut s = crate::settings::Settings {
         stage_port: free()?,
         local_api_port: free()?,
         ..Default::default()
     };
+    if let Some(old) = saved {
+        s.web_sessions = old.web_sessions;
+        s.web_sessions_never = old.web_sessions_never;
+    }
     crate::settings::save(&path, &s)
 }
 
@@ -400,6 +453,8 @@ pub fn init(real: &Path) -> io::Result<&'static Root> {
             "FIRST-RUN MODE: data in {} ({}); the real data directory {} is not used",
             root.dir.display(),
             match (root.wiped, root.replay) {
+                (true, true) if mode == Mode::KeepSessions =>
+                    "reset at launch, downloads and web sessions kept",
                 (true, true) => "reset at launch, downloads kept",
                 (true, false) => "emptied at launch",
                 (false, _) => "kept",
@@ -619,6 +674,61 @@ mod tests {
     }
 
     #[test]
+    fn sessions_are_opt_in_and_only_modify_the_download_preserving_reset() {
+        for flags in [
+            ["--first-run=keep", "--session=keep"],
+            ["--session=keep", "--first-run=keep"],
+        ] {
+            assert_eq!(Mode::parse(args(&flags), None, None), Mode::KeepSessions);
+        }
+        assert_eq!(
+            Mode::parse(args(&["--session=keep"]), None, None),
+            Mode::Off
+        );
+        assert_eq!(
+            Mode::parse(args(&["--session=keep", "--first-run"]), None, None),
+            Mode::Fresh
+        );
+        let tmp = tempfile::tempdir().unwrap();
+        let real = real_with_data(tmp.path());
+        let before = tree(&real);
+        let d = resolve(&real, &Mode::KeepSessions).unwrap().dir;
+        let path = d.join(crate::settings::FILE_NAME);
+        let mut s = crate::settings::load(&path);
+        s.owner_name = Some("John".into());
+        s.web_sessions.push(crate::settings::WebSession {
+            host: "chat.example.org".into(),
+            id: "a".repeat(32),
+        });
+        s.web_sessions_never.push("example.org".into());
+        crate::settings::save(&path, &s).unwrap();
+        for folder in ["web-sessions/profiles", "models", "voices"] {
+            std::fs::create_dir_all(d.join(folder)).unwrap();
+            std::fs::write(d.join(folder).join("sample"), b"x").unwrap();
+        }
+        let key = d
+            .join("web-sessions")
+            .join(format!("{}.key", s.web_sessions[0].id));
+        std::fs::write(&key, [7; 16]).unwrap();
+        for _ in 0..2 {
+            let r = resolve(&real, &Mode::KeepSessions).unwrap();
+            assert!(r.replay && r.wiped);
+            let restored = crate::settings::load(&path);
+            assert_eq!(restored.web_sessions, s.web_sessions);
+            assert_eq!(restored.web_sessions_never, s.web_sessions_never);
+            assert!(restored.owner_name.is_none());
+            assert_eq!(std::fs::read(&key).unwrap(), [7; 16]);
+            assert!(d.join("web-sessions/profiles/sample").exists());
+            assert!(d.join("models/sample").exists());
+            assert!(!d.join("voices").exists());
+        }
+        resolve(&real, &Mode::Keep).unwrap();
+        assert!(!key.exists());
+        assert!(crate::settings::load(&path).web_sessions.is_empty());
+        assert_eq!(tree(&real), before);
+    }
+
+    #[test]
     fn keep_resets_settings_voices_print_and_sessions_but_keeps_downloads() {
         let tmp = tempfile::tempdir().unwrap();
         let real = real_with_data(tmp.path());
@@ -651,8 +761,8 @@ mod tests {
         assert!(s.owner_name.is_none());
         assert_ne!(s.stage_port, crate::settings::DEFAULT_STAGE_PORT);
         // The guards are those of the full wipe.
-        assert!(reset_keeping_downloads(&real, &real).is_err());
-        assert!(reset_keeping_downloads(tmp.path(), &real).is_err());
+        assert!(reset_keeping_downloads(&real, &real, false).is_err());
+        assert!(reset_keeping_downloads(tmp.path(), &real, false).is_err());
         assert_eq!(tree(&real), before, "the real data directory is untouched");
     }
 
