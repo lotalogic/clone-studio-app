@@ -14,19 +14,35 @@
  * second build reuses the compiled app and only packs it again. The setups
  * are copied to `<target>/release/bundle/installers/`, where `<target>` is
  * `CARGO_TARGET_DIR` or `src-tauri/target`.
+ *
+ * Only a release is packed: HEAD must carry the tag `v<version>` of the
+ * app's version (`npm run release -- <x.y.z>` makes both), with no change to
+ * tracked files, so the setups of a GitHub release are built from its tag.
  */
 import {spawnSync} from 'node:child_process';
-import {copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync} from 'node:fs';
-import {dirname, join, resolve} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {copyFileSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync} from 'node:fs';
+import {join, resolve} from 'node:path';
+import {cargoVersion, dirty, headTags, packageVersion, root} from './version.mjs';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 if (process.platform !== 'win32') {
   console.error('build-installers: Windows only (NSIS setups).');
   process.exit(1);
 }
-const conf = JSON.parse(readFileSync(join(root, 'src-tauri', 'tauri.conf.json'), 'utf8'));
-const version = conf.version;
+const version = cargoVersion();
+const refuse = message => {
+  console.error(`build-installers: ${message}`);
+  process.exit(1);
+};
+if (packageVersion() !== version) refuse(`package.json says ${packageVersion()}, Cargo.toml ${version}`);
+const tags = headTags();
+if (!tags.includes(`v${version}`)) {
+  refuse(
+    `HEAD is not tagged v${version}` +
+      (tags.length ? ` (it carries ${tags.join(', ')})` : '') +
+      ': make a release first (npm run release -- <x.y.z>) or check out its tag',
+  );
+}
+if (dirty()) refuse(`tracked files differ from v${version}: commit, stash or check out the tag`);
 const arch = process.arch === 'x64' ? 'x64' : process.arch;
 const target = process.env.CARGO_TARGET_DIR ? resolve(process.env.CARGO_TARGET_DIR) : join(root, 'src-tauri', 'target');
 const nsisDir = join(target, 'release', 'bundle', 'nsis');

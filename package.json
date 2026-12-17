@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "tauri": "tauri",
     "installers": "node scripts/build-installers.mjs",
+    "release": "node scripts/release.mjs",
     "stage:dev": "vite stage --config stage/vite.config.ts",
     "stage:build": "tsc -p stage && vite build stage --config stage/vite.config.ts",
     "stage:check": "node stage/scripts/check.mjs",

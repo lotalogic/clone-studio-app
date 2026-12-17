@@ -1,6 +1,6 @@
 [package]
 name = "cs-agent"
-version = "0.1.0"
+version.workspace = true
 edition = "2024"
 license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
 description = "Clone Studio assistant: the LLM agent loop, its chat providers (local llama-server, Anthropic, OpenAI, OpenAI-compatible) and spoken answers"

@@ -1,6 +1,6 @@
 [package]
 name = "cs-server"
-version = "0.1.0"
+version.workspace = true
 edition = "2024"
 license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
 description = "Clone Studio local API: an MCP server over Streamable HTTP on 127.0.0.1, for agents"

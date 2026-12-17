@@ -2,6 +2,12 @@
 resolver = "3"
 members = ["src-tauri", "crates/audio", "crates/engine", "crates/server", "crates/agent", "crates/lang"]
 
+# The app's one version (SemVer), inherited by every crate and by the bundle
+# (`tauri.conf.json` sets none, so Tauri reads it here). Changed only by
+# `npm run release -- <x.y.z>`, which also commits and tags it (`v<x.y.z>`).
+[workspace.package]
+version = "0.1.0"
+
 # Large futures and stack frames: a tokio worker overflowed its 2 MiB stack
 # in a debug build (2026-11-25) because futures held big buffers across
 # `.await` and every caller copied them. Thresholds in clippy.toml.

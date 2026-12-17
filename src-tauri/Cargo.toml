@@ -1,6 +1,6 @@
 [package]
 name = "clone-studio"
-version = "0.1.0"
+version.workspace = true
 description = "Clone Studio: clone your voice locally and make it speak"
 authors = []
 edition = "2024"

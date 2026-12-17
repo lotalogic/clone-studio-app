@@ -1,6 +1,6 @@
 [package]
 name = "cs-lang"
-version = "0.1.0"
+version.workspace = true
 edition = "2024"
 license = "AGPL-3.0-only OR LicenseRef-CloneStudio-Commercial"
 description = "Clone Studio languages: the words the app shows, says and recognises, one folder of files per language (no word of a human language in code)"
