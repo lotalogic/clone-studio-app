@@ -135,7 +135,37 @@ fn stage_transcribe_libs() {
     }
 }
 
+/// Links Apple's compiler runtime (`libclang_rt.osx.a`) for macOS Metal builds.
+///
+/// `transcribe-cpp-sys` compiles Objective-C Metal checks with `@available(...)`,
+/// which emits calls to `___isPlatformVersionAtLeast`. Release LTO links with
+/// `-nodefaultlibs`, omitting `clang_rt.osx` unless linked explicitly.
+fn link_macos_clang_rt() {
+    if env::var("CARGO_CFG_TARGET_OS").as_deref() != Ok("macos")
+        || env::var_os("CARGO_FEATURE_METAL").is_none()
+    {
+        return;
+    }
+    let Ok(out) = std::process::Command::new("clang")
+        .arg("--print-resource-dir")
+        .output()
+    else {
+        return;
+    };
+    if !out.status.success() {
+        return;
+    }
+    let dir = PathBuf::from(String::from_utf8_lossy(&out.stdout).trim())
+        .join("lib")
+        .join("darwin");
+    if dir.join("libclang_rt.osx.a").is_file() {
+        println!("cargo:rustc-link-search=native={}", dir.display());
+        println!("cargo:rustc-link-lib=static=clang_rt.osx");
+    }
+}
+
 fn main() {
     stage_transcribe_libs();
+    link_macos_clang_rt();
     tauri_build::build()
 }
