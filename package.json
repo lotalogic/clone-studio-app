@@ -2,7 +2,7 @@
   "name": "clone-studio",
   "private": true,
   "license": "SEE LICENSE IN LICENSE AND COMMERCIAL.md",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "vite",

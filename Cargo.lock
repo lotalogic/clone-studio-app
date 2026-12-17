@@ -732,7 +732,7 @@ dependencies = [
 
 [[package]]
 name = "clone-studio"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -1026,7 +1026,7 @@ dependencies = [
 
 [[package]]
 name = "cs-agent"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "axum",
@@ -1060,7 +1060,7 @@ dependencies = [
 
 [[package]]
 name = "cs-audio"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cpal",
  "hound",
@@ -1075,7 +1075,7 @@ dependencies = [
 
 [[package]]
 name = "cs-engine"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -1110,7 +1110,7 @@ dependencies = [
 
 [[package]]
 name = "cs-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "log",
  "tempfile",
@@ -1119,7 +1119,7 @@ dependencies = [
 
 [[package]]
 name = "cs-server"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async-trait",
  "axum",
