@@ -8,12 +8,12 @@
 ; for every account (`models_folder::MACHINE_MARKER`). The per-user setup
 ; does none of this.
 ;
-; The uninstaller deletes the shared folder only when its own check box is
-; ticked (the per-machine uninstaller's second box, unticked by default,
-; `windows/installer.nsi`): other accounts use it. When "delete the app data"
-; is ticked, it first removes the links the data folder holds to the heavy
-; folders (directory junctions), so the recursive deletion of the data folder
-; can never reach the shared folder or a models folder of the user's own.
+; When "delete the app data" is ticked, the per-machine uninstaller also
+; deletes the shared folder (never on an update). It first removes the links
+; the data folder holds to the heavy folders (directory junctions), so the
+; recursive deletion of the data folder can never reach the shared folder or
+; a models folder of the user's own; the shared folder is then deleted by
+; name, after the program.
 
 !macro NSIS_HOOK_POSTINSTALL
   !if "${INSTALLMODE}" == "perMachine"
@@ -37,7 +37,6 @@
     Delete "$INSTDIR\machine-install"
   !endif
   ${If} $DeleteAppDataCheckboxState = 1
-  ${OrIf} $DeleteSharedModelsCheckboxState = 1
     SetShellVarContext current
     ; RMDir without /r removes a junction itself, never what it points to;
     ; on a real folder with files in it, it does nothing.
@@ -53,10 +52,11 @@
 !macroend
 
 !macro NSIS_HOOK_POSTUNINSTALL
-  ; The shared models folder, only when its box was ticked and not on an
-  ; update (an update runs the uninstaller with /UPDATE and no page).
+  ; The shared models folder goes with the app data in a per-machine
+  ; uninstall, never on an update (an update runs the uninstaller with
+  ; /UPDATE and no page).
   !if "${INSTALLMODE}" == "perMachine"
-    ${If} $DeleteSharedModelsCheckboxState = 1
+    ${If} $DeleteAppDataCheckboxState = 1
     ${AndIf} $UpdateMode <> 1
       Push $0
       ReadEnvStr $0 PROGRAMDATA
