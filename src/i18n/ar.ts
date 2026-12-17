@@ -296,8 +296,7 @@ export const ar: Strings = {
     yesHint: 'اختر نموذجه اللغوي الآن.',
     no: 'لا',
     noHint: 'تعمل الأصوات والتوليد والنماذج بدونه. افتح المساعد متى أردت إعداده.',
-    finish: 'إنهاء',
-    waiting: 'اختر نموذجًا لغويًا أعلاه، أو أجب «لا».',
+    withoutAssistant: 'المتابعة بدون المساعد',
     nameLabel: 'ماذا تريد أن تسمّي المساعد؟',
     nameHint: 'ستقول هذا الاسم لتخاطبه وتجعله ينام وتوقظه.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

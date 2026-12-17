@@ -3330,6 +3330,12 @@ export const getAssistantSettings = () =>
 export const setAssistantSettings = (patch: Partial<AssistantSettings>) =>
   invoke<AssistantSettings>('set_assistant_settings', {patch});
 
+/** On first use, adopt the interface language before any spoken setup step. */
+export async function loadAssistantSettings(uiLanguage: string): Promise<AssistantSettings> {
+  const settings = await getAssistantSettings();
+  return settings.language === null ? setAssistantSettings({language: uiLanguage}) : settings;
+}
+
 /** A voice as the assistant sees it. */
 export interface AssistantVoice {
   id: string;
@@ -3707,7 +3713,11 @@ export interface WebSource {
 }
 
 /** The same guided provider choice that the assistant starts by voice. */
-export const startAssistantSetup = () => invoke<void>('start_assistant_setup');
+export async function startAssistantSetup(uiLanguage: string) {
+  // The workflow captures the assistant language when it creates its first scene.
+  await loadAssistantSettings(uiLanguage);
+  return invoke<void>('start_assistant_setup');
+}
 export const pendingAssistantSetup = () => invoke<LlmProviderKind | null>('pending_assistant_setup');
 export const resumeAssistantSetup = () => invoke<void>('resume_assistant_setup');
 /**

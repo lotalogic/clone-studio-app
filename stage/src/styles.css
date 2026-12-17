@@ -4048,6 +4048,35 @@ button.b-list-main { cursor: pointer; }
 .stage-volume button { justify-self: end; background: transparent; color: inherit; border: 0; font-size: 1.25rem; cursor: pointer; }
 .stage[data-size='mini'] .stage-volume { display: none; }
 
+.stage-setup-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--muted);
+  pointer-events: none;
+}
+.stage-setup-loading::before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--accent-soft);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: btn-wait-spin 0.8s linear infinite;
+}
+.stage[data-size='mini'] .stage-setup-loading,
+.stage.is-offline .stage-setup-loading {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage-setup-loading::before {
+    animation: none;
+  }
+}
+
 /* The presence is drawn outside this page (`?presence=out`, change 60):
    none in the corner nor filling the page, and the scene starts right
    under the slim row of the back and forward buttons. */

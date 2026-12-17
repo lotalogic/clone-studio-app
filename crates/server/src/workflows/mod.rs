@@ -1120,6 +1120,9 @@ impl Ctx<'_> {
 pub trait Workflow: Send + Sync {
     /// The step to show now.
     fn step(&self) -> Step;
+
+    /// Preserve a local edit across auxiliary steps without accepting it.
+    fn typed_draft(&mut self, _key: &str, _value: &str) {}
     /// Checks and acts on an answer to the current step. `Err`: why it is
     /// not valid (the step stays, with that notice).
     async fn answer(&mut self, ctx: &Ctx<'_>, input: Input) -> Result<Next, String>;
@@ -5936,6 +5939,7 @@ impl Workflows {
                 value.get("value").and_then(Value::as_str),
             ) && dictation::put_typed(&mut run.step, key, text)
             {
+                run.wf.typed_draft(key, text);
                 run.last = Instant::now();
                 log::info!(
                     "workflow: typed into step {:?} ({} characters)",

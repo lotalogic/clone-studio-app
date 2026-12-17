@@ -278,8 +278,7 @@ export const de: Strings = {
     yesHint: 'Wählen Sie jetzt sein Sprachmodell.',
     no: 'Nein',
     noHint: 'Stimmen, Erzeugen und Modelle funktionieren ohne ihn. Öffnen Sie Assistent, wann immer Sie ihn einrichten möchten.',
-    finish: 'Fertig',
-    waiting: 'Wählen Sie oben ein Sprachmodell oder antworten Sie „Nein“.',
+    withoutAssistant: 'Ohne Assistent fortfahren',
     nameLabel: 'Wie soll der Assistent heißen?',
     nameHint: 'Mit diesem Namen sprechen Sie ihn an, legen ihn schlafen und wecken ihn.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

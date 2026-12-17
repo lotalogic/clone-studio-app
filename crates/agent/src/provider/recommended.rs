@@ -45,7 +45,8 @@
 //! - Gemini API: `gemini-3.8-flash` (the stable Flash tier, Google's fast
 //!   model on its models page; Flash-Lite and previews left out), thinking
 //!   level `low` (it takes no `minimal`).
-//! - OpenAI API and Codex: [`OPENAI_CONVERSATION_MODEL`] (`gpt-6-luna`)
+//! - ChatGPT via Codex prefers [`CODEX_CONVERSATION_MODEL`] when listed.
+//! - OpenAI API and Codex fallback: [`OPENAI_CONVERSATION_MODEL`] (`gpt-6-luna`)
 //!   when the provider lists it, effort `low` (the user's choice of
 //!   2026-11-25: "change le modèle par défaut en GPT-6 Luna"). Codex's
 //!   catalog calls it "Fast and affordable model for easier tasks", and
@@ -88,7 +89,9 @@ pub struct Recommended {
 /// calling reliably.
 pub const CONVERSATION_EFFORT: &str = "low";
 
-/// OpenAI's and Codex's model for conversation when listed (dated above).
+/// Preferred for ChatGPT only when advertised by the account.
+const CODEX_CONVERSATION_MODEL: &str = "gpt-6.3-astra";
+/// The OpenAI API preference and Codex fallback.
 pub const OPENAI_CONVERSATION_MODEL: &str = "gpt-6-luna";
 /// The name of that fast tier, for a list without the exact id.
 pub const OPENAI_FAST_TIER: &str = "luna";
@@ -226,6 +229,9 @@ fn pick(kind: ProviderKind, listed: &[ProviderModel]) -> Option<String> {
     }
     if let Some(id) = preferred.filter(|id| listed.iter().any(|m| m.id == *id)) {
         return Some(id.to_string());
+    }
+    if kind == ProviderKind::CodexCli && listed.iter().any(|m| m.id == CODEX_CONVERSATION_MODEL) {
+        return Some(CODEX_CONVERSATION_MODEL.into());
     }
     let rule = rule(kind)?;
     if matches!(kind, ProviderKind::Openai | ProviderKind::CodexCli)
@@ -371,6 +377,27 @@ mod tests {
         );
         let l = ids(&["gemini-3.8-flash", "gemini-4-neon"]);
         assert_eq!(rec(ProviderKind::Google, &l).unwrap().0, "gemini-3.8-flash");
+    }
+
+    #[test]
+    fn chatgpt_prefers_listed_astra_with_low_effort() {
+        let mut list = ids(&["gpt-6-luna", "gpt-6.3-astra"]);
+        list[1].efforts = Some(vec!["medium".into(), "low".into()]);
+        list[1].default_effort = Some("medium".into());
+        assert_eq!(
+            rec(ProviderKind::CodexCli, &list),
+            some("gpt-6.3-astra", Some("low"))
+        );
+        assert_eq!(rec(ProviderKind::Openai, &list).unwrap().0, "gpt-6-luna");
+        list[1].efforts = Some(vec!["medium".into()]);
+        assert_eq!(
+            rec(ProviderKind::CodexCli, &list),
+            some("gpt-6.3-astra", None)
+        );
+        assert_eq!(
+            rec(ProviderKind::CodexCli, &list[..1]).unwrap().0,
+            "gpt-6-luna"
+        );
     }
 
     #[test]

@@ -283,8 +283,7 @@ export const zh: Strings = {
     yesHint: '现在选择它的语言模型。',
     no: '否',
     noHint: '没有助手，声音、生成和模型也能正常使用。想设置时打开“助手”即可。',
-    finish: '完成',
-    waiting: '在上方选择一个语言模型，或选择“否”。',
+    withoutAssistant: '不使用助手，继续',
     nameLabel: '你想怎么称呼助手？',
     nameHint: '你会用这个名字和它说话、让它休眠和唤醒它。',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

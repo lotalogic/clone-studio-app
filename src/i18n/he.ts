@@ -310,8 +310,7 @@ export const he: Strings = {
     yesHint: 'בחרו עכשיו את מודל השפה שלו.',
     no: 'לא',
     noHint: 'קולות, יצירה ומודלים עובדים גם בלעדיו. פתחו את העוזר כשתרצו להגדיר אותו.',
-    finish: 'סיום',
-    waiting: 'בחרו מודל שפה למעלה, או ענו „לא”.',
+    withoutAssistant: 'המשך ללא העוזר',
     nameLabel: 'איך לקרוא לעוזר?',
     nameHint: 'תאמרו את השם הזה כדי לפנות אליו, להרדים אותו ולהעיר אותו.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

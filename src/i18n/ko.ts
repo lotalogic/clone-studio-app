@@ -284,8 +284,7 @@ export const ko: Strings = {
     yesHint: '지금 언어 모델을 고릅니다.',
     no: '아니요',
     noHint: '음성, 생성, 모델은 어시스턴트 없이도 작동합니다. 설정하고 싶을 때 어시스턴트를 여세요.',
-    finish: '완료',
-    waiting: '위에서 언어 모델을 고르거나 “아니요”를 선택하세요.',
+    withoutAssistant: '어시스턴트 없이 계속',
     nameLabel: '어시스턴트를 뭐라고 부를까요?',
     nameHint: '이 이름으로 말을 걸고, 절전 상태로 만들고, 깨웁니다.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

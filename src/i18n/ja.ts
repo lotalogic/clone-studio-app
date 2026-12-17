@@ -301,8 +301,7 @@ export const ja: Strings = {
     yesHint: '今すぐ言語モデルを選びます。',
     no: 'いいえ',
     noHint: '声、生成、モデルはアシスタントなしで使えます。設定したくなったらアシスタントを開いてください。',
-    finish: '完了',
-    waiting: '上で言語モデルを選ぶか、「いいえ」を選んでください。',
+    withoutAssistant: 'アシスタントなしで続ける',
     nameLabel: 'アシスタントを何と呼びますか？',
     nameHint: 'この名前で話しかけ、スリープさせ、起こします。',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

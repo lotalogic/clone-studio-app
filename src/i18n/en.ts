@@ -288,8 +288,7 @@ export const en = {
     yesHint: 'Choose its language model now.',
     no: 'No',
     noHint: 'Voices, Generate and Models work without it. Open Assistant whenever you want to set it up.',
-    finish: 'Finish',
-    waiting: 'Choose a language model above, or answer “No”.',
+    withoutAssistant: 'Continue without the assistant',
     nameLabel: 'What should the assistant be called?',
     nameHint: 'You will say this name to talk to it, put it to sleep and wake it.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

@@ -67,3 +67,16 @@ step, note noise threshold, missing cleaner, explicit cleaning choice and
 unchecked consent. Test results are recorded in the worktree orchestration report.
 Not verified: real microphone capture, live messaging pages, real denoising or
 TTS synthesis, desktop interaction, screenshots and native translation review.
+
+## Editing the voice name (2026-12-17)
+
+The editable field is the source of truth. Continue submits its current
+value, so a correction never requires answering a question about an older
+name. The selected model and language appear above the field and open their
+pickers when alternatives are available. Keep the draft when opening a
+picker. Source cards include a short explanation under each title to help users
+choose how to provide the voice sample.
+
+On macOS, the stage protocol fixtures and the simulated name correction
+and model/language change test passed. The stage checks passed (188 tests).
+Live microphone input and interaction in the desktop window were not tested.

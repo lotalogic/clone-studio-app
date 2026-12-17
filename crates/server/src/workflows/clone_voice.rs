@@ -3013,26 +3013,56 @@ impl Workflow for CloneVoice {
                 s
             }
             S::Details if !self.ask_language => {
-                let designed = self.mode == Some(Mode::Designed);
-                let step_title = tr!(lang, clone_voice::details::TITLE_DESIGNED);
-                let mut s = self.name_field.step(&P_NAME, lang, step_title);
+                let mut s = Step::new(
+                    "details",
+                    tr!(lang, clone_voice::details::TITLE_DESIGNED),
+                    tr!(lang, params::ask::VOICE_NAME),
+                    Expect::Form {
+                        fields: vec![
+                            Field::text("text", tr!(lang, params::field::VOICE_NAME))
+                                .value(self.name_field.value.clone()),
+                        ],
+                        submit: tr!(lang, clone_voice::CONTINUE),
+                    },
+                );
+                s.name_field = true;
+                s.focus = self.name_field.focus;
                 s.can_back = !self.history.is_empty();
                 s.acts = true;
-                s.body.extend(self.known_line(false));
-                if !designed && self.models.len() > 1 {
-                    s.after.push(
-                        Node::trusted("act-change-model", "button")
-                            .prop("label", tr!(lang, clone_voice::CHANGE_MODEL))
-                            .prop("tone", "secondary")
-                            .prop("icon", "model"),
-                    );
-                }
-                if !designed {
-                    s.after.push(
-                        Node::trusted("act-change-language", "button")
-                            .prop("label", tr!(lang, clone_voice::CHANGE_LANGUAGE))
-                            .prop("tone", "secondary")
-                            .prop("icon", "globe"),
+                if self.mode != Some(Mode::Designed) {
+                    let names = self
+                        .chosen_models()
+                        .into_iter()
+                        .filter_map(|id| self.info_of(id).map(|m| m.name.as_str()))
+                        .collect::<Vec<_>>()
+                        .join(" · ");
+                    let mut row = Node::trusted("voice-options", "stack")
+                        .prop("direction", "row")
+                        .prop("gap", "sm");
+                    if self.models.len() > 1 {
+                        row = row.child(
+                            Node::trusted("act-change-model", "button")
+                                .prop(
+                                    "label",
+                                    if names.is_empty() {
+                                        tr!(lang, clone_voice::model::TITLE)
+                                    } else {
+                                        names
+                                    },
+                                )
+                                .prop("tone", "secondary")
+                                .prop("icon", "model"),
+                        );
+                    } else if !names.is_empty() {
+                        row = row.child(text("voice-model", names));
+                    }
+                    s.body.push(
+                        row.child(
+                            Node::trusted("act-change-language", "button")
+                                .prop("label", lang_name(&self.language, lang))
+                                .prop("tone", "secondary")
+                                .prop("icon", "globe"),
+                        ),
                     );
                 }
                 s
@@ -3066,9 +3096,8 @@ impl Workflow for CloneVoice {
                     say,
                     Expect::Form {
                         fields: vec![
-                            Field::text("name", tr!(lang, clone_voice::details::NAME))
-                                .value(self.shown_name())
-                                .help(tr!(lang, clone_voice::details::NAME_HELP)),
+                            Field::text("name", tr!(lang, params::field::VOICE_NAME))
+                                .value(self.name_field.value.clone()),
                             Field::select(
                                 "language",
                                 tr!(lang, clone_voice::details::LANGUAGE),
@@ -3995,6 +4024,13 @@ impl Workflow for CloneVoice {
         step
     }
 
+    fn typed_draft(&mut self, key: &str, value: &str) {
+        if self.at == S::Details && matches!(key, "text" | "name") {
+            self.name_field.value = value.to_owned();
+            self.name_field.confirmed = false;
+        }
+    }
+
     async fn answer(&mut self, ctx: &Ctx<'_>, input: Input) -> Result<Next, String> {
         let lang = self.lang;
         self.notice = None;
@@ -4241,8 +4277,7 @@ impl Workflow for CloneVoice {
                     .or_else(|| f.get("name"))
                     .and_then(Value::as_str)
                     .map(cs_lang::trim_heard)
-                    .filter(|s| !s.is_empty())
-                    .unwrap_or(&self.name)
+                    .unwrap_or(&self.name_field.value)
                     .to_string();
                 let name = cs_engine::voices::normalize_voice_name(&name_raw)
                     .map_err(|e| e.to_string())?;
@@ -5283,6 +5318,14 @@ impl Workflow for CloneVoice {
             .map(|m| (m.id.as_str(), Self::model_words(m.id)))
             .collect();
         let at_details = self.at == S::Details;
+        // A spoken confirmation or option must not become the new name
+        // when the slot reader runs before the step's answer handler.
+        if at_details
+            && !self.ask_language
+            && self.spoken_answer(&self.step(), text, self.lang).is_some()
+        {
+            return None;
+        }
         let shown_name = self.shown_name();
         // Several models named together, or all of them: one voice each.
         let usable: Vec<ModelInfo> = self
@@ -5460,6 +5503,20 @@ impl Workflow for CloneVoice {
             }
         }
         if self.at == S::Details && !self.ask_language {
+            let said = super::voice::normalise(text);
+            for (label, action) in [
+                (tr!(lang, clone_voice::CHANGE_MODEL), "change-model"),
+                (tr!(lang, clone_voice::CHANGE_LANGUAGE), "change-language"),
+                (tr!(lang, params::confirm::NO_CHANGE), "correct"),
+            ] {
+                if said == super::voice::normalise(&label)
+                    && (action == "correct"
+                        || (self.mode != Some(Mode::Designed)
+                            && (action != "change-model" || self.models.len() > 1)))
+                {
+                    return Some(super::voice::Spoken::Input(Input::Action(action.into())));
+                }
+            }
             if let Some(a) = super::voice::match_action(step, text, lang) {
                 return Some(a);
             }
@@ -6012,7 +6069,7 @@ mod mic_tests {
         wfs.start("clone_voice", &a, super::super::Origin::Voice)
             .await
             .unwrap();
-        // Now waiting on S::Details with pre-filled ConfirmField ("Voix 1" + button "Oui").
+        // The name can still be accepted or corrected by voice.
         assert!(wfs.expects_spoken("oui").await);
         assert!(wfs.expects_spoken("Oui.").await);
         assert!(wfs.expects_spoken("non, le corriger").await);
@@ -6020,7 +6077,7 @@ mod mic_tests {
         assert!(wfs.expects_spoken("non").await);
         assert!(wfs.expects_spoken("oui, c'est ça").await);
 
-        // Saying "oui" through the instant path presses the visible "Oui" submit button.
+        // Spoken acceptance submits the displayed name.
         let out = wfs.spoken_instant("oui").await.expect("oui answered");
         assert_eq!(out.view["step"]["id"], "record");
 

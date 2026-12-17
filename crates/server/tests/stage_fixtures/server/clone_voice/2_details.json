@@ -3,45 +3,29 @@
   "root": {
     "children": [
       {
-        "id": "wf-known",
-        "props": {
-          "text": "Compris : Lire le texte proposé · Français · OmniVoice",
-          "tone": "muted"
-        },
-        "trusted": true,
-        "type": "text"
-      },
-      {
-        "id": "answer",
-        "props": {
-          "fields": [
-            {
-              "help": "« Voix 1 », c’est bien ça ?",
-              "id": "text",
-              "kind": "text",
-              "label": "Nom de la voix",
-              "value": "Voix 1"
-            }
-          ],
-          "focus": 1,
-          "submitLabel": "Oui"
-        },
-        "trusted": true,
-        "type": "form"
-      },
-      {
         "children": [
           {
-            "id": "act-correct",
+            "id": "act-change-model",
             "props": {
-              "label": "Non, le corriger",
+              "icon": "model",
+              "label": "OmniVoice",
+              "tone": "secondary"
+            },
+            "trusted": true,
+            "type": "button"
+          },
+          {
+            "id": "act-change-language",
+            "props": {
+              "icon": "globe",
+              "label": "Français",
               "tone": "secondary"
             },
             "trusted": true,
             "type": "button"
           }
         ],
-        "id": "confirm-actions",
+        "id": "voice-options",
         "props": {
           "direction": "row",
           "gap": "sm"
@@ -50,24 +34,21 @@
         "type": "stack"
       },
       {
-        "id": "act-change-model",
+        "id": "answer",
         "props": {
-          "icon": "model",
-          "label": "Changer de modèle",
-          "tone": "secondary"
+          "fields": [
+            {
+              "id": "text",
+              "kind": "text",
+              "label": "Nom de la voix",
+              "value": "Voix 1"
+            }
+          ],
+          "focus": 1,
+          "submitLabel": "Continuer"
         },
         "trusted": true,
-        "type": "button"
-      },
-      {
-        "id": "act-change-language",
-        "props": {
-          "icon": "globe",
-          "label": "Changer de langue",
-          "tone": "secondary"
-        },
-        "trusted": true,
-        "type": "button"
+        "type": "form"
       },
       {
         "children": [

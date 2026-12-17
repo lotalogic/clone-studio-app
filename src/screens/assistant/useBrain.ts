@@ -30,6 +30,7 @@ import {useCallback, useEffect, useState} from 'react';
 import {
   getAssistantProviders,
   getAssistantSettings,
+  loadAssistantSettings,
   getLlmRuntime,
   listAssistantVoices,
   listLlmModels,
@@ -82,17 +83,9 @@ export function useBrain(voices: Voice[], includeInactive = true) {
 
   const load = useCallback(() => {
     setLoadError(null);
-    Promise.all([getAssistantProviders(includeInactive), getAssistantSettings(), reloadLocal()])
-      .then(async ([p, s]) => {
+    Promise.all([getAssistantProviders(includeInactive), loadAssistantSettings(locale), reloadLocal()])
+      .then(([p, s]) => {
         setProviders(p);
-        // Unset until the first use: the assistant speaks the UI's language
-        // when it is one of the assistant's (the backend refuses any other
-        // with `InvalidLanguage`), else English.
-        if (s.language === null) {
-          s = await setAssistantSettings({language: locale}).catch(() =>
-            setAssistantSettings({language: 'en'}),
-          );
-        }
         setSettingsState(s);
       })
       .catch((e) => setLoadError(errorMessage(e)));

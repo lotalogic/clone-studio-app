@@ -564,6 +564,15 @@ export function form(node: FormNode, ctx: BlockContext): Block<FormNode> {
         () => typed(key),
       );
       holder.field.onPaste = () => void pasteInto(holder.field, () => ctx.emit(current.id, 'press', {paste: key}));
+      // Deliver the final edit before a click opens another step.
+      holder.addEventListener('focusout', () => {
+        const timer = typedTimers.get(key);
+        if (timer === undefined) return;
+        clearTimeout(timer);
+        typedTimers.delete(key);
+        if (f.kind === 'text' && fields.get(key) === holder.field && typeof holder.field.value === 'string')
+          ctx.emit(current.id, 'change', {key, value: holder.field.value});
+      });
       holder.append(holder.field.el);
       fields.set(f.id, holder.field);
       return holder;

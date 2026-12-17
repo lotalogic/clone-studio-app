@@ -186,3 +186,15 @@ src-tauri/Cargo.toml`, `npm run i18n:check`, and `npm run build`. Not
 verified: live end-to-end runs against real vendor CLIs (`claude`, `codex`,
 `agy`) or hosted APIs, physical microphone input, native review of
 translations, or Windows/Linux builds.
+
+**First-run provider list (2026-12-17).** The setup frame shows a centered
+loading indicator until it renders its first scene. A provider list can be
+ready for input long before a model is configured. Using model readiness
+for the spinner made a working list look busy. Choosing a model completes
+setup automatically. Only declining the assistant shows a footer. The model form already
+has Continue, so it needs no second way to submit the current choice. A failed setup offers retry.
+
+On macOS, headless Chrome measured zero horizontal and vertical offset from
+the frame center and confirmed removal on the French provider fixture.
+The UI and stage builds, stage checks and translation checks passed.
+The native wizard and live provider sign-in were not tested.

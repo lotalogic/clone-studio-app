@@ -213,3 +213,25 @@ Measured: unit tests (`trust_kept`, `file_id`, `probe_on_switch`, the stable mod
   - *Restricted commands*: on `agy` 1.5.31 (measured on macOS arm64 via `agy acp --agent clone-studio-brain --include-default-customizations=false`), the restricted agent announces `["plan", "learn", "usage"]` (`usage` shows session token usage and account quota; no built-in file, shell, or web tools), whereas the default agent announces 14 commands including `goal`, `compact`, `schedule`, `browser`, `teamwork`, `boost`, `run-workflow`, `swarm`. `cs_agent::cli::acp::RESTRICTED_COMMANDS` now allows `["plan", "grill-me", "learn", "usage"]` (keeping `grill-me` for 1.5.24) and logs unexpected command names if a future release adds another.
   - *Automatic model discovery*: `AppBrains::report` (`src-tauri/src/brains.rs`) now probes `assistant::fetch_models(app, kind, false)` once per session (`CliBrains::take_first_model_probe`) for ready `agy-cli` / `opencode-cli` installations whose model cache is empty, so already-installed accounts show their models immediately without re-running guided setup.
   - *Measured* (macOS arm64): direct `agy acp` probes (restricted vs default agent) with `agy` 1.5.31, `agy models` (20 entries), `cargo test -p cs-agent acp`, `cargo test -p cs-lang --test private_data`. *Not verified*: live tool call execution through `agy` 1.5.31 on Windows or Linux.
+
+**ChatGPT default (2026-12-17).** When a new ChatGPT choice needs a
+recommendation, prefer the exact `gpt-6.3-astra` entry in the Codex account
+catalogue and request low effort when supported. Keep the existing fallback
+order for accounts without it. The API provider and saved choices retain
+their own settings. The wizard uses Continue to confirm the displayed choice.
+
+The local macOS catalogue listed Astra with low effort. Six recommendation
+tests passed, including a different provider default, missing low effort,
+absence of Astra and the separate API preference. The UI build and language
+checks passed. A live setup and a provider turn were not exercised.
+
+**Language before the first provider choice (2026-12-17).** The wizard
+and the Assistant tab await the same first-use language initialization
+before starting provider selection. A workflow captures its language at
+creation. Relying on the model readiness hook left it in English when
+the wizard no longer needed that hook. A saved language takes priority.
+A failed settings write reaches the retry UI.
+
+The UI build passed. In headless Chrome on macOS, the mock started unset,
+adopted French and preserved a subsequent explicit German choice when the
+UI was still French. Native audio and the full wizard were not tested.

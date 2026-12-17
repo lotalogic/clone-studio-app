@@ -274,8 +274,7 @@ export const nl: Strings = {
     yesHint: 'Kies nu zijn taalmodel.',
     no: 'Nee',
     noHint: 'Stemmen, Genereren en Modellen werken zonder hem. Open Assistent wanneer u hem wilt instellen.',
-    finish: 'Voltooien',
-    waiting: 'Kies hierboven een taalmodel, of antwoord „Nee”.',
+    withoutAssistant: 'Doorgaan zonder assistent',
     nameLabel: 'Hoe moet de assistent heten?',
     nameHint: 'Je zegt deze naam om hem aan te spreken, te laten slapen en te wekken.',
     /** The name offered for the assistant, by its voice's gender (a name typed by the user wins). */

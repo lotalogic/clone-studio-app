@@ -37,15 +37,13 @@ import {
   setAssistantDeclined,
   startAssistantSetup,
   updateSettings,
-  type Voice,
 } from '../lib/api';
 import {errorMessage} from '../lib/format';
 import {useBackendEvent} from '../lib/hooks';
 import {Spinner} from '../components/Icon';
 import {Screen} from '../components/Screen';
-import {strings} from '../i18n';
+import {locale, strings} from '../i18n';
 import {StagePanel, StagePresence} from './assistant/StagePanel';
-import {useBrain} from './assistant/useBrain';
 import {VoiceChoice, defaultReadyKey, useVoiceChoice} from './VoiceChoice';
 import type {HandsFree} from './assistant/useHandsFree';
 
@@ -96,11 +94,9 @@ export type AssistantStepEnd = 'declined' | 'assistant' | 'settings';
  * step stays open (`init.voice`) for when the assistant is set up later.
  */
 export function AssistantStepScreen({
-  voices,
   handsFree,
   onFinish,
 }: {
-  voices: Voice[];
   handsFree: HandsFree;
   onFinish: (end: AssistantStepEnd) => void;
 }) {
@@ -108,7 +104,6 @@ export function AssistantStepScreen({
   const [started, setStarted] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const brain = useBrain(voices, false);
   const done = useRef(false);
   const [name, setName] = useState('');
   const [named, setNamed] = useState(false);
@@ -158,9 +153,10 @@ export function AssistantStepScreen({
   });
 
   const startSetup = () => {
-    if (started) return;
+    if (started && !error) return;
+    setError(null);
     setStarted(true);
-    startAssistantSetup().catch((e) => setError(errorMessage(e)));
+    startAssistantSetup(locale).catch((e) => setError(errorMessage(e)));
   };
 
   // The page's own line, said once with the assistant's voice, or, before
@@ -229,7 +225,6 @@ export function AssistantStepScreen({
   const voiceBusy = voice.saving || voice.load.state === 'loading';
 
   const shown = useCallback(() => {}, []);
-  const canFinish = choice === 'no' || (choice === 'yes' && named && brain.ready);
   const compact = choice === 'yes';
 
   const answers = (
@@ -269,21 +264,18 @@ export function AssistantStepScreen({
         ) : undefined
       }
       lead={undefined}
-      actions={
+      actions={choice === 'no' && (
         <>
-          {choice === 'yes' && named && !brain.ready && <span className="muted small">{t.waiting}</span>}
           <span className="spacer" />
           <button
             type="button"
             className="button button-primary"
-            disabled={!canFinish || finishing}
-            onClick={() => finish(choice === 'no' ? 'declined' : 'assistant')}>
-            {/* The setup under way is why "Finish" waits. */}
-            {(finishing || (choice === 'yes' && named && !brain.ready)) && <Spinner />}
-            {t.finish}
+            disabled={finishing}
+            onClick={() => finish('declined')}>
+            {t.withoutAssistant}
           </button>
         </>
-      }>
+      )}>
       {!compact && (
         <div className="assistant-step-intro">
           <StagePresence className={preparing ? 'assistant-step-intro-presence is-preparing' : 'assistant-step-intro-presence'} />
@@ -351,14 +343,15 @@ export function AssistantStepScreen({
           </button>
         </form>
       )}
-      {error && (
-        <p className="field-error" role="alert">
-          {error}
-        </p>
+      {compact && error && (
+        <div role="alert">
+          <p className="field-error">{error}</p>
+          <button type="button" className="button" onClick={startSetup}>{strings.app.retry}</button>
+        </div>
       )}
       {/* Mounted once "yes" was chosen and kept: the setup's state lives on
           the stage, and the frame stays connected if the user looks at "no". */}
-      {started && (
+      {started && !error && (
         <div className="assistant-step-stage" hidden={choice !== 'yes'}>
           <StagePanel
             active={choice === 'yes'}

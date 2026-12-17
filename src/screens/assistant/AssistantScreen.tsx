@@ -34,7 +34,7 @@ import {PANEL_DEFAULT, PANEL_MAX, PANEL_MIN, pageLayout, shownPanelWidth} from '
 import {DeveloperPanel} from './DeveloperPanel';
 import {Icon, Spinner} from '../../components/Icon';
 import {Notice} from '../../components/Notice';
-import {strings} from '../../i18n';
+import {locale, strings} from '../../i18n';
 import {AgentsPanel} from './AgentsPanel';
 import {AssistantSettingsTab} from './AssistantSettingsTab';
 import {errorMessage} from '../../lib/format';
@@ -194,7 +194,7 @@ export function AssistantScreen({
   const visited = useRef(false);
   const setup = () => {
     setSetupError(null);
-    startAssistantSetup().catch(e => setSetupError(errorMessage(e)));
+    startAssistantSetup(locale).catch(e => setSetupError(errorMessage(e)));
   };
   /** Bumped to give the stage the keyboard. */
   const [focusStage, setFocusStage] = useState(0);

@@ -464,7 +464,7 @@ export default function App() {
               onDone={() => setView({name: 'assistant'})}
             />
           ) : (
-            <AssistantStepScreen voices={voices} handsFree={handsFree} onFinish={endWizard} />
+            <AssistantStepScreen handsFree={handsFree} onFinish={endWizard} />
           )}
         </main>
       </div>

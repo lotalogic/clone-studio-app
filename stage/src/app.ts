@@ -93,6 +93,7 @@ export class StageApp {
   private modelsBar: ModelCardsBar;
   private modelLoadTimer: ReturnType<typeof setTimeout> | null = null;
   private hasModels = false;
+  private setupLoading: HTMLElement | null = null;
   private sceneEl = h('main', {class: 'stage-scene', tabindex: -1});
   private corner = h('div', {class: 'stage-corner'});
   private presenceLabel = h('span', {class: 'visually-hidden', role: 'status'});
@@ -287,7 +288,12 @@ export class StageApp {
       this.trustedEl,
     );
     mount.replaceChildren(this.root);
-    if (this.presenceOut) this.root.dataset.presenceOut = '';
+    if (this.presenceOut) {
+      this.root.dataset.presenceOut = '';
+      // The setup frame can connect before the provider list exists.
+      this.setupLoading = h('div', {class: 'stage-setup-loading', role: 'status'}, t().state.loading);
+      this.root.append(this.setupLoading);
+    }
     this.placePresence(null);
     this.setPresence('idle');
 
@@ -445,6 +451,7 @@ export class StageApp {
         // The page's words: the interface language, not the assistant's
         // (`m.locale`, that of the texts the host sends).
         setLocale(m.uiLocale, uiParam(), navigator.language);
+        if (this.setupLoading) setText(this.setupLoading, t().state.loading);
         this.modelsBar.refreshLocale();
         this.renderActionsMenu();
         this.setActiveVoice(this.activeVoiceName);
@@ -655,6 +662,10 @@ export class StageApp {
     const fresh = isScene && rootId !== this.lastRootId;
     this.lastRootId = rootId;
     const out = this.renderer.render(root);
+    if (root && this.setupLoading) {
+      this.setupLoading.remove();
+      this.setupLoading = null;
+    }
     this.sceneEl.hidden = !root && this.actionsOpen;
     this.root.dataset.mode = root || this.actionsOpen ? 'scene' : 'empty';
     if (fresh && root) {
