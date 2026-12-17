@@ -46,12 +46,16 @@ if (dirty()) refuse(`tracked files differ from v${version}: commit, stash or che
 // The NSIS template is a copy of tauri-cli's own (`src-tauri/windows/installer.nsi`,
 // for the uninstaller's shared models check box): another tauri-cli would pack
 // an installer from a template its bundler does not expect.
-const templateCli = /tauri-cli v(\d+\.\d+\.\d+)/.exec(
-  readFileSync(join(root, 'src-tauri', 'windows', 'installer.nsi'), 'utf8'),
-)?.[1];
-const cli = JSON.parse(readFileSync(join(root, 'node_modules', '@tauri-apps', 'cli', 'package.json'), 'utf8')).version;
-if (templateCli !== cli) {
-  refuse(`src-tauri/windows/installer.nsi is tauri-cli ${templateCli}'s template, the installed tauri-cli is ${cli}: copy its template again`);
+if (platform === 'win32') {
+  const templateCli = /tauri-cli v(\d+\.\d+\.\d+)/.exec(
+    readFileSync(join(root, 'src-tauri', 'windows', 'installer.nsi'), 'utf8'),
+  )?.[1];
+  const cli = JSON.parse(readFileSync(join(root, 'node_modules', '@tauri-apps', 'cli', 'package.json'), 'utf8')).version;
+  if (templateCli !== cli) {
+    refuse(
+      `src-tauri/windows/installer.nsi is tauri-cli ${templateCli}'s template, the installed tauri-cli is ${cli}: copy its template again`,
+    );
+  }
 }
 const arch = process.arch === 'x64' ? 'x64' : process.arch;
 const target = process.env.CARGO_TARGET_DIR ? resolve(process.env.CARGO_TARGET_DIR) : join(root, 'target');
