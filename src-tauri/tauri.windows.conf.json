@@ -27,7 +27,8 @@
           "Hebrew"
         ],
         "displayLanguageSelector": false,
-        "installerHooks": "./windows/installer-hooks.nsh"
+        "installerHooks": "./windows/installer-hooks.nsh",
+        "template": "./windows/installer.nsi"
       }
     },
     "targets": [
