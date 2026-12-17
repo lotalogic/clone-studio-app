@@ -131,6 +131,7 @@ npm run tauri dev -- --features metal -- -- --first-run=keep   # the first run a
 $env:VULKAN_SDK='C:\VulkanSDK\1.4.363.1'; npm run tauri dev -- --features vulkan   # Windows (PowerShell): GPU speech-to-text
 npm run stage:build                     # once, and after stage/ changes: the stage serves stage/dist
 npm run installers -- --features vulkan  # Windows: the per-user and per-machine NSIS setups (docs/decisions/windows.md)
+npm run release -- 0.2.0                 # set the one version (Cargo.toml [workspace.package]), commit and tag v0.2.0; nothing pushed. The installers build only from that tag
 npm run i18n:check                      # every language against English: keys, placeholders, text left in English
 npm run build                           # type-check and build the UI
 cargo test --workspace                  # Rust tests
