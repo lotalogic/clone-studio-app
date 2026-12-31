@@ -319,3 +319,15 @@ fn the_users_own_notes_and_short_ones_are_explained() {
     assert_eq!(k.picked, [1]);
     assert_eq!((k.too_short, k.own_side, k.beyond), (1, 1, 0));
 }
+
+#[test]
+fn the_host_is_read_from_the_address() {
+    assert_eq!(
+        super::host_of_address("https://Web.Example.org:443/path?q=1#x"),
+        "web.example.org"
+    );
+    assert_eq!(
+        super::host_of_address("web.example.org/a"),
+        "web.example.org"
+    );
+}

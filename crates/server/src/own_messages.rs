@@ -125,6 +125,21 @@ impl OwnReader {
     /// only on a message (a clock time or a voice message: banners show
     /// neither), and a banner between two messages ends it. Returns the
     /// sides written.
+    /// The side one message's own icons tell, without the run of the
+    /// messages around it (a media item read alone): a delivery status or
+    /// an outgoing tail is the user's, an incoming tail the other person's.
+    pub fn side_of_marks(&self, marks: &[String]) -> Option<&'static str> {
+        let sides = self.marks.as_ref()?;
+        let has = |names: &[String]| marks.iter().any(|k| names.contains(k));
+        if has(&sides.mine) || has(&sides.run_mine) {
+            Some("right")
+        } else if has(&sides.run_other) {
+            Some("left")
+        } else {
+            None
+        }
+    }
+
     pub fn apply_marks(&self, messages: &mut [ChatMessage]) -> usize {
         let Some(sides) = self.marks.as_ref() else {
             return 0;
@@ -473,6 +488,17 @@ mod marks_tests {
             run_mine: vec!["tail-out".into()],
             run_other: vec!["tail-in".into()],
         }
+    }
+
+    #[test]
+    fn one_note_is_sided_by_its_own_icons() {
+        let r = OwnReader::new(None).with_marks(Some(marks()));
+        let v = |n: &[&str]| n.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+        assert_eq!(r.side_of_marks(&v(&["play", "status-read"])), Some("right"));
+        assert_eq!(r.side_of_marks(&v(&["tail-out"])), Some("right"));
+        assert_eq!(r.side_of_marks(&v(&["tail-in", "play"])), Some("left"));
+        assert_eq!(r.side_of_marks(&v(&["play"])), None);
+        assert_eq!(OwnReader::new(None).side_of_marks(&v(&["tail-out"])), None);
     }
 
     fn m(key: &str, kind: &str, side: Option<&str>, marks: &[&str], time: bool) -> ChatMessage {

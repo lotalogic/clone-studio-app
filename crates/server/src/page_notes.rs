@@ -176,6 +176,14 @@ pub struct Kept {
     pub beyond: usize,
 }
 
+/// The host of a page address ("web.example.org"), lowercase, no port.
+fn host_of_address(address: &str) -> String {
+    let rest = address.split_once("://").map_or(address, |(_, r)| r);
+    let host = rest.split(['/', '?', '#']).next().unwrap_or("");
+    let host = host.rsplit_once('@').map_or(host, |(_, h)| h);
+    host.split(':').next().unwrap_or("").to_ascii_lowercase()
+}
+
 /// Which of `items` to save (at most `max`) and why the others are not.
 pub fn explain(items: &[PageElement], max: usize) -> Kept {
     let picked = crate::page::pick_candidates(items, max);
@@ -191,7 +199,15 @@ pub fn explain(items: &[PageElement], max: usize) -> Kept {
         .iter()
         .filter(|e| e.side.as_deref() == Some("left"))
         .count();
-    let own_side = if left > 0 { long.len() - left } else { 0 };
+    // The notes not offered for their side: all but the left ones when
+    // some are on the left, else the user's own (right).
+    let own_side = if left > 0 {
+        long.len() - left
+    } else {
+        long.iter()
+            .filter(|e| e.side.as_deref() == Some("right"))
+            .count()
+    };
     let beyond = long.len() - own_side - picked.len();
     Kept {
         picked,
@@ -298,6 +314,21 @@ async fn look(
         .run(json!({"action": "inspect", "kind": "audio", "min_secs": 0}))
         .await?;
     seen.looks += 1;
+    let mut r = r;
+    // The site's icons say whose a note is better than its place on the
+    // screen: they win over the geometry, so the user's own notes are
+    // never offered as the other person's voice.
+    let own = crate::own_messages::OwnReader::for_host(&host_of_address(&r.address));
+    let mut by_marks = 0;
+    for e in &mut r.elements {
+        if let Some(side) = own.side_of_marks(&e.marks) {
+            by_marks += 1;
+            e.side = Some(side.into());
+        }
+    }
+    if by_marks > 0 {
+        log::info!("collect: {by_marks} note(s) sided by the site's icons");
+    }
     let fresh: Vec<PageElement> = r
         .elements
         .iter()

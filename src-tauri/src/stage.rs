@@ -2199,6 +2199,18 @@ impl WorkflowHost for AppFlowHost {
     }
 
     async fn note_quality(&self, path: &Path) -> ApiResult<cs_engine::note_quality::NoteQuality> {
+        // A note measured is a note offered: decoded ahead, in the
+        // background, so its Play starts at once.
+        {
+            let (app, path) = (self.app.clone(), path.to_path_buf());
+            tauri::async_runtime::spawn(async move {
+                let state = app.state::<AppState>();
+                let cancel = tokio_util::sync::CancellationToken::new();
+                if let Err(e) = state.engine.listen_file_audio(&path, &cancel).await {
+                    log::info!("stage: a note could not be decoded ahead: {e}");
+                }
+            });
+        }
         let path = path.to_path_buf();
         commands::blocking(move || {
             cs_engine::media::decode_range(&path, 0.0, 60.0)

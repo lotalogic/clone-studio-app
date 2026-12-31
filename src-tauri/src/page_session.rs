@@ -47,7 +47,8 @@ pub struct Kept {
 }
 
 impl Kept {
-    /// An explicit forget must also prevent automatic re-enrolment.
+    /// Forgetting signs out: a site kept by default is kept again at its
+    /// next opening (the user signs in once more). Only "never" stops that.
     pub(crate) fn take_forgotten(&mut self, host: Option<&str>) -> Vec<WebSession> {
         let gone: Vec<WebSession> = self
             .sessions
@@ -56,13 +57,6 @@ impl Kept {
             .cloned()
             .collect();
         self.sessions.retain(|w| !gone.iter().any(|g| g.id == w.id));
-        for session in &gone {
-            if cs_server::messaging_sites::keeps_session_by_default(&session.host)
-                && !self.never.contains(&session.host)
-            {
-                self.never.push(session.host.clone());
-            }
-        }
         gone
     }
 }

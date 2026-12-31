@@ -1765,6 +1765,7 @@ impl cs_server::page::PageHost for ChatPage {
             duration_secs: secs,
             duration_from: None,
             side: secs.map(|_| "left".into()),
+            marks: vec![],
             time: secs.map(|_| "14:12".into()),
             controls: vec![],
         };

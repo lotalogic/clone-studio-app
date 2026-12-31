@@ -521,6 +521,10 @@ pub struct Engine {
     /// guard for their whole duration, so a switch (write) waits for them
     /// and a model is never stopped mid-request.
     residency: Arc<tokio::sync::RwLock<Residency>>,
+    /// The last files decoded to listen to (`listen_file_audio`), so a
+    /// voice note played again, or decoded ahead while it is offered,
+    /// starts at once.
+    listened: Arc<std::sync::Mutex<crate::media::ListenCache>>,
     /// Mirror of `residency` plus active separator for non-blocking diagnostics.
     residency_live: Arc<std::sync::Mutex<ResidencyLive>>,
     /// Running and recently finished heavy tasks (`runtime_diag`).
@@ -824,6 +828,7 @@ impl Engine {
                 .clone()
                 .or_else(|| std::env::var_os("CLONE_STUDIO_TTS_MODEL_DIR").map(PathBuf::from)),
             residency: Arc::default(),
+            listened: Arc::default(),
             residency_live,
             tasks: crate::runtime_diag::TaskTracker::new(),
             active_cleaner: Arc::default(),
@@ -1448,7 +1453,8 @@ impl Engine {
         cancel: &CancellationToken,
     ) -> Result<crate::media::DecodedRange> {
         let (path, cancel) = (path.to_path_buf(), cancel.clone());
-        blocking(move || crate::media::listen_whole_file(&path, &cancel)).await?
+        let cache = self.listened.clone();
+        blocking(move || crate::media::listen_whole_file_cached(&cache, &path, &cancel)).await?
     }
 
     // ------------------------------------------------------------ cleaning

@@ -5133,9 +5133,14 @@ mod tests {
         assert_eq!(kept, all);
         settings.web_sessions = kept.sessions;
         settings.web_sessions_never = kept.never;
-        assert!(!wants_default_session(&url, &settings.web_sessions_never));
+        // Forgetting signs out; the site is kept again by default.
+        assert!(wants_default_session(&url, &settings.web_sessions_never));
         add_default_session(&mut settings, host, "c".repeat(32));
-        assert!(settings.web_sessions.is_empty());
+        assert_eq!(settings.web_sessions.len(), 1);
+        // Only an explicit "never" stops the default.
+        settings.web_sessions.clear();
+        settings.web_sessions_never = vec![host.to_string()];
+        assert!(!wants_default_session(&url, &settings.web_sessions_never));
     }
 
     /// "Stay signed in?" is asked at a sign-in, once per site: not for a

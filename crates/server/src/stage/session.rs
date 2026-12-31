@@ -284,6 +284,9 @@ struct Inner {
     /// A player whose start is being asked of the host: a second press
     /// meanwhile starts nothing.
     player_starting: Option<String>,
+    /// A Stop came for the player still starting: its playback is stopped
+    /// as soon as the host has begun it.
+    player_stop_asked: bool,
     /// How the last player's playback ended (its node), until another
     /// starts: "listen one after the other" stops on a Stop.
     last_end: Option<(String, PlayEnd)>,
@@ -490,6 +493,7 @@ impl Stage {
                 terminal_inputs: (std::time::Instant::now(), 0),
                 player: None,
                 player_starting: None,
+                player_stop_asked: false,
                 last_end: None,
                 next_run: 0,
                 workflow: None,
@@ -1479,8 +1483,18 @@ impl Stage {
                         true
                     }
                 }
+                // Still starting: stopped once it has begun.
+                _ if g.player_starting.as_deref() == Some(id) => {
+                    g.player_stop_asked = true;
+                    return;
+                }
                 // Not the one playing: nothing of it sounds.
-                _ => return,
+                other => {
+                    return log::info!(
+                        "stage: player {id}: stop ignored, the one playing is {:?}",
+                        other.as_ref().map(|p| p.node.clone())
+                    );
+                }
             }
         };
         host.stop_playing().await;
@@ -1500,7 +1514,17 @@ impl Stage {
             .player
             .as_ref()
             .is_some_and(|p| p.node == id && p.pausable && p.paused_at.is_none());
-        ours && host.pause_playing().await
+        if !ours {
+            let g = self.lock();
+            log::info!(
+                "stage: player {id}: pause ignored (playing {:?}, pausable {:?}, paused {:?})",
+                g.player.as_ref().map(|p| p.node.as_str()),
+                g.player.as_ref().map(|p| p.pausable),
+                g.player.as_ref().map(|p| p.paused_at.is_some()),
+            );
+            return false;
+        }
+        host.pause_playing().await
     }
 
     /// Resumes player `id` where it paused.
@@ -1644,6 +1668,7 @@ impl Stage {
                 return Ok(());
             }
             g.player_starting = Some(node.clone());
+            g.player_stop_asked = false;
             g.last_player = Some(node.clone());
         }
         let r = if start > 0.0 {
@@ -1651,10 +1676,20 @@ impl Stage {
         } else {
             host.play_tracked(clip).await
         };
-        let mut g = self.lock();
-        if g.player_starting.as_deref() == Some(node.as_str()) {
-            g.player_starting = None;
+        let stop_asked = {
+            let mut g = self.lock();
+            let mine = g.player_starting.as_deref() == Some(node.as_str());
+            if mine {
+                g.player_starting = None;
+            }
+            mine && std::mem::take(&mut g.player_stop_asked)
+        };
+        if stop_asked && r.is_ok() {
+            host.stop_playing().await;
+            self.host_set(&node, json!({"state": "idle"}));
+            return Ok(());
         }
+        let mut g = self.lock();
         let played = match r {
             Ok(p) => p,
             Err(e) => {
@@ -3040,6 +3075,10 @@ impl Stage {
                     .unwrap_or(HostClip::Reference);
                 drop(g);
                 let (stage, id) = (self.clone(), id.to_string());
+                log::info!(
+                    "stage: player {id}: {} pressed",
+                    value.as_str().unwrap_or("?")
+                );
                 tokio::spawn(async move {
                     match value.as_str() {
                         Some("pause") => {

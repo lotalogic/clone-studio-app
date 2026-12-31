@@ -335,18 +335,25 @@ export function player(node: PlayerNode, ctx: BlockContext): Block<PlayerNode> {
   const running = () => state() === 'playing' || !!pending || !!sought || scrub !== null;
 
   const press = (want: PlayerWant) => {
-    if (pending) return;
+    // While a start waits for the host (a long note is decoded first),
+    // Pause and Stop both cancel it: nothing sounds yet to pause, and the
+    // host stops the playback as soon as it begins.
+    if (pending?.want === 'start' && (want === 'pause' || want === 'stop')) want = 'stop';
+    // A press waiting for the host's answer holds the others back (a
+    // double click is one press), but never Stop: it must act at once.
+    else if (pending && (want !== 'stop' || pending.want === 'stop')) return;
     pending = {want, at: performance.now()};
     paint();
     ticker.set(true);
     ctx.emit(current.id, 'play', want);
   };
   btn.addEventListener('click', () => {
-    const s = state();
+    // What the button shows: a start still on its way shows Pause.
+    const s = shown();
     press(s === 'playing' ? 'pause' : s === 'paused' ? 'resume' : 'start');
   });
   stopBtn.addEventListener('click', () => {
-    if (state() !== 'idle') press('stop');
+    if (shown() !== 'idle') press('stop');
   });
 
   // ---- seeking

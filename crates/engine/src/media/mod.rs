@@ -51,9 +51,9 @@ pub use decode::{
     decode_range_cancellable, decode_range_stereo, probe_media,
 };
 pub use file::{
-    AudioFileInfo, FileStamp, ImportedFile, MAX_AUDIO_FILE_BYTES, MAX_FILE_SECS,
-    MAX_WHOLE_LISTEN_SECS, file_stamp, import_file_range, listen_whole_file, preview_file_range,
-    probe_audio_file,
+    AudioFileInfo, FileStamp, ImportedFile, ListenCache, MAX_AUDIO_FILE_BYTES, MAX_FILE_SECS,
+    MAX_WHOLE_LISTEN_SECS, file_stamp, import_file_range, listen_whole_file,
+    listen_whole_file_cached, preview_file_range, probe_audio_file,
 };
 pub use info::{
     MAX_RANGE_SECS, MAX_VIDEO_SECS, MIN_RANGE_SECS, VideoInfo, classify_failure, clock,

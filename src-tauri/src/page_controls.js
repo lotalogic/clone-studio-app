@@ -184,6 +184,25 @@
     }
     return undefined;
   };
+  // The names of the icons around a media item, up to its message: the
+  // widest ancestor holding no other media item and no more than one
+  // message's text (a delivery status and a bubble's tail sit outside the
+  // player itself).
+  const mediaMarks = item => {
+    const own = item.querySelectorAll(MEDIA_SEL).length;
+    let top = item;
+    for (let p = item.parentElement, i = 0; p && i < 8; p = p.parentElement, i++) {
+      if (p.querySelectorAll(MEDIA_SEL).length > own || (p.textContent || '').length > 1500) break;
+      top = p;
+    }
+    const out = new Set();
+    for (const e of top.querySelectorAll('[data-icon], svg > title')) {
+      if (out.size >= 12) break;
+      const n = (e.getAttribute('data-icon') || e.textContent || '').trim();
+      if (/^[A-Za-z0-9_-]{1,40}$/.test(n)) out.add(n);
+    }
+    return [...out];
+  };
   // A clock time shown in the item ("14:12", "2:05 PM"), not its length.
   const timeOf = (item, secs) => leaves(item).filter(t => /^\d{1,2}[:h]\d{2}(\s?[AaPp]\.?[Mm]\.?)?$/.test(t))
     .filter(t => secsOf(t.replace('h', ':')) !== secs && !/^0+:00$/.test(t)).pop();
@@ -430,6 +449,8 @@
           e.duration_from = m.from;
           const side = sideOf(el);
           if (side) e.side = side;
+          const marks = mediaMarks(el);
+          if (marks.length) e.marks = marks;
           const time = timeOf(el, m.secs);
           if (time) e.time = time;
           e.controls = m.controls.slice(0, 6).map(c => {

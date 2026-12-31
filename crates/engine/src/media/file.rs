@@ -265,6 +265,75 @@ pub fn listen_whole_file(path: &Path, cancel: &CancellationToken) -> Result<Deco
     decode_range_checked(path, 0.0, end, cancel)
 }
 
+/// The files decoded last to listen to, newest last: a few voice notes
+/// (two minutes of mono audio each, about 23 MB at 48 kHz).
+#[derive(Default)]
+pub struct ListenCache {
+    entries: Vec<(ListenKey, DecodedRange)>,
+}
+
+/// A file as decoded: its path, length and change time, so a file replaced
+/// under the same name is decoded again.
+#[derive(Clone, PartialEq, Eq)]
+struct ListenKey {
+    path: std::path::PathBuf,
+    len: u64,
+    modified: Option<std::time::SystemTime>,
+}
+
+/// Files kept decoded: the voice notes offered at once.
+const LISTEN_CACHE_ENTRIES: usize = 4;
+
+impl ListenKey {
+    fn of(path: &Path) -> Option<Self> {
+        let m = std::fs::metadata(path).ok()?;
+        Some(Self {
+            path: path.to_path_buf(),
+            len: m.len(),
+            modified: m.modified().ok(),
+        })
+    }
+}
+
+impl ListenCache {
+    fn get(&mut self, key: &ListenKey) -> Option<DecodedRange> {
+        let i = self.entries.iter().position(|(k, _)| k == key)?;
+        let entry = self.entries.remove(i);
+        let audio = entry.1.clone();
+        self.entries.push(entry);
+        Some(audio)
+    }
+
+    fn put(&mut self, key: ListenKey, audio: DecodedRange) {
+        // A file replaced under the same name drops its older audio.
+        self.entries.retain(|(k, _)| k.path != key.path);
+        self.entries.push((key, audio));
+        let over = self.entries.len().saturating_sub(LISTEN_CACHE_ENTRIES);
+        self.entries.drain(..over);
+    }
+}
+
+/// [`listen_whole_file`] through `cache`: a file decoded before (same
+/// path, length and change time) is not decoded again.
+pub fn listen_whole_file_cached(
+    cache: &std::sync::Mutex<ListenCache>,
+    path: &Path,
+    cancel: &CancellationToken,
+) -> Result<DecodedRange> {
+    let lock = || cache.lock().unwrap_or_else(|e| e.into_inner());
+    let key = ListenKey::of(path);
+    if let Some(k) = &key
+        && let Some(audio) = lock().get(k)
+    {
+        return Ok(audio);
+    }
+    let audio = listen_whole_file(path, cancel)?;
+    if let Some(k) = key {
+        lock().put(k, audio.clone());
+    }
+    Ok(audio)
+}
+
 fn decode_range_checked(
     path: &Path,
     start: f64,

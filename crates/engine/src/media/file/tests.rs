@@ -477,3 +477,43 @@ fn a_whole_note_is_heard_beyond_the_selection_cap() {
         d.duration_secs()
     );
 }
+
+#[test]
+fn a_file_listened_to_again_comes_from_the_cache() {
+    let dir = tempfile::tempdir().unwrap();
+    let path = dir.path().join("note.wav");
+    write_wav(&path, 16_000, 1, &signal(16_000));
+    let cache = std::sync::Mutex::new(ListenCache::default());
+    let cancel = CancellationToken::new();
+    let first = listen_whole_file_cached(&cache, &path, &cancel).unwrap();
+    assert_eq!(cache.lock().unwrap().entries.len(), 1);
+    let again = listen_whole_file_cached(&cache, &path, &cancel).unwrap();
+    assert_eq!(first.samples, again.samples);
+    // A file replaced under the same name is decoded again.
+    write_wav(&path, 16_000, 1, &signal(16_000)[..8_000]);
+    let replaced = listen_whole_file_cached(&cache, &path, &cancel).unwrap();
+    assert!(replaced.samples.len() < first.samples.len());
+    assert_eq!(cache.lock().unwrap().entries.len(), 1);
+    // At most a few files are kept.
+    for i in 0..LISTEN_CACHE_ENTRIES + 2 {
+        let p = dir.path().join(format!("n{i}.wav"));
+        write_wav(&p, 16_000, 1, &signal(16_000));
+        listen_whole_file_cached(&cache, &p, &cancel).unwrap();
+    }
+    assert_eq!(cache.lock().unwrap().entries.len(), LISTEN_CACHE_ENTRIES);
+}
+
+/// Times the whole-file decode of a note named by `CS_NOTE` (no file in
+/// the repository: a local recording).
+#[test]
+#[ignore]
+fn time_the_whole_file_decode() {
+    let path = PathBuf::from(std::env::var("CS_NOTE").expect("CS_NOTE"));
+    let t = Instant::now();
+    let d = listen_whole_file(&path, &CancellationToken::new()).unwrap();
+    eprintln!(
+        "decoded {:.1} s of audio in {:.3} s",
+        d.samples.len() as f64 / f64::from(d.sample_rate),
+        t.elapsed().as_secs_f64()
+    );
+}

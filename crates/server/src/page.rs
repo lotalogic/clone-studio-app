@@ -154,8 +154,10 @@ pub const DOWNLOAD_AUDIO_MAX: usize = 3;
 /// Notes long enough to clone from, then which ones to offer: the voice
 /// notes of an audio inspection (`kind: audio`), at most `max`, by a rule
 /// in code. Only items whose length is known and at least the clone
-/// minimum; the other person's (left) when sides are known and some are
-/// on the left; lengths of 5 to 20 s first, then longer, then 3 to 5 s;
+/// minimum; the other person's (left) when some are on the left, else
+/// those whose side is unknown, never the user's own (right): with only
+/// the user's notes in view, nothing is picked and the search looks
+/// further up; lengths of 5 to 20 s first, then longer, then 3 to 5 s;
 /// the most recent first within each. Indices into `items`, chosen order.
 pub fn pick_candidates(items: &[PageElement], max: usize) -> Vec<usize> {
     let min = crate::reference::MIN_SPEECH_SECS;
@@ -167,7 +169,14 @@ pub fn pick_candidates(items: &[PageElement], max: usize) -> Vec<usize> {
         .copied()
         .filter(|&i| items[i].side.as_deref() == Some("left"))
         .collect();
-    let pool = if left.is_empty() { long_enough } else { left };
+    let pool = if left.is_empty() {
+        long_enough
+            .into_iter()
+            .filter(|&i| items[i].side.as_deref() != Some("right"))
+            .collect()
+    } else {
+        left
+    };
     let tier = |d: f64| {
         if (BEST_REFERENCE_MIN_SECS..=crate::reference::MAX_RANGE_SECS).contains(&d) {
             0
@@ -358,6 +367,10 @@ pub struct PageElement {
     /// chat, right is usually the user's own message.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub side: Option<String>,
+    /// The names of the icons the item's message carries (a delivery
+    /// status, a bubble's tail), which a site's descriptor maps to a side.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub marks: Vec<String>,
     /// A clock time the item shows (a message's time).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub time: Option<String>,
@@ -839,6 +852,7 @@ mod tests {
             duration_secs: None,
             duration_from: None,
             side: None,
+            marks: vec![],
             time: None,
             controls: vec![],
         };
@@ -872,6 +886,7 @@ mod tests {
             duration_secs: secs,
             duration_from: None,
             side: Some(side.into()),
+            marks: vec![],
             time: None,
             controls: vec![],
         };
@@ -896,6 +911,16 @@ mod tests {
         // Short ones last.
         assert_eq!(pick_candidates(&items, 9).last(), Some(&7));
         assert!(pick_candidates(&[note(Some(2.0), "left")], 3).is_empty());
+        // Only the user's own in view: none, so the search goes further up.
+        let mine = [note(Some(100.0), "right"), note(Some(8.0), "right")];
+        assert!(pick_candidates(&mine, 3).is_empty());
+        // Sides unknown: those are offered, never a right one beside them.
+        let mut unknown = note(Some(10.0), "left");
+        unknown.side = None;
+        assert_eq!(
+            pick_candidates(&[unknown, note(Some(12.0), "right")], 3),
+            vec![0]
+        );
     }
 
     #[test]
